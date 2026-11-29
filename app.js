@@ -544,20 +544,23 @@
       var ext=/CriOS|FxiOS|EdgiOS/.test(ua);
       if(ios) return [[I.share,'לוחצים על כפתור השיתוף '+(ext?'בשורת הכתובת':'בסרגל התחתון של Safari')+'.'],[I.plus,'גוללים ובוחרים <b>"הוספה למסך הבית"</b>.'],[I.phone,'לוחצים <b>"הוסף"</b> – האייקון של urIQ יופיע במסך הבית, והאתר ייפתח כמו אפליקציה.']];
       if(android) return [[I.dots,'פותחים את תפריט הדפדפן (שלוש הנקודות למעלה).'],[I.plus,'בוחרים <b>"הוספה למסך הבית"</b> או <b>"התקנת אפליקציה"</b>.'],[I.phone,'מאשרים – האייקון של urIQ יופיע במסך הבית.']];
-      return [[I.plus,'בשורת הכתובת של Chrome או Edge לוחצים על סמל ההתקנה (מסך עם חץ), או בתפריט: <b>"התקנת urIQ"</b>.'],[I.phone,'בטלפון: פותחים את האתר ב־Safari (אייפון) או ב־Chrome (אנדרואיד) ולוחצים על הכפתור הזה שוב.']];
+      if(/Firefox\//.test(ua)) return [[I.plus,'Firefox במחשב לא יודע להתקין אתרים כאפליקציה.'],[I.dots,'פותחים את האתר ב־<b>Chrome</b> או ב־<b>Edge</b> ולוחצים על הכפתור הזה שוב.']];
+      if(/Edg\//.test(ua)) return [[I.plus,'בשורת הכתובת לוחצים על סמל ההתקנה (ריבועים עם פלוס) – או בתפריט <b>⋯</b> ← <b>"אפליקציות"</b> ← <b>"התקנת אתר זה כאפליקציה"</b>.'],[I.phone,'urIQ ייפתח בחלון משלו, ויופיע בתפריט התחל ובשורת המשימות.']];
+      if(/Macintosh/.test(ua)&&/Safari\//.test(ua)&&!/Chrome|Chromium|Edg\//.test(ua)) return [[I.share,'בתפריט העליון של Safari: <b>"קובץ"</b> ← <b>"הוספה ל־Dock"</b> (או כפתור השיתוף ← "הוספה ל־Dock").'],[I.phone,'urIQ יופיע ב־Dock ויפתח בחלון משלו, כמו אפליקציה.']];
+      return [[I.plus,'בשורת הכתובת של Chrome לוחצים על סמל ההתקנה (מסך עם חץ) – או בתפריט <b>⋮</b> ← <b>"העברה, שמירה ושיתוף"</b> ← <b>"התקנת הדף כאפליקציה"</b>.'],[I.phone,'urIQ ייפתח בחלון משלו, ויופיע בשולחן העבודה ובתפריט התחל.']];
     }
     var dlg;
     function open(){
       if(deferred){ deferred.prompt(); deferred.userChoice.then(function(){ deferred=null; }); return; }
       if(!dlg){ dlg=document.createElement('dialog'); dlg.className='modal installdlg'; dlg.setAttribute('aria-labelledby','in-t'); document.body.appendChild(dlg);
         dlg.addEventListener('click',function(e){ if(e.target===dlg||e.target.closest('[data-close]')) dlg.close(); }); }
-      dlg.innerHTML='<div class="in-box"><span class="in-ic" aria-hidden="true"><img src="'+root+'apple-touch-icon.png" alt=""></span><h2 id="in-t">urIQ במסך הבית</h2><p>פותחים בלחיצה אחת, במסך מלא – בדיוק כמו אפליקציה.</p><ol class="in-steps">'+steps().map(function(s){ return '<li><span class="in-si">'+s[0]+'</span><span>'+s[1]+'</span></li>'; }).join('')+'</ol>'+(ios?'<p class="in-arrow" aria-hidden="true">כפתור השיתוף נמצא כאן למטה ↓</p>':'')+'<div class="modal-act"><button type="button" class="btn" data-close>הבנתי</button></div></div>';
+      dlg.innerHTML='<div class="in-box"><span class="in-ic" aria-hidden="true"><img src="'+root+'apple-touch-icon.png" alt=""></span><h2 id="in-t">'+(phone?'urIQ במסך הבית':'urIQ כאפליקציה במחשב')+'</h2><p>פותחים בלחיצה אחת, במסך מלא – בדיוק כמו אפליקציה.</p><ol class="in-steps">'+steps().map(function(s){ return '<li><span class="in-si">'+s[0]+'</span><span>'+s[1]+'</span></li>'; }).join('')+'</ol>'+(ios?'<p class="in-arrow" aria-hidden="true">כפתור השיתוף נמצא כאן למטה ↓</p>':'')+'<div class="modal-act"><button type="button" class="btn" data-close>הבנתי</button></div></div>';
       if(typeof dlg.showModal==='function') dlg.showModal(); else dlg.setAttribute('open','');
     }
     document.addEventListener('click',function(e){ if(e.target.closest('[data-install]')){ e.preventDefault(); open(); } });
-    var btn='<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M12 8.5v6M9.5 12l2.5 2.5 2.5-2.5"/></svg><span>הוספה למסך הבית</span>';
+    var btn='<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M12 8.5v6M9.5 12l2.5 2.5 2.5-2.5"/></svg><span>'+(phone?'הוספה למסך הבית':'התקנה כאפליקציה')+'</span>';
     document.querySelectorAll('.sitefoot nav').forEach(function(n){ n.insertAdjacentHTML('beforeend','<button type="button" class="f-install" data-install>'+btn+'</button>'); });
-    if(phone){
+    {
       var acts=document.querySelector('.stage .acts'); if(acts) acts.insertAdjacentHTML('beforeend','<button type="button" class="cta line in-hero" data-install>'+btn+'</button>');
       var dh=document.querySelector('.dashpage .phead, body.dash .phead'); if(dh) dh.insertAdjacentHTML('afterend','<button type="button" class="in-chip" data-install>'+btn+'</button>');
     }
@@ -610,4 +613,8 @@
   })();
   window.URIQ={lookShop:lookShop, lookCheck:lookCheck, syncImp:syncImp, mistakes:mistakes, pageOf:pageOf, X:X, displayName:displayName, accentPicker:accentPicker, applyAccent:applyAccent, avatarHTML:avatarHTML, avatarPicker:avatarPicker, paintChip:paintChip, emit:emit, get store(){ return store; }, set store(v){ store=v; }, KEY:KEY, UID:UID, save:save, keyOf:keyOf, D:D, fmt:fmt, fmtShort:fmtShort, pad:pad, summarize:summarize, load:load, put:put, ask:ask, root:root};
   sideProgress();
+  /* offline + installable app: the service worker keeps figures and visited pages (plane, tunnel, no signal) */
+  if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost')){
+    window.addEventListener('load',function(){ navigator.serviceWorker.register(root+'sw.js').catch(function(){}); });
+  }
 })();

@@ -535,6 +535,9 @@
     var ua=navigator.userAgent||'', ios=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1), android=/Android/.test(ua), phone=ios||android;
     var deferred=null;
     window.addEventListener('beforeinstallprompt',function(e){ e.preventDefault(); deferred=e; });
+    var installed=false;
+    if(navigator.getInstalledRelatedApps) navigator.getInstalledRelatedApps().then(function(l){ installed=!!(l&&l.length); }).catch(function(){});
+    window.addEventListener('appinstalled',function(){ installed=true; });
     window.addEventListener('appinstalled',function(){ document.querySelectorAll('[data-install]').forEach(function(b){ b.remove(); }); });
     var I={share:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3m0 0L8 7m4-4 4 4M7 10H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7a2 2 0 0 0-2-2h-1"/></svg>',
       plus:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8.5v7M8.5 12h7"/></svg>',
@@ -544,14 +547,19 @@
       var ext=/CriOS|FxiOS|EdgiOS/.test(ua);
       if(ios) return [[I.share,'לוחצים על כפתור השיתוף '+(ext?'בשורת הכתובת':'בסרגל התחתון של Safari')+'.'],[I.plus,'גוללים ובוחרים <b>"הוספה למסך הבית"</b>.'],[I.phone,'לוחצים <b>"הוסף"</b> – האייקון של urIQ יופיע במסך הבית, והאתר ייפתח כמו אפליקציה.']];
       if(android) return [[I.dots,'פותחים את תפריט הדפדפן (שלוש הנקודות למעלה).'],[I.plus,'בוחרים <b>"הוספה למסך הבית"</b> או <b>"התקנת אפליקציה"</b>.'],[I.phone,'מאשרים – האייקון של urIQ יופיע במסך הבית.']];
+      if(installed) return [[I.phone,'urIQ <b>כבר מותקן</b> במחשב הזה.'],[I.plus,'פותחים אותו מתפריט התחל, משולחן העבודה או מ־Launchpad – או מהסמל בשורת הכתובת: <b>"פתיחה באפליקציה"</b>.']];
       if(/Firefox\//.test(ua)) return [[I.plus,'Firefox במחשב לא יודע להתקין אתרים כאפליקציה.'],[I.dots,'פותחים את האתר ב־<b>Chrome</b> או ב־<b>Edge</b> ולוחצים על הכפתור הזה שוב.']];
       if(/Edg\//.test(ua)) return [[I.plus,'בשורת הכתובת לוחצים על סמל ההתקנה (ריבועים עם פלוס) – או בתפריט <b>⋯</b> ← <b>"אפליקציות"</b> ← <b>"התקנת אתר זה כאפליקציה"</b>.'],[I.phone,'urIQ ייפתח בחלון משלו, ויופיע בתפריט התחל ובשורת המשימות.']];
       if(/Macintosh/.test(ua)&&/Safari\//.test(ua)&&!/Chrome|Chromium|Edg\//.test(ua)) return [[I.share,'בתפריט העליון של Safari: <b>"קובץ"</b> ← <b>"הוספה ל־Dock"</b> (או כפתור השיתוף ← "הוספה ל־Dock").'],[I.phone,'urIQ יופיע ב־Dock ויפתח בחלון משלו, כמו אפליקציה.']];
       return [[I.plus,'בשורת הכתובת של Chrome לוחצים על סמל ההתקנה (מסך עם חץ) – או בתפריט <b>⋮</b> ← <b>"העברה, שמירה ושיתוף"</b> ← <b>"התקנת הדף כאפליקציה"</b>.'],[I.phone,'urIQ ייפתח בחלון משלו, ויופיע בשולחן העבודה ובתפריט התחל.']];
     }
     var dlg;
-    function open(){
-      if(deferred){ deferred.prompt(); deferred.userChoice.then(function(){ deferred=null; }); return; }
+    function open(force){
+      if(deferred&&!force){   // the browser's own install dialog; if it refuses, show our steps instead
+        var ev=deferred; deferred=null;
+        try{ Promise.resolve(ev.prompt()).catch(function(){ open(true); }); }catch(err){ open(true); }
+        return;
+      }
       if(!dlg){ dlg=document.createElement('dialog'); dlg.className='modal installdlg'; dlg.setAttribute('aria-labelledby','in-t'); document.body.appendChild(dlg);
         dlg.addEventListener('click',function(e){ if(e.target===dlg||e.target.closest('[data-close]')) dlg.close(); }); }
       dlg.innerHTML='<div class="in-box"><span class="in-ic" aria-hidden="true"><img src="'+root+'apple-touch-icon.png" alt=""></span><h2 id="in-t">'+(phone?'urIQ במסך הבית':'urIQ כאפליקציה במחשב')+'</h2><p>פותחים בלחיצה אחת, במסך מלא – בדיוק כמו אפליקציה.</p><ol class="in-steps">'+steps().map(function(s){ return '<li><span class="in-si">'+s[0]+'</span><span>'+s[1]+'</span></li>'; }).join('')+'</ol>'+(ios?'<p class="in-arrow" aria-hidden="true">כפתור השיתוף נמצא כאן למטה ↓</p>':'')+'<div class="modal-act"><button type="button" class="btn" data-close>הבנתי</button></div></div>';

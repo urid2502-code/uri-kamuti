@@ -43,6 +43,7 @@
     });
     return out;
   }
+  function fixedLater(id,st){ var m=store.m&&store.m[id]; return !!(m&&m>(st.at||0)); }
   function shuffle(a){ for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)), t=a[i]; a[i]=a[j]; a[j]=t; } return a; }
   // keep the improvement sets in step with the current mistakes; started sets are never touched
   function syncImp(){
@@ -221,9 +222,11 @@
         pills+='<a class="pill '+cls+'" href="#q'+id+'">'+q+'<span class="vh"> – '+(cls==='ok'?'נכונה':cls==='no'?'שגויה':'לא נענתה')+'</span></a>'; });
       var ms=st.t.el, pct=total?Math.round(100*ok/total):0;
       var isT=/^t-/.test(n)||isI||isX, tnext=document.querySelector('.pager .nx');
-      var nx=isI ? '<a class="btn" href="../sets.html#improve">למקבצים לשיפור</a>' : isT ? (tnext?'<a class="btn" href="'+tnext.getAttribute('href')+'">'+tnext.lastChild.textContent+'</a>':'') : +n<40?'<a class="btn" href="'+pad(+n+1)+'.html">למקבץ '+(+n+1)+'</a>':'<a class="btn" href="../sets.html">לכל המקבצים</a>';
+      var again=isI?cards.filter(function(c){ return st.a[c.dataset.q]!==+keyOf(c.dataset.q); }).map(function(c){ return c.dataset.q; }):[], nextI=null;
+      if(isI&&again.length&&store.imp) store.imp.sets.forEach(function(x){ var s2=store.sets['i'+x.n]; if(!nextI&&!(s2&&s2.sub)&&x.ids.some(function(id){ return again.indexOf(id)>=0; })) nextI=x; });
+      var nx=isI ? (nextI?'<a class="btn" href="improve.html?n='+nextI.n+'">למקבץ שיפור '+nextI.n+'</a>':'<a class="btn" href="../sets.html#improve">למקבצים לשיפור</a>') : isT ? (tnext?'<a class="btn" href="'+tnext.getAttribute('href')+'">'+tnext.lastChild.textContent+'</a>':'') : +n<40?'<a class="btn" href="'+pad(+n+1)+'.html">למקבץ '+(+n+1)+'</a>':'<a class="btn" href="../sets.html">לכל המקבצים</a>';
       var title=isT?(document.querySelector('.sethead h1')||{}).textContent:'מקבץ '+n;
-      box.innerHTML='<div class="rd-top"><div><h2 class="rd-h" id="res-h">תוצאות – '+title+'</h2><p class="rd-sub">'+(isT?'התרגול הוגש':'המקבץ הוגש')+' והתשובות נעולות. הפתרון המלא מופיע מתחת לכל שאלה.</p></div></div>'+
+      box.innerHTML='<div class="rd-top"><div><h2 class="rd-h" id="res-h">תוצאות – '+title+'</h2><p class="rd-sub">'+(isT?'התרגול הוגש':'המקבץ הוגש')+' והתשובות נעולות. הפתרון המלא מופיע מתחת לכל שאלה.</p>'+(isI?'<p class="rd-imp">'+(ok?'✅ <b>'+ok+'</b> '+(ok===1?'שאלה נספרת':'שאלות נספרות')+' עכשיו כנכונות בסיכום הכללי (בנושאים לחיזוק הן נשארות). ':'')+(again.length?'🔁 <b>'+again.length+'</b> '+(again.length===1?'שאלה שטעית בה שוב עברה':'שאלות שטעית בהן שוב עברו')+' למקבץ שיפור '+(nextI?nextI.n:'חדש')+'.':'🎉 אין טעויות חוזרות.')+'</p>':'')+'</div></div>'+
         '<div class="rd-stats"><div class="stat"><b><bdi dir="ltr">'+ok+' / '+total+'</bdi></b><span>ציון<small>'+pct+'%</small></span></div>'+
         '<div class="stat"><b>'+(ms?fmt(ms):'—')+'</b><span>'+(ms?'זמן כולל':'הטיימר לא הופעל')+'</span></div>'+
         '<div class="stat"><b>'+(ms&&total?fmtShort(ms/total):'—')+'</b><span>ממוצע לשאלה</span></div></div>'+
@@ -276,7 +279,7 @@
     function doSubmit(){
       if(st.t.run){ st.t.el+=Date.now()-st.t.st; st.t.run=false; } loop(false);
       st.sub=true; st.at=Date.now(); logAttempt(n,st);
-      if(isI){ var im=impOf(n); if(im){ im.sub=1; store.imp.u=st.at; } cards.forEach(function(c){ var id=c.dataset.q; if(st.a[id]===+keyOf(id)) (store.m=store.m||{})[id]=st.at; }); }
+      if(isI){ var im=impOf(n); if(im){ im.sub=1; store.imp.u=st.at; } cards.forEach(function(c){ var id=c.dataset.q; if(st.a[id]===+keyOf(id)) (store.m=store.m||{})[id]=st.at; }); syncImp(); }
       save(); drawAll();
       var last=summarize(n,st); emit('submit',{set:n,ok:last.ok,tot:last.tot}); setTimeout(lookCheck,1200);
       var box=document.getElementById('results'); if(box){ box.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'}); box.focus({preventScroll:true}); }
@@ -340,7 +343,7 @@
       var st=store.sets[s], sd=0, so=0;
       D.exist[s].forEach(function(q){
         var id=s+'-'+q, c=document.querySelector('.c[data-q="'+id+'"]'), p=st&&st.a[id];
-        if(st&&st.sub){ if(p){ sd++; done++; } var r=p&&p===+keyOf(id); if(r){so++;ok++;} if(c) c.classList.add(r?'ok':p?'no':'miss'); }
+        if(st&&st.sub){ if(p){ sd++; done++; } var r=p&&p===+keyOf(id), fx=!r&&p&&fixedLater(id,st); if(r){so++;ok++;} else if(fx) ok++; if(c){ c.classList.add(r?'ok':p?'no':'miss'); if(fx) c.classList.add('fixed'); } }
         else { if(p&&c) c.classList.add('sel'); if(!resume&&!p) resume=[s,q]; }
       });
       var rs=document.querySelector('.rs[data-set="'+s+'"]'); if(rs&&st&&st.sub) rs.textContent=so+'/'+D.exist[s].length;
@@ -461,7 +464,7 @@
       var st=store.sets[n]; if(!st||!st.sub) return;
       var ids=idsOf(n), ok=ids.filter(function(id){ return st.a[id]===+keyOf(id); }).length;
       if(/^i\d/.test(n)) r.imp++; else { r.subs++; if(/^x/.test(n)) r.extra++; }
-      if(!/^i\d/.test(n)){ r.correct+=ok; if(ids.length&&ok===ids.length) r.perfect++; }
+      if(!/^i\d/.test(n)){ r.correct+=ok+ids.filter(function(id){ return st.a[id]&&st.a[id]!==+keyOf(id)&&fixedLater(id,st); }).length; if(ids.length&&ok===ids.length) r.perfect++; }
     });
     return r;
   }

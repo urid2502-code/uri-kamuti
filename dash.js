@@ -9,13 +9,14 @@
 
   /* ---- core numbers, from the latest submission of every set ---- */
   function compute(){
-    var r={sub:0,ans:0,ok:0,no:0,sk:0,mis:[],topic:{},el:0};
+    var r={sub:0,ans:0,ok:0,no:0,sk:0,fixed:0,mis:[],topic:{},el:0};
     sets().forEach(function(s){
       var st=store.sets[s]; if(!st||!st.sub) return; r.sub++; r.el+=st.t&&st.t.el||0;
       D.exist[s].forEach(function(q){
         var id=s+'-'+q, p=st.a[id], k=+U.keyOf(id), t=TOP[id]||'alg', T=r.topic[t]||(r.topic[t]={n:0,ok:0});
         T.n++;
-        if(!p){ r.sk++; } else { r.ans++; if(p===k){ r.ok++; T.ok++; } else r.no++; }
+        var fx=p&&p!==k&&store.m&&store.m[id]>(st.at||0);   // solved later in an improvement set
+        if(!p){ r.sk++; } else { r.ans++; if(p===k){ r.ok++; T.ok++; } else if(fx){ r.ok++; r.fixed++; } else r.no++; }
         if(p!==k){ var m=store.m&&store.m[id]; if(!(m&&m>(st.at||0))) r.mis.push(id); }
       });
     });
@@ -83,7 +84,7 @@
         '<section class="kpis" aria-label="סיכום">'+
         '<div class="kpi"><b>'+r.sub+'<small> / '+sets().length+'</small></b><span>מקבצים שהוגשו</span></div>'+
         '<div class="kpi"><b>'+r.ans+'</b><span>שאלות שנענו</span></div>'+
-        '<div class="kpi"><b style="color:var(--ok)">'+r.ok+'</b><span>תשובות נכונות</span></div>'+
+        '<div class="kpi"><b style="color:var(--ok)">'+r.ok+'</b><span>תשובות נכונות'+(r.fixed?' · '+r.fixed+' תוקנו במקבצי שיפור':'')+'</span></div>'+
         '<div class="kpi"><b style="color:var(--no)">'+r.no+'</b><span>תשובות שגויות'+(r.sk?' · '+r.sk+' דולגו':'')+'</span></div>'+
         '<div class="kpi"><b>'+acc+'%</b><span>דיוק</span></div></section>'+
         '<div class="dgrid">'+

@@ -1836,3 +1836,6 @@ details.trk .seen{margin-top:4px}
 .trk-card>summary h3{justify-content:flex-start;gap:10px}
 .trk-card>summary h3 small{margin-inline-start:auto;white-space:nowrap;font-family:var(--mono);min-width:4.6em;text-align:left}
 .trk-card>summary h3::after{margin-inline-start:0;width:1em;text-align:center}
+/* a question that was wrong in its set and was solved later in an improvement set */
+.c.no.fixed{background:linear-gradient(135deg,var(--no) 50%,var(--ok) 50%);border-color:var(--ok)}
+.rd-imp{margin:10px 0 0;padding:10px 12px;border-radius:12px;background:var(--ac-soft);font-size:.92rem;line-height:1.65;color:var(--ink2)}

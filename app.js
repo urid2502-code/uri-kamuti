@@ -20,7 +20,8 @@
   function emit(t,d){ try{ window.dispatchEvent(new CustomEvent('uriq:'+t,{detail:d||{}})); }catch(e){} }
   var TP=(window.TOPICS||{}).parts||{}, X=window.KAMUTI_X||{key:{},exist:{},topic:{},names:{}};
   function impOf(n){ var m=/^i(\d+)$/.exec(n), l=store.imp&&store.imp.sets||[]; if(!m) return null; for(var i=0;i<l.length;i++) if(l[i].n===+m[1]) return l[i]; return null; }
-  function idsOf(n){ n=String(n); if(/^t-/.test(n)) return TP[n.slice(2)]||[]; if(/^i\d/.test(n)){ var im=impOf(n); return im?im.ids.slice():[]; } return (D.exist[n]||X.exist[n]||[]).map(function(q){ return n+'-'+q; }); }
+  function sharedOf(k){ var l=store.shared||[]; for(var i=0;i<l.length;i++) if(l[i].k===k) return l[i]; return null; }
+  function idsOf(n){ n=String(n); if(/^t-/.test(n)) return TP[n.slice(2)]||[]; if(/^s[a-z0-9]+$/.test(n)){ var sh=sharedOf(n); return sh?sh.ids.slice():[]; } if(/^i\d/.test(n)){ var im=impOf(n); return im?im.ids.slice():[]; } return (D.exist[n]||X.exist[n]||[]).map(function(q){ return n+'-'+q; }); }
   function summarize(n,st){ var ok=0, wr=[], sk=[], ex=idsOf(n); ex.forEach(function(id){ var p=st.a[id], k=+keyOf(id); if(!p) sk.push(id); else if(p===k) ok++; else wr.push(id); }); return {ok:ok,tot:ex.length,wr:wr,sk:sk}; }
   function logAttempt(n,st){ if(!/^\d+$/.test(n)) return; var r=summarize(n,st); store.hist.push({n:+n,at:st.at||Date.now(),ok:r.ok,tot:r.tot,el:st.t.el||0,wr:r.wr,sk:r.sk}); }
   // older submissions (before the history log existed) become history entries from their saved answers
@@ -44,6 +45,7 @@
     return out;
   }
   function fixedLater(id,st){ var m=store.m&&store.m[id]; return !!(m&&m>(st.at||0)); }
+  function toast(msg){ var t=document.createElement('div'); t.className='look-toast'; t.setAttribute('role','status'); t.innerHTML='<span><b>'+msg+'</b></span><button type="button" aria-label="סגירה">×</button>'; document.body.appendChild(t); requestAnimationFrame(function(){ t.classList.add('on'); }); var bye=function(){ t.classList.remove('on'); setTimeout(function(){ t.remove(); },300); }; t.querySelector('button').addEventListener('click',bye); setTimeout(bye,4000); }
   function shuffle(a){ for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)), t=a[i]; a[i]=a[j]; a[j]=t; } return a; }
   // keep the improvement sets in step with the current mistakes; started sets are never touched
   function syncImp(){
@@ -157,7 +159,7 @@
   }
   if(!UID&&body.classList.contains('home-page')){ var sp=document.querySelector('.setpick'); if(sp) sp.insertAdjacentHTML('beforebegin','<div class="gate-strip"><span class="gate-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg></span><p><b>כדי לפתור מקבצים צריך להתחבר.</b> הכניסה עם Google חינמית ולוקחת כמה שניות.</p><a class="cta solid gate-go" href="'+root+'login.html">כניסה עם Google</a></div>'); }
   function initSet(){
-    var n=body.dataset.set, st=S(n), isI=/^i\d/.test(n), isX=/^x\d/.test(n);
+    var n=body.dataset.set, st=S(n), isI=/^i\d/.test(n), isX=/^x\d/.test(n), isS=/^s[a-z0-9]+$/.test(n);
     var save0=save; save=function(){ st.u=Date.now(); save0(); };
     var cards=[].slice.call(document.querySelectorAll('.q:not(.miss)')), misses=[].slice.call(document.querySelectorAll('.q.miss'));
     var total=cards.length;
@@ -221,10 +223,10 @@
       cards.forEach(function(c,ci){ var id=c.dataset.q, q=isI?ci+1:id.split('-')[1], p=st.a[id], k=+keyOf(id), cls=!p?'skip':p===k?'ok':'no'; if(cls==='ok') ok++;
         pills+='<a class="pill '+cls+'" href="#q'+id+'">'+q+'<span class="vh"> – '+(cls==='ok'?'נכונה':cls==='no'?'שגויה':'לא נענתה')+'</span></a>'; });
       var ms=st.t.el, pct=total?Math.round(100*ok/total):0;
-      var isT=/^t-/.test(n)||isI||isX, tnext=document.querySelector('.pager .nx');
+      var isT=/^t-/.test(n)||isI||isX||isS, tnext=document.querySelector('.pager .nx');
       var again=isI?cards.filter(function(c){ return st.a[c.dataset.q]!==+keyOf(c.dataset.q); }).map(function(c){ return c.dataset.q; }):[], nextI=null;
       if(isI&&again.length&&store.imp) store.imp.sets.forEach(function(x){ var s2=store.sets['i'+x.n]; if(!nextI&&!(s2&&s2.sub)&&x.ids.some(function(id){ return again.indexOf(id)>=0; })) nextI=x; });
-      var nx=isI ? (nextI?'<a class="btn" href="improve.html?n='+nextI.n+'">למקבץ שיפור '+nextI.n+'</a>':'<a class="btn" href="../sets.html#improve">למקבצים לשיפור</a>') : isT ? (tnext?'<a class="btn" href="'+tnext.getAttribute('href')+'">'+tnext.lastChild.textContent+'</a>':'') : +n<40?'<a class="btn" href="'+pad(+n+1)+'.html">למקבץ '+(+n+1)+'</a>':'<a class="btn" href="../sets.html">לכל המקבצים</a>';
+      var nx=isS ? '<a class="btn" href="../sets.html#improve">למקבצים לשיפור</a>' : isI ? (nextI?'<a class="btn" href="improve.html?n='+nextI.n+'">למקבץ שיפור '+nextI.n+'</a>':'<a class="btn" href="../sets.html#improve">למקבצים לשיפור</a>') : isT ? (tnext?'<a class="btn" href="'+tnext.getAttribute('href')+'">'+tnext.lastChild.textContent+'</a>':'') : +n<40?'<a class="btn" href="'+pad(+n+1)+'.html">למקבץ '+(+n+1)+'</a>':'<a class="btn" href="../sets.html">לכל המקבצים</a>';
       var title=isT?(document.querySelector('.sethead h1')||{}).textContent:'מקבץ '+n;
       box.innerHTML='<div class="rd-top"><div><h2 class="rd-h" id="res-h">תוצאות – '+title+'</h2><p class="rd-sub">'+(isT?'התרגול הוגש':'המקבץ הוגש')+' והתשובות נעולות. הפתרון המלא מופיע מתחת לכל שאלה.</p>'+(isI?'<p class="rd-imp">'+(ok?'✅ <b>'+ok+'</b> '+(ok===1?'שאלה נספרת':'שאלות נספרות')+' עכשיו כנכונות בסיכום הכללי (בנושאים לחיזוק הן נשארות). ':'')+(again.length?'🔁 <b>'+again.length+'</b> '+(again.length===1?'שאלה שטעית בה שוב עברה':'שאלות שטעית בהן שוב עברו')+' למקבץ שיפור '+(nextI?nextI.n:'חדש')+'.':'🎉 אין טעויות חוזרות.')+'</p>':'')+'</div></div>'+
         '<div class="rd-stats"><div class="stat"><b><bdi dir="ltr">'+ok+' / '+total+'</bdi></b><span>ציון<small>'+pct+'%</small></span></div>'+
@@ -235,7 +237,7 @@
         '<div class="rd-act"><button type="button" class="btn primary" id="retake">'+(isT?'איפוס ופתרון מחדש':'איפוס מקבץ ופתרון מחדש')+'</button>'+nx+'</div>';
       box.hidden=false;
       document.getElementById('retake').addEventListener('click',function(){
-        ask(isT?'לאפס את התרגול?':'לאפס את המקבץ?','כל התשובות, הסימונים והזמן של '+title+' יימחקו, ותוכלו לפתור מחדש.','איפוס',function(){ store.sets[n]=fresh(); store.sets[n].u=Date.now(); save(); location.replace(location.pathname+(isI?location.search:'')); });
+        ask(isT?'לאפס את התרגול?':'לאפס את המקבץ?','כל התשובות, הסימונים והזמן של '+title+' יימחקו, ותוכלו לפתור מחדש.','איפוס',function(){ store.sets[n]=fresh(); store.sets[n].u=Date.now(); save(); location.replace(location.pathname+(isI||isS?location.search:'')); });
       });
     }
     function drawAll(){ body.classList.toggle('is-review',!!st.sub); cards.forEach(drawCard); drawCounts(); drawResults(); drawStartBtn(); drawTimer(); }
@@ -314,13 +316,32 @@
   }
   /* an improvement set page: fetch its questions from their own set pages, then run it like any set */
   function loadImp(done){
-    var qs=new URLSearchParams(location.search), num=+qs.get('n')||0, I=syncImp(), x=null;
-    I.sets.forEach(function(s){ if(s.n===num) x=s; });
+    var qs=new URLSearchParams(location.search), num=+qs.get('n')||0, I=syncImp(), x=null, share=qs.get('share'), from=(qs.get('from')||'').slice(0,30);
+    if(share){
+      var sids=share.split('.').filter(function(id){ return /^x?\d{1,2}-\d{1,2}$/.test(id)&&keyOf(id); }).slice(0,30), h=5381;
+      sids.join('.').split('').forEach(function(ch){ h=((h<<5)+h+ch.charCodeAt(0))>>>0; });
+      if(sids.length){ var key='s'+h.toString(36), sh=sharedOf(key);
+        if(!sh){ sh={k:key,ids:sids,from:from,at:Date.now()}; (store.shared=store.shared||[]).push(sh); save(); }
+        x={n:key,ids:sh.ids,from:sh.from,shared:true}; }
+    } else I.sets.forEach(function(s){ if(s.n===num) x=s; });
     var main=document.getElementById('main'), box=document.querySelector('.cards'), strip=document.querySelector('.strip');
     if(!x){ var sh=document.querySelector('.sethead'); if(sh) sh.insertAdjacentHTML('afterend','<div class="panel empty-st"><h2>המקבץ הזה לא קיים</h2><p>אולי כבר פתרת נכון את כל השאלות שבו.</p><a class="cta solid" href="../sets.html#improve">למקבצים לשיפור</a></div>'); ['.exambar','.filters','.strip','.submitzone'].forEach(function(q){ var e=document.querySelector(q); if(e) e.hidden=true; }); return; }
-    body.dataset.set='i'+x.n; document.title='מקבץ שיפור '+x.n+' – urIQ';
-    var h1=document.querySelector('.sethead h1'); if(h1) h1.textContent='מקבץ שיפור '+x.n;
-    var meta=document.querySelector('.sethead .meta'); if(meta) meta.textContent=x.ids.length+' שאלות שטעית בהן, מעורבבות ממקבצים שונים';
+    body.dataset.set=x.shared?x.n:'i'+x.n;
+    var ttl=x.shared?'מקבץ ששותף איתך'+(x.from?' – מ'+x.from:''):'מקבץ שיפור '+x.n;
+    document.title=ttl+' – urIQ';
+    var h1=document.querySelector('.sethead h1'); if(h1) h1.textContent=x.shared?'מקבץ ששותף איתך':'מקבץ שיפור '+x.n;
+    var meta=document.querySelector('.sethead .meta'); if(meta) meta.textContent=x.shared?x.ids.length+' שאלות ממקבץ השיפור של '+(x.from||'משתמש אחר')+'. ההגשה כאן לא משנה את הסטטיסטיקה שלך.':x.ids.length+' שאלות שטעית בהן, מעורבבות ממקבצים שונים';
+    // share: a link with the question ids (and my name) – whoever opens it gets the same set
+    var sh2=document.querySelector('.sethead'); if(sh2&&!x.shared){
+      sh2.insertAdjacentHTML('beforeend','<button type="button" class="cta line share-btn"><span aria-hidden="true">🔗</span> שיתוף המקבץ</button>');
+      sh2.querySelector('.share-btn').addEventListener('click',function(){
+        var url=location.origin+location.pathname+'?share='+x.ids.join('.')+(displayName()?'&from='+encodeURIComponent(displayName()):''), text='מקבץ שיפור מ־urIQ – '+x.ids.length+' שאלות שכדאי לנסות';
+        if(navigator.share){ navigator.share({title:'urIQ',text:text,url:url}).catch(function(){}); return; }
+        var done=function(){ toast('🔗 הקישור הועתק – אפשר להדביק ולשלוח'); };
+        if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done,function(){ window.prompt('העתיקו את הקישור:',url); });
+        else window.prompt('העתיקו את הקישור:',url);
+      });
+    }
     document.querySelectorAll('.eb-count bdi, .sz-count bdi').forEach(function(b){ b.lastChild.textContent=b.closest('.sz-count')?' / '+x.ids.length:x.ids.length; });
     box.innerHTML='<p class="empty-st">טוען את השאלות…</p>';
     var cache={};
@@ -418,11 +439,13 @@
         var box=document.getElementById('imp-box'); if(!box) return;
         if(!UID){ box.innerHTML='<div class="panel empty-st"><h2>מקבצים לשיפור זמינים למשתמשים מחוברים</h2><p>אחרי שתתחברו ותגישו מקבצים, השאלות שטעיתם בהן יתחלקו כאן למקבצים מעורבבים.</p><a class="cta solid gate-go" href="login.html">כניסה עם Google</a></div>'; return; }
         var I=syncImp(), open=mistakes().length;
-        if(!I.sets.length){ box.innerHTML='<div class="panel empty-st"><h2>אין עדיין טעויות לתרגול</h2><p>אחרי שתגישו מקבץ, כל שאלה שטעיתם בה תיכנס לכאן – מעורבבת עם טעויות ממקבצים אחרים, 10 שאלות בכל מקבץ.</p></div>'; return; }
+        if(!I.sets.length&&!(store.shared||[]).length){ box.innerHTML='<div class="panel empty-st"><h2>אין עדיין טעויות לתרגול</h2><p>אחרי שתגישו מקבץ, כל שאלה שטעיתם בה תיכנס לכאן – מעורבבת עם טעויות ממקבצים אחרים, 10 שאלות בכל מקבץ.</p></div>'; return; }
         var live=I.sets.filter(function(x){ var st=store.sets['i'+x.n]; return !(st&&st.sub); }), past=I.sets.filter(function(x){ var st=store.sets['i'+x.n]; return st&&st.sub; });
         var h='<p class="imp-sum"><b>'+open+'</b> שאלות פתוחות לשיפור'+(live.length?' · '+live.length+' מקבצים לפתרון':'')+'</p>';
         if(live.length) h+='<div class="setgrid">'+live.map(function(x){ return setc('sets/improve.html?n='+x.n,'שיפור',x.n,x.ids,store.sets['i'+x.n]); }).join('')+'</div>';
-        else h+='<div class="panel empty-st"><h2>פתרת את כל המקבצים לשיפור</h2><p>טעויות חדשות במקבצים יופיעו כאן במקבץ שיפור חדש.</p></div>';
+        else if(I.sets.length) h+='<div class="panel empty-st"><h2>פתרת את כל המקבצים לשיפור</h2><p>טעויות חדשות במקבצים יופיעו כאן במקבץ שיפור חדש.</p></div>';
+        var shl=(store.shared||[]).slice().reverse();
+        if(shl.length) h+='<h3 class="pv-sub">🔗 מקבצים ששיתפו איתך</h3><div class="setgrid">'+shl.map(function(x){ return setc('sets/improve.html?share='+x.ids.join('.')+(x.from?'&from='+encodeURIComponent(x.from):''),x.from?'מ'+esc(x.from):'שותף',x.ids.length,x.ids,store.sets[x.k]); }).join('')+'</div>';
         if(past.length) h+='<h3 class="pv-sub">מקבצים לשיפור שהוגשו</h3><div class="setgrid">'+past.slice().reverse().map(function(x){ return setc('sets/improve.html?n='+x.n,'שיפור',x.n,x.ids,store.sets['i'+x.n]); }).join('')+'</div>';
         box.innerHTML=h;
       }

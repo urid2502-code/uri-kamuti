@@ -1839,3 +1839,4 @@ details.trk .seen{margin-top:4px}
 /* a question that was wrong in its set and was solved later in an improvement set */
 .c.no.fixed{background:linear-gradient(135deg,var(--no) 50%,var(--ok) 50%);border-color:var(--ok)}
 .rd-imp{margin:10px 0 0;padding:10px 12px;border-radius:12px;background:var(--ac-soft);font-size:.92rem;line-height:1.65;color:var(--ink2)}
+.sethead .share-btn{align-self:center;font-size:.88rem;padding:8px 14px;white-space:nowrap}

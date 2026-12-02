@@ -20,6 +20,7 @@
   function emit(t,d){ try{ window.dispatchEvent(new CustomEvent('uriq:'+t,{detail:d||{}})); }catch(e){} }
   var TP=(window.TOPICS||{}).parts||{}, X=window.KAMUTI_X||{key:{},exist:{},topic:{},names:{}};
   function impOf(n){ var m=/^i(\d+)$/.exec(n), l=store.imp&&store.imp.sets||[]; if(!m) return null; for(var i=0;i<l.length;i++) if(l[i].n===+m[1]) return l[i]; return null; }
+  function ownerTag(){ var h=5381; String(UID||'anon').split('').forEach(function(ch){ h=((h<<5)+h+ch.charCodeAt(0))>>>0; }); return h.toString(36); }
   function sharedOf(k){ var l=store.shared||[]; for(var i=0;i<l.length;i++) if(l[i].k===k) return l[i]; return null; }
   function idsOf(n){ n=String(n); if(/^t-/.test(n)) return TP[n.slice(2)]||[]; if(/^s[a-z0-9]+$/.test(n)){ var sh=sharedOf(n); return sh?sh.ids.slice():[]; } if(/^i\d/.test(n)){ var im=impOf(n); return im?im.ids.slice():[]; } return (D.exist[n]||X.exist[n]||[]).map(function(q){ return n+'-'+q; }); }
   function summarize(n,st){ var ok=0, wr=[], sk=[], ex=idsOf(n); ex.forEach(function(id){ var p=st.a[id], k=+keyOf(id); if(!p) sk.push(id); else if(p===k) ok++; else wr.push(id); }); return {ok:ok,tot:ex.length,wr:wr,sk:sk}; }
@@ -327,6 +328,8 @@
   /* an improvement set page: fetch its questions from their own set pages, then run it like any set */
   function loadImp(done){
     var qs=new URLSearchParams(location.search), num=+qs.get('n')||0, I=syncImp(), x=null, share=qs.get('share'), from=(qs.get('from')||'').slice(0,30);
+    var me=ownerTag(), mine=!share||(qs.get('u')===me&&num);   // a link I made myself opens my own set
+    if(share&&mine) share=null;
     if(share){
       var sids=share.split('.').filter(function(id){ return /^x?\d{1,2}-\d{1,2}$/.test(id)&&keyOf(id); }).slice(0,30), h=5381;
       sids.join('.').split('').forEach(function(ch){ h=((h<<5)+h+ch.charCodeAt(0))>>>0; });
@@ -334,6 +337,9 @@
         if(!sh){ sh={k:key,ids:sids,from:from,at:Date.now()}; (store.shared=store.shared||[]).push(sh); save(); }
         x={n:key,ids:sh.ids,from:sh.from,shared:true}; }
     } else I.sets.forEach(function(s){ if(s.n===num) x=s; });
+    function shareURL(){ return location.origin+location.pathname+'?n='+x.n+'&u='+me+'&share='+x.ids.join('.')+(displayName()?'&from='+encodeURIComponent(displayName()):''); }
+    // the address of my own set is itself a share link: copied from the address bar, it opens my set for a friend
+    if(x&&!x.shared){ try{ history.replaceState(null,'',shareURL()); }catch(e){} }
     var main=document.getElementById('main'), box=document.querySelector('.cards'), strip=document.querySelector('.strip');
     if(!x){ var sh=document.querySelector('.sethead'); if(sh) sh.insertAdjacentHTML('afterend','<div class="panel empty-st"><h2>המקבץ הזה לא קיים</h2><p>אולי כבר פתרת נכון את כל השאלות שבו.</p><a class="cta solid" href="../sets.html#improve">למקבצים לשיפור</a></div>'); ['.exambar','.filters','.strip','.submitzone'].forEach(function(q){ var e=document.querySelector(q); if(e) e.hidden=true; }); return; }
     body.dataset.set=x.shared?x.n:'i'+x.n;
@@ -345,7 +351,7 @@
     var sh2=document.querySelector('.sethead'); if(sh2&&!x.shared){
       sh2.insertAdjacentHTML('beforeend','<button type="button" class="cta line share-btn"><span aria-hidden="true">🔗</span> שיתוף המקבץ</button>');
       sh2.querySelector('.share-btn').addEventListener('click',function(){
-        var url=location.origin+location.pathname+'?share='+x.ids.join('.')+(displayName()?'&from='+encodeURIComponent(displayName()):''), text='מקבץ שיפור מ־urIQ – '+x.ids.length+' שאלות שכדאי לנסות';
+        var url=shareURL(), text='מקבץ שיפור מ־urIQ – '+x.ids.length+' שאלות שכדאי לנסות';
         if(navigator.share){ navigator.share({title:'urIQ',text:text,url:url}).catch(function(){}); return; }
         var done=function(){ toast('🔗 הקישור הועתק – אפשר להדביק ולשלוח'); };
         if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done,function(){ window.prompt('העתיקו את הקישור:',url); });

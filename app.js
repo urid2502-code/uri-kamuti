@@ -42,6 +42,14 @@
       if(!/^(\d+|x\d+)$/.test(n)) return; var st=store.sets[n]; if(!st||!st.sub) return;
       idsOf(n).forEach(function(id){ var p=st.a[id], m=store.m&&store.m[id]; if(p&&p!==+keyOf(id)&&!(m&&m>(st.at||0))&&!seen[id]){ seen[id]=1; out.push(id); } });
     });
+    var sa=sharedAnswers(); Object.keys(sa).forEach(function(id){ var o=sa[id]; if(o.p&&o.p!==+keyOf(id)&&!fixedLater(id,o.st)&&!seen[id]){ seen[id]=1; out.push(id); } });
+    return out;
+  }
+  function ownSubmitted(id){ var st=store.sets[id.split('-')[0]]; return !!(st&&st.sub); }
+  function sharedAnswers(){
+    var out={};
+    (store.shared||[]).forEach(function(sh){ var st=store.sets[sh.k]; if(!st||!st.sub) return;
+      sh.ids.forEach(function(id){ if(ownSubmitted(id)) return; var o=out[id]; if(!o||(st.at||0)>(o.st.at||0)) out[id]={p:st.a[id],st:st}; }); });
     return out;
   }
   function fixedLater(id,st){ var m=store.m&&store.m[id]; return !!(m&&m>(st.at||0)); }
@@ -281,6 +289,8 @@
     function doSubmit(){
       if(st.t.run){ st.t.el+=Date.now()-st.t.st; st.t.run=false; } loop(false);
       st.sub=true; st.at=Date.now(); logAttempt(n,st);
+      if(isS) cards.forEach(function(c){ var id=c.dataset.q, own=store.sets[id.split('-')[0]]; if(own&&own.sub&&st.a[id]===+keyOf(id)&&own.a[id]!==+keyOf(id)) (store.m=store.m||{})[id]=st.at; });
+      if(isS) syncImp();
       if(isI){ var im=impOf(n); if(im){ im.sub=1; store.imp.u=st.at; } cards.forEach(function(c){ var id=c.dataset.q; if(st.a[id]===+keyOf(id)) (store.m=store.m||{})[id]=st.at; }); syncImp(); }
       save(); drawAll();
       var last=summarize(n,st); emit('submit',{set:n,ok:last.ok,tot:last.tot}); setTimeout(lookCheck,1200);
@@ -330,7 +340,7 @@
     var ttl=x.shared?'מקבץ ששותף איתך'+(x.from?' – מ'+x.from:''):'מקבץ שיפור '+x.n;
     document.title=ttl+' – urIQ';
     var h1=document.querySelector('.sethead h1'); if(h1) h1.textContent=x.shared?'מקבץ ששותף איתך':'מקבץ שיפור '+x.n;
-    var meta=document.querySelector('.sethead .meta'); if(meta) meta.textContent=x.shared?x.ids.length+' שאלות ממקבץ השיפור של '+(x.from||'משתמש אחר')+'. ההגשה כאן לא משנה את הסטטיסטיקה שלך.':x.ids.length+' שאלות שטעית בהן, מעורבבות ממקבצים שונים';
+    var meta=document.querySelector('.sethead .meta'); if(meta) meta.textContent=x.shared?x.ids.length+' שאלות ממקבץ השיפור של '+(x.from||'משתמש אחר')+'. ההגשה נספרת בציון שלך.':x.ids.length+' שאלות שטעית בהן, מעורבבות ממקבצים שונים';
     // share: a link with the question ids (and my name) – whoever opens it gets the same set
     var sh2=document.querySelector('.sethead'); if(sh2&&!x.shared){
       sh2.insertAdjacentHTML('beforeend','<button type="button" class="cta line share-btn"><span aria-hidden="true">🔗</span> שיתוף המקבץ</button>');
@@ -369,6 +379,7 @@
       });
       var rs=document.querySelector('.rs[data-set="'+s+'"]'); if(rs&&st&&st.sub) rs.textContent=so+'/'+D.exist[s].length;
     });
+    var sa=sharedAnswers(); Object.keys(sa).forEach(function(id){ var o=sa[id]; if(!o.p) return; done++; if(o.p===+keyOf(id)||fixedLater(id,o.st)) ok++; });
     var nextSet=null;
     document.querySelectorAll('.setc').forEach(function(card){
       var s=card.dataset.set, ex=D.exist[s]||[], st=store.sets[s], ans=0, ok2=0, tot=ex.length;
@@ -482,11 +493,12 @@
   function avatarHTML(id,look){ if(!AV[id]) return ''; return LOOK?LOOK.render(id,look||store.look):AV[id].svg; }
   /* ---- avatar shop: what is unlocked comes from real progress ---- */
   function lookStats(){
-    var r={subs:0,correct:0,perfect:0,imp:0,extra:0};
+    var r={subs:0,correct:0,perfect:0,imp:0,extra:0}, sa=sharedAnswers();
+    Object.keys(sa).forEach(function(id){ if(sa[id].p===+keyOf(id)) r.correct++; });
     Object.keys(store.sets||{}).forEach(function(n){
       var st=store.sets[n]; if(!st||!st.sub) return;
       var ids=idsOf(n), ok=ids.filter(function(id){ return st.a[id]===+keyOf(id); }).length;
-      if(/^i\d/.test(n)) r.imp++; else { r.subs++; if(/^x/.test(n)) r.extra++; }
+      if(/^s[a-z0-9]+$/.test(n)) return; if(/^i\d/.test(n)) r.imp++; else { r.subs++; if(/^x/.test(n)) r.extra++; }
       if(!/^i\d/.test(n)){ r.correct+=ok+ids.filter(function(id){ return st.a[id]&&st.a[id]!==+keyOf(id)&&fixedLater(id,st); }).length; if(ids.length&&ok===ids.length) r.perfect++; }
     });
     return r;
@@ -645,7 +657,7 @@
     });
     chips.forEach(function(a){ var d=done[a.dataset.q]; if(d){ a.classList.add(d); a.title=d==='ok'?'פתרת נכון':'טעית בשאלה הזאת'; } });
   })();
-  window.URIQ={lookShop:lookShop, lookCheck:lookCheck, syncImp:syncImp, mistakes:mistakes, pageOf:pageOf, X:X, displayName:displayName, accentPicker:accentPicker, applyAccent:applyAccent, avatarHTML:avatarHTML, avatarPicker:avatarPicker, paintChip:paintChip, emit:emit, get store(){ return store; }, set store(v){ store=v; }, KEY:KEY, UID:UID, save:save, keyOf:keyOf, D:D, fmt:fmt, fmtShort:fmtShort, pad:pad, summarize:summarize, load:load, put:put, ask:ask, root:root};
+  window.URIQ={sharedAnswers:sharedAnswers, lookShop:lookShop, lookCheck:lookCheck, syncImp:syncImp, mistakes:mistakes, pageOf:pageOf, X:X, displayName:displayName, accentPicker:accentPicker, applyAccent:applyAccent, avatarHTML:avatarHTML, avatarPicker:avatarPicker, paintChip:paintChip, emit:emit, get store(){ return store; }, set store(v){ store=v; }, KEY:KEY, UID:UID, save:save, keyOf:keyOf, D:D, fmt:fmt, fmtShort:fmtShort, pad:pad, summarize:summarize, load:load, put:put, ask:ask, root:root};
   sideProgress();
   /* offline + installable app: the service worker keeps figures and visited pages (plane, tunnel, no signal) */
   if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost')){

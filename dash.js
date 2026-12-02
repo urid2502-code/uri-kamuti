@@ -5,7 +5,7 @@
   var TN=D.tnames||{}, TOP=D.topic||{};
   function esc(s){ return String(s).replace(/[&<>"]/g,function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
   function sets(){ return Object.keys(D.exist).filter(function(s){ return D.exist[s].length; }).sort(function(a,b){ return a-b; }); }
-  function setHref(id){ var p=id.split('-'); return 'sets/'+pad(+p[0])+'.html#q'+id; }
+  function setHref(id){ return 'sets/'+(U.pageOf?U.pageOf(id):pad(+id.split('-')[0]))+'.html#q'+id; }
 
   /* ---- core numbers, from the latest submission of every set ---- */
   function compute(){
@@ -19,6 +19,15 @@
         if(!p){ r.sk++; } else { r.ans++; if(p===k){ r.ok++; T.ok++; } else if(fx){ r.ok++; r.fixed++; } else r.no++; }
         if(p!==k){ var m=store.m&&store.m[id]; if(!(m&&m>(st.at||0))) r.mis.push(id); }
       });
+    });
+    // answers from sets shared with me, for questions I have not submitted in my own sets
+    (store.shared||[]).forEach(function(sh){ var st=store.sets[sh.k]; if(st&&st.sub){ r.sub++; r.el+=st.t&&st.t.el||0; } });
+    var sa=U.sharedAnswers?U.sharedAnswers():{};
+    Object.keys(sa).forEach(function(id){
+      var o=sa[id], p=o.p, k=+U.keyOf(id), t=TOP[id]||(U.X&&U.X.topic||{})[id]||'alg', T=r.topic[t]||(r.topic[t]={n:0,ok:0}), m=store.m&&store.m[id], fx=p&&p!==k&&m&&m>(o.st.at||0);
+      T.n++;
+      if(!p){ r.sk++; } else { r.ans++; if(p===k){ r.ok++; T.ok++; } else if(fx){ r.ok++; r.fixed++; } else r.no++; }
+      if(p!==k&&!fx) r.mis.push(id);
     });
     return r;
   }
@@ -149,7 +158,7 @@
     var pos=0, cache={};
     if(!list.length){ root.innerHTML=bmMode?'<div class="panel empty-st"><h2>אין שאלות מסומנות</h2><p>בכל שאלה במקבץ יש כפתור סימנייה. שאלות שתסמנו יופיעו כאן.</p><a class="cta solid" href="sets.html">למקבצים</a></div>':'<div class="panel empty-st"><h2>אין כרגע שאלות לחזרה</h2><p>כאן יופיעו שאלות שטעית בהן או דילגת עליהן במקבצים שהגשת, עד שתסמנו אותן כנלמדו.</p><a class="cta solid" href="sets.html">למקבצים</a></div>'; return; }
     function getCard(id){
-      var s=pad(+id.split('-')[0]);
+      var s=U.pageOf?U.pageOf(id):pad(+id.split('-')[0]);
       if(!cache[s]) cache[s]=fetch('sets/'+s+'.html').then(function(r){ if(!r.ok) throw new Error(r.status); return r.text(); }).then(function(t){ return new DOMParser().parseFromString(t,'text/html'); });
       return cache[s].then(function(doc){ var a=doc.getElementById('q'+id); return a?document.importNode(a,true):null; });
     }

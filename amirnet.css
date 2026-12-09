@@ -455,3 +455,4 @@
 @media(max-width:560px){.ss-body{padding:16px 14px}.ss-top h2{font-size:1.35rem}.ss-check,.ss-fb .button{width:100%}}
 #learning-app.in-session .app-heading,#learning-app.in-session .learning-nav{display:none}
 #learning-app.in-session .view-content{max-width:720px;margin-inline:auto}
+.ss-review{margin:0 0 8px;padding:8px 12px;border-radius:10px;background:var(--en-ac-soft);color:var(--en-ink);font-size:.85rem;font-weight:600}

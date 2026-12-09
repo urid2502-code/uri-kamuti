@@ -35,6 +35,9 @@
   var reportScreen = document.getElementById('placement-report');
   var appScreen = document.getElementById('learning-app');
   var notice = document.getElementById('storage-message');
+  var landingScreen = document.getElementById('english-landing');
+  var landingDetails = document.getElementById('english-details');
+  var landingEnter = document.getElementById('english-enter');
   var state = readState();
   var activePlacementChoice = null;
   var currentView = 'dashboard';
@@ -43,6 +46,10 @@
   var cardQueue = [];
   var forcedCardId = '';
   var cardRevealed = false;
+  var dictionaryIndex = Math.max(0, wiktionaryEntries.findIndex(function (entry) {
+    return entry.term === state.dictionaryCardTerm;
+  }));
+  var dictionaryRevealed = false;
   var practiceType = 'mixed';
   var vocabMode = 'en-he';
   var activePractice = null;
@@ -191,6 +198,9 @@
   }
 
   function showGate() {
+    landingScreen.hidden = false;
+    landingDetails.hidden = false;
+    landingEnter.textContent = state.placementSession ? 'להמשיך במבדק הרמה ←' : 'למבדק הרמה ←';
     gate.hidden = false;
     testScreen.hidden = true;
     reportScreen.hidden = true;
@@ -213,6 +223,7 @@
     activePlacementChoice = null;
     saveState();
     renderPlacement();
+    testScreen.scrollIntoView({block:'start'});
   }
 
   function getPlacementQuestion(index) {
@@ -233,6 +244,9 @@
 
   function renderPlacement() {
     if (!state.placementSession) return showGate();
+    document.getElementById('placement-required').hidden = true;
+    landingScreen.hidden = true;
+    landingDetails.hidden = true;
     gate.hidden = true;
     reportScreen.hidden = true;
     appScreen.hidden = true;
@@ -472,7 +486,7 @@
     root.innerHTML = '<div class="view-title"><div><h2>התקדמות וניתוח ביצועים</h2><p>המדדים מחושבים מהתשובות שנשמרו במכשיר הזה.</p></div></div>' +
       '<div class="grid"><article class="panel wide"><h3>דיוק לפי מיומנות</h3><div class="level-list">' + rows + '</div></article>' +
       '<article class="panel wide"><h3>דיוק בשבעת הימים האחרונים</h3><div class="level-list">' + days.join('') + '</div><p class="muted small">לכל יום מוצגים אחוז התשובות הנכונות ומספר התשובות שנענו.</p></article>' +
-      '<article class="panel"><h3>אוצר מילים</h3><p>' + masteredCount() + ' מילים משולטות מתוך ' + content.words.length + ' במאגר המקורי.</p><p>' + dueWords().length + ' מילים ממתינות לתרגול חוזר.</p><p>' + Object.keys(state.wordProgress).length + ' מילים קיבלו סטטוס למידה.</p></article>' +
+      '<article class="panel"><h3>אוצר מילים</h3><p>' + masteredCount() + ' מילים משולטות מתוך ' + content.words.length + ' במאגר המקורי.</p><p>' + dueWords().length + ' מילים ממתינות לתרגול חוזר.</p><p>' + content.words.filter(function (word) { return !!state.wordProgress[word.id]; }).length + ' מילים קיבלו סטטוס למידה.</p></article>' +
       '<article class="panel"><h3>תשובות אחרונות</h3><ul class="result-list">' + recent + '</ul></article>' +
       '<article class="panel"><h3>היסטוריית סימולציות</h3><ul class="result-list">' + sims + '</ul></article></div>';
   }
@@ -496,6 +510,36 @@
     return String(value || '').normalize('NFD').replace(/[\u0591-\u05c7]/g, '').toLowerCase().trim();
   }
 
+  function renderDictionaryCard() {
+    var container = document.getElementById('wiktionary-card');
+    if (!container) return;
+    var entry = wiktionaryEntries[dictionaryIndex];
+    if (!entry) {
+      container.innerHTML = '<p class="empty-state">מילון העזר לא זמין כרגע.</p>';
+      return;
+    }
+    var words = [];
+    entry.translations.forEach(function (translation) {
+      if (words.indexOf(translation.word) === -1) words.push(translation.word);
+    });
+    var progress = getWordProgress('wiktionary:' + entry.term);
+    var due = wiktionaryEntries.filter(function (item) {
+      var saved = state.wordProgress['wiktionary:' + item.term];
+      return saved && saved.dueAt && saved.dueAt <= Date.now() && saved.status !== 'mastered';
+    });
+    container.innerHTML = '<article class="flashcard dictionary-card" tabindex="-1"><span class="tag">Wiktionary · ' +
+      (dictionaryIndex + 1) + ' / ' + wiktionaryEntries.length + '</span><h3 class="flash-word">' + esc(entry.term) + '</h3>' +
+      (dictionaryRevealed ? '<p class="flash-translation" dir="rtl">' + words.map(esc).join(' · ') + '</p>' :
+      '<p class="muted">מה המשמעות בעברית?</p>') +
+      '<div class="flash-controls">' + (dictionaryRevealed ? '' : '<button type="button" data-action="dictionary-reveal">חשיפת התרגום</button>') +
+      '<button class="known" type="button" data-action="dictionary-rate" data-rating="known">ידעתי</button>' +
+      '<button class="difficult" type="button" data-action="dictionary-rate" data-rating="difficult">קשה לי</button>' +
+      '<button type="button" data-action="dictionary-previous"' + (dictionaryIndex === 0 ? ' disabled' : '') + '>הקודמת</button>' +
+      '<button type="button" data-action="dictionary-next"' + (dictionaryIndex === wiktionaryEntries.length - 1 ? ' disabled' : '') + '>הבאה</button>' +
+      '<button type="button" data-action="dictionary-due"' + (due.length ? '' : ' disabled') + '>לחזרה (' + due.length + ')</button></div>' +
+      '<p class="muted small">חזרה הבאה: ' + (progress.dueAt ? formatDate(progress.dueAt) : 'לא תוזמנה עדיין') + '</p></article>';
+  }
+
   function renderWiktionaryResults(query) {
     var results = document.getElementById('wiktionary-search-results');
     if (!results) return;
@@ -508,14 +552,18 @@
       results.innerHTML = '<p class="muted small">הקלידו לפחות שתי אותיות כדי לחפש במילון.</p>';
       return;
     }
-    var matches = wiktionaryEntries.filter(function (entry) {
-      return normalizeDictionaryText(entry.term).indexOf(normalized) !== -1 ||
+    var matches = wiktionaryEntries.map(function (entry, index) {
+      var matchesQuery = normalizeDictionaryText(entry.term).indexOf(normalized) !== -1 ||
         entry.translations.some(function (translation) {
           return normalizeDictionaryText(translation.word).indexOf(normalized) !== -1;
         });
+      return matchesQuery ? {entry:entry,index:index} : null;
+    }).filter(function (match) {
+      return match !== null;
     });
     var visible = matches.slice(0, 20);
-    var rows = visible.map(function (entry) {
+    var rows = visible.map(function (match) {
+      var entry = match.entry;
       var words = [];
       var parts = [];
       var romanizations = [];
@@ -526,7 +574,8 @@
       });
       return '<article class="wiktionary-row"><div class="wiktionary-term">' + esc(entry.term) + '</div>' +
         '<p class="wiktionary-translation" dir="rtl">' + words.map(esc).join(' · ') + '</p>' +
-        '<p class="wiktionary-meta">' + esc(parts.join(', ')) + (romanizations.length ? ' · ' + esc(romanizations.join(', ')) : '') + '</p></article>';
+        '<p class="wiktionary-meta">' + esc(parts.join(', ')) + (romanizations.length ? ' · ' + esc(romanizations.join(', ')) : '') + '</p>' +
+        '<button type="button" class="button secondary" data-action="dictionary-select" data-dictionary-index="' + match.index + '">לכרטיסייה</button></article>';
     }).join('');
     results.innerHTML = '<p class="muted small">מוצגות ' + visible.length + ' מתוך ' + matches.length + ' התאמות' +
       (matches.length > visible.length ? ' (עד 20 בכל חיפוש).' : '.') + '</p>' +
@@ -585,7 +634,8 @@
       '<select id="vocab-status" aria-label="סינון לפי מצב למידה"><option value="">כל המצבים</option><option value="new">חדשות</option><option value="learning">בלמידה</option><option value="due">לחזרה</option><option value="mastered">משולטות</option><option value="favorites">מועדפות</option></select></div>' +
       '<p class="muted small">מוצגות ' + filtered.length + ' מתוך ' + content.words.length + ' מילים.</p><div class="vocab-list">' + (rows || '<div class="empty-state">לא נמצאו מילים לפי המסננים. נסו לשנות את החיפוש.</div>') + '</div></section>' +
       '<section class="panel wiktionary-browser"><h3>מילון עזר אנגלית–עברית · Wiktionary</h3>' +
-      '<p>' + wiktionaryEntries.length.toLocaleString('he-IL') + ' מונחי חיפוש ממאגר רחב. המילון אינו מותאם לרמת אמירנט, והמילים שבו אינן חלק מבוחני הלימוד.</p>' +
+      '<p>' + wiktionaryEntries.length.toLocaleString('he-IL') + ' מונחי חיפוש וכרטיסיות ממאגר רחב. המילון אינו רשימת אמירנט רשמית, התרגומים נגזרו ממילון עברי ועשויים להיות תלויי הקשר; הם אינם חלק מהבוחנים.</p>' +
+      '<div id="wiktionary-card"></div>' +
       '<label class="sr-only" for="wiktionary-search">חיפוש במילון Wiktionary</label>' +
       '<div class="vocab-tools"><input id="wiktionary-search" type="search" placeholder="חיפוש באנגלית או בעברית" aria-label="חיפוש במילון Wiktionary"></div>' +
       '<div id="wiktionary-search-results" class="wiktionary-results" role="status" aria-live="polite"></div></section>' +
@@ -598,6 +648,7 @@
     document.getElementById('vocab-frequency').value = vocabFilters.frequency || '';
     document.getElementById('vocab-status').value = vocabFilters.status || '';
     document.getElementById('vocab-mode').value = vocabMode;
+    renderDictionaryCard();
     renderWiktionaryResults('');
   }
 
@@ -637,7 +688,6 @@
     progress.lastReviewedAt = Date.now();
     state.wordProgress[wordId] = progress;
     touchActivity();
-    cardRevealed = true;
     saveState();
   }
 
@@ -1195,11 +1245,39 @@
   }
 
   function openDashboard() {
+    landingScreen.hidden = true;
+    landingDetails.hidden = true;
     gate.hidden = true;
     testScreen.hidden = true;
     reportScreen.hidden = true;
     appScreen.hidden = false;
     renderView('dashboard');
+    appScreen.scrollIntoView({block:'start'});
+  }
+
+  function showEnglishLanding() {
+    if (simTimer) {
+      accumulateSimulationQuestionTime();
+      clearInterval(simTimer);
+      simTimer = null;
+    }
+    if (!state.placement || state.placementSession) return showGate();
+    landingScreen.hidden = false;
+    landingDetails.hidden = false;
+    gate.hidden = true;
+    testScreen.hidden = true;
+    reportScreen.hidden = true;
+    appScreen.hidden = true;
+    landingEnter.textContent = 'לסביבת הלמידה ←';
+    landingScreen.scrollIntoView({block:'start'});
+  }
+
+  function requirePlacement() {
+    if (state.placement && !state.placementSession) return true;
+    showGate();
+    document.getElementById('placement-required').hidden = false;
+    gate.scrollIntoView({block:'start'});
+    return false;
   }
 
   function beginVocabularyQuiz() {
@@ -1213,7 +1291,31 @@
   }
 
   function handleAction(action, target) {
-    if (action === 'resume-placement') return renderPlacement();
+    if (action === 'show-english-landing') return showEnglishLanding();
+    if (action === 'enter-learning') {
+      if (state.placementSession) {
+        renderPlacement();
+        return testScreen.scrollIntoView({block:'start'});
+      }
+      if (state.placement) return openDashboard();
+      return startPlacement();
+    }
+    if (action === 'quick-section') {
+      if (!requirePlacement()) return;
+      if (state.activeSimulation && !window.confirm('כבר יש סימולציה פעילה. להתחיל מקבץ חדש במקומה?')) return;
+      openDashboard();
+      renderView('simulation');
+      return startSimulation('untimed',target.dataset.section,'');
+    }
+    if (action === 'open-vocabulary') {
+      if (!requirePlacement()) return;
+      openDashboard();
+      return renderView('vocabulary');
+    }
+    if (action === 'resume-placement') {
+      renderPlacement();
+      return testScreen.scrollIntoView({block:'start'});
+    }
     if (action === 'open-dashboard') return openDashboard();
     if (action === 'start-recommended-practice') {
       practiceType = getWeakSkill();
@@ -1243,7 +1345,38 @@
     }
     if (action === 'rate-word') {
       rateWord(target.dataset.word,target.dataset.rating);
+      cardRevealed = true;
       return renderVocabulary();
+    }
+    if (action === 'dictionary-reveal') {
+      dictionaryRevealed = true;
+      renderDictionaryCard();
+      return document.querySelector('#wiktionary-card [data-action="dictionary-rate"]').focus();
+    }
+    if (action === 'dictionary-rate') {
+      var entry = wiktionaryEntries[dictionaryIndex];
+      if (!entry) return;
+      rateWord('wiktionary:' + entry.term,target.dataset.rating);
+      dictionaryRevealed = true;
+      renderDictionaryCard();
+      return document.querySelector('#wiktionary-card [data-action="dictionary-rate"][data-rating="' + target.dataset.rating + '"]').focus();
+    }
+    if (action === 'dictionary-select' || action === 'dictionary-previous' || action === 'dictionary-next' || action === 'dictionary-due') {
+      var index = action === 'dictionary-select' ? Number(target.dataset.dictionaryIndex) :
+        action === 'dictionary-due' ? wiktionaryEntries.findIndex(function (item) {
+          var saved = state.wordProgress['wiktionary:' + item.term];
+          return saved && saved.dueAt && saved.dueAt <= Date.now() && saved.status !== 'mastered';
+        }) : dictionaryIndex + (action === 'dictionary-next' ? 1 : -1);
+      if (!Number.isInteger(index) || index < 0 || index >= wiktionaryEntries.length) return;
+      dictionaryIndex = index;
+      dictionaryRevealed = false;
+      state.dictionaryCardTerm = wiktionaryEntries[index].term;
+      saveState();
+      renderDictionaryCard();
+      var focusTarget = document.querySelector('#wiktionary-card [data-action="' + action + '"]:not(:disabled)');
+      if (focusTarget) focusTarget.focus();
+      else document.querySelector('#wiktionary-card .dictionary-card').focus();
+      return;
     }
     if (action === 'favorite-word') {
       toggleFavorite(target.dataset.word);
@@ -1427,9 +1560,7 @@
   });
 
   function boot() {
-    if (state.placementSession) return showGate();
-    if (state.placement) return openDashboard();
-    showGate();
+    showEnglishLanding();
   }
 
   boot();

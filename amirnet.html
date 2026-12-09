@@ -6,9 +6,10 @@
   <meta name="theme-color" content="#F8FAFC">
   <meta name="description" content="סביבת תרגול אישית לאנגלית ולאמירנט: מבדק רמה, אוצר מילים, תרגול ותוכנית לימוד.">
   <title>הכנה לאמירנט · URI LEARNING</title>
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css?v=d7eb11da">
-  <link rel="stylesheet" href="amirnet.css">
+  <link rel="stylesheet" href="amirnet.css?v=2">
 </head>
 <body class="amirnet-page">
   <a class="skip" href="#main">דילוג לתוכן</a>
@@ -16,22 +17,62 @@
     <div class="top-in">
       <a class="brand" href="index.html">URI <span>LEARNING</span></a>
       <nav class="english-nav" aria-label="ניווט סביבת האנגלית">
+        <button type="button" data-action="show-english-landing">דף האנגלית</button>
         <a href="index.html">בחירת מסלול</a>
-        <a href="sets.html">לסביבה הכמותית</a>
+        <a href="quantitative.html">לסביבה הכמותית</a>
       </nav>
     </div>
   </header>
-  <main id="main" class="english-shell">
+  <main id="main">
+  <section id="english-landing" class="stage english-stage" aria-labelledby="english-hero-title">
+    <div class="geo" aria-hidden="true">
+      <div class="glow"></div>
+      <div class="lyr l1" data-depth="0.35"><svg viewBox="0 0 800 800"><g class="spin">
+        <circle class="s d" cx="400" cy="400" r="300" style="--len:1900;stroke-opacity:.5" stroke-width="1.2"/>
+        <rect class="s d" x="188" y="188" width="424" height="424" transform="rotate(45 400 400)" style="--len:1700;--dl:.25s;stroke-opacity:.28"/>
+        <circle class="s d" cx="400" cy="400" r="212" style="--len:1340;--dl:.4s;stroke-opacity:.22" stroke-dasharray="4 7"/>
+      </g></svg></div>
+      <div class="lyr l2" data-depth="0.7"><svg viewBox="0 0 800 800"><g class="spin2">
+        <path class="s d" d="M400 140 L625 530 L175 530 Z" style="--len:1360;--dl:.6s;stroke-opacity:.85" stroke-width="1.5"/>
+        <circle class="s d" cx="400" cy="400" r="130" style="--len:820;--dl:.9s;stroke-opacity:.6"/>
+      </g><circle cx="400" cy="140" r="4" fill="#fff"/><circle cx="625" cy="530" r="4" fill="#fff"/><circle cx="175" cy="530" r="4" fill="#fff"/></svg></div>
+    </div>
+    <div class="floor" aria-hidden="true"><i><b></b></i></div>
+    <div class="demo" id="demo" aria-hidden="true" data-depth="0.5"><div class="demo-card">
+      <div class="dm-top"><span class="dm-k">השלמת משפטים · תרגול</span><span class="dm-time">00:<b id="dm-s">38</b></span></div>
+      <p class="dm-q" dir="ltr">The path was wet ______ it had rained during the night.</p>
+      <div class="dm-opts"><span class="dm-o" data-n="1"><b>1</b><span>unless</span></span><span class="dm-o" data-n="2"><b>2</b><span>although</span></span><span class="dm-o" data-n="3"><b>3</b><span>because</span></span><span class="dm-o" data-n="4"><b>4</b><span>instead</span></span></div>
+      <div class="dm-foot"><span class="dm-bar"><i></i></span><span class="dm-cnt"><b>1</b> / 4</span><span class="dm-sub">הגשה</span></div>
+      <div class="dm-res"><span class="dm-ok">✓</span><div><b>נכון</b><small>Because מציין את הסיבה.</small></div></div>
+    </div></div>
+    <div class="stage-in" id="stage-in">
+      <h1 id="english-hero-title" class="he"><span class="ln"><span>מתקדמים</span></span><span class="ln"><span>באנגלית</span></span></h1>
+      <p class="sub">הכנה לאמירנט, בקצב שמתאים לכם.</p>
+      <p class="lede2">מתחילים במבדק רמה אישי וממשיכים עם אוצר מילים, מקבצים קצרים ותרגול שמותאם להתקדמות שלכם.</p>
+      <div class="acts"><button class="cta solid" id="english-enter" type="button" data-action="enter-learning">למבדק הרמה <span aria-hidden="true">←</span></button><a class="cta line" href="#english-details">גלו את המסלול</a></div>
+      <ul class="facts"><li><b>30</b>שאלות במבדק</li><li><b>2</b>סוגי מקבצים קצרים</li><li><b>14</b>ימי תוכנית</li></ul>
+    </div>
+  </section>
+  <div class="english-shell">
     <div id="storage-message" class="storage-message" role="status" hidden></div>
     <section id="placement-gate" class="placement-gate" aria-labelledby="placement-title">
       <div class="gate-card">
         <p class="eyebrow">AMIRNET · YOUR ENGLISH TRACK</p>
-        <h1 id="placement-title">נתחיל מהמקום שמתאים לך</h1>
+        <h2 id="placement-title">נתחיל מהמקום שמתאים לך</h2>
         <p>מבדק אישי בן 30 שאלות יעריך אוצר מילים, השלמת משפטים, ניסוח מחדש, הבנת הנקרא ודקדוק. רמת הקושי תשתנה לפי התשובות שלך.</p>
         <p class="notice">זהו מבדק פנימי ללמידה בלבד — לא בחינת אמירנט רשמית ולא תחזית לציון רשמי. ההתקדמות נשמרת בדפדפן שלך.</p>
+        <p id="placement-required" class="notice" role="status" hidden>כדי להתחיל לתרגל, השלימו קודם את מבדק הרמה האישי.</p>
         <div id="placement-resume" class="placement-resume" hidden></div>
         <button id="placement-start" class="button primary" type="button">להתחיל מבדק רמה</button>
         <a class="back-link" href="index.html">חזרה לבחירת מסלול</a>
+      </div>
+    </section>
+    <section id="english-details" class="english-details" aria-labelledby="english-details-title">
+      <div class="english-details-heading"><p class="eyebrow">YOUR ENGLISH PRACTICE</p><h2 id="english-details-title">בוחרים מה לתרגל</h2><p>אחרי מבדק הרמה תוכלו לצאת ישירות למקבץ קצר או להמשיך לסביבת הלמידה.</p></div>
+      <div class="english-shortcuts">
+        <article class="english-shortcut"><span>01 / SENTENCE COMPLETION</span><h3>השלמת משפטים</h3><p>מקבץ קצר של 4 שאלות עם תוצאות בסיום.</p><button class="button secondary" type="button" data-action="quick-section" data-section="sentence">למקבץ השלמות <b aria-hidden="true">←</b></button></article>
+        <article class="english-shortcut"><span>02 / RESTATEMENTS</span><h3>ניסוח מחדש</h3><p>מקבץ קצר של 3 שאלות על שמירת משמעות המשפט.</p><button class="button secondary" type="button" data-action="quick-section" data-section="restatement">למקבץ ניסוח מחדש <b aria-hidden="true">←</b></button></article>
+        <article class="english-shortcut"><span>03 / VOCABULARY</span><h3>אוצר מילים</h3><p>מילים לתרגול ומילון עזר לחיפוש באנגלית ובעברית.</p><button class="button secondary" type="button" data-action="open-vocabulary">לאוצר המילים <b aria-hidden="true">←</b></button></article>
       </div>
     </section>
     <section id="placement-test" class="placement-test" aria-live="polite" hidden>
@@ -71,9 +112,11 @@
       <p>שאלות התרגול ורשימת הלימוד המצומצמת נכתבו עבור URI Learning. מילון העזר הנפרד מבוסס על Wiktionary ואינו מאגר רשמי של אמירנט.</p>
       <p>מבנה השאלה נשען על תיאור הבחינה באתר <a href="https://www.nite.org.il/amirnet/" target="_blank" rel="noopener noreferrer">מאל״ו</a>. מילון העזר מבוסס על נתוני <a href="https://en.wiktionary.org/wiki/Wiktionary:Copyrights" target="_blank" rel="noopener noreferrer">תורמי Wiktionary</a> שעובדו ב־<a href="https://kaikki.org/dictionary/Hebrew/" target="_blank" rel="noopener noreferrer">Kaikki/Wiktextract</a>; התוכן מופץ לפי <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a> ו־<a href="https://www.gnu.org/licenses/fdl.html" target="_blank" rel="noopener noreferrer">GFDL</a>. ראו README לפרטי ייחוס ושינויים. אין טענה שמילה מסוימת צפויה להופיע בבחינה, ותכני הבחינה עשויים להשתנות.</p>
     </footer>
+  </div>
   </main>
   <script src="data/amirnet-content.js"></script>
   <script src="data/amirnet-wiktionary.js"></script>
-  <script src="amirnet.js"></script>
+  <script src="amirnet.js?v=3"></script>
+  <script src="landing.js?v=274ec6f7"></script>
 </body>
 </html>

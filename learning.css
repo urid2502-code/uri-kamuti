@@ -10,8 +10,8 @@
 .selector-intro{position:relative;z-index:1;margin-bottom:32px}
 .selector-kicker{display:flex;align-items:center;gap:9px;color:#c2c2b9;font-size:.86rem}
 .selector-kicker span{width:7px;height:7px;border-radius:50%;background:#8dbbff;box-shadow:0 0 16px #8dbbff}
-.selector-intro h1{margin:12px 0 6px;font-size:clamp(2.6rem,6.8vw,6.4rem);line-height:1.05;letter-spacing:-.045em}
-.selector-intro h1 em{color:#8dbbff;font-style:normal}
+.selector-intro h1{margin:12px 0 6px;color:#f3d28a;font-size:clamp(2.6rem,6.8vw,6.4rem);line-height:1.05;letter-spacing:-.045em}
+.selector-intro h1 em{color:inherit;font-style:normal}
 .selector-intro>p:last-child{margin:0;color:#a6a6a0;font-size:clamp(.95rem,1.3vw,1.1rem)}
 .track-carousel{position:relative;z-index:1}
 .track-slides{display:grid;gap:14px}

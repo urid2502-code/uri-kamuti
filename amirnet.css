@@ -206,4 +206,19 @@
 .level-change.down{background:var(--en-ac-soft);color:var(--en-ink)}
 .review-tag{background:#fff1dc;color:#8a5200}
 @media(max-width:800px){.level-row:has(.tag){grid-template-columns:110px 1fr 42px auto}}
-@media(max-width:560px){.level-row:has(.tag){grid-template-columns:90px 1fr 38px auto}}
+@media(max-width:560px){.level-row:has(.tag){grid-template-columns:90px 1fr 38px auto}}/* English header v2: glass bar, segmented nav with icons, account chip on the far side */
+.amirnet-page .top{background:rgba(8,12,22,.84);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid rgba(141,187,255,.14)}
+.amirnet-page .top-in{gap:12px}
+.amirnet-page .english-nav{gap:4px;padding:4px;border:1px solid rgba(255,255,255,.09);border-radius:14px;background:rgba(255,255,255,.04)}
+.amirnet-page .english-nav>a,.amirnet-page .english-nav>button{display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:6px 12px;border:0;border-radius:10px;background:transparent;color:#dfe9f7;font:700 .85rem var(--ui);white-space:nowrap}
+.amirnet-page .english-nav svg{flex:none;width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;opacity:.85}
+.amirnet-page .english-nav>a:hover,.amirnet-page .english-nav>button:hover{background:rgba(141,187,255,.14);color:#fff}
+.amirnet-page .english-nav>a.track-home-link{display:inline-flex}
+.amirnet-page .top-in>.account-link{margin-inline-start:2px}
+@media(max-width:560px){
+  .amirnet-page .top-in{gap:8px;padding-inline:12px}
+  .amirnet-page .english-nav{gap:2px;padding:3px;border-radius:12px}
+  .amirnet-page .english-nav>a,.amirnet-page .english-nav>button{flex-direction:column;gap:2px;min-height:42px;padding:4px 8px;font-size:.64rem;line-height:1.1}
+  .amirnet-page .english-nav svg{width:17px;height:17px}
+}
+@media(max-width:350px){.amirnet-page .english-nav>a,.amirnet-page .english-nav>button{padding:4px 5px}.amirnet-page .top-in>.account-link{padding-inline:3px;gap:0;font-size:0}.amirnet-page .top-in>.account-link::after{display:none}}

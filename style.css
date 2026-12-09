@@ -1840,3 +1840,12 @@ details.trk .seen{margin-top:4px}
 .c.no.fixed{background:linear-gradient(135deg,var(--no) 50%,var(--ok) 50%);border-color:var(--ok)}
 .rd-imp{margin:10px 0 0;padding:10px 12px;border-radius:12px;background:var(--ac-soft);font-size:.92rem;line-height:1.65;color:var(--ink2)}
 .sethead .share-btn{align-self:center;font-size:.88rem;padding:8px 14px;white-space:nowrap}
+/* "האזור שלי" chip v2 – gradient ring pill, ringed avatar, forward chevron (all pages) */
+.acct{--acct-bg:var(--paper);position:relative;height:40px;gap:8px;padding:0;padding-inline:3px 12px;border:1.5px solid transparent!important;background:linear-gradient(var(--acct-bg),var(--acct-bg)) padding-box,linear-gradient(120deg,#3ddc97,#8dbbff 55%,#ff7ac8) border-box!important;font-weight:800;box-shadow:0 6px 20px -12px rgba(91,140,255,.8);transition:transform .2s,box-shadow .2s}
+body.landing .acct{--acct-bg:#0d1526;color:#fff}
+.acct::after{content:"";width:6px;height:6px;margin-inline-start:1px;border-left:2px solid currentColor;border-bottom:2px solid currentColor;border-radius:1px;opacity:.55;transform:rotate(45deg);transition:transform .2s,opacity .2s}
+.acct:hover{transform:translateY(-1px);box-shadow:0 10px 26px -10px rgba(91,140,255,.85),0 0 0 4px rgba(141,187,255,.14)}
+.acct:hover::after{opacity:1;transform:translateX(-2px) rotate(45deg)}
+.acct .av{width:30px;height:30px;box-shadow:0 0 0 2px var(--acct-bg),0 0 0 3.5px #8dbbff}
+@media(max-width:560px){.acct{height:38px;padding-inline:3px 10px;gap:6px}.acct .av{width:28px;height:28px}}
+@media(prefers-reduced-motion:reduce){.acct,.acct::after{transition:none}}

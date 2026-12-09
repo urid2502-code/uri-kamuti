@@ -1,0 +1,61 @@
+# Level 3 vocabulary: adjectives
+3|v|The instructions were so ___ that nobody knew what to do.|confusing|clear|simple|helpful|אף אחד לא ידע מה לעשות → מבלבלות.
+3|v|The hotel staff were very ___ and answered all our questions with a smile.|polite|rude|lazy|careless|עם חיוך → מנומסים.
+3|v|It is ___ to finish this huge project in one day; we need at least a week.|impossible|easy|necessary|common|צריך שבוע → בלתי אפשרי ביום.
+3|v|The road to the village is narrow and ___, so drive slowly.|dangerous|safe|wide|straight|נוסעים לאט → מסוכן.
+3|v|Fresh fruit and vegetables are ___ part of a healthy diet.|an essential|an unnecessary|an optional|a harmful|חלק הכרחי.
+3|v|The professor is ___ for his long and boring lectures.|known|unknown|afraid|sorry|known for = ידוע ב.
+3|v|The weather in spring is ___ ; it can be sunny in the morning and rainy in the afternoon.|unpredictable|stable|constant|boring|שמש בבוקר וגשם אחה"צ → בלתי צפוי.
+3|v|The new phone is ___ to the old one, but it has a better camera.|similar|identical|opposite|unrelated|"but" מצלמה טובה יותר → דומה.
+3|v|The old man was too ___ to climb the stairs.|weak|strong|young|tall|לא הצליח לטפס → חלש.
+3|v|The streets were ___ at night; not a single person could be seen.|deserted|crowded|busy|noisy|אף אדם → שוממים.
+3|v|He gave a ___ answer, so nobody understood what he really meant.|vague|clear|precise|direct|אף אחד לא הבין → מעורפלת.
+3|v|The museum has ___ collection of ancient coins, one of the largest in the world.|an impressive|an ordinary|an empty|a tiny|הגדולים בעולם → מרשים.
+3|v|The meeting was ___, so we finished in only ten minutes.|brief|long|endless|exhausting|עשר דקות → קצרה.
+3|v|Gold is ___ because it is rare and beautiful.|valuable|worthless|cheap|common|נדיר ויפה → יקר ערך.
+3|v|She was ___ to learn that she had won a scholarship.|thrilled|upset|bored|confused|זכתה במלגה → נרגשת.
+3|v|The bread is ___ ; it has been on the table for a week.|stale|fresh|warm|soft|שבוע על השולחן → מעופש/יבש.
+3|v|The patient was ___ after the operation and could not speak.|unconscious|cheerful|talkative|awake|לא יכול לדבר → מחוסר הכרה.
+3|v|This chair is very ___ ; I could sit in it for hours.|comfortable|hard|broken|small|לשבת שעות → נוח.
+3|v|The water was ___ , so the children were told not to drink it.|polluted|pure|fresh|clean|לא לשתות → מזוהמים.
+3|v|The final exam is ___ ; every student must take it.|compulsory|optional|voluntary|unusual|כל תלמיד חייב → חובה.
+3|v|The company is ___ for the damage its factory caused to the river.|responsible|unaware|proud|ashamed|נזק שגרמה → אחראית.
+3|v|He is very ___ ; he always buys the cheapest things and never wastes money.|thrifty|wasteful|generous|careless|לא מבזבז → חסכן.
+3|v|The view from the top of the mountain was ___ .|breathtaking|disappointing|ordinary|ugly|נוף מהפסגה → עוצר נשימה.
+3|v|The rules are ___ ; anyone who breaks them will be removed.|strict|flexible|loose|unclear|מי שמפר יוצא → נוקשים.
+3|v|The baby is ___ on her parents for everything.|dependent|independent|angry|famous|dependent on = תלוי ב.
+3|v|The two brothers are very ___ ; one loves sports and the other loves books.|different|similar|alike|equal|ספורט מול ספרים → שונים.
+3|v|The soldier was ___ for his courage in the battle.|honored|punished|blamed|criticized|על אומץ → כובד.
+3|v|The lake is ___ in winter, so people can walk on the ice.|frozen|warm|dry|deep|הולכים על הקרח → קפוא.
+3|v|The workers were ___ after twelve hours in the field.|exhausted|energetic|refreshed|bored|12 שעות → מותשים.
+3|v|It is ___ to wear a seat belt; you can be fined if you do not.|mandatory|optional|unusual|pleasant|קנס → חובה.
+3|v|The bank is ___ only until two o'clock on Fridays.|open|closed|busy|free|פתוח רק עד שתיים.
+3|v|He told a ___ story that nobody believed.|ridiculous|reasonable|true|sensible|אף אחד לא האמין → מגוחך.
+3|v|Most of the furniture in the apartment was ___ , so they did not need to buy much.|included|excluded|broken|missing|לא צריך לקנות → כלול.
+3|v|She has a ___ memory; she can remember every phone number she has ever seen.|remarkable|poor|weak|short|זוכרת כל מספר → יוצא דופן.
+3|v|The desert is ___ during the day but very cold at night.|hot|cold|wet|green|"but" קר בלילה → חם ביום.
+3|v|The museum's oldest painting is extremely ___ and must be handled with care.|fragile|strong|modern|cheap|זהירות → שביר.
+3|v|After the argument, there was ___ silence in the room.|an awkward|a comfortable|a cheerful|a musical|אחרי ויכוח → שתיקה מביכה.
+3|v|The company's profits were ___ this year, the highest in its history.|enormous|tiny|disappointing|average|הגבוהים בהיסטוריה → עצומים.
+3|v|The patient's breathing became ___ after the treatment, and he could sleep again.|regular|irregular|painful|difficult|יכול לישון שוב → סדירה.
+3|v|The movie was ___ for young children because of its violent scenes.|unsuitable|perfect|ideal|designed|סצנות אלימות → לא מתאים.
+3|v|The sea was ___ , so the boats stayed in the harbor.|rough|calm|smooth|shallow|הסירות נשארו בנמל → סוער.
+3|v|She was ___ that she had left the oven on, so she went back home.|worried|certain|happy|proud|חזרה הביתה → דאגה.
+3|v|He is a ___ driver who has never had an accident.|careful|reckless|careless|nervous|אף פעם לא עשה תאונה → זהיר.
+3|v|The instructions on the box are written in ___ language that anyone can understand.|plain|complex|foreign|ancient|כל אחד מבין → פשוטה.
+3|v|The job is ___ ; he works long hours and earns very little.|demanding|easy|relaxing|well-paid|שעות ארוכות → תובענית.
+3|v|The concert hall was ___ , with every seat taken.|packed|empty|quiet|closed|כל מושב תפוס → מלא.
+3|v|The cat was ___ of the dog and hid under the bed.|terrified|fond|proud|unaware|הסתתר → מפוחד.
+3|v|The economy is ___ ; prices are rising and many people have lost their jobs.|weak|strong|healthy|growing|מחירים עולים ואבטלה → חלשה.
+3|v|The road was so ___ that two cars could not pass each other.|narrow|wide|long|smooth|שני רכבים לא עוברים → צר.
+3|v|The museum is ___ to visitors free of charge on Saturdays.|open|closed|unknown|harmful|חינם → פתוח.
+3|v|Even though the task seemed ___ , it took us the whole day.|simple|difficult|impossible|dangerous|"Even though" + כל היום → נראתה פשוטה.
+3|v|The child's drawing was so ___ that it looked like a photograph.|realistic|abstract|messy|simple|נראה כמו צילום → מציאותי.
+3|v|The old castle is now ___ ; nobody has lived there for centuries.|abandoned|crowded|modern|rented|אף אחד לא גר → נטוש.
+3|v|The meat was ___ and smelled terrible.|rotten|fresh|tasty|cooked|הסריח → רקוב.
+3|v|The candidate gave a ___ speech that made many people cry.|moving|boring|short|funny|אנשים בכו → מרגש.
+3|v|The shirt is made of ___ cotton, so it is soft and comfortable.|pure|rough|cheap|artificial|רך ונוח → כותנה טהורה.
+3|v|The workers demanded ___ pay for equal work.|equal|lower|separate|secret|equal pay for equal work.
+3|v|The cave was completely ___ , and we could not see anything.|dark|bright|warm|dry|לא רואים → חשוך.
+3|v|The new law is very ___ ; most people support it.|popular|unpopular|unknown|illegal|רוב התומכים → פופולרי.
+3|v|The professor is ___ in Chinese history and has written ten books on it.|an expert|a beginner|a stranger|a student|עשרה ספרים → מומחה.

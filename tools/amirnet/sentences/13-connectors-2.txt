@@ -1,0 +1,65 @@
+# Connectors, round two
+2|c|I wanted to go swimming, ___ the pool was closed.|but|so|because|and|רצה אבל סגור → but.
+2|c|She was hungry, ___ she made herself a sandwich.|so|but|although|unless|רעבה → לכן → so.
+2|c|We can go by bus ___ by train; both take about an hour.|or|but|so|because|שתי אפשרויות → or.
+2|c|He couldn't sleep ___ the noise outside.|because of|although|in spite of|instead of|בגלל הרעש.
+2|c|___ it was late, the children were still playing outside.|Although|Because|So|If|מאוחר ובכל זאת → Although.
+2|c|Take a map with you ___ you get lost.|in case|unless|although|so|למקרה ש → in case.
+2|c|I will help you ___ I finish my own work.|after|unless|although|because of|אחרי ש → after.
+2|c|___ you study, you will not do well on the test.|Unless|If|Because|When|אם לא תלמד → Unless.
+2|c|The shop was crowded ___ it was a holiday.|because|although|unless|so that|סיבה → because.
+2|c|___ he was young, he lived in a small village.|When|Unless|Although|Despite|בזמן ש → When.
+3|c|The house is old; ___, it is in excellent condition.|nevertheless|therefore|consequently|moreover|ישן ובכל זאת במצב מצוין.
+3|c|He is very talented. ___, he works harder than anyone else.|What is more|Even so|Otherwise|Instead|תוספת חיובית → What is more.
+3|c|The plan was rejected, ___ it was too expensive.|since|although|unless|whereas|סיבה → since.
+3|c|The village is beautiful in summer, ___ in winter it is cold and dark.|while|because|so|unless|ניגוד בין עונות → while.
+3|c|___ she had never cooked before, the meal was delicious.|Considering that|Because|So that|In order that|בהתחשב בכך שלא בישלה → Considering that.
+3|c|You should leave now; ___, you will miss your train.|otherwise|therefore|moreover|similarly|אחרת תפספס.
+3|c|He apologized ___ he did not feel he had done anything wrong.|even though|because|so that|unless|התנצל למרות → even though.
+3|c|The food was excellent, and the service was ___ good.|equally|otherwise|although|instead|גם השירות → equally.
+3|c|___ the factory closed, half the town lost their jobs.|When|Unless|Although|Whereas|כאשר נסגר → When.
+3|c|The test was difficult; ___, most students passed.|still|therefore|so|thus|קשה ובכל זאת עברו → still.
+3|c|___ getting angry, try to understand why he did it.|Instead of|Because of|In addition to|As well as|במקום לכעוס.
+3|c|Some birds, ___ penguins and ostriches, cannot fly.|such as|unlike|despite|instead of|דוגמאות → such as.
+3|c|The new phone is cheaper and, ___, it has a better camera.|in addition|in contrast|instead|otherwise|תוספת → in addition.
+3|c|___ the high cost, many families choose private schools.|Despite|Due to|Because of|Owing to|למרות העלות.
+3|c|The children were tired; ___, they went to bed early.|consequently|nevertheless|however|whereas|עייפים → לכן.
+3|c|___ you finish your work, you may go home.|Provided that|Unless|Although|Whereas|בתנאי ש → Provided that.
+3|c|The two sisters are very different: one is quiet, ___ the other is very talkative.|whereas|because|so|unless|השוואה → whereas.
+3|c|She left early ___ she could avoid the traffic.|so that|even though|unless|whereas|מטרה → so that.
+3|c|He did not have enough money; ___, he could not buy the ticket.|therefore|however|although|otherwise|לכן לא קנה.
+3|c|___ it rains tomorrow, the picnic will be held indoors.|If|Unless|Although|Whereas|תנאי → If.
+4|c|The medicine is effective; ___, it is very expensive, so few people can afford it.|unfortunately|consequently|similarly|therefore|יעיל אבל יקר → למרבה הצער.
+4|c|The results were disappointing; ___, the researchers learned a great deal from the experiment.|even so|hence|therefore|accordingly|מאכזב ובכל זאת למדו.
+4|c|___ the importance of the decision, the committee asked for more time.|Given|Despite|Unlike|Instead of|בהתחשב בחשיבות → Given.
+4|c|The project was a failure ___ its high budget.|in spite of|because of|due to|thanks to|כישלון למרות תקציב גבוה.
+4|c|The ancient Romans built roads throughout their empire; ___, many of these roads are still used today.|in fact|instead|otherwise|in contrast|מחזק → in fact.
+4|c|Tea contains caffeine, ___ in smaller amounts than coffee.|though|so|because|thus|מסייג → though.
+4|c|___ his parents' wishes, he decided to become an actor.|Against|According to|Thanks to|Due to|נגד רצון ההורים → Against.
+4|c|The drug is safe for adults; ___, it should not be given to children.|however|therefore|thus|furthermore|בטוח למבוגרים אבל לא לילדים.
+4|c|The company's profits rose, ___ its sales fell slightly.|even though|because|so that|as a result|רווחים עלו למרות ירידה במכירות.
+4|c|The new building is not only beautiful ___ environmentally friendly.|but also|and yet|or else|as well|not only ... but also.
+4|c|___ the war ended, the soldiers returned home.|Once|Unless|Although|Whereas|ברגע שהסתיימה → Once.
+4|c|The city's population has grown rapidly; ___, housing has become very expensive.|as a result|nevertheless|on the other hand|in contrast|צמיחה → לכן יקר.
+4|c|The tests are designed to measure ability ___ knowledge.|rather than|as well as|in addition to|along with|ולא ידע → rather than.
+4|c|___ the doctors did everything they could, the patient did not survive.|Although|Because|Since|As|עשו הכל ובכל זאת → Although.
+4|c|The professor is strict, ___ fair.|but|so|because|thus|קפדן אבל הוגן.
+4|c|Most people believe that bulls hate the color red. ___, bulls are color-blind and react only to movement.|In reality|In addition|As a result|Similarly|אמונה מול מציאות → In reality.
+4|c|The government cut taxes; ___, it reduced spending on health and education.|at the same time|instead of this|in contrast to this|unlike this|במקביל → at the same time.
+4|c|The plan has several advantages. ___, it is cheap and easy to carry out.|For one thing|On the contrary|Nevertheless|Otherwise|פירוט יתרון → For one thing.
+4|c|She was the best candidate; ___, she was offered the job.|accordingly|nevertheless|however|otherwise|לכן קיבלה → accordingly.
+4|c|The weather was terrible; ___, thousands of people came to the festival.|even so|consequently|therefore|thus|גרוע ובכל זאת באו.
+5|c|The author's first novel was a failure; her second, ___, became an international bestseller.|by contrast|likewise|in turn|accordingly|השני הצליח → ניגוד.
+5|c|The theory explains many observations; ___, it fails to account for several important exceptions.|nonetheless|hence|thus|accordingly|מסביר הרבה אבל לא הכל.
+5|c|___ the evidence against him, the jury found him not guilty.|Notwithstanding|Owing to|By virtue of|On account of|למרות הראיות.
+5|c|The policy has been successful in some regions; ___, it has failed completely.|in others|likewise|furthermore|consequently|הצליח באזורים מסוימים, נכשל באחרים.
+5|c|The disease kills millions each year, ___ it can be easily prevented with a cheap vaccine.|even though|because|so that|since|הורגת למרות שקל למנוע.
+5|c|The government claims that crime has fallen. Official figures, ___, show a sharp rise in violent crime.|however|therefore|likewise|accordingly|טענה מול נתונים.
+5|c|___ the new law, employers must provide workers with written contracts.|Under|Despite|Instead of|Regardless of|לפי החוק → Under.
+5|c|The project failed, not because of a lack of money, ___ because of poor planning.|but|and|or|so|not ... but.
+5|c|Only after the results were checked ___ the scientists announce their discovery.|did|had|were|have|היפוך אחרי Only after → did.
+5|c|Rarely ___ such a complete collection of ancient coins been found in one place.|has|did|was|is|היפוך: Rarely has ... been found.
+5|c|So rare is the bird ___ few people have ever seen it.|that|than|as|which|So ... that.
+5|c|The more the scientists studied the problem, ___ complicated it seemed.|the more|the most|more|most|The more ..., the more.
+5|c|Little ___ he know that his small invention would change the world.|did|had|was|has|היפוך: Little did he know.
+5|c|The plan is not only too expensive ___ too slow to be practical.|but also|and yet|or rather|as well|not only ... but also.

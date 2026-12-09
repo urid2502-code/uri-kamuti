@@ -1,0 +1,46 @@
+# Last round: mixed levels 2-5
+2|v|The ___ was so cold that the lake froze.|winter|summer|morning sun|fire|האגם קפא → חורף.
+2|v|He ___ his grandmother every Sunday.|visits|forgets|builds|sells|מבקר.
+2|v|The ___ barked at the mailman.|dog|cat|bird|fish|נבח → כלב.
+2|v|The ice cream ___ in the sun.|melted|froze|grew|cooled|שמש → נמס.
+2|v|She ___ a letter to her friend in Canada.|wrote|ate|drove|cooked|מכתב → כתבה.
+2|v|We ___ the bus to the city center.|took|made|gave|put|נסענו באוטובוס.
+2|v|He ___ his leg when he fell from the tree.|hurt|cleaned|painted|sold|נפל → נפגע.
+2|v|The ___ of the movie made everyone laugh.|jokes|tickets|seats|lights|צחקו → בדיחות.
+2|v|The library is a ___ place, so please don't talk loudly.|quiet|noisy|busy|loud|אל תדברו בקול → שקט.
+2|v|She ___ her room before her friends came over.|cleaned|broke|sold|lost|לפני שבאו → ניקתה.
+3|v|The ___ of the house was damaged by the storm.|roof|price|owner|address|סערה → הגג.
+3|v|He ___ his breath when he saw the snake.|held|lost|took off|gave|הקפיא נשימה → held.
+3|v|The students ___ the results of the test anxiously.|awaited|ignored|forgot|hid|בחרדה → חיכו.
+3|v|The company ___ the new phone to the public last week.|introduced|hid|broke|stole|הציגה.
+3|v|The baby ___ her first steps when she was eleven months old.|took|made|gave|did|took steps.
+3|v|The soldiers ___ the bridge to stop the enemy from crossing.|blew up|built|painted|crossed|לעצור את האויב → פוצצו.
+3|v|The ___ between the two cities is about three hours by car.|journey|price|difference|border|נסיעה של שלוש שעות.
+3|v|The shop ___ at eight because there were no customers.|closed|opened|expanded|grew|אין לקוחות → נסגרה.
+3|v|The children ___ in the snow, building a snowman.|played|slept|cried|studied|שלג → שיחקו.
+3|v|The workers were ___ because the factory had closed.|unemployed|promoted|rich|busy|מפעל נסגר → מובטלים.
+4|v|The new law ___ smoking in restaurants and bars.|bans|allows|promotes|encourages|אוסר.
+4|v|The professor's ___ approach made the subject easy to understand.|systematic|chaotic|random|confusing|קל להבין → שיטתית.
+4|v|The scientist's ___ to her work earned her the respect of her colleagues.|dedication|indifference|resistance|hostility|כבוד → מסירות.
+4|v|The company's profits ___ after it opened stores in Asia.|soared|fell|vanished|stopped|אסיה → זינקו.
+4|v|The politician was ___ of taking bribes.|accused|proud|aware|fond|accused of = הואשם.
+4|v|The professor ___ the students to submit their essays by Friday.|reminded|forbade|prevented|stopped|הזכיר.
+4|v|The country's ___ is based mainly on agriculture.|economy|army|language|religion|כלכלה מבוססת חקלאות.
+4|v|The medicine should be stored in a cool, ___ place.|dry|wet|hot|bright|מקום קריר ויבש.
+4|v|The professor's ___ remarks offended several students.|insensitive|kind|thoughtful|gentle|נעלבו → חסרות רגישות.
+4|v|The rescue team worked ___ to find survivors after the earthquake.|tirelessly|lazily|slowly|rarely|עבדו ללא לאות.
+4|v|The professor ___ the class with stories about her travels.|entertained|bored|punished|ignored|שעשעה.
+4|v|The city's water supply was ___ by a chemical spill.|contaminated|purified|increased|protected|דליפה → זוהם.
+4|v|The company's ___ products are sold in more than fifty countries.|popular|unknown|defective|unsold|חמישים מדינות → פופולריים.
+4|v|The new manager ___ a friendly atmosphere in the office.|fostered|destroyed|prevented|ignored|טיפחה.
+4|v|The ancient temple was ___ in the 19th century by a team of archaeologists.|excavated|built|destroyed|abandoned|ארכיאולוגים → נחפר.
+5|v|The diplomat's ___ handling of the negotiations prevented a crisis.|deft|clumsy|inept|crude|מנע משבר → מיומן.
+5|v|The economist's ___ analysis of the market has been widely praised.|incisive|superficial|muddled|shallow|שבחים → חד.
+5|v|The government's ___ efforts to reduce poverty have had little effect.|halfhearted|vigorous|determined|energetic|השפעה מעטה → חסרי התלהבות.
+5|v|The patient's ___ cough lasted for several months.|persistent|brief|occasional|mild|חודשים → מתמשך.
+5|v|The author's ___ wit made her essays a pleasure to read.|keen|dull|blunt|clumsy|תענוג → חד.
+5|v|The leader's ___ refusal to compromise prolonged the conflict.|obstinate|flexible|reasonable|willing|הוארך → עיקש.
+5|v|The scientist's theory was ___ by a series of careful experiments.|vindicated|discredited|abandoned|forgotten|ניסויים זהירים → הוצדקה.
+5|v|The novel offers a ___ portrait of life in a small town.|vivid|blurry|vague|dull|תיאור חי.
+5|v|The CEO's ___ comments about his employees caused a public outcry.|disparaging|flattering|kind|generous|סערה ציבורית → מזלזלות.
+5|v|The professor's ___ lectures attracted students from across the university.|engaging|tedious|dull|monotonous|משכו → מרתקות.

@@ -1237,7 +1237,11 @@
       // A reading passage is started from its first unseen question, so the questions come in order.
       fresh.sort(function (a, b) { return Math.abs(a.difficulty - targetDifficulty(a.skill)) - Math.abs(b.difficulty - targetDifficulty(b.skill)); });
       var close = fresh.filter(function (q) { return Math.abs(q.difficulty - targetDifficulty(q.skill)) <= 1; });
-      return {q:shuffle((close.length ? close : fresh).slice(0, 8))[0]};
+      // Pick at random among the questions closest to the learner's level (not the first ones in the bank).
+      var cand = close.length ? close : fresh;
+      var dist = function (q) { return Math.abs(q.difficulty - targetDifficulty(q.skill)); };
+      var best = cand.filter(function (q) { return dist(q) === dist(cand[0]); });
+      return {q:shuffle(best.length >= 3 && Math.random() < .75 ? best : cand)[0]};
     }
     var wrong = avail.filter(function (q) { return mem[q.id] && mem[q.id].correct === false; });
     if (wrong.length) return {q:shuffle(wrong)[0], review:true};
@@ -1495,6 +1499,7 @@
       var whole = pool.filter(function (question) { return freshPassage[question.passage]; });
       if (whole.length >= count) pool = whole;
     } else if (unseen.length >= count) pool = unseen;
+    pool = shuffle(pool.slice()); // ties in difficulty are broken at random, not by position in the bank
     pool.sort(function (a,b) {
       return Math.abs(a.difficulty - target(a)) - Math.abs(b.difficulty - target(b));
     });

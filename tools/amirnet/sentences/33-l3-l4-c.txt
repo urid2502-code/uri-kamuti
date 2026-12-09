@@ -1,0 +1,41 @@
+# Mixed levels 3-4, round three
+3|v|The mountain path was too ___ for the old man, so he turned back.|steep|flat|short|easy|חזר → תלול.
+3|v|The workers ___ the truck with boxes.|loaded|emptied|washed|painted|ארגזים → העמיסו.
+3|v|The girl ___ her brother's secret to their parents.|revealed|kept|hid|forgot|להורים → גילתה.
+3|v|He ___ the newspaper every morning with his coffee.|reads|writes|prints|sells|קורא.
+3|v|The music was so ___ that the neighbors called the police.|loud|soft|beautiful|slow|שכנים → רועשת.
+3|v|The teacher ___ the students for their excellent work.|praised|punished|blamed|warned|עבודה מצוינת → שיבחה.
+3|v|The old woman ___ on a stick when she walked.|leaned|sat|slept|danced|נשענה.
+3|v|The workers ___ a wall around the garden.|built|knocked|lost|sold|בנו חומה.
+3|v|The children ___ when they heard the strange noise.|froze|laughed|danced|sang|רעש מוזר → קפאו.
+3|v|He ___ the letter into small pieces and threw it away.|tore|wrote|sent|signed|לחתיכות → קרע.
+3|v|The bird ___ its nest at the top of the tree.|built|destroyed|sold|lost|בנתה קן.
+3|v|The heavy box was too ___ to lift.|heavy|light|small|soft|כבד מדי.
+3|v|He ___ the door because he had lost his key.|broke down|locked|painted|cleaned|איבד מפתח → פרץ.
+3|v|The children ___ for hours in the swimming pool.|splashed|slept|studied|cooked|בבריכה → השתכשכו.
+3|v|The professor ___ the class by asking an unexpected question.|surprised|bored|ignored|punished|שאלה לא צפויה → הפתיע.
+4|v|The witness ___ the suspect in a line-up of six men.|identified|ignored|freed|employed|זיהה.
+4|v|The company ___ its workers' salaries to keep up with rising prices.|adjusted|froze|hid|cut|להתאים לעליית מחירים → התאימה.
+4|v|The professor ___ the essay a high grade because of its original ideas.|awarded|denied|refused|stole|העניק.
+4|v|The scientist ___ her life to finding a cure for the disease.|dedicated|wasted|refused|lost|הקדישה.
+4|v|The country's ___ grew rapidly after the discovery of oil.|wealth|poverty|debt|hunger|נפט → עושר.
+4|v|The new manager ___ several reforms that made the company more efficient.|introduced|prevented|refused|forgot|הנהיגה.
+4|v|The children's ___ improved after the school began serving healthy lunches.|health|weight|absence|anger|ארוחות בריאות → בריאות.
+4|v|The professor ___ the students' attention to the most important points.|directed|lost|stole|wasted|כיוונה.
+4|v|The doctor ___ a new treatment that had shown promising results.|prescribed|refused|ignored|banned|רשם.
+4|v|The country ___ a new constitution after the revolution.|adopted|rejected|burned|forgot|אימצה חוקה.
+4|v|The theory ___ the behavior of the planets with great accuracy.|predicts|ignores|prevents|changes|חוזה.
+4|v|The professor's ideas ___ a whole generation of scientists.|influenced|ignored|forgot|hid|השפיעו.
+4|v|The volcano ___ ash and smoke high into the sky.|spewed|absorbed|hid|cleaned|פלט.
+4|v|The government ___ millions of trees in an effort to fight desertification.|planted|cut|burned|sold|נגד מדבור → נטעה.
+4|v|The professor ___ his theory after years of research.|refined|forgot|destroyed|lost|שיפר.
+4|v|The company ___ the defective products and offered customers a refund.|recalled|sold|praised|copied|פגומים → קראה חזרה.
+4|v|The professor ___ the importance of practice in learning a language.|underlined|ignored|denied|forgot|הדגיש.
+4|v|The researchers ___ the effects of the drug on a group of volunteers.|tested|ignored|denied|prevented|בדקו.
+4|v|The country's ___ system provides free medical care for all citizens.|health|tax|legal|military|רפואה חינם → בריאות.
+4|v|The children ___ the stray dog and gave it food and water.|adopted|chased|hurt|ignored|נתנו אוכל → אימצו.
+4|v|The scientists ___ the satellite into orbit around the Earth.|launched|pulled|dropped|threw|שיגרו.
+4|v|The minister ___ the new hospital at a ceremony attended by hundreds.|inaugurated|closed|destroyed|sold|טקס → חנך.
+4|v|The professor ___ that the theory would be proven within ten years.|predicted|regretted|forgot|denied|חזה.
+4|v|The country's ___ has improved since the new roads were built.|infrastructure|climate|history|language|כבישים → תשתית.
+4|v|The company ___ its headquarters to a larger building downtown.|relocated|destroyed|sold|lost|העבירה.

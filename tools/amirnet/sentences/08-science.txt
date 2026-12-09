@@ -1,0 +1,62 @@
+# Science and nature (levels 3-4)
+3|v|Plants need sunlight, water and carbon dioxide in order to ___ .|grow|sleep|migrate|melt|צמחים צריכים אור כדי לגדול.
+3|v|The volcano had been ___ for centuries, so its sudden eruption surprised everyone.|inactive|dangerous|famous|crowded|התפרצות פתאומית → היה רדום.
+3|v|Bees play an important role in ___ flowers, which allows plants to produce fruit.|pollinating|destroying|painting|picking|דבורים מאביקות.
+3|v|The ___ of the Earth around the Sun takes one year.|orbit|weight|surface|temperature|סיבוב סביב השמש → מסלול.
+3|v|Whales are not fish; they are ___ that breathe air.|mammals|insects|reptiles|plants|נושמים אוויר → יונקים.
+3|v|The scientist used a ___ to look at the tiny cells.|microscope|telescope|thermometer|compass|תאים זעירים → מיקרוסקופ.
+3|v|The astronomer used a ___ to study distant stars.|telescope|microscope|ruler|scale|כוכבים רחוקים → טלסקופ.
+3|v|Water ___ at 100 degrees Celsius.|boils|freezes|melts|sinks|100 מעלות → רותחים.
+3|v|The ___ of the earthquake was felt hundreds of kilometers away.|impact|cause|origin|size|הורגש רחוק → ההשפעה.
+3|v|Some animals ___ in winter and do not wake up until spring.|hibernate|migrate|hunt|reproduce|ישנים עד האביב → תרדמת חורף.
+3|v|Many plants have ___ that protect them from animals, such as sharp thorns.|defenses|colors|smells|seeds|קוצים → הגנות.
+3|v|The desert receives very little ___ , often less than 100 millimeters a year.|rainfall|sunlight|wind|sand|מילימטרים בשנה → משקעים.
+3|v|Fossils provide ___ that dinosaurs once lived in this area.|evidence|doubt|danger|fear|מאובנים → ראיה.
+3|v|Cutting down forests can ___ the climate of a whole region.|affect|ignore|prevent|create|כריתת יערות משפיעה.
+3|v|Some insects are able to ___ their color to match their surroundings.|change|lose|sell|forget|להתאים לסביבה → לשנות צבע.
+3|v|The ice at the North Pole is ___ because of rising temperatures.|melting|growing|freezing|hardening|טמפרטורות עולות → נמס.
+3|v|The chemist ___ the two liquids and watched them change color.|mixed|separated|froze|drank|ערבב נוזלים.
+3|v|A healthy ___ includes many different kinds of plants and animals.|ecosystem|economy|government|building|מגוון מינים → מערכת אקולוגית.
+3|v|Light travels much ___ than sound, so we see lightning before we hear thunder.|faster|slower|louder|weaker|רואים לפני ששומעים → מהר יותר.
+3|v|The ___ of the Moon causes the tides of the ocean.|gravity|light|color|shape|גאות ושפל → כוח המשיכה.
+4|v|The fossil record shows that the species ___ slowly over millions of years.|evolved|vanished|appeared|collapsed|לאט לאורך מיליוני שנים → התפתח.
+4|v|Scientists ___ samples of soil from different parts of the island to compare them.|collected|ignored|destroyed|invented|להשוות → אספו דגימות.
+4|v|The experiment was repeated many times to ___ that the results were accurate.|ensure|deny|doubt|forget|לוודא דיוק.
+4|v|Some bacteria are ___ to antibiotics, which makes infections harder to treat.|resistant|sensitive|harmless|attracted|קשה לטפל → עמידים.
+4|v|The researchers ___ the rats into two groups: one received the drug and the other did not.|divided|combined|released|counted|שתי קבוצות → חילקו.
+4|v|The data ___ a clear connection between air pollution and asthma.|revealed|concealed|denied|created|הנתונים חשפו קשר.
+4|v|Coral reefs are extremely ___ to changes in water temperature.|sensitive|resistant|immune|indifferent|רגישים לשינויים.
+4|v|The scientist's ___ was that the drug would reduce blood pressure; the experiment was designed to test it.|hypothesis|conclusion|result|summary|לבדוק → השערה.
+4|v|Volcanic ash can ___ sunlight and cause temperatures around the world to fall.|block|reflect off|increase|produce|טמפרטורות יורדות → חוסם.
+4|v|The species is now ___ ; the last known individual died in a zoo in 1936.|extinct|endangered|common|protected|האחרון מת → נכחד.
+4|v|Without bees, many crops would ___ , and food prices would rise sharply.|fail|flourish|double|improve|מחירים עולים → היבולים ייכשלו.
+4|v|The fish ___ the dirty water by moving to a cleaner part of the river.|avoided|preferred|created|drank|עברו לחלק נקי → נמנעו.
+4|v|The study's ___ was small, so its results must be confirmed by larger studies.|sample|budget|title|author|מחקרים גדולים יותר → מדגם.
+4|v|The new telescope allows astronomers to ___ galaxies that were too far away to see before.|observe|create|destroy|ignore|לצפות בגלקסיות.
+4|v|Animals that live in the desert have ___ to survive with very little water.|adapted|refused|forgotten|failed|שורדים עם מעט מים → הסתגלו.
+4|v|The chemical is ___ ; even a small amount can kill a person.|toxic|harmless|beneficial|edible|כמות קטנה הורגת → רעיל.
+4|v|The scientists found that the disease is ___ ; it passes from parents to children through their genes.|hereditary|contagious|temporary|rare|דרך הגנים → תורשתי.
+4|v|Global warming is causing sea levels to ___ , threatening coastal cities.|rise|fall|freeze|stabilize|מאיים על ערי חוף → לעלות.
+4|v|Plants ___ oxygen during the day as a result of photosynthesis.|release|absorb|destroy|need|פוטוסינתזה → משחררים חמצן.
+4|v|The elephant population ___ dramatically because of illegal hunting.|declined|increased|recovered|grew|ציד לא חוקי → ירדה.
+4|v|The theory of evolution ___ how species change over time.|explains|ignores|prevents|denies|מסבירה שינוי.
+4|v|Some birds can ___ the Earth's magnetic field and use it to find their way.|sense|create|change|ignore|לחוש שדה מגנטי.
+4|v|The river's water is ___ for drinking only after it has been cleaned.|suitable|unsuitable|dangerous|poisonous|רק אחרי ניקוי → מתאים.
+4|v|The researchers had to ___ the experiment when several animals became sick.|halt|repeat|expand|celebrate|חיות חלו → לעצור.
+4|v|The results of the experiment ___ with those of earlier studies.|agree|disagree on|differ in|compete|מתיישבות עם → agree.
+4|v|Seeds can remain ___ for years until conditions are right for them to grow.|dormant|active|dead|visible|מחכים לתנאים → רדומים.
+4|v|The scientist warned that the volcano could ___ at any time.|erupt|disappear|freeze|sink|הר געש → להתפרץ.
+4|v|A rise of just two degrees could have ___ effects on agriculture around the world.|severe|minor|pleasant|negligible|"just two degrees could have" → חמורות.
+4|v|The insects are ___ to light and gather around street lamps at night.|attracted|blind|resistant|unrelated|מתקבצים סביב פנסים → נמשכים.
+4|v|Scientists ___ the age of the rock by measuring the radioactive elements in it.|estimated|invented|ignored|changed|מדידה → העריכו.
+4|v|The ___ of the experiment were so surprising that the scientists repeated it twice.|findings|questions|budgets|tools|תוצאות מפתיעות → ממצאים.
+4|v|The forest fire ___ a huge area, leaving only black earth behind.|devastated|protected|enriched|watered|אדמה שחורה → החריבה.
+4|v|Many animals use ___ to hide from their enemies.|camouflage|noise|light|speed|להסתתר → הסוואה.
+4|v|Unlike most snakes, this species is not ___ ; its bite is painful but harmless.|venomous|dangerous|large|fast|הנשיכה לא מזיקה → לא ארסי.
+4|v|The scientist ___ that the bones were more than a million years old.|concluded|forgot|denied|refused|הסיק.
+4|v|Scientists are trying to ___ new sources of clean energy.|develop|destroy|waste|ignore|לפתח מקורות אנרגיה.
+4|v|Large amounts of carbon dioxide are ___ into the air when coal is burned.|emitted|absorbed|stored|prevented|שריפת פחם → נפלטים.
+4|v|The deep ocean remains largely ___ ; scientists believe thousands of species there have not yet been discovered.|unexplored|polluted|crowded|familiar|אלפי מינים שלא התגלו → לא נחקר.
+4|v|Some trees can ___ for thousands of years.|live|grow quickly|die|move|עצים חיים אלפי שנים.
+4|v|The scientists ___ their results in a respected scientific journal.|published|hid|lost|copied|פרסמו בכתב עת.
+4|v|The disease is caused by a tiny organism that cannot be seen without a ___ .|microscope|telescope|map|ruler|לא נראה בעין → מיקרוסקופ.

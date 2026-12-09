@@ -1,0 +1,46 @@
+# History, culture and the arts (levels 3-5)
+3|v|The ancient Egyptians ___ huge pyramids for their kings.|built|destroyed|sold|painted|בנו פירמידות.
+3|v|The museum ___ thousands of objects from ancient Rome.|displays|destroys|sells|hides|מציג פריטים.
+3|v|The war ___ for six years and killed millions of people.|lasted|started|ended|stopped|שש שנים → נמשכה.
+3|v|Shakespeare is one of the most ___ writers in history; his plays are performed all over the world.|famous|unknown|forgotten|boring|מוצגים בכל העולם → מפורסם.
+3|v|The city was ___ by an earthquake in the year 749.|destroyed|founded|celebrated|visited|רעידת אדמה → נהרסה.
+3|v|The ___ of the printing press made books much cheaper.|invention|destruction|price|history|ספרים זולים → המצאה.
+3|v|The old castle ___ the king and his family for many years.|housed|attacked|ignored|sold|ארמון → שיכן.
+3|v|The festival ___ the beginning of spring.|celebrates|prevents|forgets|ends|פסטיבל חוגג.
+3|v|Archaeologists ___ the remains of an ancient village under the city.|discovered|built|destroyed|hid|ארכיאולוגים גילו.
+3|v|The painter ___ hundreds of pictures during his long life.|created|destroyed|bought|lost|יצר.
+3|v|Many old ___ , such as dancing around a fire, are still practiced in the village.|customs|buildings|diseases|languages|ריקוד סביב אש → מנהגים.
+3|v|The king ___ the country for forty years.|ruled|visited|left|attacked|מלך → שלט.
+3|v|The soldiers ___ the city for months, but they could not break through its walls.|attacked|built|visited|cleaned|"but" לא פרצו → תקפו.
+3|v|The book has been ___ into more than fifty languages.|translated|written|sold|read|חמישים שפות → תורגם.
+3|v|The museum's oldest ___ is a stone tool that is two million years old.|object|visitor|guard|building|כלי אבן → פריט.
+4|v|The empire ___ for several centuries before it was finally conquered.|flourished|collapsed|vanished|surrendered|לפני שנכבשה → שגשגה.
+4|v|Historians ___ about the causes of the war; some blame economics, others blame politics.|disagree|agree|forget|lie|חלק כך וחלק אחרת → חלוקים.
+4|v|The ancient manuscripts were ___ in a cave, where the dry air kept them in good condition.|preserved|destroyed|written|burned|אוויר יבש → נשמרו.
+4|v|The revolution ___ the old system of government and created a republic.|overthrew|supported|restored|protected|יצרה רפובליקה → הפילה.
+4|v|The artist's early works were ___ by critics, but today they are considered masterpieces.|ridiculed|praised|admired|celebrated|"but" היום יצירות מופת → לעגו.
+4|v|The city's architecture ___ the influence of many different cultures.|reflects|hides|denies|rejects|משקפת השפעות.
+4|v|The treaty ___ the end of a long period of conflict between the two nations.|marked|delayed|prevented|caused|סימן סוף.
+4|v|The old traditions are slowly ___ as young people move to the cities.|disappearing|growing|spreading|returning|צעירים עוזבים → נעלמות.
+4|v|The discovery of the ancient city ___ historians' understanding of the region.|transformed|ignored|repeated|destroyed|שינה את ההבנה.
+4|v|The writer's novels ___ the lives of ordinary people in the 19th century.|depict|ignore|hide|invent|מתארים חיים.
+4|v|The festival ___ in the Middle Ages and has been held every year since.|originated|ended|disappeared|failed|נולד בימי הביניים.
+4|v|The king's ___ to the throne was celebrated with a week of festivities.|accession|departure|defeat|retirement|עלייה לכס → accession.
+4|v|The ancient language is no longer spoken, but scholars can still ___ its texts.|decipher|speak|forget|write|"but" עדיין → לפענח.
+4|v|The sculptor ___ the statue from a single block of marble.|carved|painted|bought|broke|גוש שיש → גילף.
+4|v|The war left the country ___ ; it took decades to rebuild.|devastated|prosperous|peaceful|united|עשרות שנים לשקם → הרוסה.
+4|v|The composer's music was ___ during his lifetime and was rediscovered only a century later.|neglected|celebrated|performed|admired|התגלתה מחדש → הוזנחה.
+4|v|Many of the customs we consider modern are in fact ___ ; they go back thousands of years.|ancient|recent|foreign|temporary|אלפי שנים → עתיקים.
+4|v|The museum ___ a collection of letters written by soldiers during the war.|acquired|destroyed|forged|rejected|רכש אוסף.
+4|v|The historian's book offers a ___ view of the war, describing the suffering of both sides.|balanced|biased|narrow|false|שני הצדדים → מאוזנת.
+4|v|The ancient Greeks made important ___ to mathematics, philosophy and medicine.|contributions|mistakes|threats|attacks|תרומות.
+5|v|The novel was ___ when it was first published and was banned in several countries.|controversial|uncontroversial|ignored|praised|נאסר → שנוי במחלוקת.
+5|v|The ancient city's sudden ___ remains a mystery; scholars still debate what caused it.|demise|founding|growth|prosperity|מה גרם → קריסה.
+5|v|The painting is an ___ example of the artist's late style, with its dark colors and rough brushstrokes.|archetypal|atypical|unusual|exceptional|דוגמה מובהקת → archetypal.
+5|v|The historian ___ the popular myth that the king was a cruel tyrant.|debunked|propagated|invented|reinforced|הפריך מיתוס.
+5|v|The poet's work, though written in a simple style, is ___ with deep meaning.|imbued|devoid|empty|stripped|"though simple" → חדור משמעות.
+5|v|The empire's decline was ___ ; it took place over three centuries.|gradual|sudden|abrupt|swift|שלוש מאות שנה → הדרגתית.
+5|v|The film was a ___ success; it earned ten times what it cost to make.|resounding|modest|questionable|marginal|פי עשרה → מהדהדת.
+5|v|The author's style is ___ ; her sentences are short and contain no unnecessary words.|terse|flowery|verbose|elaborate|קצר בלי מילים מיותרות → תמציתי.
+5|v|Scholars have long debated the ___ of the manuscript; some believe it is a medieval forgery.|authenticity|beauty|length|popularity|זיוף → אותנטיות.
+5|v|The traditions of the tribe were passed down ___ , since the people had no written language.|orally|silently|secretly|formally|אין שפה כתובה → בעל פה.

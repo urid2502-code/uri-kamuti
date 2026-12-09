@@ -1,0 +1,61 @@
+# Society, economy, law and politics (levels 3-5)
+3|v|The ___ of living in the city is much higher than in the countryside.|cost|price tag|value|change|cost of living = יוקר המחיה.
+3|v|Unemployment ___ after the factory closed, and many families struggled to pay their bills.|rose|fell|disappeared|stopped|מפעל נסגר → האבטלה עלתה.
+3|v|The new mayor promised to ___ the city's public transport system.|improve|abandon|destroy|ignore|הבטחה → לשפר.
+3|v|Citizens have the right to ___ in elections once they are eighteen.|vote|work|fight|drive|זכות בחירה → להצביע.
+3|v|The ___ of the country is the city where the government sits.|capital|border|coast|village|עיר שבה יושבת הממשלה → בירה.
+3|v|The company had to pay a large ___ for polluting the river.|fine|salary|gift|discount|זיהום → קנס.
+3|v|Many people ___ to big cities in search of work.|move|return|escape from|stay away from|בחיפוש עבודה → עוברים.
+3|v|The workers went on ___ to demand higher wages.|strike|vacation|holiday|duty|לדרוש שכר → שביתה.
+3|v|The ___ decided that the man was guilty and sent him to prison.|court|hospital|bank|school|גזר דין → בית משפט.
+3|v|The government raised ___ on cigarettes to discourage smoking.|taxes|salaries|profits|discounts|להרתיע → מסים.
+3|v|The charity ___ money to build schools in poor villages.|raises|wastes|steals|loses|ארגון צדקה מגייס.
+3|v|The two countries signed a peace ___ after years of war.|treaty|battle|weapon|army|הסכם שלום.
+3|v|The ___ of the city voted against building a new airport.|residents|tourists|visitors|strangers|הצבעה → תושבים.
+3|v|Prices have ___ so much that many families can no longer afford meat.|risen|fallen|stopped|remained|לא יכולים להרשות → עלו.
+3|v|The shop is very ___ ; customers wait in line for hours to get in.|popular|empty|expensive|unknown|מחכים שעות → פופולרית.
+4|v|The new law ___ discrimination against workers on the basis of age.|prohibits|encourages|rewards|requires|אפליה → אוסר.
+4|v|The country's ___ grew by 5% last year, the fastest rate in a decade.|economy|population|border|army|5% צמיחה → כלכלה.
+4|v|The minister was forced to ___ after it was revealed that he had lied to parliament.|resign|celebrate|promote|vote|שיקר לפרלמנט → להתפטר.
+4|v|Many citizens ___ the government's decision to raise taxes.|opposed|supported|celebrated|ignored|העלאת מסים → התנגדו.
+4|v|The company was accused of ___ its workers by paying them less than the minimum wage.|exploiting|rewarding|protecting|training|פחות משכר מינימום → ניצול.
+4|v|The report found that women are still ___ in senior management positions.|underrepresented|overrepresented|dominant|equal|עדיין → מיוצגות בחסר.
+4|v|The government ___ millions of dollars to rebuild the areas damaged by the flood.|allocated|withdrew|wasted|stole|הקצתה לשיקום.
+4|v|The new policy aims to ___ the gap between rich and poor.|narrow|widen|ignore|create|לצמצם את הפער.
+4|v|The election results were ___ ; the winning party received only a few hundred more votes.|close|clear|decisive|overwhelming|כמה מאות קולות → צמודות.
+4|v|The protesters demanded that the government ___ the unpopular law.|withdraw|enforce|extend|celebrate|לא פופולרי → לבטל.
+4|v|The country ___ most of its oil from abroad, which makes it vulnerable to price changes.|imports|exports|produces|refuses|פגיע למחירים מחו"ל → מייבאת.
+4|v|The company's ___ fell sharply after the scandal, and several investors sold their shares.|profits|debts|losses|expenses|משקיעים מכרו → רווחים ירדו.
+4|v|The law ___ every child the right to free education.|guarantees|denies|forbids|limits|מבטיח זכות.
+4|v|The mayor's plan was ___ by the city council, so it will go ahead next year.|approved|rejected|delayed|cancelled|יתקדם → אושר.
+4|v|The country's ___ has grown so much that it now has more people than its neighbor.|population|territory|history|culture|יותר אנשים → אוכלוסייה.
+4|v|Critics say the new tax is ___ because it hurts the poor more than the rich.|unfair|fair|generous|reasonable|פוגע בעניים יותר → לא הוגן.
+4|v|The company ___ its prices to attract more customers.|lowered|raised|doubled|hid|למשוך לקוחות → הוריד.
+4|v|The government ___ the price of bread so that everyone could afford it.|subsidized|taxed|banned|raised|כדי שכולם יוכלו → סבסדה.
+4|v|Many young people ___ abroad because they cannot find jobs at home.|emigrate|immigrate|retire|invest|לא מוצאים עבודה בבית → מהגרים.
+4|v|The trial was ___ on television, so millions of people watched it.|broadcast|hidden|banned|cancelled|מיליונים צפו → שודר.
+4|v|The country's ___ system allows citizens to choose their leaders freely.|democratic|authoritarian|military|secret|בחירה חופשית → דמוקרטית.
+4|v|The company ___ for bankruptcy after losing money for five years.|filed|voted|applied to|waited|filed for bankruptcy = הגישה בקשת פשיטת רגל.
+4|v|The agreement will ___ both countries, since each will be able to sell more goods to the other.|benefit|harm|ignore|punish|כל אחת תמכור יותר → יועיל.
+4|v|The judge ___ the case because there was not enough evidence.|dismissed|won|lost|opened|אין מספיק ראיות → דחה את התיק.
+4|v|The government is trying to ___ foreign companies to invest in the country.|attract|prevent|forbid|punish|לעודד השקעה → למשוך.
+4|v|The minister's ___ was criticized as being too slow and too weak.|response|salary|family|office|איטית וחלשה → התגובה.
+4|v|Public ___ of the plan has dropped, and now only 30% of citizens support it.|support|criticism|anger|fear|30% תומכים → תמיכה.
+4|v|The union ___ an agreement with the company that gave workers a 5% raise.|negotiated|refused|broke|cancelled|הגיע להסכם → ניהל משא ומתן.
+4|v|Many economists ___ that prices will continue to rise next year.|forecast|deny|regret|forget|צפי לשנה הבאה → חוזים.
+4|v|The country's ___ on foreign oil has made its economy very fragile.|dependence|independence|influence|control|כלכלה שבירה → תלות.
+4|v|Corruption is a serious problem that ___ public trust in government.|undermines|strengthens|builds|restores|שחיתות → מערערת אמון.
+5|v|The government's austerity measures were deeply ___ , and thousands took to the streets in protest.|unpopular|welcomed|celebrated|uncontroversial|אלפים ברחובות → לא פופולריים.
+5|v|The economist argued that the crisis was ___ ; it was the natural result of years of reckless lending.|inevitable|unforeseeable|accidental|preventable|תוצאה טבעית → בלתי נמנע.
+5|v|The new regulations ___ small businesses, which cannot afford the cost of following them.|burden|benefit|exempt|favor|לא יכולים לעמוד בעלות → מכבידות.
+5|v|The court's ruling set an important ___ that will guide judges in similar cases.|precedent|obstacle|exception|penalty|ינחה שופטים → תקדים.
+5|v|The politician's ___ promises were not taken seriously by most voters.|grandiose|modest|realistic|sincere|לא נלקחו ברצינות → מופרזות.
+5|v|The government's attempts to ___ the protests only made them grow larger.|suppress|support|encourage|organize|רק גדלו → לדכא.
+5|v|The scandal ___ public confidence in the banking system.|eroded|bolstered|restored|reinforced|אמון → נשחק.
+5|v|Many observers saw the election as ___ , since the main opposition party was not allowed to take part.|illegitimate|fair|democratic|transparent|האופוזיציה לא הורשתה → לא לגיטימיות.
+5|v|The company's ___ practices, such as hiding its debts, eventually led to its collapse.|fraudulent|transparent|ethical|prudent|הסתרת חובות → הונאתיות.
+5|v|Despite the government's claims, the reforms have done little to ___ poverty.|alleviate|aggravate|perpetuate|cause|"Despite" → לא הקלו על העוני.
+5|v|The new law was passed ___ the objections of several human rights groups.|over|by|for|with|passed over objections = למרות התנגדות.
+5|v|The report concluded that the disaster was the result of ___ by officials who ignored repeated warnings.|negligence|diligence|caution|foresight|התעלמו מאזהרות → רשלנות.
+5|v|The minister's statement was so ___ that both supporters and opponents claimed it backed their position.|ambiguous|explicit|clear|precise|שני הצדדים → דו־משמעית.
+5|v|Rising inequality threatens to ___ social cohesion.|erode|strengthen|build|celebrate|מאיים → לשחוק.

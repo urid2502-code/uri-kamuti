@@ -1,0 +1,46 @@
+# People, feelings and character (levels 2-4)
+2|v|He was ___ when his team lost the final match.|disappointed|delighted|relieved|proud|הפסד → מאוכזב.
+2|v|She felt ___ when she finally finished the difficult exam.|relieved|worried|nervous|afraid|סוף סוף סיימה → הוקל לה.
+2|v|The boy was too ___ to ask the girl to dance.|shy|brave|tall|happy|לא העז → ביישן.
+2|v|My neighbor is very ___ ; she always helps everyone.|kind|cruel|selfish|lazy|עוזרת לכולם → נחמדה.
+2|v|He is ___ of snakes and will not go near them.|afraid|fond|proud|tired|לא מתקרב → מפחד.
+2|v|The old man was ___ because his family never visited him.|lonely|busy|cheerful|rich|אף אחד לא ביקר → בודד.
+2|v|She was ___ to see her friend after so many years.|glad|sorry|angry|afraid|אחרי שנים → שמחה.
+2|v|He felt ___ about breaking his mother's favorite cup.|bad|good|proud|excited|שבר → הרגיש רע.
+2|v|The children were ___ because it rained all day and they could not go outside.|bored|excited|tired|proud|לא יכלו לצאת → משועממים.
+2|v|She is very ___ ; she always tells funny jokes.|funny|serious|sad|quiet|בדיחות → מצחיקה.
+3|v|He is so ___ that he never admits he is wrong.|stubborn|flexible|modest|polite|אף פעם לא מודה → עקשן.
+3|v|She is ___ about her achievements and never boasts.|modest|arrogant|proud|loud|לא מתרברבת → צנועה.
+3|v|The boy was ___ of his brother's new bicycle and wanted one too.|jealous|proud|afraid|tired|רצה גם → מקנא.
+3|v|She was ___ by the kindness of strangers after her house burned down.|touched|annoyed|bored|insulted|נדיבות → נגעה ללבה.
+3|v|He is very ___ ; he will try anything once.|adventurous|cautious|timid|lazy|ינסה הכל → הרפתקן.
+3|v|She was ___ when she realized she had forgotten her friend's birthday.|embarrassed|proud|delighted|relaxed|שכחה → נבוכה.
+3|v|He is a ___ worker who never gives up until the job is done.|determined|lazy|careless|bored|לא מוותר → נחוש.
+3|v|The teacher is very ___ ; she explains things again and again without getting angry.|patient|impatient|strict|rude|בלי לכעוס → סבלנית.
+3|v|He is ___ with money and buys expensive things he does not need.|careless|careful|thrifty|wise|קונה מה שלא צריך → פזרן.
+3|v|She is so ___ that she can talk to anyone about anything.|sociable|shy|silent|rude|מדברת עם כולם → חברותית.
+3|v|The child was ___ after a long day at the amusement park.|exhausted|energetic|bored|lonely|יום ארוך → מותש.
+3|v|He was ___ to learn that he had been accepted to medical school.|overjoyed|devastated|indifferent|annoyed|התקבל → שמח מאוד.
+3|v|She is very ___ ; she always thinks about other people's feelings.|considerate|selfish|rude|careless|מתחשבת.
+3|v|He became ___ when the bus was late for the third time.|impatient|calm|relaxed|pleased|שלישית → חסר סבלנות.
+3|v|The old woman is ___ ; she does not trust anyone.|suspicious|trusting|friendly|naive|לא סומכת → חשדנית.
+3|v|He is ___ ; he believes everything people tell him.|naive|suspicious|cynical|wise|מאמין להכל → תמים.
+3|v|She was ___ that her son had gotten into a fight at school.|upset|delighted|relieved|proud|מכות → נסערת.
+3|v|The soldiers were praised for their ___ during the battle.|courage|fear|weakness|laziness|שבחים → אומץ.
+3|v|He is ___ and always does what he promises.|reliable|unreliable|dishonest|lazy|מקיים → אמין.
+3|v|She has ___ personality and is always smiling.|a cheerful|a gloomy|an angry|a cold|מחייכת → עליזה.
+4|v|He is so ___ that he refuses to listen to anyone else's ideas.|arrogant|humble|modest|open-minded|לא מקשיב → יהיר.
+4|v|She remained ___ throughout the crisis, which helped everyone around her stay calm.|composed|hysterical|nervous|frantic|עזרה לאחרים להירגע → שלווה.
+4|v|He felt ___ about leaving his family to work abroad; part of him wanted to go, and part of him wanted to stay.|ambivalent|certain|enthusiastic|determined|חלק רצה וחלק לא → אמביוולנטי.
+4|v|She is very ___ ; she notices the smallest changes in people's moods.|perceptive|oblivious|careless|insensitive|שמה לב לשינויים → חדת הבחנה.
+4|v|He is ___ to criticism and gets upset at the slightest comment.|sensitive|immune|indifferent|resistant|נפגע מהערה → רגיש.
+4|v|She was ___ to admit her mistake, but eventually she apologized.|reluctant|eager|quick|happy|"but eventually" → מהססת.
+4|v|He is ___ in his opinions and refuses to consider other points of view.|rigid|flexible|open|tolerant|מסרב לשקול → נוקשה.
+4|v|The manager was ___ by the workers' complaints and decided to make changes.|moved|unaffected|amused|bored|החליט לשנות → הושפע.
+4|v|She is ___ about her work and always does more than she is asked.|passionate|indifferent|lazy|careless|עושה יותר → נלהבת.
+4|v|He is ___ ; he spends hours worrying about things that will probably never happen.|anxious|carefree|relaxed|calm|דואג → חרד.
+4|v|She is ___ ; she can adapt to any situation.|versatile|rigid|helpless|clumsy|מסתגלת → רב־גונית.
+4|v|The boy's ___ behavior got him into trouble at school.|disruptive|polite|quiet|helpful|צרות → מפריעה.
+4|v|He is extremely ___ and spends almost nothing, even on himself.|frugal|wasteful|extravagant|generous|לא מוציא → חסכן.
+4|v|She was ___ by her colleague's rude comments.|offended|flattered|amused|pleased|הערות גסות → נפגעה.
+4|v|The professor is ___ ; he forgets meetings and loses his keys every day.|absent-minded|organized|careful|punctual|שוכח → מפוזר.

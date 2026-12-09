@@ -1,0 +1,61 @@
+# Level 5: advanced vocabulary
+5|v|The senator's ___ remarks offended many voters, and he was forced to apologize.|derogatory|complimentary|tactful|diplomatic|נאלץ להתנצל → מעליבות.
+5|v|The novelist's prose is so ___ that a single sentence can fill half a page.|verbose|concise|terse|laconic|משפט אחד חצי עמוד → מילולי־יתר.
+5|v|The scientist's conclusions were ___ ; they were based on guesswork rather than evidence.|speculative|empirical|rigorous|proven|ניחוש במקום ראיות → ספקולטיביות.
+5|v|Although the two cultures are geographically close, their customs are strikingly ___ .|disparate|similar|identical|uniform|"Although" קרובות → שונות לחלוטין.
+5|v|The dictator's regime was notorious for its ___ treatment of opponents.|ruthless|lenient|merciful|fair|ידוע לשמצה → אכזרי.
+5|v|The committee's report was deliberately ___ , so that no one could be held responsible.|equivocal|explicit|candid|blunt|אף אחד לא אחראי → מתחמק.
+5|v|The doctor's ___ manner calmed the nervous patient.|reassuring|alarming|abrasive|hostile|הרגיע את המטופל → מרגיע.
+5|v|The ancient tradition has ___ for centuries, passed down from parents to children.|persisted|vanished|deteriorated|collapsed|מועבר מדור לדור → נמשכה.
+5|v|The new evidence ___ the defendant, proving that he had been abroad at the time of the crime.|exonerated|incriminated|condemned|accused|הוכיח שהיה בחו"ל → טיהר.
+5|v|The CEO was criticized for her ___ spending on luxury offices while workers' salaries were cut.|extravagant|frugal|modest|prudent|משרדי יוקרה מול קיצוץ → בזבזני.
+5|v|The professor's theory, once dismissed, has recently been ___ by new archaeological finds.|vindicated|discredited|abandoned|refuted|נדחתה ועכשיו → הוצדקה.
+5|v|The witness was so ___ that she refused to say anything at all.|reticent|talkative|garrulous|forthcoming|סירבה לומר דבר → שתקנית.
+5|v|The government's response to the crisis was ___ ; it acted only after thousands had already been affected.|belated|prompt|immediate|swift|רק אחרי אלפים → מאוחרת.
+5|v|The painting's colors have become ___ with age, and experts want to restore them.|faded|vivid|brilliant|intense|רוצים לשחזר → דהו.
+5|v|The author's latest book is a ___ attack on modern consumer culture.|scathing|gentle|flattering|mild|מתקפה חריפה.
+5|v|His argument is ___ : if A is true, B must be true, and if B is true, C must be true.|logical|irrational|absurd|emotional|שרשרת מסקנות → הגיוני.
+5|v|The species is in ___ decline; only a few hundred individuals remain.|precipitous|gradual|slight|negligible|רק מאות נשארו → ירידה תלולה.
+5|v|The ___ of the evidence makes it difficult to reach any firm conclusion.|scarcity|abundance|clarity|reliability|קשה להסיק → מיעוט.
+5|v|The diplomat's ___ handling of the crisis prevented a war.|adroit|clumsy|inept|careless|מנע מלחמה → מיומן.
+5|v|The report ___ the risks of the project and ignored its potential benefits.|exaggerated|minimized|concealed|overlooked|התעלם מהיתרונות → הגזים בסיכונים.
+5|v|The novel's plot is ___ , with so many twists that readers often lose track.|convoluted|simple|linear|predictable|מתבלבלים → מסובכת.
+5|v|The candidate's promises proved ___ ; none of them were kept after the election.|hollow|sincere|substantial|reliable|אף אחת לא קוימה → ריקות.
+5|v|The new treatment is still ___ ; it has been tested only on a small number of patients.|experimental|established|routine|standard|נבדק על מעטים → ניסיוני.
+5|v|The city council ___ the plan after residents complained about the noise it would cause.|scrapped|approved|accelerated|praised|תושבים התלוננו → ביטלה.
+5|v|The historian's account is ___ ; it relies on documents that were later shown to be forgeries.|dubious|authoritative|definitive|credible|זיופים → מפוקפק.
+5|v|The heat was so ___ that many people stayed indoors all day.|oppressive|mild|pleasant|refreshing|נשארו בפנים → מעיק.
+5|v|The board voted ___ to approve the merger; not a single member opposed it.|unanimously|narrowly|reluctantly|secretly|אף אחד לא התנגד → פה אחד.
+5|v|Her ___ curiosity led her to ask questions that others never thought of.|insatiable|limited|fleeting|feigned|שואלת כל הזמן → בלתי ניתנת לסיפוק.
+5|v|The judge ruled that the contract was ___ because one side had been forced to sign it.|void|binding|valid|enforceable|נכפה → בטל.
+5|v|The economist's forecast proved remarkably ___ ; almost every prediction came true.|accurate|misguided|erroneous|vague|כמעט כל תחזית התממשה → מדויקת.
+5|v|The poet ___ the beauty of the countryside in dozens of poems.|extolled|disparaged|ignored|criticized|עשרות שירים על היופי → שיבח.
+5|v|The scandal ___ the minister's reputation, and he resigned a week later.|tarnished|enhanced|restored|polished|התפטר → הכתים.
+5|v|The organization's goals are ___ ; it wants to end poverty, disease and war within ten years.|ambitious|modest|realistic|trivial|לסיים עוני ומלחמות → שאפתניות.
+5|v|The scientist's ___ approach meant that every experiment was repeated at least three times.|meticulous|sloppy|hasty|careless|שלוש פעמים כל ניסוי → קפדנית.
+5|v|The president's speech was meant to ___ the public's fears about the economy.|allay|heighten|provoke|confirm|להרגיע פחדים.
+5|v|The ruins are a ___ reminder of the war that destroyed the city.|poignant|cheerful|trivial|humorous|תזכורת למלחמה → נוגעת ללב.
+5|v|The author ___ between optimism and despair throughout the novel.|oscillates|settles|remains|decides|בין אופטימיות לייאוש → נע.
+5|v|The proposal was ___ by members of both parties, which almost never happens.|endorsed|rejected|ignored|delayed|"which almost never happens" → תמיכה משותפת.
+5|v|The town's economy ___ after the mine closed, and many families moved away.|stagnated|flourished|boomed|recovered|משפחות עזבו → קפאה.
+5|v|The novelist is known for her ___ descriptions; readers feel as if they are standing in the scene.|vivid|dull|vague|abstract|כאילו עומדים בסצנה → חיים.
+5|v|The general's decision to retreat was later seen as ___ , since it saved thousands of lives.|prudent|reckless|cowardly|foolish|הציל אלפים → נבון.
+5|v|The theory is ___ ; it cannot be tested, so it can be neither proved nor disproved.|unfalsifiable|verifiable|testable|confirmed|לא ניתן לבדוק → לא ניתנת להפרכה.
+5|v|The local language is ___ ; fewer than a hundred people still speak it.|moribund|thriving|widespread|dominant|פחות ממאה דוברים → גוססת.
+5|v|The lawyer's questions were designed to ___ contradictions in the witness's story.|expose|conceal|resolve|create|לחשוף סתירות.
+5|v|The company's ___ growth surprised analysts, who had expected a slow year.|meteoric|sluggish|modest|negligible|ציפו לשנה איטית → מטאורית.
+5|v|Her apology seemed ___ ; she smiled the whole time she was saying it.|insincere|heartfelt|genuine|earnest|חייכה כל הזמן → לא כנה.
+5|v|The treaty was ___ by both governments and came into force the following month.|ratified|rejected|violated|ignored|נכנס לתוקף → אושרר.
+5|v|Contrary to popular belief, the desert is not ___ ; it is home to thousands of species.|lifeless|populated|fertile|diverse|אלפי מינים → לא חסר חיים.
+5|v|The board's decision was ___ : it could not be appealed or changed.|irrevocable|temporary|flexible|tentative|לא ניתן לערער → בלתי הפיך.
+5|v|The research team ___ a vast amount of data from hospitals around the world.|compiled|discarded|ignored|forged|אספו נתונים.
+5|v|The film's message is ___ , hidden beneath a simple love story.|subtle|blatant|obvious|explicit|מוסתר → עדין.
+5|v|The new regulations are intended to ___ the abuse of public funds.|deter|encourage|reward|facilitate|למנוע שימוש לרעה → להרתיע.
+5|v|The manager's ___ remarks made it clear that he did not like the plan, although he never said so directly.|disparaging|neutral|enthusiastic|supportive|לא אהב → מזלזלות.
+5|v|The patient's recovery was ___ ; doctors had given him only a few days to live.|miraculous|predictable|expected|ordinary|ימים ספורים → מופלאה.
+5|v|The scholar's views are ___ ; most of his colleagues strongly disagree with them.|controversial|mainstream|conventional|accepted|רוב העמיתים חולקים → שנויות במחלוקת.
+5|v|The CEO's ___ to change has left the company far behind its competitors.|aversion|commitment|openness|enthusiasm|נשארה מאחור → סלידה משינוי.
+5|v|The fire spread with ___ speed, giving residents almost no time to escape.|alarming|leisurely|moderate|gradual|כמעט בלי זמן → מבהילה.
+5|v|The professor's lecture was ___ ; it covered three centuries of history in one hour.|cursory|exhaustive|detailed|thorough|שלוש מאות שנה בשעה → שטחית.
+5|v|The documents ___ the claim that the king had a secret second family.|substantiate|refute|ignore|invent|מסמכים מאששים.
+5|v|The bird's ___ colors help it hide among the leaves.|inconspicuous|striking|bright|flashy|מסתתר → לא בולטים.

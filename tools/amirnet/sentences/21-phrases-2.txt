@@ -1,0 +1,61 @@
+# Phrases, round two
+2|p|Please ___ your shoes before you come into the house.|take off|put on|try on|turn off|לפני כניסה → להוריד.
+2|p|It's cold outside; ___ your coat.|put on|take off|throw away|give back|קר → ללבוש.
+2|p|Can I ___ these jeans before I buy them?|try on|take off|put away|give up|למדוד → try on.
+2|p|___ ! There's a car coming!|Watch out|Look after|Give up|Turn up|זהירות → Watch out.
+2|p|I'll ___ you at the station at six.|pick up|pick out|give up|put off|לאסוף → pick up.
+2|p|She ___ the most beautiful dress in the shop.|picked out|picked up|took off|ran into|בחרה → picked out.
+2|p|Please ___ your toys when you finish playing.|put away|put on|take after|give in|לסדר → put away.
+2|p|I can't ___ the noise from the street; it's driving me crazy.|stand|make|take after|look|לסבול → stand.
+2|p|We ___ late last night talking about the old days.|stayed up|stayed in|got up|woke up|נשארנו ערים → stayed up.
+2|p|He ___ at six every morning to go running.|gets up|gets on|gets over|gets by|קם → gets up.
+3|p|The teacher ___ the names of the students who were absent.|wrote down|wrote off|turned down|put off|רשמה → wrote down.
+3|p|The negotiations ___ for months before an agreement was reached.|dragged on|dragged off|ran out|gave up|נמשכו זמן רב → dragged on.
+3|p|The children ___ when their parents came home with presents.|cheered up|cheered on|gave up|set off|התעודדו → cheered up.
+3|p|We ___ early in the morning to avoid the traffic.|set off|set up|set back|set aside|יצאנו לדרך → set off.
+3|p|The illness ___ his studies by a whole year.|set back|set off|set up|set aside|עיכב בשנה → set back.
+3|p|She ___ some money every month for her vacation.|sets aside|sets off|sets back|sets up|חוסכת → sets aside.
+3|p|The firefighters ___ the people from the burning building.|got out|got over|got by|got along|חילצו → got out.
+3|p|It's hard to ___ on such a low salary.|get by|get over|get on|get away|להסתדר → get by.
+3|p|The two brothers don't ___ ; they argue all the time.|get along|get by|get over|get off|מסתדרים → get along.
+3|p|The thieves ___ with millions of dollars.|got away|got along|got over|got by|נמלטו → got away.
+3|p|Before you sign the contract, ___ it carefully.|go over|go off|go on|go out|לעבור על → go over.
+3|p|The prices of houses ___ by 10% last year.|went up|went off|went over|went out|עלו → went up.
+3|p|He ___ the newspaper to see if there were any jobs available.|looked through|looked after|looked up to|looked forward to|עבר על → looked through.
+3|p|The meeting has been ___ until Thursday.|put back|put on|put out|put up|נדחתה → put back.
+3|p|Could you ___ the music? I can't hear it.|turn up|turn down|turn off|turn over|להגביר → turn up.
+3|p|The meeting ___ at nine and ended at noon.|kicked off|kicked out|gave in|put off|התחילה → kicked off.
+3|p|The student was ___ of school for cheating.|kicked out|kicked off|let down|turned up|סולק → kicked out.
+3|p|I'm sorry I ___ ; I promised to help but I didn't come.|let you down|let you in|let you off|let you out|אכזבתי → let you down.
+3|p|Instead of punishing him, the teacher ___ with a warning.|let him off|let him down|let him in|let him out|במקום עונש → let off.
+3|p|We need to ___ a solution before the end of the week.|come up with|come down with|come across|come over|למצוא פתרון → come up with.
+4|p|The company decided to ___ the old computers and buy new ones.|phase out|phase in|carry out|turn out|להוציא בהדרגה → phase out.
+4|p|The new rules will be ___ gradually over the next two years.|phased in|phased out|called off|ruled out|יוכנסו בהדרגה → phased in.
+4|p|The party ___ to be much more fun than we had expected.|turned out|turned up|turned down|turned over|התברר → turned out.
+4|p|The police ___ the possibility that the fire was started on purpose.|ruled out|ruled over|carried out|figured out|שללו → ruled out.
+4|p|She ___ her own business after working for others for ten years.|started up|started over|ran out|gave up|הקימה → started up.
+4|p|The doctor told him to ___ on sugar and fatty foods.|cut down|cut off|cut out of|cut in|להפחית → cut down.
+4|p|The electricity was ___ because they had not paid the bill.|cut off|cut down|cut in|cut out to|נותק → cut off.
+4|p|He is not ___ to be a teacher; he has no patience.|cut out|cut off|cut down|cut up|לא מתאים → cut out.
+4|p|The project ___ because of a lack of money.|fell through|fell out|fell for|fell back|לא התממש → fell through.
+4|p|The two friends ___ over money and have not spoken since.|fell out|fell through|fell for|fell behind|רבו → fell out.
+4|p|He ___ in his studies after he got sick.|fell behind|fell out|fell through|fell for|פיגר → fell behind.
+4|p|Don't ___ his lies; he is trying to trick you.|fall for|fall out|fall behind|fall through|ליפול בפח → fall for.
+4|p|The government plans to ___ a new tax on luxury goods.|bring in|bring up|bring about|bring back|להנהיג → bring in.
+4|p|The old law was ___ after many years.|done away with|done up|done without|done in|בוטל → done away with.
+4|p|We'll have to ___ a car until we can afford a new one.|do without|do away with|do up|do over|להסתדר בלי → do without.
+4|p|The manager will ___ for her while she is on vacation.|stand in|stand out|stand up|stand by|ממלא מקום → stand in.
+4|p|Her bright red coat made her ___ in the crowd.|stand out|stand in|stand by|stand for|בולטת → stand out.
+4|p|What does the abbreviation UN ___ ?|stand for|stand by|stand out|stand up|קיצור → stand for.
+4|p|He always ___ his friends, even when they are wrong.|stands by|stands for|stands out|stands in|תומך → stands by.
+4|p|The students ___ against the decision to raise tuition fees.|stood up|stood in|stood by|stood for|קמו נגד → stood up.
+5|p|The scandal is unlikely to ___ quickly; the press will keep reporting on it for months.|blow over|blow up|blow out|blow away|לא ישכך מהר → blow over.
+5|p|The negotiations were ___ by a dispute over a single word in the agreement.|held up|held back|held on|held out|עוכבו → held up.
+5|p|The rebels ___ for three months before they finally surrendered.|held out|held up|held back|held off|החזיקו מעמד → held out.
+5|p|Fear of failure ___ many people from trying new things.|holds back|holds out|holds up|holds on|מעכב → holds back.
+5|p|The researchers ___ the experiment for a year to see whether the results would last.|kept up|kept off|kept back|kept out|המשיכו → kept up.
+5|p|The minister tried to ___ the importance of the report, saying it contained nothing new.|play down|play up|play off|play out|להמעיט → play down.
+5|p|The media ___ the danger, causing unnecessary panic.|played up|played down|played out|played off|הגזימו → played up.
+5|p|It remains to be seen how the conflict will ___ .|play out|play down|play up|play off|להתפתח → play out.
+5|p|The company is ___ a plan to cut costs by 20%.|drawing up|drawing in|drawing on|drawing out|מנסחת → drawing up.
+5|p|The author ___ her own experiences as a refugee in writing the novel.|drew on|drew up|drew in|drew out|שאבה מ → drew on.

@@ -1,0 +1,41 @@
+# Cause and effect clues (levels 3-5)
+3|v|Because the river was ___ , the village was flooded.|overflowing|drying up|frozen|shallow|הצפה → עולה על גדותיו.
+3|v|The shop was ___ , so the owner hired three more workers.|busy|empty|closed|quiet|שכר עוד עובדים → עמוסה.
+3|v|He ate too much at dinner, so he felt ___ all night.|sick|hungry|thirsty|cold|אכל יותר מדי → חולה.
+3|v|The streets were ___ , so the cars moved very slowly.|icy|dry|empty|wide|נסעו לאט → קפואים.
+3|v|She forgot to set her alarm clock and ___ for her first class.|overslept|woke early|arrived early|prepared|שכחה שעון → נרדמה.
+3|v|Since the tickets were so ___ , many people could not afford them.|expensive|cheap|free|popular|לא יכלו להרשות → יקרים.
+3|v|The plants died because they did not get enough ___ .|light|darkness|noise|shade|צמחים מתו → אור.
+3|v|He trained every day, so he was in excellent ___ for the race.|shape|mood|place|time|in shape = בכושר.
+3|v|The film was so ___ that we left before the end.|boring|exciting|good|funny|יצאנו לפני הסוף → משעמם.
+3|v|Because the bridge was ___ , we had to drive an extra twenty kilometers.|closed|open|new|wide|עוד 20 ק"מ → סגור.
+4|v|The drought was so severe that the farmers' crops ___ .|withered|flourished|multiplied|ripened|בצורת קשה → נבלו.
+4|v|As a result of the new law, the number of road accidents has ___ significantly.|declined|risen|doubled|remained|חוק → ירידה בתאונות.
+4|v|Because the evidence was so ___ , the jury reached its decision in less than an hour.|compelling|weak|confusing|limited|פחות משעה → משכנעות.
+4|v|The company's sales ___ after it launched its popular new product.|surged|collapsed|stopped|declined|מוצר פופולרי → זינקו.
+4|v|The professor's ___ instructions caused many students to misunderstand the assignment.|ambiguous|clear|precise|detailed|לא הבינו → עמומות.
+4|v|Years of war had left the country's roads and bridges in a state of ___ .|disrepair|perfection|renewal|luxury|מלחמה → מוזנחות.
+4|v|Because the population is ___ , the government must build many new schools.|growing|shrinking|aging|stable|בתי ספר חדשים → גדלה.
+4|v|The scandal ___ the company's reputation, and many customers stopped buying its products.|damaged|improved|protected|restored|לקוחות עזבו → פגע.
+4|v|Heavy rains ___ landslides that blocked the main road.|triggered|prevented|stopped|cleared|גשם → גרם למפולות.
+4|v|Since the medicine had ___ side effects, doctors stopped prescribing it.|dangerous|mild|pleasant|beneficial|הפסיקו → מסוכנות.
+4|v|The factory's closure had a ___ effect on the town's economy.|devastating|positive|negligible|beneficial|סגירת מפעל → הרסני.
+4|v|Thanks to the new vaccine, the disease has been almost completely ___ .|eradicated|spread|ignored|created|"Thanks to" → הוכחדה.
+4|v|Because she had ___ for the interview, she answered every question with confidence.|prepared|forgotten|refused|failed|ענתה בביטחון → התכוננה.
+4|v|The road was widened in order to ___ the growing number of cars.|accommodate|reduce|forbid|ignore|הורחב → להכיל.
+4|v|The fire was ___ by a cigarette that someone had thrown from a car.|started|stopped|reported|filmed|סיגריה → הוצתה.
+4|v|Due to a ___ of qualified teachers, many classes have more than forty students.|shortage|surplus|wealth|variety|40 תלמידים → מחסור.
+4|v|The team's poor performance ___ the coach's dismissal.|led to|resulted from|prevented|delayed|ביצועים גרועים → הובילו לפיטורים.
+4|v|The volcano's eruption ___ thousands of people to leave their homes.|forced|allowed|invited|persuaded|נאלצו → אילצה.
+4|v|The flowers ___ the bees with their bright colors and sweet smell.|attract|repel|ignore|frighten|צבעים וריח → מושכים.
+4|v|Because the study was so ___ , its results are considered very reliable.|rigorous|careless|brief|biased|אמין מאוד → קפדני.
+5|v|The CEO's ___ decisions drove the company into bankruptcy.|ill-advised|prudent|sensible|cautious|פשיטת רגל → לא נבונות.
+5|v|The long drought ___ the region's already weak economy.|crippled|bolstered|revived|stimulated|בצורת → שיתקה.
+5|v|The treaty's ___ terms left the defeated country bitter and eager for revenge.|punitive|lenient|generous|fair|נקמה → עונשיים.
+5|v|Because the professor's handwriting was ___ , students could not read her comments.|illegible|neat|elegant|legible|לא יכלו לקרוא → בלתי קריא.
+5|v|The government's ___ response allowed the epidemic to spread unchecked.|sluggish|swift|vigorous|decisive|התפשטה ללא בקרה → איטית.
+5|v|The leak of secret documents ___ a political crisis that lasted for months.|sparked|averted|resolved|ended|חודשים של משבר → הצית.
+5|v|The witness's ___ testimony led the jury to doubt her entire story.|contradictory|consistent|coherent|credible|ספק → סותרת.
+5|v|Because the ancient text is so ___ , scholars disagree about its meaning.|cryptic|clear|explicit|plain|חלוקים → סתום.
+5|v|The engineer's ___ calculations prevented a potential disaster.|meticulous|sloppy|hasty|careless|מנעו אסון → קפדניים.
+5|v|The novel's ___ success allowed the author to quit her job and write full-time.|phenomenal|modest|limited|disappointing|עזבה עבודה → פנומנלית.

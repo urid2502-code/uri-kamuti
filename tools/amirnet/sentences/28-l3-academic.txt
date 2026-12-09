@@ -1,0 +1,31 @@
+# Level 3 study words
+3|v|The teacher asked us to write a short ___ about our summer vacation.|essay|bill|ticket|menu|לכתוב → חיבור.
+3|v|The ___ of the experiment was to test a new medicine.|aim|price|place|end|מטרה.
+3|v|The book has ten ___ , each about a different city.|chapters|pens|covers|authors|עשרה → פרקים.
+3|v|The students had to ___ a list of ten words by heart.|memorize|forget|delete|print|בעל פה → לשנן.
+3|v|The professor ___ the lecture with a question to the class.|began|ended|hid|lost|פתח.
+3|v|Please ___ your answer in the box below.|write|hide|erase|throw|לכתוב.
+3|v|The ___ of the exam will be published next week.|results|questions|rules|tools|יפורסמו → תוצאות.
+3|v|The student did not ___ the question, so he asked the teacher to explain it.|understand|answer|write|like|ביקש הסבר → לא הבין.
+3|v|The ___ shows that most students prefer to study in the morning.|survey|story|joke|song|מראה → סקר.
+3|v|The teacher gave us ___ for the weekend: two chapters to read.|homework|money|food|gifts|שני פרקים → שיעורי בית.
+3|v|The students ___ the topic in small groups.|discussed|forgot|cooked|sold|קבוצות → דנו.
+3|v|The ___ of the lesson was the history of the city.|subject|price|place|time|נושא.
+3|v|The professor ___ several books on the subject.|has written|has eaten|has lost|has sold|כתב.
+3|v|A good ___ should have a clear beginning, middle and end.|story|meal|road|price|סיפור.
+3|v|The students must ___ their answers before handing in the test.|check|hide|erase|forget|לבדוק.
+3|v|The ___ of the word "happy" is "sad".|opposite|meaning|spelling|sound|הפך → opposite.
+3|v|The ___ of the word "big" is "large".|synonym|opposite|price|sound|אותו פירוש → מילה נרדפת.
+3|v|The chart ___ the number of students in each class.|shows|hides|forgets|steals|מציג.
+3|v|The teacher ___ the students' mistakes in red ink.|marked|made|hid|ate|סימן.
+3|v|The professor asked us to ___ the article in two hundred words.|summarize|copy|hide|forget|200 מילים → לסכם.
+3|v|The library ___ students to borrow up to five books.|allows|forbids|forces|prevents|מתירה.
+3|v|Students who ___ the course will receive a certificate.|complete|fail|forget|leave|יקבלו תעודה → משלימים.
+3|v|The teacher ___ the meaning of the new word with an example.|explained|forgot|erased|hid|הסביר.
+3|v|The ___ at the end of the book lists all the important terms.|glossary|cover|title|author|רשימת מונחים.
+3|v|The final ___ is worth half of the course grade.|exam|lesson|book|class|חצי ציון → מבחן.
+3|v|The students were asked to ___ their essays on the computer.|type|eat|throw|draw|במחשב → להקליד.
+3|v|The professor's office ___ are on Tuesday from two to four.|hours|days|prices|doors|שעות קבלה.
+3|v|The teacher ___ the class that the test would be on Friday.|reminded|forgot|hid|lost|הזכיר.
+3|v|Each student must ___ a topic for the final project.|choose|forget|lose|ignore|לבחור.
+3|v|The students ___ notes during the lecture.|took|gave|sold|threw|רשמו.

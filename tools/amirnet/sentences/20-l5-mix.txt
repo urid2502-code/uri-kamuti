@@ -1,0 +1,41 @@
+# Level 5, round two
+5|v|The witness's testimony was ___ by video footage that showed exactly what she had described.|corroborated|contradicted|undermined|disputed|וידאו הראה בדיוק → אושרה.
+5|v|The government's plan is ___ ; it sounds good but has no chance of being carried out.|chimerical|feasible|practical|viable|אין סיכוי → דמיוני.
+5|v|The scientist is known for her ___ ; she rarely speaks to journalists and avoids public events.|reticence|arrogance|eloquence|flamboyance|נמנעת מאירועים → שתקנות.
+5|v|The king's ___ rule ended when he was overthrown by his own army.|despotic|benevolent|democratic|gentle|הופל → עריץ.
+5|v|The novel's ending is deliberately ___ , leaving readers to decide what happened.|open-ended|definitive|predictable|conclusive|הקוראים מחליטים → פתוח.
+5|v|The company's attempt to hide the problem only ___ the damage to its reputation.|compounded|repaired|reduced|concealed|ניסיון הסתרה → החמיר.
+5|v|Her ___ remarks during the meeting revealed that she had not read the report.|uninformed|insightful|perceptive|knowledgeable|לא קראה → לא מבוססות.
+5|v|The theory was once widely held but has since been ___ by new evidence.|discredited|confirmed|supported|strengthened|"once widely held but" → הופרכה.
+5|v|The landscape is ___ : miles of empty desert without a single tree.|desolate|lush|verdant|populated|מדבר ריק → שומם.
+5|v|The diplomat's ___ language helped calm the tense situation.|conciliatory|provocative|hostile|aggressive|הרגיע → מפייסת.
+5|v|The professor's ___ knowledge of ancient languages allowed her to read texts that others could not.|erudite|superficial|meager|rudimentary|קוראת מה שאחרים לא → למדני.
+5|v|The child's ___ questions exhausted his parents, who could not answer them all.|incessant|occasional|rare|brief|לא יכלו לענות על כולן → בלתי פוסקות.
+5|v|The general's plan was ___ : it depended on everything going exactly right.|precarious|robust|foolproof|secure|תלוי בכך שהכל יילך בדיוק → רעוע.
+5|v|The author's ___ description of the war shocked many readers.|graphic|vague|sanitized|euphemistic|זעזע → גרפי.
+5|v|The committee's report was ___ ; it criticized almost every aspect of the project.|damning|glowing|favorable|lukewarm|ביקורת על כל היבט → מרשיע.
+5|v|Many of the old customs have become ___ ; nobody remembers why they were followed.|obsolete|current|popular|meaningful|אף אחד לא זוכר → מיושנים.
+5|v|The politician's ___ answers frustrated reporters, who wanted a simple yes or no.|evasive|candid|direct|concise|רצו כן או לא → מתחמקות.
+5|v|The scientist's ___ claims were quickly rejected by her colleagues.|outlandish|plausible|modest|reasonable|נדחו מהר → מופרכות.
+5|v|The economy is showing signs of ___ after two years of decline.|recovery|collapse|stagnation|recession|אחרי ירידה → התאוששות.
+5|v|The defendant showed no ___ for his crimes, which angered the judge.|remorse|pride|joy|interest|כעס השופט → חרטה.
+5|v|The architect's design was ___ , combining modern glass towers with ancient stone walls.|eclectic|uniform|monotonous|conventional|שילוב סגנונות → אקלקטי.
+5|v|The leader's ___ speech inspired thousands to join the movement.|rousing|dreary|monotonous|tepid|השראה לאלפים → מלהיב.
+5|v|The novel ___ the boundaries between dream and reality.|blurs|sharpens|defines|clarifies|גבולות → מטשטש.
+5|v|The witness was ___ ; she remembered every detail of the event.|lucid|confused|incoherent|forgetful|כל פרט → צלולה.
+5|v|The deal was ___ by a last-minute disagreement over the price.|scuttled|sealed|completed|celebrated|מחלוקת ברגע האחרון → טורפדה.
+5|v|The company's ___ response to complaints earned it the loyalty of its customers.|prompt|sluggish|belated|indifferent|נאמנות לקוחות → מהירה.
+5|v|The professor ___ his students for failing to read the assigned texts.|reprimanded|commended|rewarded|praised|לא קראו → נזף.
+5|v|The scientist's findings ___ the conventional wisdom about how memory works.|overturn|confirm|reinforce|echo|הפכו את המקובל.
+5|v|The patient's symptoms ___ after she stopped taking the medication.|resurfaced|vanished|disappeared|healed|הפסיקה תרופה → חזרו.
+5|v|The novel is a ___ critique of the society in which the author lived.|trenchant|feeble|mild|flattering|ביקורת חריפה → נוקבת.
+5|v|The organization ___ for the rights of refugees.|advocates|campaigns against|ignores|denies|פועל למען → advocates.
+5|v|The leader's ___ to compromise prolonged the war for several more years.|refusal|willingness|readiness|eagerness|הוארכה המלחמה → סירוב.
+5|v|The documents ___ the official version of events, revealing that the government knew about the danger.|contradict|confirm|support|repeat|חשפו שהממשלה ידעה → סותרים.
+5|v|The government ___ the protest, arresting hundreds of demonstrators.|cracked down on|gave in to|joined in|called for|מעצר מאות → דיכאה.
+5|v|The author's ___ wit made her one of the most popular speakers of her time.|sparkling|dull|clumsy|heavy|פופולרית → שנינה.
+5|v|The project's budget was ___ , so the team had to work with very little money.|meager|generous|lavish|ample|מעט כסף → דל.
+5|v|The scientist's ___ prediction came true twenty years later.|prescient|mistaken|naive|careless|התממשה → מרחיקת ראות.
+5|v|The candidate's ___ speech was full of promises but contained no details.|vacuous|substantive|detailed|informative|בלי פרטים → ריק.
+5|v|The poet ___ the loss of his homeland in many of his works.|laments|celebrates|ignores|welcomes|אובדן → מקונן.
+5|v|The movement gained ___ after several famous actors joined it.|momentum|opposition|enemies|debts|שחקנים הצטרפו → תאוצה.

@@ -1,0 +1,51 @@
+# Level 4 verbs
+4|v|The new evidence may ___ the court to reopen the case.|prompt|prevent|forbid|discourage|ראיות חדשות → יניעו.
+4|v|The company plans to ___ its old factories with modern equipment.|equip|empty|abandon|close|ציוד מודרני → לצייד.
+4|v|The scientists hope the new drug will ___ the progress of the disease.|slow|speed|spread|cause|תקווה → להאט.
+4|v|The minister refused to ___ on the rumors about his resignation.|comment|depend|insist|rely|לא להגיב לשמועות.
+4|v|The police ___ the suspect for several hours before releasing him.|questioned|ignored|praised|hired|לפני שחרור → חקרו.
+4|v|The company was forced to ___ its plans after the government refused to give permission.|abandon|announce|expand|celebrate|לא קיבלו אישור → לנטוש.
+4|v|The professor ___ the students' attention by starting the lecture with a surprising fact.|captured|lost|ignored|wasted|עובדה מפתיעה → לכדה.
+4|v|The researchers ___ that the decline in bird numbers is caused by pesticides.|suspect|deny|forget|regret|חושדים.
+4|v|The disease can ___ for years without causing any symptoms.|persist|disappear|vanish|heal|שנים בלי סימפטומים → להימשך.
+4|v|The company ___ the rumors that it was about to close.|denied|confirmed|started|spread|הכחישה שמועות.
+4|v|The professor asked the students to ___ their arguments with examples from the text.|support|replace|hide|weaken|לחזק בדוגמאות.
+4|v|The new law will ___ companies to publish information about their pollution.|oblige|forbid|prevent|discourage|יחייב.
+4|v|Smoking ___ the risk of lung cancer by more than twenty times.|increases|reduces|eliminates|prevents|פי עשרים → מגדיל.
+4|v|The team ___ the data carefully before drawing any conclusions.|analyzed|ignored|deleted|invented|לפני מסקנות → ניתחו.
+4|v|The government plans to ___ the use of plastic bags by charging customers for them.|discourage|encourage|promote|increase|לגבות תשלום → להרתיע.
+4|v|The disease mainly ___ children under the age of five.|strikes|spares|avoids|protects|פוגעת בעיקר בילדים.
+4|v|The new road will ___ the journey from two hours to forty minutes.|shorten|lengthen|double|delay|משעתיים ל־40 דקות → יקצר.
+4|v|The writer ___ his ideas from his own childhood experiences.|draws|hides|steals|removes|draw from = שואב מ.
+4|v|The scientist ___ her career to the study of rare diseases.|devoted|refused|wasted|lost|devote to = הקדישה.
+4|v|The new manager ___ several important changes during her first year.|implemented|rejected|forgot|delayed|ביצעה שינויים.
+4|v|The fire ___ quickly because of the strong wind.|spread|stopped|cooled|faded|רוח חזקה → התפשטה.
+4|v|The study ___ the eating habits of 10,000 people over twenty years.|examined|ignored|changed|invented|בחן הרגלים.
+4|v|The new technology ___ doctors to detect cancer at a much earlier stage.|enables|prevents|forbids|forces|מאפשרת.
+4|v|The professor ___ her theory with evidence from dozens of experiments.|backed up|gave up|put off|turned down|גיבתה בראיות.
+4|v|The government has ___ a plan to reduce air pollution by 50%.|unveiled|hidden|rejected|forgotten|חשפה תוכנית.
+4|v|The children ___ their parents by cleaning the whole house.|surprised|disappointed|punished|ignored|ניקו הכל → הפתיעו.
+4|v|The professor's lectures ___ thousands of students to study physics.|inspired|discouraged|prevented|forbade|השראה.
+4|v|The company's new product failed to ___ customers' expectations.|meet|raise|lower|create|meet expectations = לעמוד בציפיות.
+4|v|The ancient city was ___ by the Romans in 70 CE.|destroyed|founded|visited|praised|70 לספירה → נהרסה.
+4|v|The professor ___ the students not to copy from the internet.|warned|encouraged|helped|forced|אזהרה.
+4|v|The government is ___ new ways to reduce unemployment.|exploring|ignoring|rejecting|forgetting|בוחנת דרכים.
+4|v|The country ___ its independence in 1948.|declared|denied|lost|sold|הכריזה על עצמאות.
+4|v|The scientists ___ a link between diet and memory.|established|denied|broke|ignored|ביססו קשר.
+4|v|The company has ___ its operations to five new countries.|extended|reduced|closed|limited|חמש מדינות חדשות → הרחיבה.
+4|v|The witness ___ to tell the truth in court.|swore|refused|forgot|pretended|נשבע.
+4|v|The bank ___ him a loan to start his business.|granted|refused|borrowed|stole|כדי להקים עסק → העניק.
+4|v|The professor ___ the importance of sleep for learning.|stressed|ignored|denied|doubted|הדגישה.
+4|v|The minister ___ the plan as the best way to fight poverty.|promoted|criticized|rejected|ignored|קידם.
+4|v|The heavy rains ___ the river to overflow its banks.|caused|prevented|stopped|forbade|גרמו להצפה.
+4|v|The professor ___ her lecture with a short video.|illustrated|replaced|cancelled|interrupted|המחישה.
+4|v|The company ___ all of its workers to wear safety helmets.|requires|forbids|prevents|discourages|מחייבת.
+4|v|The government ___ the price of fuel to make it more affordable.|capped|raised|doubled|ignored|כדי שיהיה זול → הגבילה מחיר.
+4|v|The scientist ___ the results of her experiment in a short report.|summarized|ignored|deleted|forgot|סיכמה.
+4|v|The country's leaders ___ to cooperate in fighting climate change.|pledged|refused|forgot|failed|התחייבו.
+4|v|The ancient tribe ___ the sun as a god.|worshipped|ignored|insulted|forgot|סגדו לשמש.
+4|v|The researchers ___ the participants into three age groups.|classified|combined|ignored|released|סיווגו.
+4|v|The new policy ___ farmers who grow organic crops.|favors|punishes|ignores|harms|מעדיפה.
+4|v|The company ___ millions of dollars in research every year.|invests|loses|steals|hides|משקיעה במחקר.
+4|v|The police are ___ the cause of the accident.|investigating|causing|preventing|ignoring|חוקרים.
+4|v|The president ___ the soldiers for their bravery.|praised|criticized|punished|blamed|שיבח על אומץ.

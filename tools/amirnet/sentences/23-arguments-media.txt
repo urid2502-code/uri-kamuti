@@ -1,0 +1,41 @@
+# Arguments, research and media (levels 3-5)
+3|v|The newspaper ___ a story about corruption in the city council.|published|hid|denied|forgot|פרסם כתבה.
+3|v|The reporter ___ the minister about the new law.|interviewed|ignored|attacked|elected|כתב מראיין.
+3|v|Most people get their ___ from social media rather than newspapers.|news|food|money|clothes|ולא מעיתונים → חדשות.
+3|v|The article ___ that the city needs more parks.|argues|forgets|hides|refuses|טוען.
+3|v|The professor did not ___ with the student's conclusion and asked him to rewrite it.|agree|argue|disagree|compete|ביקש לשכתב → לא הסכים.
+3|v|The ___ of the article is that young people read less than they used to.|main point|title page|price|author's name|הטענה המרכזית.
+3|v|The writer gives several ___ to support her opinion.|reasons|questions|mistakes|problems|לתמוך בדעה → נימוקים.
+3|v|The study's results were ___ in the evening news.|reported|hidden|invented|cancelled|דווחו בחדשות.
+3|v|The website ___ millions of visitors every month.|receives|loses|sends|blocks|מקבל מבקרים.
+3|v|The documentary ___ the lives of people living in the desert.|shows|hides|ignores|prevents|מציג חיים.
+4|v|The author ___ that technology makes people less creative, but she offers little evidence.|claims|proves|demonstrates|establishes|"but" מעט ראיות → טוענת (ולא מוכיחה).
+4|v|The article presents ___ view of the issue, ignoring all opposing arguments.|a one-sided|a balanced|an objective|a neutral|מתעלם מהצד השני → חד־צדדי.
+4|v|The newspaper was forced to ___ the story after it was shown to be false.|retract|publish|repeat|expand|התבררה כשקרית → לחזור בה.
+4|v|The study's ___ is that only 200 people took part, which is too few to draw firm conclusions.|limitation|strength|purpose|discovery|מעט מדי → מגבלה.
+4|v|The professor's argument is ___ ; it is based on facts that everyone accepts.|sound|weak|flawed|absurd|עובדות מקובלות → מבוסס.
+4|v|The journalist refused to ___ her sources, even when the court ordered her to.|reveal|protect|hide|forget|גם כשהצטוו → לחשוף.
+4|v|The headline was ___ ; the article itself said something quite different.|misleading|accurate|precise|honest|הכתבה אמרה אחרת → מטעה.
+4|v|The author ___ two possible explanations and then argues for the second one.|considers|ignores|forgets|hides|בוחן שתי אפשרויות.
+4|v|Critics ___ the film for its unrealistic plot.|faulted|praised|admired|rewarded|עלילה לא מציאותית → מתחו ביקורת.
+4|v|The data does not ___ the author's conclusion; in fact, it suggests the opposite.|support|contradict|weaken|challenge|"in fact the opposite" → לא תומכים.
+4|v|The researcher ___ her earlier claims after new evidence came to light.|revised|repeated|confirmed|strengthened|ראיות חדשות → עדכנה.
+4|v|The article ___ the problem but offers no solutions.|describes|solves|prevents|ignores|"but" אין פתרונות → מתאר.
+4|v|The author uses ___ from his own life to illustrate his points.|anecdotes|equations|maps|formulas|מחייו → אנקדוטות.
+4|v|Many readers found the book's conclusion ___ ; it did not follow from the evidence presented.|unconvincing|persuasive|logical|inevitable|לא נובע → לא משכנע.
+4|v|The professor ___ a distinction between knowledge and wisdom.|draws|erases|hides|denies|draw a distinction = מבחין.
+4|v|The study ___ the widely held belief that people use only 10% of their brains.|refutes|supports|confirms|repeats|אמונה שגויה → מפריך.
+4|v|The editor ___ several paragraphs from the article to make it shorter.|deleted|added|translated|copied|לקצר → מחקה.
+4|v|The debate ___ around the question of whether the new law is fair.|centered|ended|depended|insisted|centered around = התמקד.
+4|v|The author ___ her argument by pointing out a weakness in her opponent's reasoning.|strengthens|weakens|abandons|hides|מצביעה על חולשה של היריב → מחזקת.
+4|v|The article ___ readers to think carefully before believing what they see online.|cautions|forbids|prevents|forces|מזהיר.
+5|v|The author's argument is ___ ; she assumes the very thing she is trying to prove.|circular|rigorous|sound|valid|מניחה את המסקנה → מעגלי.
+5|v|The report's conclusions were ___ by the fact that its authors were paid by the industry it examined.|compromised|strengthened|confirmed|supported|ממומן ע"י התעשייה → נפגעה אמינותן.
+5|v|The scholar ___ the widely accepted interpretation and proposes a radically different one.|challenges|accepts|repeats|endorses|מציע פירוש שונה → מערער.
+5|v|The article ___ a number of statistics but never explains where they come from.|cites|questions|invents|ignores|מצטט נתונים.
+5|v|The author's tone is ___ ; she mocks the politicians she writes about.|sardonic|reverent|neutral|admiring|לועגת → עוקצני.
+5|v|The theory, though ___ , has never been proven.|plausible|absurd|disproven|impossible|"though ... never proven" → סביר.
+5|v|The writer makes a ___ case for reform, supported by years of research.|compelling|weak|feeble|flimsy|שנים של מחקר → משכנע.
+5|v|The study's methodology has been ___ by other researchers, who say its sample was biased.|criticized|praised|adopted|copied|מדגם מוטה → בוקרה.
+5|v|The author's claims are ___ ; they cannot be checked against any reliable source.|unverifiable|documented|confirmed|proven|אין מקור → לא ניתנות לאימות.
+5|v|The journalist's ___ reporting exposed the scandal and led to the minister's resignation.|investigative|careless|superficial|biased|חשף שערורייה → תחקירי.

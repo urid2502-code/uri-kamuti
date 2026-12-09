@@ -1,0 +1,41 @@
+# Mixed level 4
+4|v|The museum's new wing was ___ by a famous architect.|designed|demolished|abandoned|rented|תוכנן.
+4|v|The professor's research ___ on the effects of noise on learning.|focuses|depends|insists|relies|focuses on = מתמקד.
+4|v|The new rules are designed to ___ fairness in the hiring process.|ensure|prevent|ignore|reduce|להבטיח.
+4|v|The scientist was ___ for her work on vaccines.|honored|punished|criticized|ignored|על עבודה → כובדה.
+4|v|The town's population has remained ___ for the past twenty years.|stable|unstable|growing|shrinking|לא השתנתה → יציבה.
+4|v|The country's ___ location made it an important center of trade.|strategic|remote|isolated|unknown|מרכז מסחר → אסטרטגי.
+4|v|The company's ___ plans include opening fifty new stores.|ambitious|modest|cautious|limited|חמישים חנויות → שאפתניות.
+4|v|The new law has been ___ by human rights groups as a threat to free speech.|condemned|praised|welcomed|celebrated|איום → גונה.
+4|v|Doctors are trying to ___ the cause of the mysterious illness.|pinpoint|ignore|spread|create|לאתר.
+4|v|The report ___ several problems in the city's water system.|identified|ignored|created|hid|זיהה בעיות.
+4|v|Many students find the transition from high school to university ___ .|challenging|effortless|boring|pointless|מעבר → מאתגר.
+4|v|The company's decision to move abroad was ___ by the high cost of labor at home.|motivated|prevented|discouraged|delayed|עלות גבוהה → הונע.
+4|v|The scientists ___ the water samples for signs of pollution.|tested|drank|ignored|polluted|בדקו.
+4|v|The plan was ___ because it would have cost too much.|rejected|approved|adopted|celebrated|יקר מדי → נדחה.
+4|v|The country's ___ industry employs thousands of people in the vineyards.|wine|steel|car|computer|כרמים → יין.
+4|v|The children were ___ by the clown and laughed for hours.|amused|frightened|bored|annoyed|צחקו → משועשעים.
+4|v|The professor ___ the students' questions patiently and in detail.|answered|ignored|avoided|refused|בסבלנות → ענה.
+4|v|The government ___ an investigation into the causes of the disaster.|launched|stopped|prevented|refused|פתחה חקירה.
+4|v|The new technology could ___ the way doctors treat cancer.|revolutionize|prevent|ignore|repeat|לחולל מהפכה.
+4|v|The company was ___ in 1950 by two brothers.|founded|closed|bought|destroyed|נוסדה.
+4|v|The theory has been ___ to explain many other phenomena.|applied|refused|forgotten|hidden|יושמה.
+4|v|The ancient wall ___ the city from invaders for centuries.|protected|exposed|opened|ignored|הגנה.
+4|v|The witness was lying: her statement ___ with the evidence found at the scene.|conflicted|agreed|matched|fitted|שיקרה → סתר את הראיות.
+4|v|The doctor ___ the patient's heart rate during the operation.|monitored|ignored|stopped|increased|ניטר.
+4|v|The government plans to ___ the number of police officers on the streets.|boost|cut|ignore|hide|להגדיל.
+4|v|The professor ___ the students to think about the ethical side of science.|challenged|forbade|prevented|stopped|אתגר.
+4|v|The company ___ responsibility for the oil spill and promised to pay for the cleanup.|accepted|denied|avoided|refused|הבטיחה לשלם → קיבלה אחריות.
+4|v|The book is a ___ account of the author's childhood during the war.|moving|boring|funny|technical|ילדות במלחמה → מרגש.
+4|v|The volcano's last ___ was more than five hundred years ago.|eruption|discovery|celebration|visit|התפרצות.
+4|v|The researchers ___ that their results may not apply to other countries.|acknowledge|deny|prove|forget|מודים במגבלה.
+4|v|The country's leaders met to discuss ___ of mutual interest.|issues|weapons|holidays|recipes|נושאים.
+4|v|The scientist's work was ___ by a lack of funding.|hampered|helped|boosted|supported|חוסר מימון → הוגבל.
+4|v|Many people ___ the city's new tram, saying it has made their lives easier.|welcome|oppose|fear|ignore|הקל על החיים → מברכים.
+4|v|The new manager has ___ a more relaxed atmosphere in the office.|created|destroyed|prevented|ignored|יצרה אווירה.
+4|v|The professor's ideas have had a ___ influence on modern economics.|profound|slight|negative|temporary|השפעה עמוקה.
+4|v|The city has ___ a ban on cars in the old town.|imposed|lifted|ignored|broken|הטילה איסור.
+4|v|The government ___ the ban on fishing after the fish population recovered.|lifted|imposed|extended|enforced|האוכלוסייה התאוששה → הסירה.
+4|v|The students were ___ by the difficulty of the exam.|taken aback|taken over|taken in|taken up|הופתעו → taken aback.
+4|v|The professor's ___ to detail makes her an excellent editor.|attention|resistance|indifference|blindness|תשומת לב לפרטים.
+4|v|The old factory has been ___ into apartments.|converted|destroyed|abandoned|sold|הוסב.

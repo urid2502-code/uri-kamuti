@@ -1,0 +1,51 @@
+# Nouns (levels 3-4)
+3|v|The ___ of the meeting was to decide on next year's budget.|purpose|price|place|length|מטרת הפגישה.
+3|v|He has a strong ___ for chocolate and eats it every day.|preference|fear|hatred|allergy|אוכל כל יום → העדפה.
+3|v|The ___ between the two countries lasted for decades and ended in a peace treaty.|conflict|friendship|trade|border|הסתיים בשלום → סכסוך.
+3|v|The company's ___ is to become the biggest in the market within five years.|goal|failure|history|loss|מטרה.
+3|v|There is a ___ of doctors in the north, so patients must wait a long time.|shortage|surplus|variety|number|מחכים הרבה → מחסור.
+3|v|The ___ of the experiment surprised the scientists.|outcome|beginning|cost|title|תוצאה.
+3|v|His ___ to the problem was simple but clever.|solution|question|cause|complaint|פשוט אבל חכם → פתרון.
+3|v|The ___ of the house was so high that they could not afford it.|price|size|age|color|לא יכלו להרשות → מחיר.
+3|v|She made a ___ to study harder next year.|decision|mistake|noise|complaint|החליטה → החלטה.
+3|v|The workers had a heated ___ about who should get the bonus.|argument|agreement|meeting|celebration|ויכוח סוער.
+3|v|There was a sudden ___ in temperature, and it began to snow.|drop|rise|increase|gain|שלג → ירידה.
+3|v|The ___ of the story is that honesty is always the best policy.|moral|beginning|author|title|המוסר השכל.
+3|v|The new rule caused a lot of ___ among the students, who did not understand it.|confusion|happiness|clarity|agreement|לא הבינו → בלבול.
+3|v|The museum is in the ___ of the city, near the main square.|center|edge|outside|border|ליד הכיכר → במרכז.
+3|v|He gave a detailed ___ of what had happened on the night of the robbery.|description|price|reward|warning|תיאור מפורט.
+3|v|The company received many ___ about its slow customer service.|complaints|compliments|payments|gifts|שירות איטי → תלונות.
+3|v|The teacher's ___ helped the student improve his writing.|feedback|silence|anger|absence|עזר להשתפר → משוב.
+3|v|The ___ of the river is so strong that swimming is dangerous.|current|color|width|bank|שחייה מסוכנת → זרם.
+3|v|The ___ of the building is solid; it survived three earthquakes.|structure|color|price|address|שרד רעידות → מבנה.
+3|v|The scientist's ___ to medicine was recognized with a Nobel Prize.|contribution|opposition|damage|danger|פרס נובל → תרומה.
+3|v|The ___ of smoking on health are well known.|effects|reasons|prices|ideas|השפעות.
+3|v|The workers' main ___ was that their salaries were too low.|complaint|reward|success|hobby|משכורות נמוכות → תלונה.
+3|v|The ___ of the novel is a small town in the 1950s.|setting|ending|price|reader|רקע הסיפור → setting.
+3|v|The company is facing serious financial ___ and may have to close.|difficulties|successes|rewards|profits|עלולה להיסגר → קשיים.
+3|v|The ___ of the competition will be announced tomorrow.|results|questions|rules|causes|הכרזה → תוצאות.
+4|v|The professor's ___ of the poem was very different from the one in the textbook.|interpretation|translation|printing|price|פרשנות.
+4|v|There is growing ___ that the climate is changing faster than expected.|evidence|doubt|ignorance|silence|ראיות מצטברות.
+4|v|The ___ of the new drug is still being tested.|safety|price|color|name|עדיין נבדקת → בטיחות.
+4|v|The country's rapid economic ___ has lifted millions out of poverty.|growth|decline|collapse|crisis|הוציאה מעוני → צמיחה.
+4|v|The report highlights the ___ between what the company promised and what it actually delivered.|gap|similarity|agreement|connection|פער.
+4|v|The ___ of the study is that people who exercise live longer.|conclusion|question|budget|method|מסקנה.
+4|v|The meeting ended without any ___ , so the two sides will meet again next week.|agreement|argument|conflict|delay|ייפגשו שוב → בלי הסכמה.
+4|v|Many people have a strong ___ to change, preferring to keep things as they are.|resistance|attraction|commitment|desire|מעדיפים להשאיר → התנגדות.
+4|v|The ___ of the disease has made it difficult to find a cure.|complexity|simplicity|rarity|popularity|קשה למצוא תרופה → מורכבות.
+4|v|The scientist's ___ was rewarded when the experiment finally worked after years of failure.|persistence|laziness|ignorance|carelessness|שנים של כישלון → התמדה.
+4|v|The ___ of the forest has forced many animals to leave the area.|destruction|protection|growth|expansion|נאלצו לעזוב → הרס.
+4|v|The company is under ___ to reduce its prices.|pressure|control|attack|threat|under pressure = בלחץ.
+4|v|There is a ___ belief that eating carrots improves eyesight, but it is not really true.|common|rare|scientific|proven|"but" לא נכון → אמונה רווחת.
+4|v|The ___ of the two companies created the largest bank in the country.|merger|division|competition|collapse|יצר את הגדול → מיזוג.
+4|v|The government's ___ to the crisis was slow and confused.|reaction|cause|contribution|solution|תגובה.
+4|v|The ___ of the information is doubtful, since it comes from an anonymous source.|reliability|availability|length|quantity|מקור אנונימי → אמינות.
+4|v|The new law caused great ___ among farmers, who feared it would ruin them.|concern|relief|joy|interest|פחדו → דאגה.
+4|v|There is a close ___ between poverty and poor health.|relationship|difference|distance|agreement|קשר הדוק.
+4|v|The ___ of the population lives in the cities; only a few live in rural areas.|majority|minority|average|total|רק מעטים בכפר → רוב.
+4|v|The company's ___ has been damaged by a series of scandals.|reputation|profit|product|building|שערוריות → מוניטין.
+4|v|The study's main ___ is that it included only men.|weakness|strength|advantage|benefit|רק גברים → חולשה.
+4|v|The festival attracts a large ___ of tourists every year.|number|amount|price|level|number of tourists (ספיר).
+4|v|The ___ of the mountain makes it very difficult to climb.|steepness|beauty|name|color|קשה לטפס → תלילות.
+4|v|After years of hard work, she finally achieved ___ as a writer.|recognition|failure|anonymity|poverty|הכרה.
+4|v|The country's ___ of natural gas will last for another fifty years.|reserves|shortages|prices|exports|יספיקו לחמישים שנה → עתודות.

@@ -1309,8 +1309,6 @@
 
   function handleAction(action, target) {
     if (action === 'show-english-landing') {
-      var menu = target.closest('.account-menu');
-      if (menu) menu.open = false;
       return showEnglishLanding();
     }
     if (action === 'enter-learning') {

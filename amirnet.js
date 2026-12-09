@@ -809,18 +809,40 @@
       '<div class="progress-track"><span style="width:' + Math.round((courseState.done / Math.max(1,courseState.total)) * 100) + '%"></span></div>' +
       (courseState.next ? '<p>השיעור הבא: <b>' + esc(courseState.next.title) + '</b> · ' + esc(courseState.next.subtitle) + '</p><button class="button primary" type="button" data-action="open-course" data-lesson="' + esc(courseState.next.id) + '">להמשיך בקורס</button>' :
         '<p>סיימתם את כל השיעורים. עכשיו מתרגלים: סימולציות מלאות ותרגול בתחום החלש.</p><button class="button secondary" type="button" data-view="course">לחזור לשיעורים</button>') + '</article>' : '';
-    root.innerHTML = '<div class="view-title"><div><h2>הסקירה שלי</h2><p>התקדמות והצעד הבא, על סמך המבדק והתרגולים שלך.</p></div></div>' +
-      '<div class="grid"><article class="panel"><div class="metric">' + esc(placementLevel) + '</div><div class="metric-label">' + (state.placement.v === 2 ? 'ציון משוער במבדק (<bdi dir="ltr">' + Math.max(50,state.placement.score - state.placement.margin) + '–' + Math.min(150,state.placement.score + state.placement.margin) + '</bdi>)' : 'רמה משוערת · <button class="linkish" type="button" data-action="retake-placement">למבדק החדש</button>') + '</div></article>' +
-      '<article class="panel"><div class="metric">' + esc(state.placement.readiness) + '</div><div class="metric-label">מוכנות לתרגול · לא ציון רשמי</div></article>' +
-      '<article class="panel"><div class="metric">' + qCount + '</div><div class="metric-label">שאלות תרגול שנענו</div></article>' +
-      '<article class="panel"><div class="metric">' + (accuracy === null ? '—' : accuracy + '%') + '</div><div class="metric-label">דיוק בתרגול</div></article>' +
-      '<article class="panel"><div class="metric">' + masteredCount() + '/' + vocabTotal + '</div><div class="metric-label">מילים שסומנו כמשולטות</div></article>' +
-      '<article class="panel"><div class="metric">' + dueWords().length + '</div><div class="metric-label">מילים שממתינות לחזרה</div></article>' +
-      '<article class="panel wide recommendation"><h3>Your Next Best Action · הצעד הבא שלך</h3><p>' + esc(recommendation()) + '</p><button class="button primary" type="button" data-action="start-recommended-practice">לתרגל עכשיו: ' + esc(skillLabel(weak)) + '</button>' +
+    var P = state.placement, hero;
+    if (P && P.v === 2) {
+      var lo = Math.max(50, P.score - P.margin), hi = Math.min(150, P.score + P.margin);
+      var scale = PL_BANDS.map(function (bd, i) {
+        return '<li class="' + (i === P.bandIndex ? 'on' : '') + '" style="--w:' + (bd[1] - bd[0] + 1) + '"><b>' + bd[2] + '</b><span dir="ltr">' + bd[0] + '–' + bd[1] + '</span></li>';
+      }).join('');
+      var toExempt = 134 - P.score;
+      var next = PL_BANDS[P.bandIndex + 1];
+      var goal = toExempt <= 0 ? 'ברמת פטור. עכשיו שומרים על דיוק וקצב.' :
+        'עוד <b>' + toExempt + '</b> נקודות לפטור' + (next && next[2] !== 'פטור' ? ', ' + (next[0] - P.score) + ' לרמת ' + next[2] : '') + '.';
+      var daysLeft = state.plan.examDate ? planDiff(todayKey(), state.plan.examDate) : -1;
+      hero = '<section class="panel dh"><div class="dh-top">' +
+        '<div class="dh-cell dh-score"><span class="dh-k">ציון משוער</span><b>' + P.score + '</b><span class="dh-s">טווח <bdi dir="ltr">' + lo + '–' + hi + '</bdi></span></div>' +
+        '<div class="dh-cell dh-band"><span class="dh-k">רמה</span><b>' + esc(P.band) + '</b><span class="dh-s">' + goal + '</span></div>' +
+        (daysLeft >= 0 ? '<button class="dh-cell dh-days" type="button" data-view="plan"><span class="dh-k">לבחינה</span><b>' + daysLeft + '</b><span class="dh-s">' + (daysLeft === 1 ? 'יום' : 'ימים') + '</span></button>' : '') +
+        '</div><div class="pl-scale"><span class="pl-pin" style="--x:' + Math.round((P.score - 50) / 100 * 1000) / 10 + '%"></span><ol>' + scale + '</ol></div>' +
+        '<p class="dh-note">לפי המבדק מ־' + formatDate(P.completedAt) + '. הערכה לתרגול, לא ציון רשמי. <button class="linkish" type="button" data-action="retake-placement">מבדק חוזר</button></p></section>';
+    } else {
+      hero = '<section class="panel dh"><div class="dh-top"><div class="dh-cell dh-band"><span class="dh-k">רמה משוערת</span><b>' + esc(placementLevel) + '</b><span class="dh-s">המבדק עודכן: 6 פרקים אדפטיביים וציון בסולם של הבחינה.</span></div></div>' +
+        '<p class="dh-note"><button class="button primary" type="button" data-action="retake-placement">למבדק החדש</button></p></section>';
+    }
+    var due = dueWords().length, streak = streakCount();
+    var tile = function (num, label, sub) { return '<div class="dh-stat"><b>' + num + '</b><span>' + label + '</span>' + (sub ? '<small>' + sub + '</small>' : '') + '</div>'; };
+    root.innerHTML = '<div class="view-title"><div><h2>הסקירה שלי</h2><p>איפה אתה עומד ומה הצעד הבא.</p></div></div>' + hero +
+      '<div class="dh-stats">' +
+      tile(qCount.toLocaleString('he-IL'), 'שאלות שפתרת', qCount ? correct + ' נכונות' : 'עוד לא התחלת') +
+      tile(accuracy === null ? '—' : accuracy + '%', 'דיוק', qCount ? 'בכל התרגולים' : '') +
+      tile(masteredCount().toLocaleString('he-IL'), 'מילים שאתה יודע', due ? due + ' לחזרה היום' : 'מתוך ' + vocabTotal.toLocaleString('he-IL')) +
+      tile(streak, streak === 1 ? 'יום ברצף' : 'ימים ברצף', streak ? 'כל הכבוד' : 'מתחילים היום') + '</div>' +
+      '<div class="grid">' +
+      '<article class="panel wide recommendation"><h3>הצעד הבא</h3><p>' + esc(recommendation()) + '</p><button class="button primary" type="button" data-action="start-recommended-practice">לתרגל עכשיו: ' + esc(skillLabel(weak)) + '</button>' +
       (weakLesson && !state.course.completed[weakLesson.id] ? ' <button class="button secondary" type="button" data-action="open-course" data-lesson="' + esc(weakLesson.id) + '">לשיעור: ' + esc(weakLesson.title) + '</button>' : '') + '</article>' +
       planTodaySummary() + coursePanel +
       '<article class="panel wide"><h3>ביצועים לפי מיומנות</h3><div class="level-list">' + skillsHtml + '</div><p class="muted small">הרמה (1–5) מתעדכנת אחרי כל תשובה. תשובה נכונה לשאלה קשה מעלה אותה, וטעות בשאלה קלה מורידה. כך התרגול נשאר בדיוק ברמה שלך.</p></article>' +
-      '<article class="panel"><h3>למידה רציפה</h3><div class="metric">' + streakCount() + '</div><div class="metric-label">ימי פעילות ברצף</div></article>' +
       '<article class="panel"><h3>הדמות והפרופיל שלי</h3><p>בחרו דמות ואביזרים משותפים לשני המסלולים.</p><a class="button secondary" href="dashboard.html#avatar">לעיצוב הדמות והפרופיל</a><p class="muted small">חלק מהאביזרים נפתחים לפי ההתקדמות הכמותית.</p></article>' +
       '<article class="panel"><h3>סימולציות אחרונות</h3><ul class="result-list">' + simRows + '</ul></article></div>';
   }

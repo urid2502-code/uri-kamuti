@@ -9,7 +9,7 @@
   <script>document.documentElement.classList.add('js');</script>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css?v=d7eb11da">
-  <link rel="stylesheet" href="amirnet.css?v=8">
+  <link rel="stylesheet" href="amirnet.css?v=9">
   <link rel="stylesheet" href="profile-menu.css?v=2">
 </head>
 <body class="amirnet-page">
@@ -36,9 +36,9 @@
     <div class="stage-in" id="stage-in">
       <h1 id="english-hero-title" class="he"><span class="ln"><span>מתקדמים</span></span><span class="ln"><span>באנגלית</span></span></h1>
       <p class="sub">הכנה לאמירנט, בקצב שמתאים לכם.</p>
-      <p class="lede2">מתחילים במבדק רמה אישי וממשיכים עם אוצר מילים, מקבצים קצרים ותרגול שמותאם להתקדמות שלכם.</p>
+      <p class="lede2">קורס מלא שמבוסס על ההנחיות הרשמיות, מבדק רמה אישי, מאגר מילים ושאלות מקוריות, האזנה, כתיבה וסימולציות כמו בבחינה.</p>
       <div class="acts"><button class="cta solid" id="english-enter" type="button" data-action="enter-learning">למבדק הרמה <span aria-hidden="true">←</span></button><a class="cta line" href="#english-details">גלו את המסלול</a></div>
-      <ul class="facts"><li><b>30</b>שאלות במבדק</li><li><b>2</b>סוגי מקבצים קצרים</li><li><b>14</b>ימי תוכנית</li></ul>
+      <ul class="facts"><li><b>12</b>שיעורי קורס</li><li><b>30</b>שאלות במבדק</li><li><b>14</b>ימי תוכנית</li></ul>
     </div>
   </section>
   <div class="english-shell">
@@ -58,6 +58,7 @@
     <section id="english-details" class="english-details" aria-labelledby="english-details-title">
       <div class="english-details-heading"><p class="eyebrow">YOUR ENGLISH PRACTICE</p><h2 id="english-details-title">בוחרים מה לתרגל</h2><p>אחרי מבדק הרמה תוכלו לצאת ישירות למקבץ קצר או להמשיך לסביבת הלמידה.</p></div>
       <div class="english-shortcuts">
+        <article class="english-shortcut"><span>00 / AMIRNET COURSE</span><h3>קורס אמירנט</h3><p>12 שיעורים קצרים: מבנה הבחינה, שיטה לכל סוג שאלה, מלכודות, מילות קישור וניהול זמן.</p><button class="button secondary" type="button" data-action="open-course">לקורס <b aria-hidden="true">←</b></button></article>
         <article class="english-shortcut"><span>01 / SENTENCE COMPLETION</span><h3>השלמת משפטים</h3><p>מקבץ קצר של 4 שאלות עם תוצאות בסיום.</p><button class="button secondary" type="button" data-action="quick-section" data-section="sentence">למקבץ השלמות <b aria-hidden="true">←</b></button></article>
         <article class="english-shortcut"><span>02 / RESTATEMENTS</span><h3>ניסוח מחדש</h3><p>מקבץ קצר של 3 שאלות על שמירת משמעות המשפט.</p><button class="button secondary" type="button" data-action="quick-section" data-section="restatement">למקבץ ניסוח מחדש <b aria-hidden="true">←</b></button></article>
         <article class="english-shortcut"><span>03 / VOCABULARY</span><h3>אוצר מילים</h3><p>מילים לתרגול ומילון עזר לחיפוש באנגלית ובעברית.</p><button class="button secondary" type="button" data-action="open-vocabulary">לאוצר המילים <b aria-hidden="true">←</b></button></article>
@@ -89,6 +90,7 @@
       </section>
       <nav id="learning-nav" class="learning-nav" aria-label="כלי למידה">
         <button type="button" data-view="dashboard" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>הסקירה שלי</span></button>
+        <button type="button" data-view="course"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8l10-5 10 5-10 5z"/><path d="M6 10v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5M22 8v6"/></svg><span>הקורס</span></button>
         <button type="button" data-view="vocabulary"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v17H6.5A2.5 2.5 0 0 1 4 17.5z"/><path d="M4 17.5A2.5 2.5 0 0 1 6.5 15H20M8 7h8M8 10h6"/></svg><span>אוצר מילים</span></button>
         <button type="button" data-view="reading"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h11l5 5v11H4zM15 4v5h5M8 13h8M8 17h8"/></svg><span>טקסטים</span></button>
         <button type="button" data-view="practice"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 16 11-11 4 4-11 11H4zM13 7l4 4M4 20h16"/></svg><span>תרגול</span></button>
@@ -99,14 +101,16 @@
       <section id="view-content" class="view-content" aria-live="polite"></section>
     </div>
     <footer class="english-footer">
-      <p>שאלות התרגול ורשימת הלימוד המצומצמת נכתבו עבור URI Learning. מילון העזר הנפרד מבוסס על Wiktionary ואינו מאגר רשמי של אמירנט.</p>
+      <p>שאלות התרגול, קטעי הקריאה, קטעי ההאזנה ורשימת המילים נכתבו במקור עבור URI Learning ואינם מאגר רשמי. מילון העזר הנפרד מבוסס על Wiktionary. שיעורי הקורס מסכמים את ההנחיות הפומביות של מאל״ו, עם קישור למקור בכל שיעור, ואינם מעתיקים שאלות רשמיות.</p>
       <p>מבנה השאלה נשען על תיאור הבחינה באתר <a href="https://www.nite.org.il/amirnet/" target="_blank" rel="noopener noreferrer">מאל״ו</a>. מילון העזר מבוסס על נתוני <a href="https://en.wiktionary.org/wiki/Wiktionary:Copyrights" target="_blank" rel="noopener noreferrer">תורמי Wiktionary</a> שעובדו ב־<a href="https://kaikki.org/dictionary/Hebrew/" target="_blank" rel="noopener noreferrer">Kaikki/Wiktextract</a>; התוכן מופץ לפי <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a> ו־<a href="https://www.gnu.org/licenses/fdl.html" target="_blank" rel="noopener noreferrer">GFDL</a>. ראו README לפרטי ייחוס ושינויים. אין טענה שמילה מסוימת צפויה להופיע בבחינה, ותכני הבחינה עשויים להשתנות.</p>
     </footer>
   </div>
   </main>
   <script src="data/amirnet-content.js?v=2"></script>
+  <script src="data/amirnet-bank.js?v=1"></script>
+  <script src="data/amirnet-course.js?v=1"></script>
   <script src="data/amirnet-wiktionary.js"></script>
-  <script src="amirnet.js?v=7"></script>
+  <script src="amirnet.js?v=8"></script>
   <script src="avatars.js?v=ddffb053"></script>
   <script src="profile-chip.js"></script>
   <script src="landing.js?v=274ec6f7"></script>

@@ -1,6 +1,8 @@
 (function () {
   'use strict';
   var content = window.AMIRNET_CONTENT;
+  var course = window.AMIRNET_COURSE;
+  var courseLessons = course && Array.isArray(course.lessons) ? course.lessons : [];
   var wiktionary = window.AMIRNET_WIKTIONARY;
   var wiktionaryEntries = wiktionary && Array.isArray(wiktionary.entries) ? wiktionary.entries : [];
   var storageKey = 'uri-learning:amirnet:v1';
@@ -11,8 +13,8 @@
     restatement: 'ניסוח מחדש',
     reading: 'הבנת הנקרא',
     grammar: 'דקדוק בהקשר',
-    wordFormation: 'יצירת מילים',
-    listening: 'האזנה ניסיונית'
+    wordFormation: 'יצירת מילה',
+    listening: 'הבנת הנשמע'
   };
   var levels = ['מתחיל', 'יסודי', 'בינוני', 'בינוני-גבוה', 'מתקדם', 'מומחה'];
   var levelNames = {1:'מתחיל',2:'יסודי',3:'בינוני',4:'בינוני-גבוה',5:'מתקדם',6:'מומחה'};
@@ -27,7 +29,9 @@
     simulations: [],
     plan: {completed:{},startDate:''},
     activityDays: {},
-    writingDraft: ''
+    writingDraft: '',
+    course: {completed:{},checks:{}},
+    ability: {}
   };
   var root = document.getElementById('view-content');
   var gate = document.getElementById('placement-gate');
@@ -55,10 +59,8 @@
   var vocabMode = 'en-he';
   var activePractice = null;
   var practiceSeen = {};
-  var listeningOpen = false;
-  var listeningChoice = null;
-  var listeningAnswered = false;
-  var listeningStartedAt = 0;
+  var activeLessonId = '';
+  var audioToken = 0;
   var simTimer = null;
   var activeSimQuestion = 0;
 
@@ -90,6 +92,12 @@
       loaded.activityDays = parsed.activityDays && typeof parsed.activityDays === 'object' ? parsed.activityDays : {};
       loaded.plan = Object.assign(clone(defaults.plan),parsed.plan || {});
       loaded.plan.completed = parsed.plan && parsed.plan.completed && typeof parsed.plan.completed === 'object' ? parsed.plan.completed : {};
+      var savedCourse = parsed.course && typeof parsed.course === 'object' ? parsed.course : {};
+      loaded.course = {
+        completed:savedCourse.completed && typeof savedCourse.completed === 'object' ? savedCourse.completed : {},
+        checks:savedCourse.checks && typeof savedCourse.checks === 'object' ? savedCourse.checks : {}
+      };
+      loaded.ability = parsed.ability && typeof parsed.ability === 'object' ? parsed.ability : {};
       return loaded;
     } catch (error) {
       showNotice('לא ניתן לקרוא את ההתקדמות השמורה בדפדפן. אפשר להמשיך, אך ייתכן שהמידע לא יישמר.');
@@ -120,6 +128,131 @@
     return String(value == null ? '' : value).replace(/[&<>"']/g, function (ch) {
       return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
     });
+  }
+
+  function richText(value) {
+    return esc(value)
+      .replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>')
+      .replace(/`([^`]+)`/g,'<bdi class="en-inline" dir="ltr">$1</bdi>');
+  }
+
+  function isTyped(q) {
+    return !!q && q.input === 'text' && Array.isArray(q.accepted);
+  }
+
+  function typedResult(q, value) {
+    var answer = String(value || '').trim();
+    if (!answer) return 'wrong';
+    if (q.accepted.indexOf(answer) !== -1) return 'correct';
+    var lower = answer.toLowerCase();
+    return q.accepted.some(function (item) { return item.toLowerCase() === lower; }) ? 'case' : 'wrong';
+  }
+
+  function audioTurns(q) {
+    if (!q) return [];
+    if (Array.isArray(q.speakers) && q.speakers.length) return q.speakers;
+    if (q.type === 'listening' && q.passage) return [{voice:'female',text:q.passage.replace(/^[“"]|[”"]$/g,'')}];
+    return [];
+  }
+
+  function speechAvailable() {
+    return 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
+  }
+
+  function pickVoice(kind) {
+    var voices = window.speechSynthesis.getVoices().filter(function (voice) { return /^en[-_]/i.test(voice.lang); });
+    if (!voices.length) return null;
+    var pattern = kind === 'male' ? /(male|david|mark|guy|daniel|george|ryan|christopher|eric)/i : /(female|zira|aria|jenny|samantha|susan|hazel|libby|sonia|michelle)/i;
+    var match = voices.filter(function (voice) { return pattern.test(voice.name) && !(kind === 'male' && /female/i.test(voice.name)); })[0];
+    if (match) return match;
+    return voices[kind === 'male' && voices.length > 1 ? 1 : 0];
+  }
+
+  function playTone() {
+    try {
+      var Context = window.AudioContext || window.webkitAudioContext;
+      if (!Context) return;
+      var ctx = new Context();
+      var osc = ctx.createOscillator();
+      var gain = ctx.createGain();
+      osc.frequency.value = 880;
+      gain.gain.value = 0.08;
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start();
+      osc.stop(ctx.currentTime + 0.35);
+      osc.onended = function () { ctx.close(); };
+    } catch (error) { /* audio cue is optional */ }
+  }
+
+  function stopAudio() {
+    audioToken++;
+    if (speechAvailable()) window.speechSynthesis.cancel();
+    document.querySelectorAll('[data-audio-status]').forEach(function (node) { node.textContent = ''; });
+  }
+
+  function playQuestionAudio(q) {
+    var turns = audioTurns(q);
+    if (!turns.length) return;
+    if (!speechAvailable()) {
+      showNotice('הדפדפן הזה אינו תומך בהקראה. נסו בכרום או באדג׳ במחשב.');
+      return;
+    }
+    stopAudio();
+    var token = audioToken;
+    var status = document.querySelector('[data-audio-status]');
+    if (status) status.textContent = 'מנגן…';
+    var index = 0;
+    function next() {
+      if (token !== audioToken) return;
+      if (index >= turns.length) {
+        if (q.format === 'continuation') playTone();
+        var done = document.querySelector('[data-audio-status]');
+        if (done) done.textContent = 'ההקלטה הסתיימה. אפשר להשמיע שוב.';
+        return;
+      }
+      var turn = turns[index++];
+      var utterance = new SpeechSynthesisUtterance(turn.text);
+      utterance.lang = 'en-US';
+      utterance.rate = 0.95;
+      utterance.pitch = turn.voice === 'male' ? 0.85 : 1.1;
+      var voice = pickVoice(turn.voice);
+      if (voice) utterance.voice = voice;
+      utterance.onend = next;
+      utterance.onerror = next;
+      window.speechSynthesis.speak(utterance);
+    }
+    next();
+  }
+
+  function audioMarkup(q, showTranscript) {
+    var turns = audioTurns(q);
+    var transcript = showTranscript ? '<details class="transcript"><summary>תמליל</summary><div class="question-passage">' + turns.map(function (turn) {
+      return '<p>' + (turns.length > 1 ? '<b>' + (turn.voice === 'male' ? 'Man' : 'Woman') + ':</b> ' : '') + esc(turn.text) + '</p>';
+    }).join('') + '</div></details>' : '';
+    return '<div class="audio-box">' + (q.context ? '<p class="audio-context english-text">' + esc(q.context) + '</p>' : '') +
+      '<div class="audio-controls"><button class="button primary" type="button" data-action="play-audio" data-qid="' + esc(q.id) + '">▶ השמעה</button>' +
+      '<button class="button secondary" type="button" data-action="stop-audio">עצירה</button><span class="muted small" data-audio-status aria-live="polite"></span></div>' +
+      '<p class="muted small">ההקראה נעשית בקול ממוחשב של הדפדפן. אין הגבלה על מספר ההשמעות, אבל בבחינה הזמן משותף לכל הקטעים.</p>' + transcript + '</div>';
+  }
+
+  function promptMarkup(q) {
+    var lead = '';
+    if (q.type === 'restatement' && !/choose|equivalent|same meaning/i.test(q.prompt)) {
+      lead = '<p class="muted small">בחרו את המשפט הקרוב ביותר במשמעותו למשפט הבא:</p>';
+    }
+    if (isTyped(q)) {
+      lead = '<p class="muted small">כתבו מילה אחת שנוצרת ממילת הבסיס <bdi class="base-word" dir="ltr">' + esc(q.base) + '</bdi> ומשלימה את המשפט. באותיות בלבד, ובאות גדולה אם המילה פותחת את המשפט.</p>';
+    }
+    return lead + '<p class="question-prompt english-text">' + esc(q.prompt) + '</p>';
+  }
+
+  function trapsMarkup(q) {
+    if (!Array.isArray(q.traps) || q.traps.length !== q.options.length) return '';
+    return '<ul class="trap-list">' + q.options.map(function (option,index) {
+      var isAnswer = index === q.answer;
+      return '<li class="' + (isAnswer ? 'is-answer' : '') + '"><b>' + (index + 1) + '</b> ' + (isAnswer ? 'התשובה הנכונה' : esc(q.traps[index])) + '</li>';
+    }).join('') + '</ul>';
   }
 
   function todayKey(date) {
@@ -291,7 +424,7 @@
     var passage = q.passage ? '<blockquote class="question-passage">' + esc(q.passage) + '</blockquote>' : '';
     var options = q.options.map(function (option, index) {
       var pressed = selected === index;
-      return '<li><button class="option-button" type="button" data-answer="' + index + '" aria-pressed="' + pressed + '"' + (locked ? ' disabled' : '') + '><span class="option-letter">' + String.fromCharCode(65 + index) + '</span><span class="option-text" dir="auto">' + esc(option) + '</span></button></li>';
+      return '<li><button class="option-button" type="button" data-answer="' + index + '" aria-pressed="' + pressed + '"' + (locked ? ' disabled' : '') + '><span class="option-letter">' + (index + 1) + '</span><span class="option-text" dir="auto">' + esc(option) + '</span></button></li>';
     }).join('');
     return '<div class="question-meta"><span class="tag">' + esc(skillLabel(q.skill)) + '</span><span class="tag">רמה ' + q.difficulty + '</span></div>' +
       passage + '<p class="question-prompt english-text">' + esc(q.prompt) + '</p><ol class="options">' + options + '</ol>';
@@ -347,6 +480,7 @@
       answers:session.answers
     };
     state.profile.level = overall;
+    state.ability = {};
     state.placementSession = null;
     if (!state.plan.startDate) state.plan.startDate = todayKey();
     saveState();
@@ -438,8 +572,9 @@
     var weak = getWeakSkill();
     var skillsHtml = skills.map(function (skill) {
       var m = metricsFor(skill);
-      return '<div class="level-row"><strong>' + esc(skillLabel(skill)) + '</strong><div class="mini-bar"><span style="width:' + percent(m.accuracy) + '%"></span></div><span>' + (m.answered ? percent(m.accuracy) + '%' : 'חדש') + '</span></div>';
+      return '<div class="level-row"><strong>' + esc(skillLabel(skill)) + '</strong><div class="mini-bar"><span style="width:' + percent(m.accuracy) + '%"></span></div><span>' + (m.answered ? percent(m.accuracy) + '%' : 'חדש') + '</span><span class="tag">רמה ' + targetDifficulty(skill) + '/5</span></div>';
     }).join('');
+    var weakLesson = lessonById({sentence:'sentence',restatement:'restatement',reading:'reading',vocabulary:'vocabulary',grammar:'grammar'}[weak]);
     var qCount = state.history.length;
     var correct = state.history.filter(function (entry) { return entry.correct; }).length;
     var accuracy = qCount ? Math.round((correct / qCount) * 100) : null;
@@ -448,6 +583,11 @@
     var simRows = state.simulations.slice(-3).reverse().map(function (sim) {
       return '<li>' + formatDate(sim.at) + ' · ' + sim.correct + '/' + sim.total + ' תשובות נכונות</li>';
     }).join('') || '<li>הסימולציות שהשלמת יופיעו כאן.</li>';
+    var courseState = courseProgress();
+    var coursePanel = courseLessons.length ? '<article class="panel wide course-panel"><h3>הקורס שלי · ' + courseState.done + '/' + courseState.total + ' שיעורים</h3>' +
+      '<div class="progress-track"><span style="width:' + Math.round((courseState.done / Math.max(1,courseState.total)) * 100) + '%"></span></div>' +
+      (courseState.next ? '<p>השיעור הבא: <b>' + esc(courseState.next.title) + '</b> · ' + esc(courseState.next.subtitle) + '</p><button class="button primary" type="button" data-action="open-course" data-lesson="' + esc(courseState.next.id) + '">להמשיך בקורס</button>' :
+        '<p>סיימתם את כל השיעורים. עכשיו מתרגלים: סימולציות מלאות ותרגול בתחום החלש.</p><button class="button secondary" type="button" data-view="course">לחזור לשיעורים</button>') + '</article>' : '';
     root.innerHTML = '<div class="view-title"><div><h2>הסקירה שלי</h2><p>התקדמות והצעד הבא, על סמך המבדק והתרגולים שלך.</p></div></div>' +
       '<div class="grid"><article class="panel"><div class="metric">' + esc(placementLevel) + '</div><div class="metric-label">רמת אנגלית משוערת</div></article>' +
       '<article class="panel"><div class="metric">' + esc(state.placement.readiness) + '</div><div class="metric-label">מוכנות לתרגול · לא ציון רשמי</div></article>' +
@@ -455,8 +595,10 @@
       '<article class="panel"><div class="metric">' + (accuracy === null ? '—' : accuracy + '%') + '</div><div class="metric-label">דיוק בתרגול</div></article>' +
       '<article class="panel"><div class="metric">' + masteredCount() + '/' + vocabTotal + '</div><div class="metric-label">מילים שסומנו כמשולטות</div></article>' +
       '<article class="panel"><div class="metric">' + dueWords().length + '</div><div class="metric-label">מילים שממתינות לחזרה</div></article>' +
-      '<article class="panel wide recommendation"><h3>Your Next Best Action · הצעד הבא שלך</h3><p>' + esc(recommendation()) + '</p><button class="button primary" type="button" data-action="start-recommended-practice">לתרגל עכשיו: ' + esc(skillLabel(weak)) + '</button></article>' +
-      '<article class="panel wide"><h3>ביצועים לפי מיומנות</h3><div class="level-list">' + skillsHtml + '</div><p class="muted small">כשעוד אין תרגולי המשך, המדדים נשענים על מבדק הרמה.</p></article>' +
+      '<article class="panel wide recommendation"><h3>Your Next Best Action · הצעד הבא שלך</h3><p>' + esc(recommendation()) + '</p><button class="button primary" type="button" data-action="start-recommended-practice">לתרגל עכשיו: ' + esc(skillLabel(weak)) + '</button>' +
+      (weakLesson && !state.course.completed[weakLesson.id] ? ' <button class="button secondary" type="button" data-action="open-course" data-lesson="' + esc(weakLesson.id) + '">לשיעור: ' + esc(weakLesson.title) + '</button>' : '') + '</article>' +
+      coursePanel +
+      '<article class="panel wide"><h3>ביצועים לפי מיומנות</h3><div class="level-list">' + skillsHtml + '</div><p class="muted small">הרמה (1–5) מתעדכנת אחרי כל תשובה. תשובה נכונה לשאלה קשה מעלה אותה, וטעות בשאלה קלה מורידה. כך התרגול נשאר בדיוק ברמה שלך.</p></article>' +
       '<article class="panel"><h3>למידה רציפה</h3><div class="metric">' + streakCount() + '</div><div class="metric-label">ימי פעילות ברצף</div></article>' +
       '<article class="panel"><h3>הדמות והפרופיל שלי</h3><p>בחרו דמות ואביזרים משותפים לשני המסלולים.</p><a class="button secondary" href="dashboard.html#avatar">לעיצוב הדמות והפרופיל</a><p class="muted small">חלק מהאביזרים נפתחים לפי ההתקדמות הכמותית.</p></article>' +
       '<article class="panel"><h3>סימולציות אחרונות</h3><ul class="result-list">' + simRows + '</ul></article></div>';
@@ -770,15 +912,25 @@
     return {beginner:1,intermediate:3,advanced:5}[level] || 3;
   }
 
-  function targetDifficulty(skill) {
-    var base = state.placement && state.placement.stats[skill] ? Math.min(5,state.placement.stats[skill].level) : 3;
-    var recent = state.history.filter(function (entry) { return entry.skill === skill; }).slice(-5);
-    if (recent.length >= 4) {
-      var accuracy = recent.filter(function (entry) { return entry.correct; }).length / recent.length;
-      if (accuracy >= .8) base++;
-      else if (accuracy <= .4) base--;
+  function abilityFor(skill) {
+    if (!state.ability || typeof state.ability !== 'object') state.ability = {};
+    if (typeof state.ability[skill] !== 'number' || !isFinite(state.ability[skill])) {
+      var placed = state.placement && state.placement.stats && state.placement.stats[skill];
+      state.ability[skill] = placed && placed.answered ? Math.max(1,Math.min(5,placed.level)) : 3;
     }
-    return Math.max(1,Math.min(5,base));
+    return state.ability[skill];
+  }
+
+  // Elo-style update: a correct answer on a hard question raises the level a lot; a miss on an easy one lowers it.
+  function updateAbility(skill, difficulty, correct) {
+    if (!skill) return;
+    var ability = abilityFor(skill);
+    var expected = 1 / (1 + Math.exp(-1.3 * (ability - (Number(difficulty) || 3))));
+    state.ability[skill] = Math.max(1,Math.min(5,ability + 0.55 * ((correct ? 1 : 0) - expected)));
+  }
+
+  function targetDifficulty(skill) {
+    return Math.max(1,Math.min(5,Math.round(abilityFor(skill))));
   }
 
   function renderPractice() {
@@ -788,36 +940,50 @@
       '<div class="feedback correct">האתגר היומי הושלם: ' + state.dailyChallenge.answered.length + ' מילים תורגלו. אפשר לחזור עליו מחר.</div>' : '';
     root.innerHTML = '<div class="view-title"><div><h2>תרגול לפי מיומנות</h2><p>הקושי וההמלצה מתעדכנים לפי תשובות קודמות. כל השאלות מקוריות.</p></div></div>' +
       '<section class="panel"><div class="practice-tools"><label>תחום לתרגול <select id="practice-type">' +
-      '<option value="mixed">תרגול מותאם · כל התחומים</option><option value="sentence">השלמת משפטים</option><option value="restatement">ניסוח מחדש</option><option value="reading">הבנת הנקרא</option><option value="grammar">דקדוק בהקשר</option><option value="wordFormation">יצירת מילים</option><option value="vocabulary">בוחן אוצר מילים</option></select></label>' +
+      '<option value="mixed">תרגול מותאם · כל התחומים</option><option value="sentence">השלמת משפטים</option><option value="restatement">ניסוח מחדש</option><option value="reading">הבנת הנקרא</option><option value="grammar">דקדוק בהקשר</option><option value="wordFormation">יצירת מילה</option><option value="listening">הבנת הנשמע · הקראה</option><option value="vocabulary">בוחן אוצר מילים</option></select></label>' +
       '<label>סוג בוחן מילים <select id="practice-vocab-mode"><option value="en-he">אנגלית לעברית</option><option value="he-en">עברית לאנגלית</option><option value="synonym">מילים נרדפות</option><option value="fill">השלמת מילה במשפט</option><option value="context">משמעות בהקשר</option><option value="mixed">אתגר משולב</option><option value="daily">אתגר יומי · 10 מילים</option></select></label>' +
       '<button class="button primary" type="button" data-action="next-practice">' + (activePractice ? 'שאלה חדשה' : 'התחלת תרגול') + '</button></div>' +
       (readingPassageId ? '<p class="notice">מתרגלים שאלות על הקטע שנבחר. כדי לחזור לכל השאלות בחרו תחום אחר בתפריט.</p>' : '') +
       '<p class="muted small">התחום המומלץ כרגע: ' + esc(skillLabel(getWeakSkill())) + ' · רמת קושי מותאמת: ' + esc(levelNames[targetDifficulty(getWeakSkill())] || 'בינונית') + '</p>' +
       (activeHtml || dailySummary || '<div class="empty-state">בחרו תחום והתחילו. התשובות והזמן לכל שאלה יישמרו בהיסטוריה האישית.</div>') + '</section>' +
-      '<section class="panel"><h3>תרגול הבנת הנשמע · ניסיוני</h3><p>אין בקובץ הזה אודיו. הפעילות הבאה מבוססת על תמליל כתוב בלבד ואינה תרגול האזנה אמיתי.</p>' +
-      (listeningOpen ? listeningMarkup() : '<button class="button secondary" type="button" data-action="open-listening">פתיחת פעילות תמליל</button>') + '</section>' +
-      '<section class="panel"><h3>כתיבה · ניסיוני ולא חלק ממיומנויות המבדק</h3><p>הכתיבה נשמרת בדפדפן. המשוב כאן הוא בדיקות מבניות בסיסיות בלבד — הוא אינו בודק דקדוק כמו מורה או שירות AI.</p>' +
-      '<label for="writing-draft">Write a short response: How can cities make public spaces more useful?</label><textarea id="writing-draft" class="write-box" dir="ltr" placeholder="Write 4–6 sentences in English…">' + esc(state.writingDraft || '') + '</textarea>' +
-      '<div class="practice-tools"><button class="button secondary" type="button" data-action="analyze-writing">בדיקת מבנה בסיסית</button><span id="writing-feedback" class="muted small"></span></div></section>';
+      '<section class="panel"><h3>הבנת הנשמע</h3><p>השלמת קטע שמע ושאלות על הרצאה או שיחה, כמו בפרקים הניסיוניים ובבחינה של 2027. הדפדפן מקריא את הקטעים, והתמליל נחשף רק אחרי שעונים.</p>' +
+      '<button class="button secondary" type="button" data-action="start-listening-practice">להתחיל תרגול האזנה</button></section>' +
+      '<section class="panel" id="writing-panel"><h3>מטלת כתיבה · 90–120 מילים ב־12 דקות</h3><p>הטיוטה נשמרת בדפדפן. הבדיקה כאן מבנית בלבד: אורך, משפטים, מילות קישור ואותיות גדולות. היא לא מחליפה בדיקת דקדוק של מורה. התבנית ורשימת הבדיקה נמצאות בשיעור "מטלת הכתיבה" בקורס.</p>' +
+      '<label for="writing-draft" class="english-text writing-topic">' + esc(writingTopic()) + '</label><textarea id="writing-draft" class="write-box" dir="ltr" placeholder="Write 90–120 words in English…">' + esc(state.writingDraft || '') + '</textarea>' +
+      '<div class="practice-tools"><span id="writing-count" class="pill">' + writingWordCount(state.writingDraft || '') + ' מילים</span><button class="button secondary" type="button" data-action="analyze-writing">בדיקה מבנית</button><span id="writing-feedback" class="muted small"></span></div></section>';
     document.getElementById('practice-type').value = practiceType;
     document.getElementById('practice-vocab-mode').value = vocabMode;
   }
 
   function practiceQuestionMarkup(q) {
     if (!q) return '';
-    var passage = q.passage ? '<blockquote class="question-passage">' + esc(q.passage) + '</blockquote>' : '';
-    var options = q.options.map(function (option,index) {
-      var selected = activePractice.selected === index;
-      var disabled = activePractice.answered ? ' disabled' : '';
-      return '<li><button class="option-button" type="button" data-practice-answer="' + index + '" aria-pressed="' + selected + '"' + disabled + '><span class="option-letter">' + String.fromCharCode(65 + index) + '</span><span class="option-text" dir="auto">' + esc(option) + '</span></button></li>';
-    }).join('');
-    var feedback = activePractice.answered ?
-      '<p class="feedback ' + (activePractice.correct ? 'correct' : 'incorrect') + '">' +
-      (activePractice.correct ? 'נכון. ' : 'תשובה נכונה: ' + esc(q.options[q.answer]) + '. ') + esc(q.explanation) + '</p>' : '';
-    return '<article class="question-card practice-question">' + passage + '<p class="question-prompt english-text">' + esc(q.prompt) + '</p>' +
-      '<ol class="options">' + options + '</ol>' + feedback +
+    var passage = q.passage && q.type !== 'listening' ? '<blockquote class="question-passage">' + esc(q.passage) + '</blockquote>' : '';
+    var audio = audioTurns(q).length ? audioMarkup(q,activePractice.answered) : '';
+    var answerArea;
+    if (isTyped(q)) {
+      answerArea = '<div class="typed-answer"><label for="typed-answer" class="sr-only">התשובה שלך</label><input id="typed-answer" type="text" dir="ltr" autocomplete="off" autocapitalize="off" spellcheck="false" value="' + esc(activePractice.typed || '') + '"' + (activePractice.answered ? ' disabled' : '') + ' placeholder="type one word"></div>';
+    } else {
+      answerArea = '<ol class="options">' + q.options.map(function (option,index) {
+        var selected = activePractice.selected === index;
+        var disabled = activePractice.answered ? ' disabled' : '';
+        return '<li><button class="option-button" type="button" data-practice-answer="' + index + '" aria-pressed="' + selected + '"' + disabled + '><span class="option-letter">' + (index + 1) + '</span><span class="option-text" dir="auto">' + esc(option) + '</span></button></li>';
+      }).join('') + '</ol>';
+    }
+    var feedback = '';
+    if (activePractice.answered) {
+      var correctText = isTyped(q) ? q.accepted.join(' / ') : q.options[q.answer];
+      var caseNote = activePractice.typedResult === 'case' ? 'המילה נכונה, אבל האותיות הגדולות לא: בבחינה תשובה כזו לא מתקבלת. ' : '';
+      feedback = '<div class="feedback ' + (activePractice.correct ? 'correct' : 'incorrect') + '"><p>' +
+        (activePractice.correct ? 'נכון. ' : caseNote + 'תשובה נכונה: <bdi dir="ltr">' + esc(correctText) + '</bdi>. ') + esc(q.explanation) + '</p>' + trapsMarkup(q) + '</div>' +
+        (activePractice.levelChange ? '<p class="level-change ' + activePractice.levelChange + '">' + (activePractice.levelChange === 'up' ?
+          '▲ עליתם רמה ב' + esc(skillLabel(q.skill)) + ': מעכשיו השאלות ברמה ' + activePractice.levelAfter + ' מתוך 5.' :
+          '▼ הרמה ב' + esc(skillLabel(q.skill)) + ' ירדה ל־' + activePractice.levelAfter + ' מתוך 5, כדי לחזק את היסודות.') + '</p>' : '');
+    }
+    var ready = isTyped(q) ? true : activePractice.selected !== null;
+    return '<article class="question-card practice-question"><div class="question-meta"><span class="tag">' + esc(skillLabel(q.skill)) + '</span><span class="tag">רמה ' + esc(q.difficulty) + '</span>' + (activePractice.review ? '<span class="tag review-tag">חזרה על טעות</span>' : '') + (q.category ? '<span class="tag">' + esc({vocabulary:'משמעות',connector:'מילת קישור',phrase:'צירוף'}[q.category] || q.category) + '</span>' : '') + '</div>' +
+      audio + passage + promptMarkup(q) + answerArea + feedback +
       '<div class="question-actions">' + (activePractice.answered ? '<button class="button primary" type="button" data-action="next-practice">לשאלה הבאה</button>' :
-      '<button class="button primary" type="button" data-action="submit-practice" ' + (activePractice.selected === null ? 'disabled' : '') + '>בדיקת תשובה</button>') + '</div></article>';
+      '<button class="button primary" type="button" data-action="submit-practice" ' + (ready ? '' : 'disabled') + '>בדיקת תשובה</button>') + '</div></article>';
   }
 
   function nextPracticeQuestion() {
@@ -852,14 +1018,46 @@
       if (word) q = createWordQuiz(word,vocabMode === 'daily' ? 'en-he' : vocabMode);
     } else {
       var pool = content.questions.filter(function (entry) {
+        if (practiceType === 'listening') return entry.type === 'listening' && audioTurns(entry).length;
         return entry.type !== 'listening' && (practiceType === 'mixed' || entry.type === practiceType) &&
           (!readingPassageId || entry.passage === content.passages[readingPassageId]);
       });
+      var previous = activePractice && activePractice.question;
+      if (practiceType === 'listening' && previous && previous.group) {
+        var sibling = pool.filter(function (entry) { return entry.group === previous.group && entry.id > previous.id; })[0];
+        if (sibling) {
+          activePractice = {question:sibling,selected:null,answered:false,startedAt:Date.now()};
+          stopAudio();
+          renderPractice();
+          return;
+        }
+      }
+      if (practiceType === 'listening') {
+        pool = pool.filter(function (entry) {
+          return !entry.group || !pool.some(function (other) { return other.group === entry.group && other.id < entry.id; });
+        });
+      }
       if (practiceType === 'mixed') {
         var weak = getWeakSkill();
         var weakPool = pool.filter(function (entry) { return entry.skill === weak; });
         if (weakPool.length) pool = weakPool;
       }
+      var last = {};
+      state.history.forEach(function (entry,index) { last[entry.id] = {correct:entry.correct,index:index}; });
+      var reviewDue = pool.filter(function (entry) {
+        var seen = last[entry.id];
+        return seen && !seen.correct && state.history.length - seen.index >= 6 && !practiceSeen[entry.id];
+      });
+      if (reviewDue.length && practiceType !== 'listening' && Math.random() < 0.35) {
+        var reviewPick = shuffle(reviewDue)[0];
+        practiceSeen[reviewPick.id] = true;
+        activePractice = {question:reviewPick,selected:null,answered:false,startedAt:Date.now(),review:true};
+        stopAudio();
+        renderPractice();
+        return;
+      }
+      var notMastered = pool.filter(function (entry) { return !(last[entry.id] && last[entry.id].correct); });
+      if (notMastered.length) pool = notMastered;
       var recentIds = state.history.slice(-8).map(function (entry) { return entry.id; });
       var available = pool.filter(function (entry) { return !practiceSeen[entry.id] && recentIds.indexOf(entry.id) === -1; });
       if (!available.length) available = pool.filter(function (entry) { return !practiceSeen[entry.id]; });
@@ -882,15 +1080,33 @@
       return;
     }
     activePractice = {question:q,selected:null,answered:false,startedAt:Date.now()};
+    stopAudio();
     renderPractice();
   }
 
   function submitPractice() {
-    if (!activePractice || activePractice.answered || activePractice.selected === null) return;
+    if (!activePractice || activePractice.answered) return;
     var q = activePractice.question;
-    var correct = activePractice.selected === q.answer;
+    var correct;
+    var selectedText;
+    if (isTyped(q)) {
+      var field = document.getElementById('typed-answer');
+      activePractice.typed = field ? field.value : (activePractice.typed || '');
+      if (!activePractice.typed.trim()) {
+        if (field) field.focus();
+        return;
+      }
+      activePractice.typedResult = typedResult(q,activePractice.typed);
+      correct = activePractice.typedResult === 'correct';
+      selectedText = activePractice.typed.trim();
+    } else {
+      if (activePractice.selected === null) return;
+      correct = activePractice.selected === q.answer;
+      selectedText = q.options[activePractice.selected];
+    }
     activePractice.answered = true;
     activePractice.correct = correct;
+    var levelBefore = targetDifficulty(q.skill);
     var elapsed = Date.now() - activePractice.startedAt;
     recordAnswer({
       id:q.id,
@@ -898,11 +1114,14 @@
       type:q.type,
       difficulty:q.difficulty,
       correct:correct,
-      selected:q.options[activePractice.selected],
+      selected:selectedText,
       elapsed:elapsed,
       terms:q.terms || [],
       at:Date.now()
     });
+    var levelAfter = targetDifficulty(q.skill);
+    activePractice.levelChange = levelAfter > levelBefore ? 'up' : levelAfter < levelBefore ? 'down' : '';
+    activePractice.levelAfter = levelAfter;
     if (q.wordId) rateWord(q.wordId,correct ? 'known' : 'difficult');
     if (q.wordId && vocabMode === 'daily' && state.dailyChallenge) {
       if (state.dailyChallenge.answered.indexOf(q.wordId) === -1) state.dailyChallenge.answered.push(q.wordId);
@@ -912,22 +1131,29 @@
   }
 
   function recordAnswer(entry) {
+    updateAbility(entry.skill,entry.difficulty,entry.correct);
     state.history.push(entry);
     if (state.history.length > 10000) state.history.splice(0,state.history.length - 10000);
     touchActivity();
     saveState();
   }
 
-  function listeningMarkup() {
-    var q = questionById('listen01');
-    var options = q.options.map(function (option,index) {
-      return '<li><button class="option-button" type="button" data-listening-answer="' + index + '" aria-pressed="' + (listeningChoice === index) + '"' + (listeningAnswered ? ' disabled' : '') + '><span class="option-letter">' + String.fromCharCode(65 + index) + '</span><span class="option-text" dir="auto">' + esc(option) + '</span></button></li>';
-    }).join('');
-    var feedback = listeningAnswered ? '<p class="feedback ' + (listeningChoice === q.answer ? 'correct' : 'incorrect') + '">' +
-      (listeningChoice === q.answer ? 'נכון. ' : 'תשובה נכונה: ' + esc(q.options[q.answer]) + '. ') + esc(q.explanation) + '</p>' : '';
-    return '<div class="question-card"><p class="tag">תמליל כתוב בלבד · אין אודיו</p><blockquote class="question-passage">' + esc(q.passage) + '</blockquote>' +
-      '<p class="question-prompt english-text">' + esc(q.prompt) + '</p><ol class="options">' + options + '</ol>' + feedback +
-      '<div class="question-actions"><button class="button primary" type="button" data-action="submit-listening" ' + (listeningAnswered || listeningChoice === null ? 'disabled' : '') + '>בדיקת תשובה</button></div></div>';
+  var writingTopics = [
+    'Should governments fund programs that encourage people to exercise? Explain your position.',
+    'Is it better to study at home or in a library? Explain your choice.',
+    'Should university courses be offered only online? Support your view with reasons.',
+    'What is one skill that every young adult should learn? Explain why.',
+    'Do smartphones help or harm students? Explain your opinion.',
+    'Should cities invest more in public transportation than in roads? Explain your view.'
+  ];
+
+  function writingTopic() {
+    var day = Math.floor(Date.now() / 86400000);
+    return writingTopics[day % writingTopics.length];
+  }
+
+  function writingWordCount(text) {
+    return text ? (text.match(/[A-Za-z]+(?:['’-][A-Za-z]+)*/g) || []).length : 0;
   }
 
   function analyzeWriting() {
@@ -936,28 +1162,51 @@
     if (!field || !feedback) return;
     state.writingDraft = field.value;
     var text = field.value.trim();
-    var words = text ? text.match(/[A-Za-z]+(?:['’-][A-Za-z]+)*/g) || [] : [];
-    var sentences = text ? text.split(/[.!?]+/).filter(function (part) { return part.trim(); }).length : 0;
-    var connectors = ['however','therefore','although','because','moreover','for example','in addition'];
+    var count = writingWordCount(text);
+    var sentences = text ? text.split(/[.!?]+/).filter(function (part) { return part.trim(); }) : [];
+    var connectors = ['however','therefore','although','because','moreover','furthermore','for example','for instance','in addition','as a result','consequently','nevertheless','on the other hand','in my opinion','first','second','finally','while','whereas','despite'];
     var matchedConnectors = connectors.filter(function (word) { return new RegExp('\\b' + word.replace(/ /g,'\\s+') + '\\b','i').test(text); });
+    var lowerI = (text.match(/(^|[^A-Za-z'’])i(?=[^A-Za-z]|$)/g) || []).length;
+    var lowerStarts = sentences.filter(function (part) { return /^\s*[a-z]/.test(part); }).length;
+    var veryCount = (text.match(/\bvery\b/gi) || []).length;
     var usedWords = content.words.filter(function (word) { return new RegExp('\\b' + word.word.replace(/[.*+?^${}()|[\]\\]/g,'\\$&') + '\\b','i').test(text); });
     var notes = [];
-    notes.push(words.length >= 35 ? 'יש תשובה מפותחת (' + words.length + ' מילים).' : 'נסו להרחיב את התשובה לכ־35 מילים לפחות; כרגע יש ' + words.length + '.');
-    notes.push(sentences >= 3 ? 'יש כמה משפטים.' : 'נסו לכתוב לפחות 3 משפטים שלמים.');
-    notes.push(matchedConnectors.length ? 'נמצא קישור בין רעיונות: ' + matchedConnectors.join(', ') + '.' : 'אפשר להוסיף connector כגון however או therefore.');
-    notes.push(usedWords.length ? 'זוהו מילים מאוצר המילים: ' + usedWords.slice(0,5).map(function (word) { return word.word; }).join(', ') + '.' : 'לא זוהו עדיין מילים ממאגר אוצר המילים.');
+    notes.push(count < 90 ? 'אורך: ' + count + ' מילים. במטלה הרשמית צריך 90–120 מילים, אז חסרות עוד ' + (90 - count) + '.' :
+      count > 120 ? 'אורך: ' + count + ' מילים, יותר מהמקסימום של 120. קצרו.' : 'אורך: ' + count + ' מילים, בתוך הטווח של 90–120.');
+    notes.push(sentences.length >= 5 ? 'יש ' + sentences.length + ' משפטים.' : 'כדאי לכתוב 5–7 משפטים: עמדה, שתי סיבות, דוגמה וסיכום.');
+    notes.push(matchedConnectors.length >= 3 ? 'מילות קישור: ' + matchedConnectors.join(', ') + '.' : 'הוסיפו מילות קישור (נמצאו ' + matchedConnectors.length + '), למשל moreover, however או therefore.');
+    if (lowerI) notes.push('נמצאה i קטנה ' + lowerI + ' פעמים. את I כותבים תמיד באות גדולה.');
+    if (lowerStarts) notes.push(lowerStarts + ' משפטים מתחילים באות קטנה.');
+    if (veryCount >= 2) notes.push('המילה very מופיעה ' + veryCount + ' פעמים. נסו מילה חזקה יותר, למשל crucial במקום very important.');
+    notes.push(usedWords.length ? 'מילים מהמאגר: ' + usedWords.slice(0,6).map(function (word) { return word.word; }).join(', ') + '.' : 'נסו לשלב מילים אקדמיות מהמאגר.');
     feedback.textContent = notes.join(' ');
     touchActivity();
     saveState();
   }
 
-  function chooseSimulationQuestions(type, count, used) {
+  function chooseSimulationQuestions(type, count, used, level) {
     var pool = content.questions.filter(function (question) {
-      return question.type === type && used.indexOf(question.id) === -1;
+      return question.type === type && !isTyped(question) && used.indexOf(question.id) === -1;
     });
+    var target = function (question) { return level || targetDifficulty(question.skill); };
     pool.sort(function (a,b) {
-      return Math.abs(a.difficulty - targetDifficulty(a.skill)) - Math.abs(b.difficulty - targetDifficulty(b.skill));
+      return Math.abs(a.difficulty - target(a)) - Math.abs(b.difficulty - target(b));
     });
+    if (type === 'reading') {
+      // Keep the real format: one passage, all of its questions.
+      var byPassage = {};
+      pool.forEach(function (question) { (byPassage[question.passage] = byPassage[question.passage] || []).push(question); });
+      var passagesRanked = Object.keys(byPassage).filter(function (key) { return byPassage[key].length >= count; }).sort(function (a,b) {
+        var avg = function (key) { return byPassage[key].reduce(function (sum,q) { return sum + q.difficulty; },0) / byPassage[key].length; };
+        return Math.abs(avg(a) - (level || 3)) - Math.abs(avg(b) - (level || 3));
+      });
+      if (passagesRanked.length) {
+        var pickedPassage = shuffle(passagesRanked.slice(0,2))[0];
+        var set = byPassage[pickedPassage].slice(0,count);
+        set.forEach(function (question) { used.push(question.id); });
+        return set.map(function (question) { return question.id; });
+      }
+    }
     var chosen = shuffle(pool.slice(0,Math.min(pool.length,Math.max(count,Math.min(count + 3,pool.length))))).slice(0,count);
     if (chosen.length < count) {
       var repeatable = content.questions.filter(function (question) { return question.type === type; });
@@ -975,19 +1224,23 @@
       var sectionConfig = {sentence:{count:4,seconds:4 * 60,title:'השלמת משפטים'},reading:{count:5,seconds:15 * 60,title:'הבנת הנקרא'},restatement:{count:3,seconds:6 * 60,title:'ניסוח מחדש'}}[sectionType];
       sections = [{title:sectionConfig.title + ' · פרק תרגול',type:sectionType,questionIds:chooseSimulationQuestions(sectionType,sectionConfig.count,used),duration:sectionConfig.seconds}];
     } else {
+      // Like the real exam: the first section is medium; each later section is picked from performance so far.
       sections = [
-        {title:'השלמת משפטים · פרק 1',type:'sentence',questionIds:chooseSimulationQuestions('sentence',4,used),duration:4 * 60},
-        {title:'השלמת משפטים · פרק 2',type:'sentence',questionIds:chooseSimulationQuestions('sentence',4,used),duration:4 * 60},
-        {title:'הבנת הנקרא',type:'reading',questionIds:chooseSimulationQuestions('reading',5,used),duration:15 * 60},
-        {title:'ניסוח מחדש · פרק 1',type:'restatement',questionIds:chooseSimulationQuestions('restatement',3,used),duration:6 * 60},
-        {title:'ניסוח מחדש · פרק 2',type:'restatement',questionIds:chooseSimulationQuestions('restatement',3,used),duration:6 * 60},
-        {title:'השלמת משפטים · פרק 3',type:'sentence',questionIds:chooseSimulationQuestions('sentence',4,used),duration:4 * 60}
+        {title:'השלמת משפטים · פרק 1',type:'sentence',questionIds:chooseSimulationQuestions('sentence',4,used,3),duration:4 * 60,level:3},
+        {title:'השלמת משפטים · פרק 2',type:'sentence',questionIds:[],count:4,pending:true,duration:4 * 60},
+        {title:'הבנת הנקרא',type:'reading',questionIds:[],count:5,pending:true,duration:15 * 60},
+        {title:'ניסוח מחדש · פרק 1',type:'restatement',questionIds:[],count:3,pending:true,duration:6 * 60},
+        {title:'ניסוח מחדש · פרק 2',type:'restatement',questionIds:[],count:3,pending:true,duration:6 * 60},
+        {title:'השלמת משפטים · פרק 3',type:'sentence',questionIds:[],count:4,pending:true,duration:4 * 60}
       ];
       if (numberOfSections === 7) {
-        sections.push(experimentalSection(experiment,11 * 60));
+        sections.push(experimentalSection('writing',used));
       } else {
-        sections.push(experimentalSection('listening',5.5 * 60));
-        sections.push(experimentalSection('writing',5.5 * 60));
+        var types = ['continuation','lecture','grammar','wordFormation'];
+        for (var extra = 0; extra < 2; extra++) {
+          var picked = types.indexOf(experiment) !== -1 ? experiment : types[Math.floor(Math.random() * types.length)];
+          sections.push(experimentalSection(picked,used));
+        }
       }
     }
     var active = {
@@ -1001,6 +1254,8 @@
       sectionStartedAt:Date.now(),
       questionElapsed:{},
       deadline:mode === 'timed' ? Date.now() + sections[0].duration * 1000 : 0,
+      level:3,
+      levelPath:typeof numberOfSections === 'string' ? null : [3],
       numberOfSections:numberOfSections,
       experiment:experiment
     };
@@ -1009,11 +1264,38 @@
     renderSimulation();
   }
 
-  function experimentalSection(type,duration) {
+  function experimentalSection(type,used) {
     if (type === 'writing') {
-      return {title:'פרק ניסיוני · כתיבה',type:'writing',questionIds:[],duration:duration};
+      return {title:'פרק ניסיוני · מטלת כתיבה',type:'writing',questionIds:[],duration:12 * 60,experimental:true,topic:writingTopic()};
     }
-    return {title:'פרק ניסיוני · תמליל הבנת הנשמע',type:'listening',questionIds:['listen01'],duration:duration};
+    var fresh = function (entry) { return used.indexOf(entry.id) === -1; };
+    var ids = [];
+    if (type === 'lecture') {
+      ['short','medium','long'].forEach(function (length) {
+        var groups = {};
+        content.questions.filter(function (entry) { return entry.format === 'lecture' && entry.length === length && fresh(entry); }).forEach(function (entry) {
+          (groups[entry.group] = groups[entry.group] || []).push(entry);
+        });
+        var keys = shuffle(Object.keys(groups));
+        if (keys.length) ids = ids.concat(groups[keys[0]].sort(function (a,b) { return a.id < b.id ? -1 : 1; }).map(function (entry) { return entry.id; }));
+      });
+    } else {
+      var matcher = {
+        continuation:function (entry) { return entry.format === 'continuation'; },
+        grammar:function (entry) { return entry.type === 'grammar'; },
+        wordFormation:function (entry) { return isTyped(entry); }
+      }[type];
+      if (matcher) ids = shuffle(content.questions.filter(function (entry) { return matcher(entry) && fresh(entry); })).slice(0,4).map(function (entry) { return entry.id; });
+    }
+    if (!ids.length) return experimentalSection('writing',used);
+    ids.forEach(function (id) { used.push(id); });
+    var meta = {
+      continuation:{title:'פרק ניסיוני · השלמת קטע שמע',duration:4 * 60},
+      lecture:{title:'פרק ניסיוני · הרצאה/שיחה ושאלות',duration:7 * 60},
+      grammar:{title:'פרק ניסיוני · דקדוק בהקשר',duration:4 * 60},
+      wordFormation:{title:'פרק ניסיוני · יצירת מילה',duration:3 * 60}
+    }[type];
+    return {title:meta.title,type:type,questionIds:ids,duration:meta.duration,experimental:true};
   }
 
   function currentSimulationSection() {
@@ -1031,12 +1313,12 @@
     if (!active) {
       root.innerHTML = '<div class="view-title"><div><h2>סימולציות תרגול</h2><p>תרגול מדורג, מתוזמן או ללא הגבלת זמן. התוצאות הן אישיות ואינן ציון רשמי.</p></div></div>' +
         '<section class="panel"><h3>לפני שמתחילים</h3><p>הסימולציה כוללת 6 פרקי תרגול עיקריים ופרק ניסיוני אחד או שניים. השאלות מקוריות.</p>' +
-        '<p class="notice">הזמנים המוצגים הם הגדרות תרגול על בסיס המסגרת שבבקשתך, ולא הצהרה על זמן רשמי עדכני לכל פרק. מאל״ו מציין שהבחינה אורכת כ־50 דקות וכוללת 7–8 פרקים; המבנה עשוי להשתנות.</p>' +
+        '<p class="notice">המבנה והזמנים כמו בבחינה לפי מאל״ו: 4 ו־4 דקות להשלמת משפטים, 15 לקטע הקריאה, 6 ו־6 לניסוח מחדש ו־4 להשלמת משפטים. אחריהם שני פרקים ניסיוניים, או מטלת כתיבה אחת של 12 דקות. הפרקים הניסיוניים מוצגים בנפרד בתוצאות, כי בבחינה הם רק בונוס של עד 2 נקודות.</p>' +
         '<div class="simulation-tools"><label>מצב אימון<select id="sim-kind"><option value="full">סימולציה מלאה · 7 או 8 פרקים</option><option value="section">תרגול פרק יחיד</option></select></label>' +
         '<label id="sim-section-select" hidden>תחום הפרק היחיד<select id="sim-section-type"><option value="sentence">השלמת משפטים</option><option value="reading">הבנת הנקרא</option><option value="restatement">ניסוח מחדש</option></select></label>' +
           '<label>מצב זמן<select id="sim-mode"><option value="timed">מתוזמנת</option><option value="untimed">ללא הגבלת זמן</option></select></label>' +
-        '<label id="sim-number-select">מספר פרקים בסימולציה<select id="sim-sections"><option value="7">7 פרקים</option><option value="8">8 פרקים</option></select></label>' +
-        '<label id="sim-experiment-select">פרק ניסיוני (ב־7 פרקים)<select id="sim-experiment"><option value="writing">כתיבה ניסיונית</option><option value="listening">תמליל · לא אודיו</option></select></label>' +
+        '<label id="sim-number-select">מספר פרקים בסימולציה<select id="sim-sections"><option value="8">8 פרקים · שני פרקים ניסיוניים</option><option value="7">7 פרקים · מטלת כתיבה</option></select></label>' +
+        '<label id="sim-experiment-select">סוג הפרקים הניסיוניים<select id="sim-experiment"><option value="random">אקראי, כמו בבחינה</option><option value="continuation">השלמת קטע שמע</option><option value="lecture">הרצאה/שיחה ושאלות</option><option value="grammar">דקדוק בהקשר</option><option value="wordFormation">יצירת מילה (הקלדה)</option></select></label>' +
         '<button class="button primary" type="button" data-action="start-simulation">התחלת סימולציה</button></div></section>' +
         (state.simulations.length ? '<section class="panel"><h3>תוצאות קודמות</h3><ul class="result-list">' + state.simulations.slice().reverse().slice(0,5).map(function (sim) { return '<li>' + formatDate(sim.at) + ' · ' + sim.correct + '/' + sim.total + ' תשובות נכונות</li>'; }).join('') + '</ul></section>' : '');
       return;
@@ -1048,19 +1330,22 @@
     var progress = '<div class="sim-status"><span>פרק ' + (active.sectionIndex + 1) + ' מתוך ' + active.sections.length + ' · ' + esc(section.title) + '</span>' + timerHtml + '</div>';
     var body;
     if (section.type === 'writing') {
-      body = '<article class="question-card"><p class="tag">כתיבה ניסיונית · ללא ציון אוטומטי</p><p class="question-prompt">Write a short response: Should cities invest more in public libraries? Support your view with reasons.</p>' +
-        '<textarea id="sim-writing" class="write-box" dir="ltr" placeholder="Write your response in English…">' + esc(active.writingDraft || '') + '</textarea>' +
-        '<p class="muted small">הטיוטה נשמרת בתוך הסימולציה. אין כאן בדיקת דקדוק אוטומטית.</p></article>';
-    } else if (section.type === 'listening') {
-      var listen = questionById('listen01');
-      body = '<article class="question-card"><p class="tag">ניסיוני · תמליל כתוב בלבד, לא האזנה</p><blockquote class="question-passage">' + esc(listen.passage) + '</blockquote>' +
-        '<p class="question-prompt english-text">' + esc(listen.prompt) + '</p><ol class="options">' + simulationOptions(listen,active.answers[listen.id]) + '</ol></article>';
+      body = '<article class="question-card"><p class="tag">מטלת כתיבה ניסיונית · 90–120 מילים · ללא ציון אוטומטי</p><p class="question-prompt english-text">' + esc(section.topic || writingTopic()) + '</p>' +
+        '<textarea id="sim-writing" class="write-box" dir="ltr" placeholder="Write 90–120 words in English…">' + esc(active.writingDraft || '') + '</textarea>' +
+        '<p class="muted small"><span id="sim-writing-count" class="pill">' + writingWordCount(active.writingDraft || '') + ' מילים</span> הטיוטה נשמרת בתוך הסימולציה.</p></article>';
     } else {
       var qid = section.questionIds[active.questionIndex];
       var question = questionById(qid);
+      var answerArea = '';
+      if (question && isTyped(question)) {
+        answerArea = '<div class="typed-answer"><label for="sim-typed" class="sr-only">התשובה שלך</label><input id="sim-typed" type="text" dir="ltr" autocomplete="off" autocapitalize="off" spellcheck="false" data-qid="' + esc(qid) + '" value="' + esc(active.answers[qid] || '') + '" placeholder="type one word"></div>';
+      } else if (question) {
+        answerArea = '<ol class="options">' + simulationOptions(question,active.answers[qid]) + '</ol>';
+      }
       body = question ? '<article class="question-card"><div class="question-meta"><span class="tag">' + esc(skillLabel(question.skill)) + '</span><span class="tag">שאלה ' + (active.questionIndex + 1) + ' מתוך ' + section.questionIds.length + '</span></div>' +
-        (question.passage ? '<blockquote class="question-passage">' + esc(question.passage) + '</blockquote>' : '') +
-        '<p class="question-prompt english-text">' + esc(question.prompt) + '</p><ol class="options">' + simulationOptions(question,active.answers[qid]) + '</ol></article>' :
+        (audioTurns(question).length ? audioMarkup(question,false) : '') +
+        (question.passage && question.type !== 'listening' ? '<blockquote class="question-passage">' + esc(question.passage) + '</blockquote>' : '') +
+        promptMarkup(question) + answerArea + '</article>' :
         '<div class="empty-state">השאלה אינה זמינה בסביבה המקומית.</div>';
     }
     var nav = section.questionIds.length > 1 ? '<div class="sim-nav" aria-label="ניווט בשאלות בפרק">' + section.questionIds.map(function (id,index) {
@@ -1073,7 +1358,7 @@
       '<button class="button secondary" type="button" data-action="sim-next-question" ' + (active.questionIndex >= section.questionIds.length - 1 || !section.questionIds.length ? 'disabled' : '') + '>שאלה הבאה</button>' +
       '<button class="button primary" type="button" data-action="advance-simulation">' + sectionButton + '</button></div>';
     if (section.type !== 'writing') {
-      active.currentQuestionId = section.type === 'listening' ? 'listen01' : section.questionIds[active.questionIndex];
+      active.currentQuestionId = section.questionIds[active.questionIndex];
       active.currentQuestionStartedAt = Date.now();
     }
     if (active.mode === 'timed') {
@@ -1084,7 +1369,7 @@
 
   function simulationOptions(question,selected) {
     return question.options.map(function (option,index) {
-      return '<li><button class="option-button" type="button" data-sim-answer="' + index + '" aria-pressed="' + (selected === index) + '"><span class="option-letter">' + String.fromCharCode(65 + index) + '</span><span class="option-text" dir="auto">' + esc(option) + '</span></button></li>';
+      return '<li><button class="option-button" type="button" data-sim-answer="' + index + '" aria-pressed="' + (selected === index) + '"><span class="option-letter">' + (index + 1) + '</span><span class="option-text" dir="auto">' + esc(option) + '</span></button></li>';
     }).join('');
   }
 
@@ -1103,8 +1388,8 @@
     var active = state.activeSimulation;
     var section = currentSimulationSection();
     if (!active || !section) return;
-    var id = section.type === 'listening' ? 'listen01' : section.questionIds[active.questionIndex];
     if (section.type === 'writing') return;
+    var id = section.questionIds[active.questionIndex];
     accumulateSimulationQuestionTime();
     active.answers[id] = index;
     saveState();
@@ -1133,7 +1418,28 @@
       if (field) active.writingDraft = field.value;
     }
     if (active.sectionIndex >= active.sections.length - 1) return finishSimulation();
+    var finished = active.sections[active.sectionIndex];
+    if (finished && !finished.experimental && finished.questionIds.length && active.levelPath) {
+      var right = finished.questionIds.filter(function (id) {
+        var q = questionById(id);
+        return q && active.answers[id] === q.answer;
+      }).length;
+      var accuracy = right / finished.questionIds.length;
+      var level = active.level || 3;
+      if (accuracy >= .75) level++;
+      else if (accuracy <= .34) level--;
+      active.level = Math.max(1,Math.min(5,level));
+    }
     active.sectionIndex++;
+    var upcoming = active.sections[active.sectionIndex];
+    if (upcoming.pending) {
+      var usedIds = [];
+      active.sections.forEach(function (section) { usedIds = usedIds.concat(section.questionIds); });
+      upcoming.questionIds = chooseSimulationQuestions(upcoming.type,upcoming.count,usedIds,active.level);
+      upcoming.level = active.level;
+      upcoming.pending = false;
+      active.levelPath.push(active.level);
+    }
     active.questionIndex = 0;
     active.sectionStartedAt = Date.now();
     active.deadline = active.mode === 'timed' ? Date.now() + active.sections[active.sectionIndex].duration * 1000 : 0;
@@ -1149,22 +1455,25 @@
     }
     var active = state.activeSimulation;
     if (!active) return;
-    var result = {at:Date.now(),mode:active.mode,sections:active.sections.length,correct:0,total:0,bySkill:{},wrong:[],duration:Date.now() - active.startedAt,writing:active.writingDraft || ''};
+    var result = {at:Date.now(),mode:active.mode,sections:active.sections.length,correct:0,total:0,bySkill:{},wrong:[],experimental:{correct:0,total:0},levelPath:active.levelPath || null,duration:Date.now() - active.startedAt,writing:active.writingDraft || ''};
     active.sections.forEach(function (section) {
       section.questionIds.forEach(function (id) {
         var q = questionById(id);
         if (!q) return;
         var selected = active.answers[id];
-        var correct = selected === q.answer;
-        result.total++;
-        if (correct) result.correct++;
+        var typed = isTyped(q);
+        var correct = typed ? typedResult(q,selected) === 'correct' : selected === q.answer;
+        var tally = section.experimental ? result.experimental : result;
+        tally.total++;
+        if (correct) tally.correct++;
         result.bySkill[q.skill] = result.bySkill[q.skill] || {correct:0,total:0};
         result.bySkill[q.skill].total++;
         if (correct) result.bySkill[q.skill].correct++;
-        else result.wrong.push({id:id,selected:selected,answer:q.answer});
+        else result.wrong.push({id:id,selected:selected,answer:q.answer,experimental:!!section.experimental});
+        updateAbility(q.skill,q.difficulty,correct);
         state.history.push({
           id:id,skill:q.skill,type:q.type,difficulty:q.difficulty,correct:correct,
-          selected:selected === undefined ? null : q.options[selected],elapsed:active.questionElapsed[id] || 0,terms:q.terms || [],at:Date.now()
+          selected:selected === undefined || selected === null ? null : typed ? String(selected) : q.options[selected],elapsed:active.questionElapsed[id] || 0,terms:q.terms || [],at:Date.now()
         });
       });
     });
@@ -1183,10 +1492,13 @@
     }).join('');
     var wrong = result.wrong.map(function (entry) {
       var q = questionById(entry.id);
-      return '<li>' + esc(skillLabel(q.skill)) + ': ' + esc(q.prompt) + '<br><span class="muted">תשובה: ' + esc(q.options[q.answer]) + '</span></li>';
+      if (!q) return '';
+      return '<li>' + esc(skillLabel(q.skill)) + (entry.experimental ? ' · ניסיוני' : '') + ': ' + esc(q.prompt) + '<br><span class="muted">תשובה: ' + esc(isTyped(q) ? q.accepted.join(' / ') : q.options[q.answer]) + '</span></li>';
     }).join('') || '<li>כל התשובות שנבדקו נכונות. יפה!</li>';
     root.innerHTML = '<div class="panel report-card"><p class="eyebrow">סיכום סימולציה · לא ציון רשמי</p><h2>' + result.correct + ' מתוך ' + result.total + ' תשובות נכונות</h2>' +
-      '<p>דיוק: ' + percent(result.correct / Math.max(1,result.total)) + '% · משך כולל: ' + Math.round(result.duration / 60000) + ' דקות · ' + result.sections + ' פרקים.</p>' +
+      '<p>דיוק בששת הפרקים העיקריים: ' + percent(result.correct / Math.max(1,result.total)) + '% · משך כולל: ' + Math.round(result.duration / 60000) + ' דקות · ' + result.sections + ' פרקים.</p>' +
+      (result.experimental && result.experimental.total ? '<p class="muted">פרקים ניסיוניים: ' + result.experimental.correct + ' מתוך ' + result.experimental.total + ' נכונות. בבחינה הם מוסיפים עד 2 נקודות ולא מורידים.</p>' : '') +
+      (result.levelPath && result.levelPath.length > 1 ? '<p><b>מסלול הקושי בפרקים:</b> <bdi dir="ltr">' + result.levelPath.join(' → ') + '</bdi> מתוך 5. כמו בבחינה האמיתית, כל פרק נבחר לפי הביצועים בפרקים שלפניו, אז רמה שעולה היא סימן טוב.</p>' : '') +
       '<h3>ביצועים לפי סוג שאלה</h3><ul class="result-list">' + bySkill + '</ul><h3>שאלות לחזרה</h3><ul class="result-list">' + wrong + '</ul>' +
       (result.writing ? '<h3>דוגמת כתיבה ניסיונית · ללא בדיקת דקדוק אוטומטית</h3><blockquote class="question-passage">' + esc(result.writing) + '</blockquote>' : '') +
       '<p><b>המלצה להמשך:</b> ' + esc(recommendation()) + '</p><button class="button primary" type="button" data-action="new-simulation">סימולציה נוספת</button></div>';
@@ -1195,20 +1507,20 @@
   function planDays() {
     var weak = skillLabel(getWeakSkill());
     return [
-      {title:'מיפוי והקמת שגרה',task:'בדקו את תוצאות מבדק הרמה, למדו 8 מילים וחזרו על טעויות.',minutes:25},
-      {title:'יסודות אוצר מילים',task:'למדו 10 מילים חדשות ופתרו 6 שאלות השלמת משפטים.',minutes:30},
-      {title:'השלמת משפטים',task:'פתרו 8 שאלות. סמנו connectors ומילות מפתח בכל משפט.',minutes:25},
-      {title:'ניסוח מחדש',task:'פתרו 8 שאלות ניסוח מחדש והסבירו לעצמכם מה נשאר זהה במשמעות.',minutes:30},
-      {title:'מילים בהקשר',task:'תרגלו 10 מילים, מילים נרדפות והשלמה בהקשר.',minutes:25},
-      {title:'הבנת הנקרא',task:'קראו שני קטעים מקוריים וענו על שאלות עיקריות והסקה.',minutes:35},
-      {title:'תרגול מתוזמן קצר',task:'בצעו פרק השלמת משפטים אחד ופרק ניסוח מחדש אחד עם שעון.',minutes:30},
+      {title:'מיפוי והכרת הבחינה',task:'קראו את שיעורי הקורס "הכירו את הבחינה" ו"ניהול זמן", בדקו את תוצאות המבדק ולמדו 10 מילים.',minutes:30,lesson:'exam'},
+      {title:'מילות קישור',task:'למדו את שיעור מילות הקישור ופתרו 8 שאלות השלמת משפטים. בכל משפט סמנו + / − בשני החלקים.',minutes:35,lesson:'connectors'},
+      {title:'השלמת משפטים',task:'למדו את שיטת 5 הצעדים ופתרו 12 שאלות השלמה. לפני שאתם רואים את האפשרויות, נחשו מילה משלכם.',minutes:35,lesson:'sentence'},
+      {title:'ניסוח מחדש',task:'למדו את שיעור הניסוח מחדש ופתרו 8 שאלות. אחרי כל שאלה קראו לאיזו מלכודת שייכת כל תשובה שגויה.',minutes:35,lesson:'restatement'},
+      {title:'אוצר מילים חכם',task:'למדו את שיעורי אוצר המילים וחלקי המילה, ותרגלו 15 מילים חדשות בכרטיסיות.',minutes:30,lesson:'vocabulary'},
+      {title:'הבנת הנקרא',task:'למדו את תוכנית 15 הדקות וקראו שני קטעים עם השאלות שלהם. רשמו מפת פסקאות בטיוטה.',minutes:40,lesson:'reading'},
+      {title:'תרגול מתוזמן קצר',task:'בצעו מקבץ מתוזמן של השלמת משפטים ומקבץ של ניסוח מחדש, וחזרו על 10 מילים.',minutes:30,lesson:'time'},
       {title:'חיזוק אישי',task:'התמקדו ב' + weak + ' ונתחו כל טעות לפני המעבר לשאלה הבאה.',minutes:30},
-      {title:'סימולציה מלאה',task:'בצעו סימולציה מתוזמנת ועיינו בדוח הביצועים.',minutes:50},
-      {title:'ניתוח טעויות',task:'חזרו על השאלות השגויות ולמדו 8 מילים שהופיעו בהן.',minutes:25},
-      {title:'תרגול מעורב',task:'פתרו שאלות מתחלפות בהשלמה, ניסוח מחדש והבנת הנקרא.',minutes:35},
-      {title:'סימולציה נוספת',task:'בצעו סימולציה נוספת והשוו את הדיוק לפי מיומנות.',minutes:50},
-      {title:'חזרה ממוקדת',task:'תרגלו את התחום החלש ביותר ובצעו חזרה על מילים שמועדן הגיע.',minutes:30},
-      {title:'חזרה קלה לפני הבחינה',task:'חזרו על מילים מוכרות והסברים שסימנתם. אל תעמיסו חומר חדש.',minutes:20}
+      {title:'סימולציה מלאה',task:'בצעו סימולציה מתוזמנת של 8 פרקים ועיינו בדוח הביצועים.',minutes:55},
+      {title:'ניתוח טעויות ודקדוק',task:'חזרו על השאלות השגויות ולמדו את שיעור הדקדוק. פתרו 8 שאלות דקדוק בהקשר.',minutes:35,lesson:'grammar'},
+      {title:'פרקים ניסיוניים',task:'למדו את שיעור הפרקים הניסיוניים, ותרגלו יצירת מילה בהקלדה ושני קטעי האזנה.',minutes:35,lesson:'experimental'},
+      {title:'כתיבה וסימולציה',task:'כתבו חיבור של 90–120 מילים לפי התבנית, ואחר כך בצעו סימולציה מלאה נוספת.',minutes:60,lesson:'writing'},
+      {title:'חזרה ממוקדת',task:'תרגלו את התחום החלש ביותר וחזרו על מילים שמועד החזרה שלהן הגיע.',minutes:30},
+      {title:'חזרה קלה לפני הבחינה',task:'קראו את שיעור יום הבחינה וחזרו על מילים מוכרות. לא מוסיפים חומר חדש.',minutes:20,lesson:'examday'}
     ];
   }
 
@@ -1224,14 +1536,16 @@
       var date = new Date(state.plan.startDate + 'T12:00:00');
       date.setDate(date.getDate() + index);
       var checked = !!state.plan.completed[number];
-      return '<label class="plan-day"><input type="checkbox" data-plan-day="' + number + '" ' + (checked ? 'checked' : '') + '><span><h3>יום ' + number + ' · ' + esc(day.title) + '</h3><p>' + esc(day.task) + '</p></span><span class="tag">' + day.minutes + ' דק׳ · ' + formatDate(date) + '</span></label>';
+      return '<label class="plan-day"><input type="checkbox" data-plan-day="' + number + '" ' + (checked ? 'checked' : '') + '><span><h3>יום ' + number + ' · ' + esc(day.title) + '</h3><p>' + esc(day.task) + '</p>' +
+        (day.lesson && lessonById(day.lesson) ? '<button class="button secondary plan-lesson" type="button" data-action="open-course" data-lesson="' + esc(day.lesson) + '">לשיעור: ' + esc(lessonById(day.lesson).title) + '</button>' : '') +
+        '</span><span class="tag">' + day.minutes + ' דק׳ · ' + formatDate(date) + '</span></label>';
     }).join('');
     root.innerHTML = '<div class="view-title"><div><h2>תוכנית הכנה ל־14 יום</h2><p>התוכנית מותאמת לתחום החלש ביותר שלך. אפשר לסמן כל יום כהושלם.</p></div><span class="pill">' + Math.round((completed / days.length) * 100) + '% הושלמו</span></div>' +
       '<div class="panel"><p>המלצת זמן: כ־20–50 דקות ביום, לפי הפעילות המתוכננת. אפשר לפצל את המשימות למקטעים קצרים.</p><div class="progress-track"><span style="width:' + Math.round((completed / days.length) * 100) + '%"></span></div><div class="plan-list">' + rows + '</div></div>';
   }
 
   function renderReading() {
-    var titles = {p1:'Urban trees',p2:'Restoring wetlands',p3:'Historical sources',p4:'Sleep and routine',p5:'A community garden',p6:'A library of tools',p7:'Learning with recordings'};
+    var titles = Object.assign({p1:'Urban trees',p2:'Restoring wetlands',p3:'Historical sources',p4:'Sleep and routine',p5:'A community garden',p6:'A library of tools',p7:'Learning with recordings'},content.passageTitles || {});
     var passages = Object.keys(content.passages).map(function (id) {
       return '<details><summary dir="ltr">' + esc(titles[id] || id) + '</summary>' +
         '<p class="question-passage" lang="en">' + esc(content.passages[id]) + '</p>' +
@@ -1241,8 +1555,132 @@
       '<section class="reading-passages" aria-label="קטעי קריאה באנגלית">' + passages + '</section>';
   }
 
+  function lessonById(id) {
+    return courseLessons.filter(function (lesson) { return lesson.id === id; })[0] || null;
+  }
+
+  function courseProgress() {
+    var done = courseLessons.filter(function (lesson) { return !!state.course.completed[lesson.id]; }).length;
+    return {done:done,total:courseLessons.length,next:courseLessons.filter(function (lesson) { return !state.course.completed[lesson.id]; })[0] || null};
+  }
+
+  function lessonSectionMarkup(section, lesson, index) {
+    if (section.t === 'h') return '<h3>' + richText(section.text) + '</h3>';
+    if (section.t === 'p') return '<p>' + richText(section.text) + '</p>';
+    if (section.t === 'tip' || section.t === 'warn' || section.t === 'note') {
+      var label = {tip:'טיפ',warn:'חשוב',note:'הערה'}[section.t];
+      return '<div class="lesson-callout ' + section.t + '"><b>' + label + '</b><p>' + richText(section.text) + '</p></div>';
+    }
+    if (section.t === 'list') {
+      var tag = section.ordered ? 'ol' : 'ul';
+      return '<' + tag + ' class="lesson-list">' + section.items.map(function (item) { return '<li>' + richText(item) + '</li>'; }).join('') + '</' + tag + '>';
+    }
+    if (section.t === 'table') {
+      var ltr = section.ltr || [];
+      return '<div class="lesson-table-wrap"><table class="lesson-table">' + (section.caption ? '<caption>' + richText(section.caption) + '</caption>' : '') +
+        '<thead><tr>' + section.head.map(function (cell) { return '<th scope="col">' + richText(cell) + '</th>'; }).join('') + '</tr></thead><tbody>' +
+        section.rows.map(function (row) {
+          return '<tr>' + row.map(function (cell,col) { return '<td' + (ltr.indexOf(col) !== -1 ? ' dir="ltr" class="ltr-cell"' : '') + '>' + richText(cell) + '</td>'; }).join('') + '</tr>';
+        }).join('') + '</tbody></table></div>';
+    }
+    if (section.t === 'example') {
+      return '<div class="lesson-example"><b>דוגמה פתורה</b><p class="question-passage">' + esc(section.en) + '</p><ol class="lesson-list">' +
+        section.steps.map(function (step) { return '<li>' + richText(step) + '</li>'; }).join('') + '</ol></div>';
+    }
+    if (section.t === 'check') {
+      var key = lesson.id + ':' + index;
+      var chosen = state.course.checks[key];
+      var answered = chosen !== undefined;
+      var options = section.options.map(function (option,optionIndex) {
+        var stateClass = answered ? (optionIndex === section.answer ? ' is-correct' : optionIndex === chosen ? ' is-wrong' : '') : '';
+        return '<li><button class="option-button' + stateClass + '" type="button" data-course-check="' + esc(key) + '" data-option="' + optionIndex + '" aria-pressed="' + (chosen === optionIndex) + '"' + (answered ? ' disabled' : '') + '><span class="option-letter">' + (optionIndex + 1) + '</span><span class="option-text" dir="auto">' + esc(option) + '</span></button></li>';
+      }).join('');
+      return '<div class="lesson-check" data-check-key="' + esc(key) + '"><b>בדיקה עצמית</b>' + (section.en ? '<p class="question-prompt english-text">' + esc(section.en) + '</p>' : '') +
+        '<p>' + richText(section.q) + '</p><ol class="options">' + options + '</ol>' +
+        (answered ? '<p class="feedback ' + (chosen === section.answer ? 'correct' : 'incorrect') + '">' + (chosen === section.answer ? 'נכון. ' : 'לא בדיוק. ') + richText(section.why) + '</p>' : '') + '</div>';
+    }
+    return '';
+  }
+
+  function renderCourse() {
+    if (!courseLessons.length) {
+      root.innerHTML = '<div class="empty-state">תוכן הקורס לא נטען. רעננו את העמוד.</div>';
+      return;
+    }
+    var progress = courseProgress();
+    var lesson = activeLessonId ? lessonById(activeLessonId) : null;
+    if (!lesson) {
+      activeLessonId = '';
+      var groups = [];
+      courseLessons.forEach(function (item) { if (groups.indexOf(item.group) === -1) groups.push(item.group); });
+      var cards = groups.map(function (group) {
+        return '<h3 class="course-group">' + esc(group) + '</h3><div class="lesson-grid">' + courseLessons.filter(function (item) { return item.group === group; }).map(function (item) {
+          var number = courseLessons.indexOf(item) + 1;
+          var done = !!state.course.completed[item.id];
+          return '<button class="lesson-card' + (done ? ' done' : '') + '" type="button" data-action="open-lesson" data-lesson="' + esc(item.id) + '">' +
+            '<span class="lesson-num">' + (done ? '✓' : String(number).padStart(2,'0')) + '</span><span class="lesson-body"><b>' + esc(item.title) + '</b><small>' + esc(item.subtitle) + '</small></span><span class="tag">' + item.minutes + ' דק׳</span></button>';
+        }).join('') + '</div>';
+      }).join('');
+      var pct = Math.round((progress.done / progress.total) * 100);
+      var links = (course.officialLinks || []).map(function (link) { return '<li><a href="' + esc(link.url) + '" target="_blank" rel="noopener noreferrer">' + esc(link.label) + '</a></li>'; }).join('');
+      root.innerHTML = '<div class="view-title"><div><h2>קורס אמירנט</h2><p>' + progress.total + ' שיעורים קצרים שמבוססים על ההנחיות הרשמיות של מאל״ו ועל השיטות שמורים ואתרי הכנה ממליצים עליהן. בכל שיעור יש בדיקה עצמית ותרגול מתאים.</p></div><span class="pill">' + progress.done + '/' + progress.total + ' שיעורים</span></div>' +
+        '<section class="panel course-hero"><div class="progress-track"><span style="width:' + pct + '%"></span></div>' +
+        (progress.next ? '<p>השיעור הבא שלך: <b>' + esc(progress.next.title) + '</b></p><button class="button primary" type="button" data-action="open-lesson" data-lesson="' + esc(progress.next.id) + '">להמשיך בקורס ←</button>' :
+          '<p><b>סיימתם את כל השיעורים.</b> עכשיו הכי חשוב לתרגל: סימולציות מלאות ותרגול בתחום החלש.</p><button class="button primary" type="button" data-view="simulation">לסימולציה מלאה</button>') + '</section>' +
+        cards + '<section class="panel"><h3>חומרים רשמיים של מאל״ו</h3><p>מאל״ו מספק שלוש בחינות התנסות בממשק האמיתי (בכרום, במסך Full HD) ומפתחות תשובות. מומלץ לעשות את שלושתן.</p><ul class="result-list">' + links + '</ul>' +
+        '<p class="muted small">המידע עודכן ב־' + esc(formatDate(course.updated)) + '. מאל״ו עשוי לעדכן את מבנה הבחינה, אז לפני הבחינה בדקו באתר הרשמי.</p></section>';
+      return;
+    }
+    var position = courseLessons.indexOf(lesson);
+    var prev = courseLessons[position - 1];
+    var next = courseLessons[position + 1];
+    var done = !!state.course.completed[lesson.id];
+    var sources = (lesson.sources || []).map(function (source) { return '<li><a href="' + esc(source.url) + '" target="_blank" rel="noopener noreferrer">' + esc(source.label) + '</a></li>'; }).join('');
+    root.innerHTML = '<div class="view-title"><div><p class="eyebrow">שיעור ' + (position + 1) + ' מתוך ' + courseLessons.length + ' · ' + esc(lesson.group) + '</p><h2>' + esc(lesson.title) + '</h2><p>' + esc(lesson.subtitle) + ' · כ־' + lesson.minutes + ' דקות</p></div>' +
+      '<button class="button secondary" type="button" data-action="course-home">לכל השיעורים</button></div>' +
+      '<article class="panel lesson">' + lesson.sections.map(function (section,index) { return lessonSectionMarkup(section,lesson,index); }).join('') +
+      (sources ? '<details class="lesson-sources"><summary>מקורות</summary><ul>' + sources + '</ul></details>' : '') + '</article>' +
+      '<div class="lesson-actions">' +
+      (lesson.drill ? '<button class="button primary" type="button" data-action="lesson-drill" data-lesson="' + esc(lesson.id) + '">' + esc(lesson.drill.label) + '</button>' : '') +
+      '<button class="button ' + (done ? 'secondary' : 'primary') + '" type="button" data-action="complete-lesson" data-lesson="' + esc(lesson.id) + '">' + (done ? '✓ הושלם · ביטול סימון' : 'סימון השיעור כהושלם') + '</button>' +
+      (prev ? '<button class="button secondary" type="button" data-action="open-lesson" data-lesson="' + esc(prev.id) + '">→ ' + esc(prev.title) + '</button>' : '') +
+      (next ? '<button class="button secondary" type="button" data-action="open-lesson" data-lesson="' + esc(next.id) + '">' + esc(next.title) + ' ←</button>' : '') + '</div>';
+  }
+
+  function startLessonDrill(lesson) {
+    if (!lesson || !lesson.drill) return;
+    var drill = lesson.drill;
+    if (drill.action === 'quick-section') {
+      if (state.activeSimulation && !window.confirm('כבר יש סימולציה פעילה. להתחיל מקבץ חדש במקומה?')) return;
+      renderView('simulation');
+      return startSimulation('timed',drill.section,'');
+    }
+    if (drill.practiceType === 'writing') {
+      renderView('practice');
+      var panel = document.getElementById('writing-panel');
+      if (panel) panel.scrollIntoView({block:'start'});
+      var field = document.getElementById('writing-draft');
+      if (field) field.focus();
+      return;
+    }
+    if (drill.practiceType) {
+      practiceType = drill.practiceType;
+      readingPassageId = '';
+      activePractice = null;
+      practiceSeen = {};
+      renderView('practice');
+      nextPracticeQuestion();
+      return root.scrollIntoView({block:'start'});
+    }
+    if (drill.view) {
+      renderView(drill.view);
+      return root.scrollIntoView({block:'start'});
+    }
+  }
+
   function renderView(view) {
     currentView = view;
+    stopAudio();
     document.querySelectorAll('#learning-nav [data-view]').forEach(function (button) {
       button.setAttribute('aria-current',button.dataset.view === view ? 'page' : 'false');
     });
@@ -1252,6 +1690,7 @@
       simTimer = null;
     }
     if (view === 'dashboard') renderDashboard();
+    else if (view === 'course') renderCourse();
     else if (view === 'vocabulary') renderVocabulary();
     else if (view === 'reading') renderReading();
     else if (view === 'practice') renderPractice();
@@ -1430,24 +1869,48 @@
     if (action === 'start-vocab-quiz') return beginVocabularyQuiz();
     if (action === 'next-practice') return nextPracticeQuestion();
     if (action === 'submit-practice') return submitPractice();
-    if (action === 'open-listening') {
-      listeningOpen = true;
-      listeningChoice = null;
-      listeningAnswered = false;
-      listeningStartedAt = Date.now();
-      return renderPractice();
+    if (action === 'play-audio') {
+      var audioQuestion = questionById(target.dataset.qid);
+      if (audioQuestion) playQuestionAudio(audioQuestion);
+      return;
     }
-    if (action === 'submit-listening') {
-      if (listeningChoice === null || listeningAnswered) return;
-      var listenQ = questionById('listen01');
-      listeningAnswered = true;
-      recordAnswer({
-        id:listenQ.id,skill:listenQ.skill,type:listenQ.type,difficulty:listenQ.difficulty,
-        correct:listeningChoice === listenQ.answer,selected:listenQ.options[listeningChoice],
-        elapsed:Math.max(0,Date.now() - listeningStartedAt),terms:listenQ.terms,at:Date.now()
-      });
-      return renderPractice();
+    if (action === 'stop-audio') return stopAudio();
+    if (action === 'start-listening-practice') {
+      practiceType = 'listening';
+      readingPassageId = '';
+      activePractice = null;
+      practiceSeen = {};
+      renderView('practice');
+      nextPracticeQuestion();
+      var card = document.querySelector('.practice-question');
+      if (card) card.scrollIntoView({block:'start'});
+      return;
     }
+    if (action === 'open-course') {
+      if (!requirePlacement()) return;
+      openDashboard();
+      activeLessonId = target.dataset.lesson || '';
+      return renderView('course');
+    }
+    if (action === 'open-lesson') {
+      activeLessonId = target.dataset.lesson || '';
+      renderCourse();
+      return root.scrollIntoView({block:'start'});
+    }
+    if (action === 'course-home') {
+      activeLessonId = '';
+      renderCourse();
+      return root.scrollIntoView({block:'start'});
+    }
+    if (action === 'complete-lesson') {
+      var lessonId = target.dataset.lesson;
+      state.course.completed[lessonId] = state.course.completed[lessonId] ? 0 : Date.now();
+      if (!state.course.completed[lessonId]) delete state.course.completed[lessonId];
+      touchActivity();
+      saveState();
+      return renderCourse();
+    }
+    if (action === 'lesson-drill') return startLessonDrill(lessonById(target.dataset.lesson));
     if (action === 'analyze-writing') return analyzeWriting();
     if (action === 'start-simulation') {
       var mode = document.getElementById('sim-mode').value;
@@ -1519,9 +1982,17 @@
       renderPractice();
       return;
     }
-    if (target.hasAttribute('data-listening-answer') && !listeningAnswered) {
-      listeningChoice = Number(target.dataset.listeningAnswer);
-      renderPractice();
+    if (target.hasAttribute('data-course-check')) {
+      var checkKey = target.dataset.courseCheck;
+      if (state.course.checks[checkKey] === undefined) {
+        state.course.checks[checkKey] = Number(target.dataset.option);
+        touchActivity();
+        saveState();
+        var holder = target.closest('.lesson-check');
+        renderCourse();
+        var again = holder && document.querySelector('[data-check-key="' + checkKey + '"]');
+        if (again) again.scrollIntoView({block:'nearest'});
+      }
       return;
     }
     if (target.hasAttribute('data-sim-answer')) {
@@ -1541,12 +2012,27 @@
     var field = event.target;
     if (field.id === 'writing-draft') {
       state.writingDraft = field.value;
+      var counter = document.getElementById('writing-count');
+      if (counter) counter.textContent = writingWordCount(field.value) + ' מילים';
       saveState();
       return;
     }
     if (field.id === 'sim-writing' && state.activeSimulation) {
       state.activeSimulation.writingDraft = field.value;
+      var simCounter = document.getElementById('sim-writing-count');
+      if (simCounter) simCounter.textContent = writingWordCount(field.value) + ' מילים';
       saveState();
+      return;
+    }
+    if (field.id === 'typed-answer' && activePractice && !activePractice.answered) {
+      activePractice.typed = field.value;
+      return;
+    }
+    if (field.id === 'sim-typed' && state.activeSimulation) {
+      state.activeSimulation.answers[field.dataset.qid] = field.value;
+      saveState();
+      var navButton = document.querySelector('[data-sim-question="' + state.activeSimulation.questionIndex + '"]');
+      if (navButton) navButton.setAttribute('aria-pressed',String(!!field.value.trim()));
       return;
     }
     if (field.id === 'wiktionary-search') {
@@ -1570,9 +2056,9 @@
       var isFull = field.value === 'full';
       document.getElementById('sim-section-select').hidden = isFull;
       document.getElementById('sim-number-select').hidden = !isFull;
-      document.getElementById('sim-experiment-select').hidden = !isFull || document.getElementById('sim-sections').value === '8';
+      document.getElementById('sim-experiment-select').hidden = !isFull || document.getElementById('sim-sections').value === '7';
     } else if (field.id === 'sim-sections') {
-      document.getElementById('sim-experiment-select').hidden = field.value === '8' || document.getElementById('sim-kind').value === 'section';
+      document.getElementById('sim-experiment-select').hidden = field.value === '7' || document.getElementById('sim-kind').value === 'section';
     } else if (field.id === 'vocab-unit') vocabFilters.unit = field.value;
     else if (field.id === 'vocab-part') vocabFilters.part = field.value;
     else if (field.id === 'vocab-difficulty') vocabFilters.difficulty = field.value;
@@ -1592,6 +2078,13 @@
     }
     if (field.id.indexOf('vocab-') === 0 && field.id !== 'vocab-mode') return renderVocabulary();
     if (field.id === 'practice-type' || field.id === 'practice-vocab-mode') return renderPractice();
+  });
+
+  document.addEventListener('keydown',function (event) {
+    if (event.key === 'Enter' && event.target && event.target.id === 'typed-answer') {
+      event.preventDefault();
+      submitPractice();
+    }
   });
 
   function boot() {

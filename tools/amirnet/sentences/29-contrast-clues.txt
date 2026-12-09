@@ -1,0 +1,41 @@
+# Contrast and definition clues (levels 3-5)
+3|v|Unlike his ___ brother, who talks all the time, Tom rarely says a word.|talkative|silent|quiet|shy|"Unlike" + כמעט לא מדבר → פטפטן.
+3|v|Although the hotel looked old from outside, the rooms were ___ and modern.|clean|dirty|ancient|broken|"Although old" → נקיים ומודרניים.
+3|v|The first test was easy, but the second one was much more ___ .|difficult|simple|pleasant|short|"but" → קשה.
+3|v|She is usually very calm, but today she seems ___ .|nervous|relaxed|peaceful|quiet|"but" → לחוצה.
+3|v|Instead of being ___ , the students were excited about the long trip.|tired|happy|eager|glad|"Instead of" ↔ excited → עייפים.
+3|v|While some people enjoy cold weather, others find it ___ .|unpleasant|enjoyable|pleasant|lovely|ניגוד ל"enjoy".
+3|v|The old phone was heavy, whereas the new one is very ___ .|light|large|strong|expensive|"whereas heavy" → קל.
+3|v|He expected the movie to be boring; ___ , it was fascinating.|instead|similarly|also|therefore|ציפה הפוך → instead.
+3|v|Most of the students passed, but ___ failed the exam.|a few|all of them|most of them|everyone|"but" → מעטים.
+3|v|The city is noisy and crowded, while the village is ___ .|peaceful|busy|loud|dirty|ניגוד → שליו.
+4|v|Contrary to what most people believe, sharks rarely ___ humans.|attack|avoid|ignore|fear|"Contrary to belief" → כמעט לא תוקפים.
+4|v|Far from being ___ , the new law has caused many problems.|helpful|harmful|dangerous|useless|"Far from" + בעיות → מועיל.
+4|v|The professor's first book was praised; her second, by contrast, was ___ by critics.|panned|admired|celebrated|honored|ניגוד → נקטל.
+4|v|Although he is wealthy, he lives ___ life in a small apartment.|a modest|a luxurious|a lavish|an extravagant|"Although wealthy" → צנועים.
+4|v|Rather than ___ the problem, the manager pretended it did not exist.|addressing|ignoring|hiding|avoiding|"Rather than" + העמיד פנים → לטפל.
+4|v|The disease was once common, but today it is extremely ___ .|rare|widespread|frequent|typical|"once common, but" → נדירה.
+4|v|What seemed like a small mistake turned out to have ___ consequences.|serious|minor|trivial|slight|"seemed small, turned out" → חמורות.
+4|v|Some species thrive in polluted water; others die quickly because they cannot ___ in it.|survive|suffer|vanish|decline|מתים מהר → לא שורדים.
+4|v|The plan, which seemed simple on paper, proved ___ in practice.|complicated|easy|obvious|straightforward|על הנייר מול מעשה → מסובכת.
+4|v|Her ___ manner hides a sharp mind; people often underestimate her.|gentle|aggressive|loud|arrogant|מסתיר → עדין.
+4|v|Instead of solving the conflict, the agreement only ___ it.|deepened|ended|resolved|eased|"Instead of solving" → העמיק.
+4|v|Though the evidence was ___ , the jury was convinced of his guilt.|circumstantial|direct|clear|conclusive|"Though" + שוכנעו → נסיבתיות.
+4|v|Despite its small size, the country has a ___ influence on world politics.|large|tiny|minor|weak|"Despite small" → גדולה.
+4|v|Although the task appeared ___ , it took the team several months.|simple|complex|impossible|dangerous|"Although" + חודשים → פשוטה.
+4|v|While her brother is ___ with money, she saves every shekel she earns.|extravagant|careful|thrifty|stingy|ניגוד לחוסכת → בזבזן.
+4|v|The weather in the morning was pleasant; by the evening, ___ , a storm had arrived.|however|therefore|moreover|thus|ניגוד בין בוקר לערב.
+4|v|Far from ___ , the new bridge has made traffic in the city even worse.|helping|hurting|worsening|failing|"even worse" → לא עזר.
+4|v|The author is better known for her poetry than for her ___ , which few people have read.|novels|poems|songs|verses|"than for" ניגוד לשירה → רומנים.
+4|v|The scientists had expected the experiment to fail; ___ , it was a complete success.|surprisingly|predictably|naturally|obviously|ציפו לכישלון → מפתיע.
+4|v|Some critics found the film ___ , while others thought it was a masterpiece.|tedious|brilliant|outstanding|superb|"while others masterpiece" → משעמם.
+5|v|Although the speaker was usually ___ , on this occasion he spoke for nearly three hours.|succinct|verbose|long-winded|rambling|"Although" + שלוש שעות → תמציתי בדרך כלל.
+5|v|The patient, ordinarily ___ , became aggressive after taking the medicine.|docile|violent|hostile|belligerent|ניגוד לתוקפני → צייתן.
+5|v|Far from being ___ , the professor's ideas were adopted by universities around the world.|marginalized|accepted|adopted|praised|"Far from" + אומצו → נדחקו לשוליים.
+5|v|The diplomat's public statements were ___ , but in private she was surprisingly blunt.|guarded|frank|candid|outspoken|"but in private blunt" → זהירות.
+5|v|Whereas the first edition of the dictionary was ___ , the new one contains more than 500,000 words.|slim|comprehensive|exhaustive|massive|"Whereas" + 500,000 → דק.
+5|v|The novel's tone shifts from ___ in the early chapters to deep despair at the end.|optimism|gloom|sorrow|grief|"from ... to despair" → אופטימיות.
+5|v|Contrary to his reputation for ___ , the general was known among his soldiers as a kind man.|cruelty|gentleness|kindness|mercy|"Contrary to" + אדם טוב → אכזריות.
+5|v|Rather than ___ the scandal, the government's denials only drew more attention to it.|defusing|inflaming|spreading|publicizing|"Rather than" + משך תשומת לב → לנטרל.
+5|v|Unlike his predecessor, who was known for his ___ , the new president makes decisions quickly.|indecision|speed|haste|resolve|ניגוד למהיר → היסוס.
+5|v|What began as a ___ disagreement soon turned into a bitter feud.|minor|serious|violent|major|"began as ... turned into bitter" → קטנה.

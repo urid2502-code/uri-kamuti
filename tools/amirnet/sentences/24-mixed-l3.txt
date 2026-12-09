@@ -1,0 +1,41 @@
+# Mixed level 3
+3|v|The road was ___ with snow, so we could not drive to the village.|blocked|painted|cleaned|opened|לא יכלו לנסוע → חסום.
+3|v|The children ___ their parents by cooking dinner for them.|surprised|blamed|warned|punished|בישלו → הפתיעו.
+3|v|The thief was ___ by a camera as he left the shop.|recorded|hidden|helped|invited|מצלמה → תועד.
+3|v|The soldier ___ his life to save his friends.|risked|wasted|lost interest in|forgot|להציל → סיכן.
+3|v|The teacher ___ the students to work in pairs.|asked|forbade|prevented|warned|ביקש.
+3|v|The new restaurant is ___ ; you have to book a table weeks in advance.|popular|empty|cheap|closed|להזמין שבועות מראש → פופולרית.
+3|v|He was ___ for the job because he had no experience.|rejected|chosen|hired|promoted|אין ניסיון → נדחה.
+3|v|The bridge ___ the island to the mainland.|links|separates|hides|lifts|גשר מחבר.
+3|v|The movie was ___ on a famous novel.|based|built|put|kept|based on.
+3|v|After the storm, the town was left without ___ for three days.|electricity|rain|wind|noise|אחרי סערה → חשמל.
+3|v|The student ___ his teacher's advice and studied every day.|followed|ignored|forgot|rejected|למד כל יום → הלך לפי העצה.
+3|v|The car ___ to a stop just before hitting the child.|came|went|ran|took|came to a stop.
+3|v|The company ___ hundreds of new products every year.|launches|cancels|destroys|forgets|משיקה.
+3|v|She ___ the box carefully because it contained glass.|handled|threw|kicked|dropped|זכוכית → טיפלה בזהירות.
+3|v|The museum ___ an entrance fee of 50 shekels.|charges|pays|refuses|wins|גובה.
+3|v|The patient was told to ___ from heavy work for a month.|refrain|insist|rely|depend|refrain from = להימנע.
+3|v|The heavy rain ___ the roads into rivers.|turned|kept|left|stopped|הפך כבישים לנהרות.
+3|v|The new law will ___ into force next month.|come|go|take|bring|come into force.
+3|v|The manager ___ an important meeting with the company's owners.|attended|missed|ignored|avoided|השתתף.
+3|v|She ___ her umbrella on the train and got wet on the way home.|left|took|bought|opened|נרטבה → שכחה.
+3|v|The workers ___ the old building in less than a week.|demolished|built|visited|painted|בפחות משבוע → הרסו.
+3|v|He was ___ with the gift and thanked his friends warmly.|pleased|disappointed|angry|bored|הודה בחום → מרוצה.
+3|v|The baby ___ all night, so her parents did not sleep.|cried|slept|ate|smiled|ההורים לא ישנו → בכתה.
+3|v|The doctor ___ the wound and covered it with a bandage.|cleaned|opened|ignored|caused|חבש → ניקה.
+3|v|The meeting was ___ because only three members came.|postponed|held|enjoyed|recorded|רק שלושה → נדחתה.
+3|v|The city's oldest tree was ___ down in a storm.|blown|grown|built|planted|סערה → נעקר.
+3|v|The company ___ its new office with a big party.|celebrated|closed|hid|ignored|מסיבה → חגגה.
+3|v|He ___ his passport and had to get a new one.|lost|found|stamped|showed|צריך חדש → איבד.
+3|v|The students ___ in a long line to buy tickets.|waited|ran|slept|danced|תור → חיכו.
+3|v|The fire ___ in the kitchen and spread to the rest of the house.|started|ended|stopped|waited|התחילה במטבח.
+3|v|The shop ___ its customers a free gift with every purchase.|offers|refuses|charges|denies|מציעה מתנה.
+3|v|He is ___ to drive because he is only fifteen.|too young|old enough|ready|allowed|רק 15 → צעיר מדי.
+3|v|She ___ to find a job after finishing university.|struggled|refused|forgot|hated|התקשתה.
+3|v|The museum is ___ to visitors on public holidays.|closed|crowded|famous|popular|סגור בחגים.
+3|v|The baby has ___ two kilos since she was born.|gained|lost|wasted|weighed|גדלה → עלתה.
+3|v|The school ___ students who are caught cheating.|punishes|rewards|praises|helps|נתפסים מעתיקים → מענישה.
+3|v|He ___ an excuse for being late, but nobody believed him.|made up|turned up|gave up|set up|אף אחד לא האמין → המציא.
+3|v|The climbers ___ the top of the mountain after six hours.|reached|left|lost|avoided|שש שעות → הגיעו.
+3|v|The players ___ their coach's instructions and won the game.|followed|ignored|forgot|refused|ניצחו → פעלו לפי.
+3|v|The professor asked the students to ___ the main ideas of the chapter.|identify|ignore|forget|hide|לזהות רעיונות.

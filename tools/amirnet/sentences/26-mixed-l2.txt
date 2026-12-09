@@ -1,0 +1,31 @@
+# Mixed level 2
+2|v|The ___ of the book was so interesting that I read it in one night.|story|price|cover|paper|קראתי בלילה → העלילה.
+2|v|He always ___ his homework before dinner.|finishes|forgets|loses|hides|מסיים.
+2|v|We ___ the museum last Sunday.|visited|built|cleaned|sold|ביקרנו.
+2|v|The ___ of the room is white, but the floor is brown.|ceiling|door|window|chair|ניגוד לרצפה → תקרה.
+2|v|She ___ a picture of her family and hung it on the wall.|painted|ate|sang|read|תמונה → ציירה.
+2|v|The ___ was full of children playing football.|playground|kitchen|bank|office|ילדים משחקים → מגרש.
+2|v|My father ___ the car every Saturday.|washes|eats|plants|reads|מכונית → שוטף.
+2|v|The children ___ to the beach on the hottest day of the year.|went|wrote|cooked|slept|חם → הלכו לים.
+2|v|The ___ of the river was very cold, even in summer.|water|sand|grass|bridge|מים קרים.
+2|v|He ___ the ball over the fence by mistake.|kicked|ate|read|wrote|בטעות מעל הגדר → בעט.
+2|v|The ___ told us to open our books to page ten.|teacher|driver|doctor|cook|לפתוח ספרים → מורה.
+2|v|It is ___ to swim here; there are no lifeguards.|dangerous|safe|easy|fun|אין מצילים → מסוכן.
+2|v|I ___ my friend a message to say I would be late.|sent|ate|drew|wore|הודעה → שלחתי.
+2|v|The ___ was so heavy that the branches broke.|snow|sun|light|smell|ענפים נשברו → שלג.
+2|v|The ___ of the cake was delicious; it tasted of chocolate.|taste|noise|shape|size|טעם.
+2|v|She is learning to ___ the piano.|play|drive|cook|wear|לנגן.
+2|v|The police ___ the man who stole the car.|arrested|thanked|helped|paid|גנב → עצרו.
+2|v|The old bridge is not ___ ; it may fall down at any moment.|safe|old|long|pretty|עלול ליפול → לא בטוח.
+2|v|We ___ a lot of photos during our vacation.|took|made up|gave|grew|צילמנו.
+2|v|The ___ of the house is broken, so the rain comes in.|roof|garden|carpet|doorbell|גשם נכנס → גג.
+2|v|She ___ her bag on the bus and never found it.|forgot|bought|carried|opened|לא מצאה → שכחה.
+2|v|The ___ was very loud, and the walls shook.|music|book|painting|letter|הקירות רעדו → מוזיקה.
+2|v|He ___ a lot of water because it was very hot.|drank|lost|sold|wasted|חם → שתה.
+2|v|The ___ in the garden are blooming; it must be spring.|flowers|stones|chairs|cars|פורחים → פרחים.
+2|v|The train ___ the station at exactly nine o'clock.|left|built|cleaned|sold|יצאה.
+2|v|The ___ is so bright that I need my sunglasses.|sun|moon|cloud|rain|משקפי שמש → שמש.
+2|v|He was ___ because he had won the lottery.|happy|sad|angry|sick|זכה בלוטו → שמח.
+2|v|I ___ my keys in my bag, but they were not there.|looked for|found|cooked|sang|חיפשתי.
+2|v|The ___ of the movie was too long; it lasted three hours.|length|title|price|color|שלוש שעות → אורך.
+2|v|The farmer ___ his cows every morning.|milks|reads|paints|drives|רפת → חולב.

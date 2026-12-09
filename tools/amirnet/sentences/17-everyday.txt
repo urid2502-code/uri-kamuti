@@ -1,0 +1,51 @@
+# Everyday situations (levels 1-3)
+1|v|I am ___ ; can I have a glass of water?|thirsty|hungry|sleepy|cold|כוס מים → צמא.
+1|v|The ___ is ringing; can you answer it?|phone|door|clock|light|מצלצל → טלפון.
+1|v|We ___ dinner at seven o'clock every evening.|eat|drink|sleep|wash|ארוחת ערב → אוכלים.
+1|v|It is dark; please turn on the ___ .|light|radio|water|door|חושך → אור.
+1|v|She ___ her teeth twice a day.|brushes|washes off|cuts|paints|מצחצחת שיניים.
+1|v|My ___ is too long; I need a haircut.|hair|nose|hand|shirt|תספורת → שיער.
+1|v|The ___ was so funny that everyone laughed.|joke|meal|test|rain|כולם צחקו → בדיחה.
+1|v|I ___ my bike to school every day.|ride|drive|fly|sail|אופניים → רוכב.
+1|v|The cat is sleeping ___ the table.|under|into|through|between|מתחת לשולחן.
+1|v|He is ___ ; he has never been late in his life.|punctual|lazy|rude|noisy|אף פעם לא איחר → דייקן.
+1|v|We went to the ___ to buy fruit and vegetables.|market|bank|library|post office|פירות וירקות → שוק.
+1|v|The children ___ in the park all afternoon.|played|worked|studied|cooked|ילדים בפארק → שיחקו.
+1|v|My shoes are ___ ; I walked through the rain.|wet|dry|new|clean|גשם → רטובות.
+1|v|This coffee is too ___ ; I burned my tongue.|hot|cold|sweet|weak|נכוויתי → חם.
+1|v|She ___ a beautiful song at the party.|sang|ate|drew|read|שיר → שרה.
+2|v|The ___ at the restaurant brought us the menu.|waiter|driver|doctor|pilot|מגיש תפריט → מלצר.
+2|v|I can't find my glasses; have you ___ them?|seen|eaten|heard|bought|מחפש → ראית.
+2|v|The road is closed, so we must take a ___ .|detour|ticket|break|photo|כביש סגור → עקיפה.
+2|v|Please ___ quietly; the baby is asleep.|whisper|shout|sing|cry|בשקט → ללחוש.
+2|v|My grandmother ___ me a sweater for my birthday.|knitted|cooked|planted|sang|סוודר → סרגה.
+2|v|The bus was so ___ that we had to stand the whole way.|crowded|empty|fast|clean|עמדנו → צפוף.
+2|v|The ___ of the apartment is 5,000 shekels a month.|rent|salary|tax|discount|לחודש → שכר דירה.
+2|v|He ___ the bus because he woke up late.|missed|caught|drove|took|קם מאוחר → פספס.
+2|v|The ___ forecast says it will be sunny all week.|weather|news|sports|traffic|שמש כל השבוע → מזג אוויר.
+2|v|I need to ___ some money from the bank.|withdraw|lend|spend|earn|מהבנק → למשוך.
+2|v|The neighbors' dog ___ all night, and nobody could sleep.|barked|slept|ate|ran|אף אחד לא ישן → נבח.
+2|v|Don't forget to ___ the plants while I'm away.|water|cut|eat|sell|צמחים → להשקות.
+2|v|The ___ of this shirt is too small; do you have a larger one?|size|color|price|style|גדול יותר → מידה.
+2|v|He ___ his finger while cutting vegetables.|cut|washed|broke|painted|חיתוך → חתך.
+2|v|The movie starts at eight, so let's ___ at a quarter to eight.|meet|finish|end|close|להיפגש לפני.
+2|v|She ___ the dishes after dinner.|washed|cooked|broke|ate|אחרי ארוחה → שטפה כלים.
+2|v|The ___ was so long that we waited an hour to pay.|queue|road|shirt|book|חיכינו שעה → תור.
+2|v|He is saving money because he wants to ___ a new car.|buy|sell|drive|wash|חוסך → לקנות.
+2|v|The children were ___ by the thunder and ran to their parents.|frightened|delighted|bored|amused|רצו להורים → נבהלו.
+2|v|The ___ of the hotel was wonderful; we could see the sea from our window.|location|price|food|staff|רואים ים → מיקום.
+3|v|The flight was ___ because of the snowstorm.|cancelled|booked|enjoyed|boarded|סופת שלג → בוטלה.
+3|v|You must show your ___ at the border.|passport|recipe|umbrella|diary|בגבול → דרכון.
+3|v|The neighbors ___ about the noise from our party.|complained|laughed|danced|agreed|רעש → התלוננו.
+3|v|I ___ my appointment with the dentist because I was sick.|cancelled|kept|enjoyed|made up|חולה → ביטלתי.
+3|v|The ___ explained the rules of the game to the new players.|referee|audience|fan|reporter|חוקים → שופט.
+3|v|We ___ a table at the restaurant for eight o'clock.|reserved|cleaned|broke|paid|הזמנו שולחן.
+3|v|The bill came to 300 shekels, and we decided to ___ it equally.|split|double|forget|steal|לחלק שווה → split.
+3|v|She was ___ after waiting for two hours without any explanation.|furious|grateful|relaxed|amused|שעתיים בלי הסבר → זועמת.
+3|v|The package was ___ to the wrong address.|delivered|written|opened|cooked|נשלחה לכתובת → נמסרה.
+3|v|He always ___ his promises, so you can trust him.|keeps|breaks|forgets|hides|אפשר לסמוך → מקיים.
+3|v|The store will ___ your money if you are not satisfied.|refund|steal|spend|double|לא מרוצה → החזר.
+3|v|I'm sorry, I didn't ___ to hurt your feelings.|mean|refuse|forget|avoid|לא התכוונתי → mean.
+3|v|The doctor's ___ is full, so you will have to wait until next week.|schedule|office|car|phone|יומן מלא → לוח זמנים.
+3|v|The concert tickets were ___ within minutes.|sold out|given up|put off|turned down|נמכרו תוך דקות → sold out.
+3|v|We ___ on the price after ten minutes of bargaining.|agreed|argued|insisted|depended|אחרי מיקוח → הסכמנו.

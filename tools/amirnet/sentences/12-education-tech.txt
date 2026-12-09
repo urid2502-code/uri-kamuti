@@ -1,0 +1,51 @@
+# Education, work and technology (levels 2-5)
+2|v|The students must ___ their homework by Monday.|hand in|take off|give up|look after|להגיש → hand in.
+2|v|He ___ a lot of new words by reading English books.|learned|forgot|sold|wrote off|קריאה → למד מילים.
+2|v|The teacher ___ the students' tests over the weekend.|graded|failed|wrote|lost|המורה בודק מבחנים → graded.
+2|v|My computer is very ___ ; it takes five minutes just to turn on.|slow|fast|new|light|חמש דקות להידלק → איטי.
+2|v|She ___ an email to her boss asking for a day off.|sent|read|received|deleted|ביקשה יום חופש → שלחה.
+3|v|The university offers ___ to students who cannot afford to pay for their studies.|scholarships|fines|taxes|exams|לא יכולים לשלם → מלגות.
+3|v|You need a password to ___ the system.|access|delete|design|repair|סיסמה → גישה.
+3|v|The new software ___ users to edit photos easily.|allows|prevents|forbids|forces|מאפשרת.
+3|v|He spent years ___ for the exam and finally passed it.|preparing|failing|forgetting|ignoring|עבר בסוף → התכונן.
+3|v|The company ___ its employees to work from home two days a week.|permits|forbids|prevents|forces|מתירה.
+3|v|The professor's lectures are always well ___ , with clear sections and examples.|organized|confused|boring|short|חלקים ברורים → מאורגנות.
+3|v|Students who ___ classes regularly usually get better grades.|attend|miss|skip|teach|ציונים טובים יותר → נוכחים.
+3|v|The website was ___ by hackers, and all its data was stolen.|attacked|designed|updated|visited|הנתונים נגנבו → הותקף.
+3|v|The new phone has a ___ battery that lasts for two days.|powerful|weak|broken|small|יומיים → חזקה.
+3|v|The teacher ___ the difficult word by giving several examples.|explained|forgot|spelled|avoided|דוגמאות → הסבירה.
+3|v|He was ___ to manager after only two years with the company.|promoted|fired|demoted|hired|אחרי שנתיים → קודם.
+3|v|The workers are paid a ___ salary that does not change from month to month.|fixed|variable|secret|huge|לא משתנה → קבועה.
+3|v|You should ___ your files regularly in case your computer breaks.|back up|throw away|shut down|log off|למקרה שיתקלקל → לגבות.
+3|v|The company is looking for an ___ engineer with at least five years of experience.|experienced|inexperienced|unemployed|unknown|חמש שנות ניסיון → מנוסה.
+3|v|The course ___ students to the basic ideas of economics.|introduces|forbids|hides|returns|קורס מבוא → מציג.
+4|v|The new technology has made many traditional jobs ___ .|obsolete|essential|popular|profitable|טכנולוגיה מחליפה → מיושנות.
+4|v|The university ___ students from all over the world.|attracts|rejects|ignores|expels|מכל העולם → מושכת.
+4|v|Online courses offer ___ , allowing students to study whenever they want.|flexibility|rigidity|difficulty|danger|מתי שרוצים → גמישות.
+4|v|The company plans to ___ robots in its factories to cut costs.|deploy|destroy|ban|repair|להפחית עלויות → להפעיל רובוטים.
+4|v|The teacher noticed that the student's essay was ___ from a website.|copied|translated|deleted|published|העתקה.
+4|v|Students are ___ to complete at least 120 credits in order to graduate.|required|forbidden|unable|reluctant|כדי לסיים → נדרשים.
+4|v|The program can ___ thousands of calculations in a single second.|perform|forget|prevent|ignore|לבצע חישובים.
+4|v|The new system is more ___ than the old one, using half as much energy.|efficient|wasteful|expensive|complicated|חצי אנרגיה → יעיל.
+4|v|Many workers fear that artificial intelligence will ___ them in the future.|replace|employ|train|reward|חוששים → יחליף.
+4|v|Students are angry because the university has ___ its tuition fees for the third year in a row.|raised|lowered|abolished|reduced|סטודנטים כועסים → העלתה.
+4|v|The device is ___ , so it can easily be carried in a pocket.|portable|heavy|fixed|fragile|בכיס → נייד.
+4|v|The professor ___ that the exam would cover all the chapters in the book.|announced|forgot|denied|hid|הודיע.
+4|v|The company's new app was ___ by users, who complained that it was slow and confusing.|criticized|praised|downloaded|admired|התלוננו → ביקורת.
+4|v|Some educators believe that homework is ___ for young children and should be abolished.|unnecessary|essential|vital|crucial|לבטל → מיותרים.
+4|v|The data is ___ on servers in several different countries.|stored|lost|destroyed|printed|מאוחסן בשרתים.
+4|v|The project was completed ___ schedule, two weeks earlier than planned.|ahead of|behind|according to|regardless of|שבועיים מוקדם → ahead of.
+4|v|The new manager is known for her ___ approach; she always looks for new ways of doing things.|innovative|traditional|conservative|cautious|דרכים חדשות → חדשני.
+4|v|The internet has made information more ___ than ever before.|accessible|expensive|hidden|limited|נגיש.
+4|v|The students were asked to ___ their sources at the end of their essays.|cite|hide|invent|erase|לציין מקורות.
+4|v|Many companies now ___ their customer service to call centers abroad.|outsource|refuse|cancel|improve|למוקדים בחו"ל → מוציאים במיקור חוץ.
+5|v|The new curriculum places greater ___ on critical thinking than on memorization.|emphasis|doubt|restriction|burden|דגש.
+5|v|The company's ___ adoption of new technology gave it a huge advantage over its slower rivals.|early|reluctant|belated|partial|יתרון על האיטיים → מוקדם.
+5|v|The software update ___ several security problems that hackers had been exploiting.|rectified|created|exposed|ignored|תיקן בעיות.
+5|v|The professor's lectures are so ___ that students often need to read them several times to understand them.|abstruse|lucid|transparent|elementary|לקרוא כמה פעמים → קשות להבנה.
+5|v|Critics argue that standardized tests ___ students' abilities to a single number.|reduce|expand|enrich|elevate|למספר אחד → מצמצמים.
+5|v|The new system is ___ with older computers, so many users will have to buy new ones.|incompatible|compatible|connected|identical|לקנות חדשים → לא תואם.
+5|v|The engineer ___ the problem to a faulty cable that had been installed incorrectly.|traced|added|caused|ignored|איתר את המקור.
+5|v|Her ___ in three languages made her an ideal candidate for the international position.|proficiency|weakness|disinterest|ignorance|מועמדת אידיאלית → שליטה.
+5|v|Automation has ___ the demand for unskilled workers in many industries.|diminished|increased|doubled|created|אוטומציה → הפחיתה.
+5|v|The study found that students who take notes by hand ___ information better than those who type.|retain|forget|lose|ignore|זוכרים טוב יותר → שומרים.

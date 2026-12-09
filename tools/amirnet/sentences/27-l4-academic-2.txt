@@ -1,0 +1,41 @@
+# Level 4 academic, round two
+4|v|The professor ___ that the course would require a great deal of reading.|warned|denied|forgot|hid|הזהיר.
+4|v|The results ___ significantly from one country to another.|varied|remained|stayed|repeated|משתנים בין מדינות.
+4|v|The study ___ data from more than fifty hospitals.|draws on|draws up|draws back|draws in|נשען על נתונים.
+4|v|The author's claim is difficult to ___ because there are no written records from that period.|substantiate|imagine|repeat|forget|אין תיעוד → לבסס.
+4|v|The scientist's ___ about the origin of the disease turned out to be correct.|hunch|mistake|joke|complaint|התברר נכון → תחושה.
+4|v|The new evidence is ___ with the earlier theory; the two cannot both be true.|incompatible|consistent|identical|connected|לא יכולות להיות נכונות יחד → לא מתיישבת.
+4|v|The professor's main ___ is the history of medicine.|field|hobby|weakness|enemy|תחום.
+4|v|The scientist ___ her findings at an international conference.|presented|hid|deleted|forgot|הציגה.
+4|v|Many economists ___ the government's optimistic forecasts.|question|accept|repeat|celebrate|מטילים ספק.
+4|v|The study was ___ by a grant from the national science foundation.|funded|stopped|ignored|criticized|מומן.
+4|v|The researcher made a ___ between the two groups of students.|comparison|mistake|journey|meal|השוואה.
+4|v|The theory ___ that all living things share a common ancestor.|holds|denies|hides|forgets|גורסת.
+4|v|The study's ___ were chosen at random from the city's population.|participants|authors|results|questions|נבחרו באקראי → משתתפים.
+4|v|The data were ___ to ensure that no individual could be identified.|anonymized|published|stolen|exaggerated|לא לזהות → הפכו לאנונימיים.
+4|v|The researchers ___ the experiment to see whether they would get the same results.|repeated|cancelled|ignored|invented|אותן תוצאות → חזרו.
+4|v|The professor ___ the class's attention to a mistake in the textbook.|drew|took|made|lost|draw attention.
+4|v|The theory is ___ on the idea that people always act in their own interest.|based|built up|put|set|based on.
+4|v|The study ___ a strong link between education and income.|found|denied|lost|forgot|מצא קשר.
+4|v|The professor ___ the difference between correlation and causation.|explained|confused|denied|ignored|הסביר.
+4|v|The researchers ___ the possibility that the results were caused by chance.|ruled out|ruled over|took out|gave out|שללו.
+4|v|The results were ___ after the researchers discovered an error in their calculations.|withdrawn|confirmed|praised|repeated|טעות → נמשכו.
+4|v|The author ___ her argument with examples from history.|illustrates|weakens|hides|replaces|ממחישה.
+4|v|The scientists ___ that the drug would be ready within five years.|estimated|denied|forgot|regretted|העריכו.
+4|v|The article ___ the reader to consider the long-term effects of the policy.|invites|forbids|prevents|stops|מזמין.
+4|v|The professor's theory has gained ___ among younger scholars.|acceptance|opposition|hostility|silence|צוברת → קבלה.
+4|v|The study ___ only women over the age of sixty.|involved|ignored|excluded|rejected|כלל.
+4|v|The professor ___ a new course on climate change.|introduced|cancelled|failed|attended|הכניס קורס.
+4|v|The experiment ___ that the substance becomes toxic when heated.|demonstrated|denied|hid|forgot|הוכיח.
+4|v|The author's main ___ is that schools should start later in the morning.|contention|question|doubt|mistake|טענה.
+4|v|The scientists ___ the volcano closely for signs of activity.|monitored|ignored|climbed|built|ניטרו.
+4|v|The results ___ the scientists' expectations; they were much better than anyone had hoped.|exceeded|disappointed|matched|lowered|יותר טוב → עלו על.
+4|v|The professor ___ her students to read widely outside their field.|encourages|forbids|prevents|discourages|מעודדת.
+4|v|The scientist's approach is ___ ; she combines biology, chemistry and physics.|interdisciplinary|narrow|traditional|limited|משלבת תחומים → בינתחומית.
+4|v|The study's results cannot be ___ to the general population because the sample was too small.|generalized|limited|denied|hidden|להכליל.
+4|v|The professor ___ the class into a heated debate about free will.|drew|threw|took|kept|draw into.
+4|v|The researchers ___ for differences in age and income when analyzing the data.|controlled|paid|asked|looked|control for = לנטרל.
+4|v|The theory provides a ___ for understanding how languages change.|framework|barrier|weapon|ticket|מסגרת.
+4|v|The author ___ the views of several experts in her book.|quotes|invents|hides|deletes|מצטטת.
+4|v|The scientist's ___ was proven wrong by the next experiment.|prediction|equipment|salary|laboratory|הוכח כשגוי → תחזית.
+4|v|The study's findings have important ___ for the treatment of the disease.|implications|mistakes|questions|costs|השלכות.

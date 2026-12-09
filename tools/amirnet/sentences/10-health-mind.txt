@@ -1,0 +1,51 @@
+# Health, psychology and behavior (levels 2-5)
+2|v|The doctor gave him some medicine to ___ the pain.|ease|cause|increase|share|תרופה מקלה כאב.
+2|v|You should see a ___ if your tooth hurts.|dentist|lawyer|plumber|teacher|כאב שיניים → רופא שיניים.
+2|v|She broke her arm, so the doctor put it in a ___ .|cast|bag|box|drawer|יד שבורה → גבס.
+2|v|Eating too much sugar can ___ your teeth.|damage|clean|whiten|protect|סוכר פוגע בשיניים.
+2|v|He has a bad ___ and keeps sneezing.|cold|leg|meal|habit|מתעטש → הצטננות.
+3|v|Regular exercise can ___ the risk of heart disease.|lower|raise|double|create|ספורט מפחית סיכון.
+3|v|The patient was ___ to the hospital after the accident.|rushed|invited|welcomed|returned|אחרי תאונה → הובהל.
+3|v|Some people feel ___ when they have to speak in front of a large audience.|nervous|relaxed|bored|sleepy|לדבר מול קהל → לחוצים.
+3|v|The nurse ___ his temperature every two hours.|checked|lowered|raised|ignored|אחות בודקת חום.
+3|v|Lack of sleep can make people ___ and unable to concentrate.|irritable|calm|cheerful|energetic|חוסר שינה → עצבניים.
+3|v|The doctor ___ him to eat less salt.|advised|forbade|prevented|stopped|יעץ לו.
+3|v|Laughter is said to be the best ___ .|medicine|disease|problem|food|הצחוק הוא התרופה הטובה ביותר.
+3|v|The virus ___ quickly through the school, and many children became sick.|spread|stopped|disappeared|slowed|ילדים רבים חלו → התפשט.
+3|v|After the operation, she needed several weeks to fully ___ .|recover|suffer|collapse|worsen|שבועות → להחלים.
+3|v|Many people ___ stress by going for a walk or listening to music.|cope with|suffer from|look for|add to|מתמודדים עם לחץ.
+3|v|The child was ___ of spiders and screamed whenever he saw one.|terrified|fond|unaware|proud|צרח → מפוחד.
+3|v|Too much screen time can ___ children's sleep.|disturb|improve|protect|lengthen|מסכים → משבשים שינה.
+3|v|He is ___ to peanuts, so he must be careful about what he eats.|allergic|addicted|attracted|accustomed|זהירות באוכל → אלרגי.
+3|v|The doctor told her that her symptoms were ___ and would disappear in a few days.|temporary|permanent|serious|dangerous|ייעלמו בקרוב → זמניים.
+3|v|People who are ___ often find it hard to make new friends.|shy|outgoing|popular|confident|קשה להכיר חברים → ביישנים.
+4|v|The study found that people who meditate regularly are less ___ to anxiety.|prone|immune|resistant|opposed|prone to = נוטה ל.
+4|v|Chronic stress can ___ the immune system and make people more likely to get sick.|weaken|strengthen|repair|protect|יותר חולים → מחליש.
+4|v|The patient's condition is ___ ; doctors expect him to leave the hospital tomorrow.|stable|critical|hopeless|worsening|ישתחרר מחר → יציב.
+4|v|Children who are praised for their effort rather than their intelligence tend to be more ___ when facing difficulties.|persistent|helpless|discouraged|lazy|מתמודדים עם קשיים → מתמידים.
+4|v|The drug has several ___ side effects, including headaches and nausea.|unpleasant|pleasant|beneficial|desirable|כאבי ראש ובחילה → לא נעימות.
+4|v|Smoking during pregnancy can ___ the health of the unborn child.|endanger|improve|protect|ensure|מסכן את העובר.
+4|v|The psychologist helped him ___ his fear of flying.|overcome|develop|increase|create|לעזור → להתגבר.
+4|v|Studies show that loneliness is ___ to depression and poor health.|linked|immune|opposed|unrelated|linked to = קשור ל.
+4|v|The disease can be ___ if it is discovered early.|cured|caught|spread|ignored|גילוי מוקדם → ניתנת לריפוי.
+4|v|Many people ___ the effects of sugar on their health; they eat far more than they realize.|underestimate|overestimate|exaggerate|calculate|אוכלים יותר משהם חושבים → ממעיטים בהערכה.
+4|v|The new vaccine has been shown to be highly ___ , protecting 95% of those who receive it.|effective|harmful|useless|expensive|95% הגנה → יעיל.
+4|v|People tend to ___ information that supports what they already believe.|favor|reject|forget|question|הטיית אישור → מעדיפים.
+4|v|The child's behavior was ___ ; he would be calm one moment and furious the next.|erratic|consistent|predictable|steady|רגוע ואז זועם → לא יציב.
+4|v|Doctors are ___ about the new treatment, since it has helped only a few patients so far.|cautious|enthusiastic|certain|careless|רק מעטים → זהירים.
+4|v|The researchers found that people ___ more when they are offered larger plates.|eat|exercise|sleep|read|צלחות גדולות → אוכלים יותר.
+4|v|Memory tends to ___ with age, but regular mental activity can slow this process.|decline|improve|increase|double|"but" אפשר להאט → יורד.
+4|v|Many people are ___ of how much time they spend on their phones.|unaware|proud|afraid|tired|לא יודעים → לא מודעים.
+4|v|The doctor ___ the illness as a rare type of flu.|diagnosed|cured|caught|spread|זיהה מחלה → אבחן.
+4|v|Habits are hard to ___ , especially those we have had since childhood.|break|form|keep|enjoy|break a habit = לשבור הרגל.
+4|v|Children learn language by ___ the people around them.|imitating|ignoring|correcting|punishing|לומדים שפה → מחקים.
+5|v|The patient's symptoms were so ___ that doctors initially failed to recognize the disease.|subtle|severe|obvious|dramatic|לא זיהו → עדינים.
+5|v|The therapy aims to help patients ___ painful memories rather than avoid them.|confront|suppress|forget|deny|ולא להימנע → להתמודד.
+5|v|The study suggests that optimism may ___ people against the harmful effects of stress.|buffer|expose|weaken|attack|מגן → בולם.
+5|v|His fear of crowds was so ___ that he rarely left his apartment.|debilitating|mild|trivial|occasional|כמעט לא יצא → משתק.
+5|v|The researchers warned that the findings are ___ and need to be confirmed in larger studies.|preliminary|definitive|conclusive|final|צריך אישור → ראשוניים.
+5|v|Excessive praise can make children ___ to criticism later in life.|vulnerable|immune|indifferent|resistant|פגיעים לביקורת.
+5|v|The disease is ___ ; patients can live with it for decades without serious problems.|benign|lethal|aggressive|acute|עשרות שנים בלי בעיות → לא מסוכן.
+5|v|Some experts believe that intelligence is largely ___ , while others stress the role of education.|innate|acquired|learned|taught|"while others stress education" → מולד.
+5|v|The drug's effects are ___ ; they disappear within a few hours.|transient|permanent|lasting|chronic|נעלמות תוך שעות → חולפות.
+5|v|Social media can ___ feelings of envy by constantly showing the best moments of other people's lives.|exacerbate|alleviate|eliminate|cure|מציג רגעים מושלמים → מחריף.

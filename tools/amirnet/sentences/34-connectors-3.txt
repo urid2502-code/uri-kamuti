@@ -1,0 +1,31 @@
+# Connectors, round three
+3|c|The museum is closed on Mondays. ___, it is open every day from nine to five.|Otherwise|Therefore|Similarly|For example|חוץ מזה → Otherwise.
+3|c|He likes all kinds of sports, ___ football and tennis.|especially|instead of|unlike|despite|בעיקר → especially.
+3|c|The apartment is small; ___, it is in a great location.|on the other hand|as a result|therefore|for instance|קטנה אבל מיקום → on the other hand.
+3|c|We can meet on Sunday ___ Monday, whichever you prefer.|or|but|so|nor|בחירה → or.
+3|c|___ the weather improves, we will go to the beach.|If|Unless|Although|Despite|תנאי → If.
+3|c|The children were not allowed outside ___ they had finished their homework.|until|unless|although|because of|עד ש → until.
+3|c|She studied medicine, ___ her mother and grandmother before her.|like|unlike|instead of|despite|כמו → like.
+3|c|He couldn't come to the party; ___, he sent a gift.|instead|moreover|therefore|similarly|במקום → instead.
+3|c|The film was very long. ___, it was the best film I have seen this year.|Still|So|Therefore|Thus|ארוך ובכל זאת → Still.
+3|c|The car is old ___ reliable; it has never broken down.|but|so|because|or|ישן אבל אמין.
+4|c|The policy is popular with voters; ___, economists warn that it could harm growth.|nevertheless|therefore|likewise|accordingly|פופולרי אבל אזהרה.
+4|c|The town has a long history; ___, some of its buildings are over 800 years old.|indeed|however|otherwise|instead|מחזק → indeed.
+4|c|___ the bad reviews, the film was a huge success at the box office.|Despite|Because of|Due to|Owing to|למרות ביקורות.
+4|c|Students may use calculators, ___ they do not use their phones.|provided that|unless|although|whereas|בתנאי ש.
+4|c|The professor gave the students extra time, ___ they would not feel rushed.|so that|even though|unless|whereas|מטרה.
+4|c|The flowers bloom only at night; ___, few people have ever seen them.|consequently|nevertheless|however|whereas|רק בלילה → לכן מעטים.
+4|c|The disease affects mainly older people. ___, it can also strike children.|However|Therefore|Thus|Hence|בעיקר מבוגרים אבל גם ילדים.
+4|c|The company did not raise prices; ___, it lowered them to attract customers.|on the contrary|as a result|similarly|in addition|לא העלתה אלא הורידה.
+4|c|She will accept the job ___ the salary is high enough.|only if|even if|unless|whereas|רק אם.
+4|c|He was tired; ___, he refused to stop working until the job was done.|even so|therefore|thus|consequently|עייף ובכל זאת.
+5|c|The theory has been widely accepted, ___ it has never been tested directly.|although|because|since|so|התקבלה אף שלא נבדקה.
+5|c|The plan was rejected not only because it was too expensive ___ because it was too risky.|but also|and yet|or rather|as well|not only ... but also.
+5|c|___ the committee approves the budget, construction will begin next month.|Assuming|Unless|Although|Whereas|בהנחה ש → Assuming.
+5|c|The economy grew rapidly; unemployment, ___ , remained high.|however|therefore|likewise|accordingly|צמיחה מול אבטלה.
+5|c|The professor did not reject the theory outright; ___, she suggested several changes to it.|rather|furthermore|consequently|likewise|לא דחתה אלא הציעה → rather.
+5|c|The disease is rare; ___, when it does occur, it is almost always fatal.|yet|so|thus|hence|נדירה אבל קטלנית → yet.
+5|c|The agreement was signed ___ strong opposition from several member states.|in the face of|on account of|by means of|in favor of|למרות התנגדות → in the face of.
+5|c|The results were promising, ___ further research is needed before the drug can be approved.|though|so|because|hence|מבטיח אם כי צריך עוד.
+5|c|The writer, ___ her critics, never wrote for money.|contrary to the claims of|according to|in line with|thanks to|בניגוד לטענות המבקרים.
+5|c|The building survived the earthquake, ___ several cracks appeared in its walls.|although|because|so|therefore|שרד אף שנסדק.

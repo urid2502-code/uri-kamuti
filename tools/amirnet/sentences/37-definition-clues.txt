@@ -1,0 +1,36 @@
+# Definition and example clues (levels 3-5)
+3|v|___ is a person who travels to a place for pleasure.|A tourist|A soldier|A prisoner|A patient|מטייל להנאה → תייר.
+3|v|The ___ , the person who writes the news, interviewed the mayor.|journalist|farmer|pilot|nurse|כותב חדשות → עיתונאי.
+3|v|___ is someone who designs buildings.|An architect|An actor|An artist|An athlete|מתכנן בניינים → אדריכל.
+3|v|___ animals, such as cows and sheep, eat only plants.|Herbivorous|Carnivorous|Wild|Dangerous|רק צמחים → אוכלי עשב.
+3|v|___ is a very large group of people.|A crowd|A couple|A pair|A team member|קבוצה גדולה → המון.
+3|v|___ , the study of the stars, is one of the oldest sciences.|Astronomy|Biology|Geology|History|כוכבים → אסטרונומיה.
+3|v|___ is a place where planes take off and land.|An airport|A harbor|A station|A garage|מטוסים → שדה תעופה.
+3|v|The ___ , or yearly meeting, will take place in March.|annual meeting|daily meeting|weekly meeting|monthly meeting|yearly → annual.
+3|v|___ is a building where sick people are treated.|A hospital|A library|A museum|A prison|חולים → בית חולים.
+3|v|___ is the fear of being in high places.|Fear of heights|Fear of dogs|Fear of water|Fear of crowds|מקומות גבוהים.
+4|v|___ is a word that has the same meaning as another word.|A synonym|An antonym|A prefix|A suffix|אותה משמעות → מילה נרדפת.
+4|v|___ , the practice of growing crops and raising animals, began about 10,000 years ago.|Agriculture|Industry|Commerce|Architecture|גידול → חקלאות.
+4|v|___ is a period of ten years.|A decade|A century|A millennium|A generation|עשר שנים → עשור.
+4|v|___ is a disease that spreads quickly to many people in one area.|An epidemic|An allergy|An injury|An operation|מתפשט → מגפה.
+4|v|___ , the study of the mind and behavior, became a separate science in the 19th century.|Psychology|Physics|Geography|Chemistry|נפש והתנהגות → פסיכולוגיה.
+4|v|___ is a person who leaves his own country to live in another.|An emigrant|A tourist|A citizen|A native|עוזב ארצו → מהגר.
+4|v|Some materials, such as glass and plastic, can be ___ , that is, used again to make new products.|recycled|destroyed|burned|buried|להשתמש שוב → למחזר.
+4|v|___ is an official count of a country's population.|A census|A budget|A vote|A salary|ספירה רשמית → מפקד.
+4|v|___ , or the loss of forests, is a major cause of climate change.|Deforestation|Pollution|Erosion|Irrigation|אובדן יערות.
+4|v|___ is someone who gives money to help a cause or organization.|A donor|A thief|A borrower|A debtor|נותן כסף → תורם.
+4|v|___ energy, such as wind and solar power, will never run out.|Renewable|Nuclear|Fossil|Limited|לא ייגמר → מתחדשת.
+4|v|___ is an agreement between two or more countries.|A treaty|A battle|A border|A flag|הסכם בין מדינות.
+4|v|___ is a person who is trained to treat animals.|A veterinarian|A dentist|A pharmacist|A lawyer|בעלי חיים → וטרינר.
+4|v|___ , the art of beautiful handwriting, was highly valued in ancient China.|Calligraphy|Photography|Sculpture|Pottery|כתב יפה → קליגרפיה.
+4|v|___ is a long period without rain.|A drought|A flood|A storm|A season|בלי גשם → בצורת.
+5|v|___ is a word or phrase that has a meaning different from the meanings of its separate words.|An idiom|An acronym|An antonym|A synonym|משמעות שונה מהמילים → ניב.
+5|v|___ is a person who is excessively fond of books.|A bibliophile|A technophobe|A xenophobe|A misanthrope|אוהב ספרים → ביבליופיל.
+5|v|___ , the fear of foreigners, has grown in several countries in recent years.|Xenophobia|Claustrophobia|Nostalgia|Patriotism|פחד מזרים → קסנופוביה.
+5|v|___ is a statement that seems to contradict itself but may still be true.|A paradox|A fact|A theory|A proof|סותר את עצמו → פרדוקס.
+5|v|___ is a short, amusing story about a real person or event.|An anecdote|An antidote|An epitaph|An epilogue|סיפור קצר ומשעשע → אנקדוטה.
+5|v|___ is a person who believes that people are motivated mainly by self-interest.|A cynic|An optimist|An idealist|An altruist|אינטרס עצמי → ציניקן.
+5|v|___ , the belief that one's own culture is superior to others, can lead to discrimination.|Ethnocentrism|Altruism|Pluralism|Humility|עליונות התרבות שלי → אתנוצנטריות.
+5|v|___ is a substance that counteracts the effects of a poison.|An antidote|An anecdote|A catalyst|A toxin|נגד רעל → נוגדן.
+5|v|___ is a statement that is obviously true and adds nothing new.|A truism|A hypothesis|A paradox|A fallacy|ברור מאליו → קלישאה/אמת פשוטה.
+5|v|___ is a mistaken belief based on unsound reasoning.|A fallacy|A fact|A theorem|A law|טיעון שגוי → כשל.

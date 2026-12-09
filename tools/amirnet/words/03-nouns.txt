@@ -1,0 +1,301 @@
+# Academic nouns
+ability|noun|1|יכולת|capacity, skill|She has the ability to learn quickly.
+absence|noun|2|היעדרות; היעדר|lack, nonattendance|The absence of rain killed the crops.
+abundance|noun|4|שפע|plenty, wealth|The region has an abundance of fish.
+access|noun|2|גישה|entry, admission|Many villages lack access to clean water.
+accumulation|noun|4|הצטברות|buildup, collection|The accumulation of fat in arteries is dangerous.
+accuracy|noun|3|דיוק|precision, correctness|The accuracy of the data was questioned.
+achievement|noun|2|הישג|accomplishment, success|Landing on the moon was a great achievement.
+acquisition|noun|4|רכישה|purchase, obtaining|Language acquisition begins at birth.
+adaptation|noun|4|הסתגלות; עיבוד|adjustment, version|The film is an adaptation of a novel.
+adolescence|noun|4|גיל ההתבגרות|youth, teenage years|Adolescence is a time of rapid change.
+advantage|noun|1|יתרון|benefit, edge|The tall player had an advantage.
+adversity|noun|5|מצוקה; קשיים|hardship, misfortune|She showed courage in the face of adversity.
+affinity|noun|5|זיקה; משיכה|attraction, connection|He felt an affinity for the old town.
+agenda|noun|3|סדר יום|plan, program|Climate is high on the agenda.
+agreement|noun|1|הסכם; הסכמה|deal, accord|The two sides reached an agreement.
+aid|noun|2|סיוע|help, assistance|The country received foreign aid.
+alliance|noun|4|ברית|union, coalition|The two nations formed an alliance.
+alternative|noun|2|חלופה|option, choice|Wind power is an alternative to oil.
+ambiguity|noun|4|דו־משמעות|vagueness, uncertainty|The ambiguity of the law caused confusion.
+ambition|noun|3|שאפתנות; שאיפה|aspiration, goal|His ambition is to become a doctor.
+analogy|noun|4|אנלוגיה; היקש|comparison, parallel|He drew an analogy between the heart and a pump.
+ancestor|noun|3|אב קדמון|forefather, predecessor|Our ancestors lived in caves.
+anxiety|noun|3|חרדה|worry, stress|Exams cause anxiety in many students.
+appetite|noun|3|תיאבון|hunger, desire|The drug reduced his appetite.
+application|noun|2|יישום; בקשה|use, request|The invention has many applications.
+array|noun|5|מגוון; מערך|range, collection|The shop sells an array of goods.
+aspect|noun|2|היבט|feature, side|We discussed every aspect of the plan.
+assembly|noun|3|אספה; הרכבה|gathering, construction|The national assembly passed the law.
+asset|noun|3|נכס|resource, advantage|Her experience is a great asset.
+assumption|noun|3|הנחה|presumption, belief|The theory rests on a false assumption.
+atmosphere|noun|2|אווירה; אטמוספירה|mood, air|The atmosphere at the party was relaxed.
+attitude|noun|2|גישה; יחס|outlook, view|He has a positive attitude.
+authority|noun|3|סמכות; רשות|power, control|The police have the authority to arrest.
+autonomy|noun|4|אוטונומיה; עצמאות|independence, self-rule|The region won autonomy in 1990.
+behavior|noun|1|התנהגות|conduct, manner|Scientists study animal behavior.
+bias|noun|4|הטיה; משוא פנים|prejudice, partiality|The study showed a bias toward men.
+boundary|noun|3|גבול|border, limit|The river forms the boundary between the states.
+breakthrough|noun|4|פריצת דרך|advance, discovery|The vaccine was a major breakthrough.
+budget|noun|2|תקציב|funds, allowance|The project went over budget.
+bulk|noun|4|רוב; נפח|majority, mass|The bulk of the work is done.
+capability|noun|4|יכולת|ability, capacity|The robot has limited capabilities.
+catalyst|noun|5|זרז|stimulus, trigger|The war was a catalyst for change.
+census|noun|4|מפקד אוכלוסין|count, survey|The census showed a growing population.
+circumstance|noun|3|נסיבה|condition, situation|Under these circumstances, we must wait.
+claim|noun|2|טענה; תביעה|assertion, demand|There is no evidence for his claim.
+coalition|noun|4|קואליציה; ברית|alliance, union|The parties formed a coalition.
+cognition|noun|5|הכרה; קוגניציה|thinking, perception|Sleep affects cognition.
+coincidence|noun|3|צירוף מקרים|chance, accident|It was pure coincidence that we met.
+collapse|noun|3|קריסה|breakdown, fall|The collapse of the bank shocked investors.
+colleague|noun|2|עמית|coworker, peer|She discussed the idea with a colleague.
+commitment|noun|3|מחויבות|dedication, promise|He showed great commitment to his work.
+compassion|noun|4|חמלה|sympathy, kindness|She treated the sick with compassion.
+compatibility|noun|5|התאמה|harmony, match|Check the compatibility of the software.
+competence|noun|4|כשירות; מיומנות|ability, skill|Nobody doubts her competence.
+complexity|noun|4|מורכבות|complication, intricacy|The complexity of the problem surprised us.
+component|noun|3|רכיב|part, element|Iron is a component of blood.
+compromise|noun|3|פשרה|agreement, settlement|Both sides agreed to a compromise.
+concept|noun|2|מושג|idea, notion|The concept of zero came from India.
+concern|noun|2|דאגה; עניין|worry, issue|There is concern about rising prices.
+conflict|noun|2|סכסוך; עימות|dispute, clash|The conflict lasted ten years.
+confusion|noun|2|בלבול|uncertainty, disorder|The new rules caused confusion.
+conscience|noun|4|מצפון|morals, sense of right|His conscience would not let him lie.
+conservation|noun|4|שימור|preservation, protection|Conservation of energy saves money.
+constraint|noun|4|אילוץ; מגבלה|limit, restriction|Time constraints forced us to stop.
+context|noun|3|הקשר|setting, background|Words change meaning in context.
+contribution|noun|3|תרומה|donation, input|Her contribution to science was huge.
+controversy|noun|4|מחלוקת|dispute, debate|The decision caused controversy.
+convention|noun|4|מוסכמה; ועידה|custom, conference|By convention, the oldest speaks first.
+conviction|noun|4|שכנוע עמוק; הרשעה|belief, sentence|She spoke with conviction.
+correlation|noun|4|מתאם|link, relationship|There is a correlation between diet and health.
+counterpart|noun|5|מקבילה; עמית|equivalent, peer|The minister met his French counterpart.
+courtesy|noun|4|נימוס|politeness, respect|Answering letters is a matter of courtesy.
+crisis|noun|2|משבר|emergency, disaster|The country faced an economic crisis.
+critique|noun|4|ביקורת|review, analysis|She wrote a critique of the theory.
+cue|noun|4|רמז; סימן|signal, hint|Children learn social cues from parents.
+curiosity|noun|3|סקרנות|interest, inquisitiveness|Curiosity drives scientific discovery.
+debate|noun|2|ויכוח; דיון|discussion, argument|There is a debate about the new law.
+decade|noun|1|עשור|ten years|Prices have doubled in a decade.
+deficiency|noun|4|חוסר; ליקוי|shortage, lack|Vitamin deficiency causes disease.
+deficit|noun|4|גירעון|shortfall, loss|The country has a budget deficit.
+degradation|noun|5|הידרדרות; השפלה|decline, deterioration|Pollution causes environmental degradation.
+democracy|noun|2|דמוקרטיה|self-government|Free elections are key to democracy.
+density|noun|4|צפיפות|thickness, compactness|The city has a high population density.
+dependence|noun|3|תלות|reliance|The country's dependence on oil is risky.
+descendant|noun|4|צאצא|offspring, heir|He is a descendant of the king.
+destination|noun|3|יעד|goal, end point|Paris is a popular destination.
+determination|noun|3|נחישות; קביעה|resolve, decision|Her determination helped her succeed.
+deviation|noun|5|סטייה|departure, variation|Any deviation from the plan is risky.
+dignity|noun|4|כבוד; הדרת כבוד|self-respect, honor|Prisoners must be treated with dignity.
+disadvantage|noun|2|חיסרון|drawback, handicap|The main disadvantage is the cost.
+discipline|noun|3|משמעת; תחום דעת|control, field|Biology is a scientific discipline.
+discourse|noun|5|שיח|discussion, dialogue|Political discourse has become hostile.
+disorder|noun|3|הפרעה; אי־סדר|illness, chaos|He suffers from a sleep disorder.
+disparity|noun|5|פער; אי־שוויון|gap, inequality|There is a disparity between rich and poor.
+displacement|noun|5|עקירה; תזוזה|removal, relocation|The dam caused the displacement of villages.
+distinction|noun|3|הבחנה; הצטיינות|difference, honor|There is a clear distinction between the two.
+distribution|noun|3|הפצה; התפלגות|spread, allocation|The distribution of wealth is unequal.
+diversity|noun|3|גיוון|variety, range|The city is known for its diversity.
+doctrine|noun|5|דוקטרינה; תורה|principle, belief|The doctrine was accepted by the church.
+domain|noun|4|תחום|area, field|Medicine is outside my domain.
+duration|noun|3|משך|length, period|The duration of the course is one year.
+efficiency|noun|3|יעילות|productivity, effectiveness|The new engine improves fuel efficiency.
+element|noun|2|יסוד; רכיב|component, part|Trust is an essential element of friendship.
+emergence|noun|4|הופעה; צמיחה|appearance, rise|The emergence of the internet changed everything.
+emission|noun|4|פליטה|discharge, release|Car emissions pollute the air.
+emphasis|noun|3|דגש|stress, focus|The school puts emphasis on reading.
+endeavor|noun|5|מאמץ; מפעל|attempt, effort|Science is a collective endeavor.
+enterprise|noun|4|מיזם; יוזמה|business, venture|The project was a risky enterprise.
+enthusiasm|noun|3|התלהבות|eagerness, passion|The crowd showed great enthusiasm.
+equilibrium|noun|5|שיווי משקל|balance, stability|The market reached equilibrium.
+equivalent|noun|4|שווה ערך; מקבילה|counterpart, match|There is no exact equivalent in English.
+era|noun|3|עידן|period, age|We live in the digital era.
+essence|noun|4|מהות|core, nature|The essence of the plan is simple.
+ethics|noun|4|אתיקה|morals, principles|Medical ethics forbid such tests.
+exception|noun|2|חריג; יוצא דופן|anomaly, special case|Every rule has an exception.
+expansion|noun|3|התרחבות|growth, extension|The company plans a rapid expansion.
+expertise|noun|4|מומחיות|skill, knowledge|We need technical expertise.
+exposure|noun|4|חשיפה|contact, disclosure|Exposure to the sun causes skin damage.
+extinction|noun|4|הכחדה|dying out|Many species face extinction.
+fatigue|noun|4|עייפות|tiredness, exhaustion|Fatigue can cause accidents.
+feature|noun|2|תכונה; מאפיין|characteristic, aspect|The phone has many new features.
+fiction|noun|3|סיפורת; בדיה|stories, invention|The story is pure fiction.
+finding|noun|3|ממצא|result, conclusion|The findings were published last year.
+fluency|noun|4|שטף|ease, smoothness|She speaks English with fluency.
+foundation|noun|3|יסוד; קרן|basis, base|Trust is the foundation of a relationship.
+fraction|noun|3|שבר; חלק קטן|portion, part|Only a fraction of the money was spent.
+framework|noun|4|מסגרת|structure, system|The law provides a framework for trade.
+frequency|noun|3|תדירות|rate, regularity|The frequency of storms has increased.
+friction|noun|4|חיכוך|rubbing, conflict|Friction between the parties grew.
+fusion|noun|5|היתוך; מיזוג|blend, merging|The music is a fusion of jazz and rock.
+grievance|noun|5|טענה; תלונה|complaint, grudge|Workers expressed their grievances.
+guideline|noun|3|הנחיה|rule, principle|Follow the safety guidelines.
+habitat|noun|3|בית גידול|environment, home|The forest is the habitat of many birds.
+heritage|noun|4|מורשת|tradition, legacy|The city is proud of its heritage.
+hostility|noun|4|עוינות|enmity, aggression|There was open hostility between them.
+humanity|noun|3|אנושות; אנושיות|mankind, kindness|The war was a crime against humanity.
+ideology|noun|4|אידאולוגיה|beliefs, doctrine|The party changed its ideology.
+illusion|noun|4|אשליה|delusion, fantasy|He lives under the illusion that he is rich.
+immunity|noun|4|חסינות|resistance, protection|The vaccine gives immunity to the virus.
+impact|noun|2|השפעה; פגיעה|effect, influence|Tourism has a huge impact on the economy.
+implication|noun|4|השלכה; משמעות|consequence, hint|The implications of the study are serious.
+incentive|noun|4|תמריץ|motivation, encouragement|Tax cuts are an incentive to invest.
+income|noun|2|הכנסה|earnings, salary|Their income is very low.
+inequality|noun|3|אי־שוויון|disparity, imbalance|Income inequality is growing.
+inflation|noun|3|אינפלציה|rise in prices|Inflation reduced the value of savings.
+ingredient|noun|2|רכיב; מרכיב|component, element|Flour is the main ingredient.
+initiative|noun|4|יוזמה|plan, enterprise|The government launched a new initiative.
+innovation|noun|3|חדשנות; חידוש|invention, novelty|Innovation drives economic growth.
+input|noun|3|קלט; תרומה|contribution, data|We value your input.
+insistence|noun|4|התעקשות|demand, persistence|At her insistence, we left early.
+instinct|noun|3|אינסטינקט; חוש|intuition, impulse|Birds build nests by instinct.
+institution|noun|3|מוסד|organization, establishment|Universities are institutions of learning.
+integrity|noun|4|יושרה; שלמות|honesty, wholeness|He is a man of great integrity.
+intention|noun|2|כוונה|aim, purpose|She had no intention of leaving.
+interaction|noun|3|אינטראקציה; גומלין|contact, exchange|Social interaction is good for health.
+interval|noun|4|מרווח; הפסקה|gap, break|The bus comes at regular intervals.
+intuition|noun|4|אינטואיציה|instinct, feeling|Her intuition told her to wait.
+irony|noun|4|אירוניה|paradox, sarcasm|The irony is that he hated money.
+juncture|noun|5|צומת; שלב|point, moment|At this juncture, we must decide.
+jurisdiction|noun|5|סמכות שיפוט|authority, power|The case is outside the court's jurisdiction.
+label|noun|2|תווית|tag, name|Read the label before use.
+landmark|noun|3|ציון דרך|milestone, monument|The ruling was a landmark in history.
+layer|noun|2|שכבה|level, coating|A layer of dust covered the table.
+legislation|noun|4|חקיקה|law, regulation|New legislation protects workers.
+liability|noun|5|אחריות (משפטית); נטל|responsibility, burden|The company denied liability.
+likelihood|noun|4|סבירות|probability, chance|There is little likelihood of rain.
+limitation|noun|3|מגבלה|restriction, constraint|The study has several limitations.
+literacy|noun|4|אוריינות|reading ability|Literacy rates have risen.
+logic|noun|3|היגיון|reason, reasoning|There is no logic in his argument.
+magnitude|noun|5|עוצמה; גודל|size, scale|The magnitude of the earthquake was 7.|
+majority|noun|2|רוב|most, bulk|The majority of voters supported him.
+malfunction|noun|5|תקלה|failure, breakdown|A malfunction caused the crash.
+margin|noun|3|שוליים; הפרש|edge, difference|He won by a narrow margin.
+maturity|noun|4|בגרות|adulthood, wisdom|She showed great maturity.
+merit|noun|4|יתרון; ערך|value, worth|The plan has some merit.
+milestone|noun|4|אבן דרך|landmark, achievement|The first step was an important milestone.
+minority|noun|3|מיעוט|smaller group|Only a minority of people agreed.
+misconception|noun|4|תפיסה מוטעית|misunderstanding, myth|It is a common misconception that bats are blind.
+mode|noun|4|אופן; מצב|manner, method|The bicycle is a cheap mode of transport.
+momentum|noun|5|תנופה|impetus, drive|The campaign gained momentum.
+morale|noun|5|מורל|spirit, confidence|The victory raised the team's morale.
+mortality|noun|5|תמותה|death rate|Infant mortality has fallen.
+motivation|noun|3|מוטיבציה|drive, incentive|Money is not his only motivation.
+myth|noun|3|מיתוס|legend, false belief|It is a myth that goldfish forget everything.
+necessity|noun|3|הכרח; צורך|need, requirement|Water is a basic necessity.
+network|noun|2|רשת|system, web|The country has a good rail network.
+norm|noun|4|נורמה|standard, rule|Social norms differ between cultures.
+nutrition|noun|4|תזונה|nourishment, diet|Good nutrition is vital for children.
+obligation|noun|4|חובה; התחייבות|duty, commitment|We have an obligation to help.
+occupation|noun|3|מקצוע; כיבוש|job, profession|Please state your occupation.
+opportunity|noun|2|הזדמנות|chance, opening|The job is a great opportunity.
+orientation|noun|4|כיוון; התמצאות|direction, outlook|The course has a practical orientation.
+outbreak|noun|4|התפרצות|eruption, epidemic|There was an outbreak of flu.
+output|noun|3|תפוקה|production, yield|Factory output fell last month.
+overview|noun|3|סקירה כללית|summary, outline|The book gives an overview of history.
+panic|noun|3|בהלה|fear, alarm|The news caused panic.
+parameter|noun|5|פרמטר; גבול|limit, factor|We must work within these parameters.
+peer|noun|3|עמית; בן גיל|equal, colleague|Teenagers are influenced by their peers.
+perception|noun|4|תפיסה|view, impression|Public perception of the police has changed.
+permission|noun|2|רשות; אישור|consent, approval|You need permission to enter.
+persistence|noun|4|התמדה|perseverance, determination|Success requires persistence.
+pitfall|noun|5|מלכודת; סכנה נסתרת|danger, trap|Avoid the common pitfalls of investing.
+policy|noun|2|מדיניות|plan, strategy|The new policy helps families.
+precaution|noun|4|אמצעי זהירות|safeguard, measure|Take precautions against fire.
+precedent|noun|5|תקדים|example, model|The ruling set a precedent.
+predecessor|noun|5|קודם (בתפקיד)|forerunner|He is more popular than his predecessor.
+preference|noun|3|העדפה|choice, liking|Customers show a preference for fresh food.
+prejudice|noun|4|דעה קדומה|bias, intolerance|Prejudice against immigrants is common.
+premium|noun|5|פרמיה; תוספת|bonus, extra cost|Customers pay a premium for organic food.
+presence|noun|2|נוכחות|attendance, existence|The presence of police calmed the crowd.
+pressure|noun|2|לחץ|stress, force|Students are under great pressure.
+prestige|noun|4|יוקרה|status, honor|The job has great prestige.
+principle|noun|3|עיקרון|rule, standard|The machine works on a simple principle.
+privilege|noun|4|זכות יתר; פריבילגיה|advantage, right|Education should not be a privilege.
+procedure|noun|3|נוהל; הליך|process, method|Follow the correct procedure.
+proficiency|noun|5|מיומנות; בקיאות|skill, expertise|The job requires proficiency in English.
+prospect|noun|4|סיכוי; אפשרות|chance, possibility|There is little prospect of peace.
+provision|noun|4|אספקה; סעיף|supply, clause|The law includes a provision for refugees.
+proximity|noun|5|קרבה|nearness, closeness|The hotel is popular because of its proximity to the beach.
+psychology|noun|3|פסיכולוגיה|study of the mind|She studies child psychology.
+publicity|noun|4|פרסום; תשומת לב ציבורית|attention, promotion|The case attracted a lot of publicity.
+quota|noun|5|מכסה|share, allowance|Each farmer has a fishing quota.
+radiation|noun|4|קרינה|rays, emission|Exposure to radiation is dangerous.
+range|noun|2|טווח; מגוון|variety, scope|The shop sells a wide range of products.
+ratio|noun|4|יחס|proportion, rate|The ratio of boys to girls is 2:1.
+reaction|noun|2|תגובה|response, reply|His reaction surprised everyone.
+realm|noun|5|תחום; ממלכה|field, kingdom|Such ideas belong to the realm of fantasy.
+recession|noun|4|מיתון|downturn, slump|Many jobs were lost in the recession.
+reference|noun|3|התייחסות; הפניה|mention, citation|The book contains many references.
+reform|noun|3|רפורמה|change, improvement|The education reform was popular.
+refuge|noun|4|מקלט; מחסה|shelter, safety|They sought refuge in the church.
+regime|noun|4|משטר|government, system|The regime collapsed in 1989.
+rehabilitation|noun|5|שיקום|recovery, restoration|He spent months in rehabilitation.
+reign|noun|4|שלטון; תקופת מלוכה|rule, dominion|During his reign the empire grew.
+reluctance|noun|4|חוסר רצון; היסוס|unwillingness, hesitation|She showed reluctance to help.
+remainder|noun|4|שארית; היתרה|rest, balance|The remainder of the money was saved.
+remnant|noun|5|שריד|remains, trace|Only remnants of the wall survive.
+reputation|noun|3|מוניטין|name, fame|The school has an excellent reputation.
+requirement|noun|3|דרישה|need, condition|A degree is a requirement for the job.
+reservation|noun|4|הסתייגות; הזמנה|doubt, booking|I have reservations about the plan.
+residue|noun|5|שארית; משקע|remains, leftover|The fire left a black residue.
+resistance|noun|3|התנגדות; עמידות|opposition, endurance|The plan met strong resistance.
+resolution|noun|4|החלטה; פתרון|decision, solution|The UN passed a resolution.
+retention|noun|5|שימור; החזקה|keeping, memory|Sleep improves memory retention.
+revenue|noun|4|הכנסות|income, earnings|Tax revenue fell this year.
+revolution|noun|3|מהפכה|uprising, transformation|The industrial revolution changed society.
+ritual|noun|4|טקס; פולחן|ceremony, custom|Morning coffee is my daily ritual.
+rivalry|noun|4|יריבות|competition, contest|There is a fierce rivalry between the teams.
+routine|noun|2|שגרה|habit, schedule|Exercise is part of my daily routine.
+sanction|noun|5|סנקציה; אישור|penalty, approval|The UN imposed sanctions on the country.
+scenario|noun|4|תרחיש|situation, possibility|In the worst scenario, the dam will break.
+segment|noun|4|פלח; קטע|section, part|The elderly are a growing segment of the market.
+sequence|noun|3|רצף; סדר|order, series|Put the events in the correct sequence.
+setback|noun|4|נסיגה; מכשול|delay, reversal|The injury was a serious setback.
+shift|noun|3|שינוי; משמרת|change, move|There has been a shift in public opinion.
+skepticism|noun|4|ספקנות|doubt, disbelief|The claims were met with skepticism.
+solidarity|noun|5|סולידריות|unity, support|Workers showed solidarity with the strikers.
+sovereignty|noun|5|ריבונות|independence, rule|The nation defended its sovereignty.
+span|noun|4|טווח; משך|period, length|Children have a short attention span.
+spectrum|noun|4|ספקטרום; קשת|range, scale|The party attracts voters across the political spectrum.
+stability|noun|3|יציבות|steadiness, security|The region needs political stability.
+stance|noun|4|עמדה|position, attitude|What is your stance on the issue?|
+statistic|noun|3|נתון סטטיסטי|figure, data|The statistics show a rise in crime.
+status|noun|3|מעמד; סטטוס|position, rank|Doctors enjoy a high social status.
+stereotype|noun|4|סטריאוטיפ|cliché, generalization|The film reinforces gender stereotypes.
+stimulus|noun|5|גירוי; תמריץ|incentive, trigger|The eye reacts to light stimuli.
+strain|noun|4|מתח; עומס; זן|stress, pressure|The job put a strain on his health.
+substance|noun|3|חומר; מהות|material, essence|The substance is toxic.
+succession|noun|5|רצף; ירושה|series, sequence|He won three titles in succession.
+summit|noun|4|פסגה|peak, top meeting|World leaders met at the summit.
+surplus|noun|4|עודף|excess, extra|The country has a trade surplus.
+surveillance|noun|5|מעקב; פיקוח|monitoring, observation|The city installed surveillance cameras.
+survival|noun|3|הישרדות|existence, endurance|The survival of the species is at risk.
+suspicion|noun|3|חשד|doubt, mistrust|He was arrested on suspicion of murder.
+temperament|noun|5|מזג|nature, character|She has a calm temperament.
+tension|noun|3|מתח|stress, strain|There is tension between the two countries.
+territory|noun|3|שטח; טריטוריה|land, region|The army occupied enemy territory.
+testimony|noun|4|עדות|evidence, statement|Her testimony helped convict him.
+texture|noun|4|מרקם|feel, consistency|The cake has a soft texture.
+theme|noun|3|נושא; מוטיב|topic, subject|Love is the main theme of the novel.
+threshold|noun|5|סף|limit, edge|The pain threshold differs between people.
+trait|noun|4|תכונה|characteristic, quality|Patience is a rare trait.
+transition|noun|4|מעבר|change, shift|The transition to democracy was peaceful.
+transparency|noun|5|שקיפות|openness, clarity|The public demands transparency.
+treaty|noun|4|אמנה; הסכם|agreement, pact|The two countries signed a peace treaty.
+uncertainty|noun|3|אי־ודאות|doubt, unpredictability|There is uncertainty about the future.
+unemployment|noun|3|אבטלה|joblessness|Unemployment rose to ten percent.
+uniformity|noun|5|אחידות|sameness, consistency|The uniformity of the houses is boring.
+upheaval|noun|5|תהפוכה; טלטלה|disruption, turmoil|The revolution caused social upheaval.
+utility|noun|5|תועלת; שירות|usefulness, service|The utility of the method is limited.
+validity|noun|4|תוקף|soundness, legitimacy|Scientists questioned the validity of the results.
+variation|noun|3|שונות; וריאציה|difference, change|There is variation between the samples.
+venture|noun|4|מיזם|enterprise, project|The new business venture failed.
+verdict|noun|4|פסק דין; הכרעה|judgment, decision|The jury reached a verdict.
+vicinity|noun|5|סביבה קרובה|neighborhood, area|There are no shops in the vicinity.
+virtue|noun|4|מעלה; סגולה|merit, goodness|Patience is a virtue.
+vision|noun|2|חזון; ראייה|foresight, sight|The leader had a vision for the country.
+volume|noun|2|נפח; כרך; עוצמת קול|amount, book|The volume of trade increased.
+welfare|noun|4|רווחה|well-being, aid|The state is responsible for public welfare.
+wisdom|noun|3|חוכמה|knowledge, judgment|With age comes wisdom.

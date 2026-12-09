@@ -1,0 +1,95 @@
+# Science, nature and health
+abdomen|noun|4|בטן|belly, stomach|He felt a sharp pain in his abdomen.
+absorb|verb|3|לספוג; לקלוט|soak up, take in|Plants absorb water through their roots.
+acid|noun|3|חומצה|corrosive substance|Lemon juice contains citric acid.
+addiction|noun|3|התמכרות|dependence, habit|He is fighting a drug addiction.
+agriculture|noun|3|חקלאות|farming, cultivation|Agriculture employs half the population.
+allergy|noun|3|אלרגיה|sensitivity, reaction|She has an allergy to nuts.
+anatomy|noun|4|אנטומיה|structure of the body|Medical students study anatomy.
+antibiotic|noun|4|אנטיביוטיקה|antibacterial drug|The doctor prescribed an antibiotic.
+astronomy|noun|3|אסטרונומיה|study of space|He has been interested in astronomy since childhood.
+atmosphere|noun|3|אטמוספרה; אווירה|air, mood|The atmosphere contains oxygen.
+atom|noun|3|אטום|particle|Everything is made of atoms.
+bacteria|noun|3|חיידקים|germs, microbes|Some bacteria are useful.
+biology|noun|2|ביולוגיה|life science|She teaches biology.
+cell|noun|2|תא|unit, compartment|The human body has trillions of cells.
+chemical|noun|3|חומר כימי|substance, compound|The factory released toxic chemicals.
+circulation|noun|4|מחזור (דם); תפוצה|flow, distribution|Exercise improves blood circulation.
+climate|noun|2|אקלים|weather conditions|The climate is getting warmer.
+compound|noun|4|תרכובת; מתחם|mixture, complex|Water is a compound of hydrogen and oxygen.
+contamination|noun|5|זיהום|pollution, infection|The water showed signs of contamination.
+coral|noun|4|אלמוג|reef organism|Rising temperatures damage coral reefs.
+cure|noun|2|תרופה; ריפוי|remedy, treatment|There is no cure for the common cold.
+decay|verb|4|להירקב; לדעוך|rot, decline|The fruit began to decay.
+diagnosis|noun|4|אבחנה|identification, analysis|The diagnosis was cancer.
+diet|noun|2|תזונה; דיאטה|food, nutrition|A healthy diet includes vegetables.
+digest|verb|4|לעכל|process, absorb|Some people cannot digest milk.
+disorder|noun|4|הפרעה; אי־סדר|illness, chaos|She suffers from an eating disorder.
+drought|noun|4|בצורת|dry period|The drought destroyed the crops.
+ecology|noun|4|אקולוגיה|environmental science|Pollution affects the ecology of the river.
+ecosystem|noun|4|מערכת אקולוגית|habitat, environment|The forest is a delicate ecosystem.
+emission|noun|4|פליטה|discharge, release|Car emissions pollute the air.
+epidemic|noun|4|מגפה|outbreak, plague|A flu epidemic swept the country.
+erosion|noun|5|סחף; שחיקה|wearing away|Trees prevent soil erosion.
+evolution|noun|3|אבולוציה; התפתחות|development, progress|Darwin developed the theory of evolution.
+experiment|noun|2|ניסוי|test, trial|They conducted an experiment on mice.
+extinction|noun|4|הכחדה|dying out|Many species face extinction.
+fatigue|noun|4|עייפות|tiredness, exhaustion|Fatigue can cause accidents.
+fertilizer|noun|4|דשן|plant food|Farmers use chemical fertilizers.
+fossil|noun|4|מאובן|remains, relic|They discovered dinosaur fossils.
+fuel|noun|2|דלק|energy source|The car ran out of fuel.
+gene|noun|3|גן|hereditary unit|Eye color is determined by genes.
+genetic|adjective|4|גנטי|hereditary, inherited|The disease has a genetic cause.
+gland|noun|5|בלוטה|organ|The thyroid gland controls metabolism.
+gravity|noun|3|כוח משיכה; רצינות|gravitation, seriousness|Gravity keeps the planets in orbit.
+habitat|noun|4|בית גידול|environment, home|The bird's natural habitat is the forest.
+hormone|noun|4|הורמון|chemical messenger|Stress hormones affect the heart.
+hypothesis|noun|4|השערה|theory, assumption|The experiment confirmed the hypothesis.
+immunity|noun|4|חסינות|resistance, protection|Vaccines provide immunity.
+infection|noun|3|זיהום|disease, contamination|The wound developed an infection.
+inherit|verb|3|לרשת|receive, be left|She inherited her mother's eyes.
+injury|noun|2|פציעה|wound, harm|He suffered a knee injury.
+insomnia|noun|5|נדודי שינה|sleeplessness|Stress can cause insomnia.
+laboratory|noun|2|מעבדה|lab|The samples were sent to a laboratory.
+mammal|noun|3|יונק|warm-blooded animal|Whales are mammals.
+metabolism|noun|5|חילוף חומרים|bodily process|Exercise speeds up metabolism.
+microscope|noun|3|מיקרוסקופ|magnifier|Bacteria can be seen under a microscope.
+migration|noun|4|נדידה; הגירה|movement, relocation|Birds begin their migration in autumn.
+mineral|noun|3|מינרל|ore, element|Milk is rich in minerals.
+molecule|noun|4|מולקולה|particle|A water molecule has three atoms.
+mutation|noun|5|מוטציה|change, alteration|A genetic mutation caused the disease.
+nerve|noun|3|עצב; תעוזה|neuron, courage|The nerve carries signals to the brain.
+nutrition|noun|4|תזונה|nourishment, diet|Good nutrition is essential for children.
+obesity|noun|4|השמנת יתר|overweight|Obesity increases the risk of diabetes.
+orbit|noun|4|מסלול (סביב גוף)|path, circuit|The satellite is in orbit around Earth.
+organism|noun|4|אורגניזם|living thing|Bacteria are single-celled organisms.
+oxygen|noun|2|חמצן|gas|Plants produce oxygen.
+particle|noun|4|חלקיק|fragment, bit|Dust particles filled the air.
+patient|noun|1|מטופל; חולה|sick person|The patient recovered quickly.
+pesticide|noun|5|חומר הדברה|insecticide|Pesticides can harm bees.
+pollution|noun|2|זיהום|contamination|Air pollution is a serious problem.
+predator|noun|4|טורף|hunter|Lions are predators.
+prey|noun|4|טרף|victim, quarry|The eagle caught its prey.
+radiation|noun|4|קרינה|rays, emission|Exposure to radiation is dangerous.
+recovery|noun|3|החלמה; התאוששות|healing, revival|She made a full recovery.
+renewable|adjective|4|מתחדש|sustainable|Solar power is a renewable energy source.
+reproduce|verb|4|להתרבות; לשכפל|breed, copy|Bacteria reproduce rapidly.
+respiratory|adjective|5|של מערכת הנשימה|breathing|Smoking causes respiratory diseases.
+sample|noun|2|דגימה|specimen, example|They took a blood sample.
+skeleton|noun|3|שלד|bones, frame|The skeleton protects the organs.
+species|noun|3|מין (ביולוגי)|kind, type|The species is found only in Australia.
+specimen|noun|5|דגימה; פריט|sample, example|The museum has rare specimens.
+surgery|noun|3|ניתוח|operation|He needs heart surgery.
+survival|noun|3|הישרדות|existence, endurance|Water is essential for survival.
+symptom|noun|3|סימפטום; תסמין|sign, indication|Fever is a common symptom of flu.
+therapy|noun|3|טיפול|treatment, remedy|She is in therapy for depression.
+tissue|noun|4|רקמה; ממחטה|cells, material|The drug damages healthy tissue.
+toxin|noun|5|רעלן|poison|The body removes toxins.
+transplant|noun|4|השתלה|transfer, graft|He had a kidney transplant.
+tumor|noun|4|גידול|growth, lump|Doctors removed the tumor.
+vaccine|noun|3|חיסון|immunization|A new vaccine was developed.
+vapor|noun|4|אדים|steam, mist|Water vapor forms clouds.
+vegetation|noun|4|צמחייה|plants, flora|The hills are covered with vegetation.
+virus|noun|2|נגיף; וירוס|germ, infection|The virus spread quickly.
+volcano|noun|3|הר געש|crater|The volcano erupted last year.
+wildlife|noun|3|חיות בר|fauna, animals|The park protects local wildlife.

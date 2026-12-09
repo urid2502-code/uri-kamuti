@@ -87,3 +87,35 @@
 @media(max-width:680px){.selector-header{padding-top:22px;padding-bottom:22px}.selector-brand img{width:100px}.selector-main{padding-top:24px}.selector-orbit{display:none}.selector-intro{margin-bottom:25px}.track-slide{grid-template-columns:1fr;min-height:0}.track-copy{min-height:270px;padding:25px}.track-copy h2{margin-top:20px}.track-copy p{font-size:.95rem}.track-art{min-height:200px;grid-row:1}.art-ring{width:145px}.art-label{top:18px;left:18px}.art-index{right:18px;bottom:18px}.track-controls{align-items:center}.track-tabs button{gap:7px;padding:10px}.track-tabs button small{font-size:.68rem}.track-count{display:none}.selector-footer{font-size:.55rem}}
 @media(max-width:360px){.track-arrows button{width:36px;height:36px}.track-controls{gap:7px}.track-tabs{gap:6px}.track-tabs button{font-size:.88rem}}
 @media(prefers-reduced-motion:reduce){.art-ring::after,.art-diamond,.track-selector.is-ready .track-slide:not([hidden]){animation:none}.track-enter{transition:none}}
+/* ---- Landing v2: aurora background, glowing glass cards, gradient heading ---- */
+.track-selector{background-color:#070b14;background-image:radial-gradient(1100px 650px at 105% -8%,rgba(61,220,151,.17),transparent 62%),radial-gradient(900px 620px at -10% 10%,rgba(91,140,255,.22),transparent 60%),radial-gradient(800px 520px at 50% 112%,rgba(255,122,200,.13),transparent 62%),linear-gradient(180deg,#070b14,#0a1120 55%,#070b14)}
+.track-selector::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background-image:radial-gradient(rgba(255,255,255,.08) 1px,transparent 1.3px);background-size:26px 26px;mask-image:radial-gradient(ellipse 80% 60% at 50% 20%,#000 20%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse 80% 60% at 50% 20%,#000 20%,transparent 75%)}
+.selector-header,.selector-main,.selector-footer{position:relative;z-index:1}
+.selector-main{overflow:visible;overflow-x:clip}
+.track-selector{overflow-x:clip}
+.selector-orbit{display:block;border:0;filter:blur(60px);opacity:.42;animation:glow-drift 18s ease-in-out infinite alternate}
+.orbit-one{width:340px;height:340px;top:-120px;left:-60px;background:radial-gradient(circle,#3b7bff,transparent 68%)}
+.orbit-two{width:300px;height:300px;top:40px;left:auto;right:-90px;background:radial-gradient(circle,#2fd08a,transparent 68%);animation-duration:22s;animation-delay:-6s}
+@keyframes glow-drift{from{transform:translate(0,0) scale(1)}to{transform:translate(40px,30px) scale(1.15)}}
+.selector-kicker{display:inline-flex;padding:7px 14px 7px 12px;border:1px solid rgba(255,255,255,.12);border-radius:999px;background:rgba(255,255,255,.05);backdrop-filter:blur(8px);color:#d5dbe6}
+.selector-kicker span{background:#3ddc97;box-shadow:0 0 0 4px rgba(61,220,151,.18),0 0 16px #3ddc97;animation:kick-pulse 2.4s ease-in-out infinite}
+@keyframes kick-pulse{50%{box-shadow:0 0 0 7px rgba(61,220,151,.05),0 0 22px #3ddc97}}
+.selector-intro h1{color:#f3d28a;background:linear-gradient(260deg,#fff1cf 0%,#f3d28a 45%,#f0a868 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;padding-bottom:.08em}
+.selector-intro h1 em{background:linear-gradient(260deg,#3ddc97 0%,#8dbbff 55%,#ff7ac8 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.selector-intro>p:last-child{color:#aab3c2}
+.track-tabs button{border-color:rgba(255,255,255,.12);background:rgba(255,255,255,.04);backdrop-filter:blur(8px);color:#cfd5df;transition:background .2s,border-color .2s,transform .2s}
+.track-tabs button:hover{border-color:rgba(255,255,255,.3);transform:translateY(-1px)}
+.track-tabs button[data-track="0"][aria-current=true]{background:linear-gradient(120deg,#3ddc97,#9af0c6);border-color:transparent;box-shadow:0 10px 30px -12px rgba(61,220,151,.8)}
+.track-tabs button[data-track="1"][aria-current=true]{background:linear-gradient(120deg,#8dbbff,#c8dcff);border-color:transparent;box-shadow:0 10px 30px -12px rgba(141,187,255,.8)}
+.track-slide{border-radius:26px;box-shadow:0 30px 80px -40px rgba(0,0,0,.9)}
+.track-quant{background:linear-gradient(150deg,rgba(18,46,34,.92),rgba(10,24,19,.94));border-color:rgba(61,220,151,.35);box-shadow:0 30px 80px -40px rgba(61,220,151,.45),inset 0 1px 0 rgba(255,255,255,.06)}
+.track-english{background:linear-gradient(150deg,rgba(20,36,66,.92),rgba(11,20,38,.94));border-color:rgba(141,187,255,.35);box-shadow:0 30px 80px -40px rgba(91,140,255,.5),inset 0 1px 0 rgba(255,255,255,.06)}
+.track-english .english-art{background:radial-gradient(circle at 50% 55%,#2f5fa8 0,#18325e 45%,#0f1e3a 80%)}
+.english-art .art-letter{background:linear-gradient(160deg,#ffffff,#8dbbff 60%,#ff7ac8);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 10px 30px rgba(141,187,255,.35))}
+.track-enter{box-shadow:0 12px 28px -12px currentColor}
+.track-quant .track-enter{background:linear-gradient(120deg,#3ddc97,#8ff0c2);box-shadow:0 12px 28px -12px rgba(61,220,151,.9)}
+.track-english .track-enter{background:linear-gradient(120deg,#8dbbff,#c8dcff);box-shadow:0 12px 28px -12px rgba(141,187,255,.9)}
+.track-arrows button{border-color:rgba(255,255,255,.16);background:rgba(255,255,255,.04)}
+.selector-footer{border-top-color:rgba(255,255,255,.08)}
+@media(max-width:680px){.selector-orbit{display:block}.orbit-one{width:240px;height:240px;top:-60px;left:-80px}.orbit-two{width:220px;height:220px;top:120px;right:-90px}}
+@media(prefers-reduced-motion:reduce){.selector-orbit,.selector-kicker span{animation:none}}

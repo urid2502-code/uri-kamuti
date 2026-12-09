@@ -1,6 +1,11 @@
-.account-link{display:inline-flex;align-items:center;gap:7px;flex:none;min-height:40px;padding:4px 11px 4px 5px;border:1px solid #53677f;border-radius:999px;background:#111b2b;color:#fff;font:700 .88rem var(--ui);text-decoration:none}
-.account-link:hover{border-color:#a9ccff}
+/* "האזור שלי" – glass pill with a gradient ring, ringed avatar and a forward chevron */
+.account-link{--acct-bg:#0d1526;position:relative;display:inline-flex;align-items:center;gap:9px;flex:none;min-height:44px;padding-block:4px;padding-inline:4px 14px;border:1.5px solid transparent;border-radius:999px;background:linear-gradient(var(--acct-bg),var(--acct-bg)) padding-box,linear-gradient(120deg,#3ddc97,#8dbbff 55%,#ff7ac8) border-box;color:#fff;font:800 .9rem var(--ui);text-decoration:none;white-space:nowrap;box-shadow:0 8px 24px -12px rgba(141,187,255,.7);transition:transform .2s,box-shadow .2s}
+.account-link::after{content:"";width:7px;height:7px;margin-inline-start:2px;border-left:2px solid currentColor;border-bottom:2px solid currentColor;border-radius:1px;opacity:.6;transform:rotate(45deg);transition:transform .2s,opacity .2s}
+.account-link:hover{transform:translateY(-1px);box-shadow:0 10px 28px -10px rgba(141,187,255,.9),0 0 0 4px rgba(141,187,255,.12)}
+.account-link:hover::after{opacity:1;transform:translateX(-2px) rotate(45deg)}
 .account-link:focus-visible{outline:3px solid #a9ccff;outline-offset:3px}
-.account-avatar{display:grid;place-items:center;width:28px;height:28px;overflow:hidden;border-radius:50%;background:#34557c}
+.account-avatar{display:grid;place-items:center;flex:none;width:34px;height:34px;padding:2px;border-radius:50%;background:conic-gradient(from 200deg,#3ddc97,#8dbbff,#ff7ac8,#3ddc97)}
+.account-avatar>*{display:block;width:100%;height:100%;border-radius:50%;overflow:hidden;background:#1d2f4d;box-shadow:0 0 0 2px var(--acct-bg)}
 .account-avatar svg{display:block;width:100%;height:100%}
-@media(max-width:560px){.account-link{gap:4px;padding:4px 7px 4px 4px;font-size:.72rem}.account-avatar{width:24px;height:24px}}
+@media(max-width:560px){.account-link{gap:7px;min-height:40px;padding-inline:3px 11px;font-size:.8rem}.account-avatar{width:30px;height:30px}}
+@media(prefers-reduced-motion:reduce){.account-link,.account-link::after{transition:none}}

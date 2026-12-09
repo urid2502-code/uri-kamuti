@@ -43,7 +43,6 @@
   var landingDetails = document.getElementById('english-details');
   var landingEnter = document.getElementById('english-enter');
   var state = readState();
-  var activePlacementChoice = null;
   var currentView = 'dashboard';
   var vocabFilters = {};
   var cardIndex = 0;
@@ -290,29 +289,6 @@
     return d;
   }
 
-  function levelFromAccuracy(accuracy) {
-    if (accuracy >= .9) return 6;
-    if (accuracy >= .78) return 5;
-    if (accuracy >= .62) return 4;
-    if (accuracy >= .42) return 3;
-    if (accuracy >= .22) return 2;
-    return 1;
-  }
-
-  function placementStats(answers) {
-    var result = {};
-    skills.forEach(function (skill) {
-      var ids = Object.keys(answers || {}).filter(function (id) {
-        var q = questionById(id);
-        return q && q.skill === skill;
-      });
-      var correct = ids.filter(function (id) { return answers[id].correct; }).length;
-      var accuracy = ids.length ? correct / ids.length : 0;
-      result[skill] = {answered:ids.length,correct:correct,accuracy:accuracy,level:levelFromAccuracy(accuracy)};
-    });
-    return result;
-  }
-
   function questionById(id) {
     for (var i = 0; i < content.questions.length; i++) {
       if (content.questions[i].id === id) return content.questions[i];
@@ -331,53 +307,125 @@
     return skillNames[skill] || skill;
   }
 
+  /* ================= placement test v2 =================
+     Built like the real AMIRNET: six sections (sentence completion, reading, restatement), the first at medium
+     difficulty and every later one chosen from the ability estimated so far. Free movement and flags inside a
+     section, no way back to a finished one, and no right/wrong feedback until the very end.
+     A short adaptive vocabulary part follows (not in the real exam; it sets the starting point of the word trainer). */
+  var PL_PLAN = [
+    {type:'sentence',count:4,minutes:4,title:'השלמת משפטים'},
+    {type:'sentence',count:4,minutes:4,title:'השלמת משפטים'},
+    {type:'reading',count:5,minutes:15,title:'הבנת הנקרא'},
+    {type:'restatement',count:3,minutes:6,title:'ניסוח מחדש'},
+    {type:'restatement',count:3,minutes:6,title:'ניסוח מחדש'},
+    {type:'sentence',count:4,minutes:4,title:'השלמת משפטים'}
+  ];
+  var PL_VOCAB = 10;
+  var PL_BANDS = [[50,69,'טרום בסיסי א'],[70,84,'טרום בסיסי ב'],[85,99,'בסיסי'],[100,119,'מתקדמים א'],[120,133,'מתקדמים ב'],[134,150,'פטור']];
+  var plTimer = null;
+
+  function plB(difficulty) { return ((Number(difficulty) || 3) - 3) * 1.1; }
+  // Expected a posteriori ability with a normal prior; 3PL-style guessing floor for 4 options.
+  function plEstimate(items) {
+    var num = 0, num2 = 0, den = 0;
+    for (var t = -4; t <= 4.0001; t += 0.05) {
+      var w = Math.exp(-t * t / 2);
+      for (var i = 0; i < items.length; i++) {
+        var p = 0.2 + 0.8 / (1 + Math.exp(-1.2 * (t - items[i].b)));
+        w *= items[i].x ? p : 1 - p;
+      }
+      num += t * w; num2 += t * t * w; den += w;
+    }
+    var m = den ? num / den : 0;
+    return {theta:m, se:Math.sqrt(Math.max(0, num2 / Math.max(den, 1e-300) - m * m))};
+  }
+  function plLevel(theta) { return Math.max(1, Math.min(5, Math.round(3 + theta / 1.1))); }
+  function plScore(theta) { return Math.max(50, Math.min(150, Math.round(100 + 17 * theta))); }
+  function plBand(score) { for (var i = 0; i < PL_BANDS.length; i++) if (score <= PL_BANDS[i][1]) return i; return PL_BANDS.length - 1; }
+  function plItems(session, filter) {
+    return Object.keys(session.answers).map(function (id) {
+      var q = questionById(id);
+      if (!q || (filter && !filter(q))) return null;
+      return {b:plB(q.difficulty), x:session.answers[id] === q.answer};
+    }).filter(Boolean);
+  }
+  function plAnsweredIds(session) {
+    var out = [];
+    session.sections.forEach(function (sec) { if (sec.done) out = out.concat(sec.ids); });
+    return out;
+  }
+  function plCoreEstimate(session) {
+    var done = plAnsweredIds(session), items = [];
+    done.forEach(function (id) { var q = questionById(id); if (q) items.push({b:plB(q.difficulty), x:session.answers[id] === q.answer}); });
+    return plEstimate(items);
+  }
+
+  function plPick(type, count, level, used) {
+    var pool = content.questions.filter(function (q) {
+      return q.type === type && !isTyped(q) && Array.isArray(q.options) && q.options.length === 4 && used.indexOf(q.id) === -1;
+    });
+    if (type === 'reading') {
+      var groups = {};
+      pool.forEach(function (q) { (groups[q.passage] = groups[q.passage] || []).push(q); });
+      var keys = Object.keys(groups).filter(function (k) { return groups[k].length >= 4; });
+      if (keys.length) {
+        var avg = function (k) { return groups[k].reduce(function (s, q) { return s + q.difficulty; }, 0) / groups[k].length; };
+        keys.sort(function (a, b) { return Math.abs(avg(a) - level) - Math.abs(avg(b) - level); });
+        var best = keys.filter(function (k) { return Math.abs(Math.abs(avg(k) - level) - Math.abs(avg(keys[0]) - level)) < 0.35; });
+        var chosen = shuffle(best)[0];
+        return groups[chosen].slice(0, count).map(function (q) { return q.id; });
+      }
+    }
+    // closest difficulty first, random inside each distance band, so a retake gets different questions
+    var byDist = {};
+    pool.forEach(function (q) { var d = Math.abs(q.difficulty - level); (byDist[d] = byDist[d] || []).push(q); });
+    var out = [];
+    Object.keys(byDist).map(Number).sort(function (a, b) { return a - b; }).forEach(function (d) {
+      shuffle(byDist[d]).forEach(function (q) { if (out.length < count) out.push(q.id); });
+    });
+    return out;
+  }
+
+  function plOpenSection(session, index) {
+    var sec = session.sections[index];
+    var inSession = [];
+    session.sections.forEach(function (s) { inSession = inSession.concat(s.ids || []); });
+    var lastAttempt = (state.placementAttempts || []).slice(-1)[0];
+    var level = index === 0 ? 3 : plLevel(plCoreEstimate(session).theta);
+    sec.level = level;
+    // prefer questions that were not in the previous attempt, so a retake is a fresh test
+    sec.ids = plPick(sec.type, sec.count, level, inSession.concat(lastAttempt && lastAttempt.ids || []));
+    if (sec.ids.length < sec.count) sec.ids = plPick(sec.type, sec.count, level, inSession);
+    sec.startedAt = Date.now();
+    sec.deadline = session.mode === 'timed' ? sec.startedAt + sec.minutes * 60000 : 0;
+    session.sec = index;
+    session.q = 0;
+    session.qShownAt = Date.now();
+  }
+
   function showGate() {
     landingScreen.hidden = false;
     landingDetails.hidden = false;
-    landingEnter.textContent = state.placementSession ? 'להמשיך במבדק הרמה ←' : 'למבדק הרמה ←';
+    var live = state.placementSession && state.placementSession.v === 2 ? state.placementSession : null;
+    if (state.placementSession && !live) state.placementSession = null;
+    landingEnter.textContent = live ? 'להמשיך במבדק הרמה ←' : 'למבדק הרמה ←';
     gate.hidden = false;
     testScreen.hidden = true;
     reportScreen.hidden = true;
     appScreen.hidden = true;
     var resume = document.getElementById('placement-resume');
-    if (state.placementSession) {
-      var answered = Object.keys(state.placementSession.answers || {}).length;
+    if (live) {
       resume.hidden = false;
-      resume.innerHTML = '<p>יש מבדק לא גמור (' + answered + ' מתוך 30 תשובות). אפשר להמשיך מהמקום שבו עצרת.</p><button class="button secondary" type="button" data-action="resume-placement">להמשיך במבדק</button>';
+      resume.innerHTML = '<p>יש מבדק לא גמור (' + (live.phase === 'vocab' ? 'בחלק של אוצר המילים' : 'פרק ' + (live.sec + 1) + ' מתוך ' + PL_PLAN.length) + '). אפשר להמשיך מהמקום שבו עצרת.</p><button class="button secondary" type="button" data-action="resume-placement">להמשיך במבדק</button>';
     } else {
       resume.hidden = true;
       resume.textContent = '';
     }
   }
 
-  function startPlacement() {
-    var targets = {};
-    skills.forEach(function (skill) { targets[skill] = 3; });
-    state.placementSession = {index:0,answers:{},targets:targets,asked:[],startedAt:Date.now(),questionStartedAt:Date.now()};
-    activePlacementChoice = null;
-    saveState();
-    renderPlacement();
-    testScreen.scrollIntoView({block:'start'});
-  }
+  function startPlacement() { plIntro(); }
 
-  function getPlacementQuestion(index) {
-    var session = state.placementSession;
-    var skill = skills[index % skills.length];
-    var used = session.asked || (session.asked = []);
-    var candidates = content.questions.filter(function (q) {
-      return q.skill === skill && used.indexOf(q.id) === -1;
-    });
-    candidates.sort(function (a,b) {
-      var target = session.targets[skill] || 3;
-      return Math.abs(a.difficulty - target) - Math.abs(b.difficulty - target) || a.difficulty - b.difficulty;
-    });
-    var chosen = candidates[0];
-    if (chosen) used.push(chosen.id);
-    return chosen;
-  }
-
-  function renderPlacement() {
-    if (!state.placementSession) return showGate();
+  function plShowTest() {
     document.getElementById('placement-required').hidden = true;
     landingScreen.hidden = true;
     landingDetails.hidden = true;
@@ -385,77 +433,173 @@
     reportScreen.hidden = true;
     appScreen.hidden = true;
     testScreen.hidden = false;
+  }
+
+  function plIntro() {
+    plStopTimer();
+    plShowTest();
+    var minutes = PL_PLAN.reduce(function (s, p) { return s + p.minutes; }, 0);
+    var questions = PL_PLAN.reduce(function (s, p) { return s + p.count; }, 0);
+    testScreen.innerHTML = '<div class="pl-intro panel"><p class="eyebrow">מבדק רמה · במבנה של אמירנט</p><h1>לפני שמתחילים</h1>' +
+      '<ol class="pl-steps"><li><b>' + PL_PLAN.length + ' פרקים, ' + questions + ' שאלות</b><span>השלמת משפטים, קטע קריאה וניסוח מחדש, באותו סדר ובאותם זמנים כמו בבחינה.</span></li>' +
+      '<li><b>הקושי מתאים את עצמו</b><span>הפרק הראשון ברמה בינונית. אחרי כל פרק המבדק מעריך את הרמה ובוחר את הפרק הבא לפיה.</span></li>' +
+      '<li><b>בלי משוב באמצע</b><span>לא תראו נכון או לא נכון עד הסוף. אפשר לעבור בין השאלות בתוך פרק, לשנות תשובות ולסמן שאלות, אבל אי אפשר לחזור לפרק שהסתיים.</span></li>' +
+      '<li><b>בסוף: ' + PL_VOCAB + ' מילים</b><span>חלק קצר של אוצר מילים (לא חלק מהבחינה האמיתית) שקובע מאיזו רמה מתחיל מאמן המילים.</span></li></ol>' +
+      '<p class="muted small">התוצאה היא הערכה של טווח ציון ורמה, לא ציון רשמי של מאל"ו.</p>' +
+      '<div class="pl-modes"><button class="button primary" type="button" data-action="pl-start" data-mode="timed">עם זמנים כמו בבחינה · ' + minutes + ' דק׳</button>' +
+      '<button class="button secondary" type="button" data-action="pl-start" data-mode="untimed">בלי טיימר</button></div></div>';
+    testScreen.scrollIntoView({block:'start'});
+  }
+
+  function plBegin(mode) {
+    var session = {v:2, mode:mode === 'untimed' ? 'untimed' : 'timed', startedAt:Date.now(), phase:'core', sec:0, q:0, answers:{}, flags:{}, times:{},
+      sections:PL_PLAN.map(function (p, i) { return {type:p.type, count:p.count, minutes:p.minutes, title:p.title + ' · פרק ' + (i + 1), ids:[], done:false}; }),
+      vocab:null};
+    plOpenSection(session, 0);
+    state.placementSession = session;
+    saveState();
+    renderPlacement();
+    testScreen.scrollIntoView({block:'start'});
+  }
+
+  function plStopTimer() { if (plTimer) { clearInterval(plTimer); plTimer = null; } }
+  function plClock(ms) { var s = Math.max(0, Math.round(ms / 1000)); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
+  function plTick() {
     var session = state.placementSession;
-    var index = session.index;
-    if (index >= 30) return finishPlacement();
-    if (!session.currentQuestionId) {
-      var next = getPlacementQuestion(index);
-      if (!next) {
-        showNotice('לא נמצאו מספיק שאלות עבור מבדק הרמה. רעננו את העמוד או פנו לתמיכה.');
-        return;
-      }
-      session.currentQuestionId = next.id;
-      session.questionStartedAt = Date.now();
-      saveState();
-    }
-    if (!session.questionStartedAt) session.questionStartedAt = Date.now();
-    var q = questionById(session.currentQuestionId);
-    if (!q) {
-      showNotice('שאלה שמורה אינה זמינה. אפשר להתחיל מבדק חדש.');
-      return;
-    }
-    var saved = session.answers[q.id];
-    activePlacementChoice = saved ? saved.selected : null;
-    document.getElementById('test-category').textContent = skillLabel(q.skill);
-    document.getElementById('test-progress').textContent = (index + 1) + ' / 30';
-    document.getElementById('test-progress-bar').style.width = Math.round(((index + 1) / 30) * 100) + '%';
-    document.getElementById('test-adaptive-note').textContent = 'רמת קושי מותאמת: ' + (levelNames[session.targets[q.skill]] || 'בינונית');
-    document.getElementById('test-question').innerHTML = questionMarkup(q, saved ? saved.selected : null, !!saved);
-    var feedback = document.getElementById('test-feedback');
-    feedback.hidden = !saved;
-    feedback.className = 'feedback ' + (saved && saved.correct ? 'correct' : 'incorrect');
-    feedback.textContent = saved ? (saved.correct ? 'נכון. ' : 'לא בדיוק. ') + q.explanation : '';
-    var nextButton = document.getElementById('test-next');
-    nextButton.disabled = !saved && activePlacementChoice === null;
-    nextButton.textContent = saved ? (index === 29 ? 'לראות את התוצאות' : 'לשאלה הבאה') : 'בדיקת תשובה';
+    if (!session || session.phase !== 'core') return plStopTimer();
+    var sec = session.sections[session.sec], el = document.getElementById('pl-clock');
+    if (!el) return;
+    if (sec.deadline) {
+      var left = sec.deadline - Date.now();
+      el.textContent = plClock(left);
+      el.classList.toggle('low', left < 60000);
+      if (left <= 0) plEndSection(true);
+    } else el.textContent = plClock(Date.now() - sec.startedAt);
   }
 
-  function questionMarkup(q, selected, locked) {
-    var passage = q.passage ? '<blockquote class="question-passage">' + esc(q.passage) + '</blockquote>' : '';
-    var options = q.options.map(function (option, index) {
-      var pressed = selected === index;
-      return '<li><button class="option-button" type="button" data-answer="' + index + '" aria-pressed="' + pressed + '"' + (locked ? ' disabled' : '') + '><span class="option-letter">' + (index + 1) + '</span><span class="option-text" dir="auto">' + esc(option) + '</span></button></li>';
+  function renderPlacement() {
+    var session = state.placementSession;
+    if (!session || session.v !== 2) { state.placementSession = null; return showGate(); }
+    plShowTest();
+    if (session.phase === 'vocab') return plRenderVocab();
+    var sec = session.sections[session.sec];
+    if (sec.deadline && Date.now() >= sec.deadline) return plEndSection(true);
+    var id = sec.ids[session.q], q = questionById(id);
+    if (!q) { showNotice('שאלה שמורה אינה זמינה. אפשר להתחיל מבדק חדש.'); return; }
+    var selected = session.answers.hasOwnProperty(id) ? session.answers[id] : null;
+    var dots = sec.ids.map(function (qid, i) {
+      var cls = 'pl-dot' + (i === session.q ? ' on' : '') + (session.answers.hasOwnProperty(qid) ? ' done' : '') + (session.flags[qid] ? ' flag' : '');
+      return '<button type="button" class="' + cls + '" data-action="pl-go" data-q="' + i + '" aria-label="שאלה ' + (i + 1) + (session.answers.hasOwnProperty(qid) ? ', נענתה' : ', לא נענתה') + (session.flags[qid] ? ', מסומנת' : '') + '"' + (i === session.q ? ' aria-current="true"' : '') + '>' + (i + 1) + '</button>';
     }).join('');
-    return '<div class="question-meta"><span class="tag">' + esc(skillLabel(q.skill)) + '</span><span class="tag">רמה ' + q.difficulty + '</span></div>' +
-      passage + '<p class="question-prompt english-text">' + esc(q.prompt) + '</p><ol class="options">' + options + '</ol>';
+    var passage = q.passage ? '<blockquote class="question-passage english-text" dir="ltr">' + esc(q.passage) + '</blockquote>' : '';
+    var options = q.options.map(function (option, index) {
+      return '<li><button class="option-button" type="button" data-pl-answer="' + index + '" aria-pressed="' + (selected === index) + '"><span class="option-letter">' + (index + 1) + '</span><span class="option-text" dir="auto">' + esc(option) + '</span></button></li>';
+    }).join('');
+    var last = session.q === sec.ids.length - 1;
+    testScreen.innerHTML = '<div class="pl-head"><div><p class="eyebrow">מבדק רמה · פרק ' + (session.sec + 1) + ' מתוך ' + PL_PLAN.length + '</p><h1>' + esc(sec.title.split(' · ')[0]) + '</h1></div>' +
+      '<span class="pl-clock' + (sec.deadline ? '' : ' up') + '" id="pl-clock" aria-label="' + (sec.deadline ? 'זמן שנותר לפרק' : 'זמן שעבר') + '"></span></div>' +
+      '<div class="pl-sections" aria-hidden="true">' + PL_PLAN.map(function (p, i) { return '<span class="' + (i < session.sec ? 'past' : i === session.sec ? 'now' : '') + '"></span>'; }).join('') + '<span class="vocab"></span></div>' +
+      '<nav class="pl-dots" aria-label="השאלות בפרק">' + dots + '</nav>' +
+      '<article class="question-card pl-card" dir="rtl">' + passage + '<p class="question-prompt english-text" dir="ltr">' + esc(q.prompt) + '</p><ol class="options">' + options + '</ol></article>' +
+      '<div class="pl-actions"><button class="button secondary" type="button" data-action="pl-flag" aria-pressed="' + !!session.flags[id] + '">' + (session.flags[id] ? '★ מסומנת' : '☆ סימון לחזרה') + '</button>' +
+      '<span class="pl-move"><button class="button secondary" type="button" data-action="pl-prev"' + (session.q === 0 ? ' disabled' : '') + '>→ הקודמת</button>' +
+      (last ? '<button class="button primary" type="button" data-action="pl-end">סיום הפרק</button>' : '<button class="button primary" type="button" data-action="pl-next">הבאה ←</button>') + '</span></div>' +
+      '<p class="muted small pl-note">אין משוב בזמן המבדק. אחרי סיום הפרק אי אפשר לחזור אליו.</p>';
+    plStopTimer();
+    plTick();
+    plTimer = setInterval(plTick, 1000);
   }
 
-  function submitPlacementAnswer() {
+  function plRecordTime(session) {
+    var sec = session.sections[session.sec], id = sec && sec.ids[session.q];
+    if (!id) return;
+    var now = Date.now();
+    session.times[id] = (session.times[id] || 0) + Math.max(0, now - (session.qShownAt || now));
+    session.qShownAt = now;
+  }
+
+  function plGo(index) {
     var session = state.placementSession;
     if (!session) return;
-    var q = questionById(session.currentQuestionId);
-    if (!q) return;
-    if (session.answers[q.id]) {
-      if (session.index === 29) return finishPlacement();
-      session.index++;
-      session.currentQuestionId = '';
-      activePlacementChoice = null;
+    plRecordTime(session);
+    var sec = session.sections[session.sec];
+    session.q = Math.max(0, Math.min(sec.ids.length - 1, index));
+    session.qShownAt = Date.now();
+    saveState();
+    renderPlacement();
+  }
+
+  function plEndSection(timeUp) {
+    var session = state.placementSession;
+    if (!session || session.phase !== 'core') return;
+    var sec = session.sections[session.sec];
+    if (!timeUp) {
+      var open = sec.ids.filter(function (id) { return !session.answers.hasOwnProperty(id); }).length;
+      var flagged = sec.ids.filter(function (id) { return session.flags[id]; }).length;
+      var msg = open ? 'נשארו ' + open + ' שאלות בלי תשובה בפרק הזה. לסיים את הפרק בכל זאת? אי אפשר יהיה לחזור אליו.' : flagged ? 'יש ' + flagged + ' שאלות מסומנות. לסיים את הפרק? אי אפשר יהיה לחזור אליו.' : '';
+      if (msg && !window.confirm(msg)) return;
+    }
+    plRecordTime(session);
+    sec.done = true;
+    sec.endedAt = Date.now();
+    sec.timeUp = !!timeUp;
+    plStopTimer();
+    if (session.sec < session.sections.length - 1) {
+      plOpenSection(session, session.sec + 1);
+      session.qShownAt = Date.now();
       saveState();
+      if (timeUp) showNotice('הזמן של הפרק נגמר. עוברים לפרק הבא.');
       return renderPlacement();
     }
-    if (activePlacementChoice === null) return;
-    var correct = activePlacementChoice === q.answer;
-    session.answers[q.id] = {selected:activePlacementChoice,correct:correct,at:Date.now(),elapsed:Math.max(0,Date.now() - session.questionStartedAt),difficulty:q.difficulty};
-    var recent = Object.keys(session.answers).map(function (id) {
-      var item = session.answers[id];
-      var question = questionById(id);
-      return question && question.skill === q.skill ? item : null;
-    }).filter(Boolean).slice(-4);
-    if (recent.length >= 2) {
-      var accuracy = recent.filter(function (item) { return item.correct; }).length / recent.length;
-      if (accuracy >= .75) session.targets[q.skill] = Math.min(5,session.targets[q.skill] + 1);
-      else if (accuracy <= .4) session.targets[q.skill] = Math.max(1,session.targets[q.skill] - 1);
+    session.phase = 'vocab';
+    session.vocab = {level:plLevel(plCoreEstimate(session).theta), items:[], used:[]};
+    saveState();
+    renderPlacement();
+  }
+
+  /* ---- vocabulary part: one word at a time, up a level after a right answer and down after a wrong one ---- */
+  function plWordLevel(word) {
+    if (typeof word.level === 'number') return word.level;
+    return {beginner:2, intermediate:3, advanced:4}[word.difficulty] || 3;
+  }
+  function plGloss(word) { return String(word.translation || '').split(/[;,]/)[0].trim(); }
+  function plVocabItem(v) {
+    var pool = content.words.filter(function (w) { return v.used.indexOf(w.id) === -1 && plGloss(w); });
+    var near = function (d) { return pool.filter(function (w) { return Math.abs(plWordLevel(w) - v.level) === d; }); };
+    var cand = near(0); if (!cand.length) cand = near(1); if (!cand.length) cand = pool;
+    var word = shuffle(cand.slice())[0];
+    if (!word) return null;
+    var gloss = plGloss(word);
+    var others = shuffle(content.words.filter(function (w) { return w.id !== word.id && w.partOfSpeech === word.partOfSpeech && plGloss(w) && plGloss(w) !== gloss; })).slice(0, 3).map(plGloss);
+    var options = shuffle([gloss].concat(others));
+    v.used.push(word.id);
+    return {wordId:word.id, word:word.word, pos:word.partOfSpeech, level:plWordLevel(word), options:options, answer:options.indexOf(gloss), selected:null};
+  }
+  function plRenderVocab() {
+    plStopTimer();
+    var session = state.placementSession, v = session.vocab;
+    var item = v.items[v.items.length - 1];
+    if (!item || item.selected !== null) {
+      if (v.items.length >= PL_VOCAB) return finishPlacement();
+      item = plVocabItem(v);
+      if (!item) return finishPlacement();
+      v.items.push(item);
+      saveState();
     }
+    testScreen.innerHTML = '<div class="pl-head"><div><p class="eyebrow">חלק אחרון · אוצר מילים</p><h1>מה פירוש המילה?</h1></div><span class="pill">' + v.items.length + ' / ' + PL_VOCAB + '</span></div>' +
+      '<div class="pl-sections" aria-hidden="true">' + PL_PLAN.map(function () { return '<span class="past"></span>'; }).join('') + '<span class="vocab now"></span></div>' +
+      '<article class="question-card pl-card pl-word"><p class="pl-word-en english-text" dir="ltr">' + esc(item.word) + '</p><p class="muted small">' + esc(item.pos || '') + '</p>' +
+      '<ol class="options">' + item.options.map(function (o, i) { return '<li><button class="option-button" type="button" data-pl-vocab="' + i + '"><span class="option-letter">' + (i + 1) + '</span><span class="option-text">' + esc(o) + '</span></button></li>'; }).join('') +
+      '<li><button class="option-button pl-idk" type="button" data-pl-vocab="-1"><span class="option-letter">?</span><span class="option-text">לא מכיר/ה את המילה</span></button></li></ol></article>' +
+      '<p class="muted small pl-note">גם כאן אין משוב באמצע. בחירה מעבירה מיד למילה הבאה.</p>';
+  }
+  function plAnswerVocab(index) {
+    var session = state.placementSession, v = session && session.vocab;
+    if (!v) return;
+    var item = v.items[v.items.length - 1];
+    if (!item || item.selected !== null) return;
+    item.selected = index;
+    v.level = Math.max(1, Math.min(5, v.level + (index === item.answer ? 1 : -1)));
     saveState();
     renderPlacement();
   }
@@ -463,24 +607,42 @@
   function finishPlacement() {
     var session = state.placementSession;
     if (!session) return;
-    var stats = placementStats(session.answers);
-    var totalCorrect = Object.keys(session.answers).filter(function (id) { return session.answers[id].correct; }).length;
-    var total = Object.keys(session.answers).length;
-    var overall = levelFromAccuracy(total ? totalCorrect / total : 0);
-    var attempt = {at:Date.now(),stats:stats,correct:totalCorrect,total:total,level:overall};
+    plStopTimer();
+    var ids = [];
+    session.sections.forEach(function (sec) { ids = ids.concat(sec.ids); });
+    var core = plCoreEstimate(session);
+    var score = plScore(core.theta), band = plBand(score);
+    var margin = Math.max(4, Math.round(17 * core.se));
+    var stats = {};
+    skills.forEach(function (skill) {
+      var mine = ids.filter(function (id) { var q = questionById(id); return q && q.skill === skill; });
+      var correct = mine.filter(function (id) { return session.answers[id] === questionById(id).answer; }).length;
+      var est = mine.length ? plEstimate(mine.map(function (id) { var q = questionById(id); return {b:plB(q.difficulty), x:session.answers[id] === q.answer}; })) : core;
+      stats[skill] = {answered:mine.length, correct:correct, accuracy:mine.length ? correct / mine.length : 0, level:plLevel(est.theta), theta:est.theta};
+    });
+    var vItems = (session.vocab && session.vocab.items || []).filter(function (it) { return it.selected !== null; });
+    var vEst = plEstimate(vItems.map(function (it) { return {b:plB(it.level), x:it.selected === it.answer}; }));
+    var vCorrect = vItems.filter(function (it) { return it.selected === it.answer; }).length;
+    stats.vocabulary = {answered:vItems.length, correct:vCorrect, accuracy:vItems.length ? vCorrect / vItems.length : 0, level:plLevel(vEst.theta), theta:vEst.theta};
+    stats.grammar = {answered:0, correct:0, accuracy:0, level:plLevel(core.theta), theta:core.theta};
+    var total = ids.length, totalCorrect = ids.filter(function (id) { return session.answers[id] === questionById(id).answer; }).length;
+    var attempt = {at:Date.now(), v:2, score:score, band:PL_BANDS[band][2], margin:margin, correct:totalCorrect, total:total, ids:ids};
     state.placementAttempts.push(attempt);
     state.placement = {
-      completedAt:attempt.at,
-      stats:stats,
-      correct:totalCorrect,
-      total:total,
-      level:overall,
-      readiness:overall >= 5 ? 'בסיס טוב לתרגול מתקדם' : overall >= 3 ? 'בבנייה — מומלץ תרגול ממוקד' : 'בתחילת הדרך — מומלץ לבנות יסודות',
-      startingDifficulty:Math.max(1,Math.min(5,Math.round(skills.reduce(function(sum,skill){return sum + (session.targets[skill] || 3);},0) / skills.length))),
-      answers:session.answers
+      v:2, completedAt:attempt.at, mode:session.mode,
+      score:score, margin:margin, band:PL_BANDS[band][2], bandIndex:band, theta:core.theta,
+      stats:stats, correct:totalCorrect, total:total,
+      level:band + 1,
+      readiness:band >= 4 ? 'קרוב לפטור · מתרגלים דיוק ותזמון' : band >= 2 ? 'בסיס טוב · מתרגלים לפי התחום החלש' : 'בונים יסודות · אוצר מילים ומבנה משפט',
+      startingDifficulty:plLevel(core.theta),
+      vocabLevel:stats.vocabulary.level,
+      sections:session.sections.map(function (sec) { return {type:sec.type, title:sec.title, level:sec.level, ids:sec.ids, ms:(sec.endedAt || Date.now()) - sec.startedAt, timeUp:!!sec.timeUp}; }),
+      answers:session.answers, flags:session.flags, vocab:vItems
     };
-    state.profile.level = overall;
+    state.profile.level = band + 1;
+    // every practice tool starts from these estimates (continuous 1-5 scale used by the adaptive practice)
     state.ability = {};
+    skills.forEach(function (skill) { state.ability[skill] = Math.max(1, Math.min(5, 3 + stats[skill].theta / 1.1)); });
     state.placementSession = null;
     if (!state.plan.startDate) state.plan.startDate = todayKey();
     saveState();
@@ -488,30 +650,60 @@
   }
 
   function renderPlacementReport() {
+    plStopTimer();
     gate.hidden = true;
     testScreen.hidden = true;
     appScreen.hidden = true;
     reportScreen.hidden = false;
-    var placement = state.placement;
-    if (!placement) return showGate();
-    var rows = skills.map(function (skill) {
-      var item = placement.stats[skill];
-      return '<li><span>' + esc(skillLabel(skill)) + '</span><b>' + esc(levelNames[item.level]) + '</b><span>' + percent(item.accuracy) + '% (' + item.correct + '/' + item.answered + ')</span></li>';
+    var p = state.placement;
+    if (!p) return showGate();
+    if (p.v !== 2) {
+      reportScreen.innerHTML = '<div class="panel report-card"><h1>מבדק הרמה עודכן</h1><p>המבדק נבנה מחדש במבנה של אמירנט, עם התאמת קושי בין פרקים ובלי משוב באמצע. כדאי לעשות אותו שוב כדי לקבל הערכת טווח ציון.</p><button class="button primary" type="button" data-action="retake-placement">למבדק החדש</button> <button class="button secondary" type="button" data-action="open-dashboard">לסביבת הלמידה</button></div>';
+      return;
+    }
+    var lo = Math.max(50, p.score - p.margin), hi = Math.min(150, p.score + p.margin);
+    var scale = PL_BANDS.map(function (b, i) {
+      return '<li class="' + (i === p.bandIndex ? 'on' : '') + '" style="--w:' + (b[1] - b[0] + 1) + '"><b>' + b[2] + '</b><span dir="ltr">' + b[0] + '–' + b[1] + '</span></li>';
     }).join('');
-    var sorted = skills.slice().sort(function (a,b) { return placement.stats[b].accuracy - placement.stats[a].accuracy; });
-    var strong = skillLabel(sorted[0]);
-    var weak = skillLabel(sorted[sorted.length - 1]);
-    reportScreen.innerHTML = '<div class="panel report-card"><p class="eyebrow">תוצאות מבדק פנימי</p><h1>מפת הלמידה שלך מוכנה</h1>' +
-      '<p class="notice">הערכה לימודית בלבד; אין מדובר בציון רשמי או בתחזית לציון אמירנט.</p>' +
-      '<div class="grid report-metrics"><article class="panel"><span class="metric">' + esc(levelNames[placement.level]) + '</span><span class="metric-label">רמה משוערת</span></article>' +
-      '<article class="panel"><span class="metric">' + percent(placement.correct / Math.max(1,placement.total)) + '%</span><span class="metric-label">דיוק במבדק</span></article>' +
-      '<article class="panel"><span class="metric">' + esc(placement.readiness) + '</span><span class="metric-label">מוכנות לתרגול</span></article></div>' +
-      '<h2>תוצאות לפי מיומנות</h2><ul class="result-list">' + rows + '</ul>' +
-      '<p><b>נקודת חוזק:</b> ' + esc(strong) + ' · <b>כדאי לחזק:</b> ' + esc(weak) + '.</p>' +
-      '<p>רמת קושי מומלצת להתחלה: ' + esc(levelNames[placement.startingDifficulty] || 'בינונית') + '.</p>' +
-      '<p class="muted">ההמלצה הראשונית: להתחיל ב' + esc(weak) + ', ובמקביל לתרגל אוצר מילים באופן יומי.</p>' +
-      '<button class="button primary" type="button" data-action="open-dashboard">לפתיחת סביבת הלמידה</button> ' +
-      '<button class="button secondary" type="button" data-action="retake-placement">למבדק נוסף</button></div>';
+    var pin = Math.round((p.score - 50) / 100 * 1000) / 10;
+    var types = ['sentence', 'restatement', 'reading', 'vocabulary'].map(function (skill) {
+      var s = p.stats[skill];
+      if (!s || !s.answered) return '';
+      return '<li><span>' + esc(skillLabel(skill)) + '</span><span class="mini-bar"><span style="width:' + percent(s.accuracy) + '%"></span></span><b>' + s.correct + '/' + s.answered + '</b><span class="tag">רמה ' + s.level + '/5</span></li>';
+    }).join('');
+    var ranked = ['sentence', 'restatement', 'reading', 'vocabulary'].filter(function (k) { return p.stats[k] && p.stats[k].answered; }).sort(function (a, b) { return p.stats[a].theta - p.stats[b].theta; });
+    var weak = ranked[0], strong = ranked[ranked.length - 1];
+    var path = p.sections.map(function (sec, i) {
+      var ok = sec.ids.filter(function (id) { var q = questionById(id); return q && p.answers[id] === q.answer; }).length;
+      return '<li><span>פרק ' + (i + 1) + ' · ' + esc(sec.title.split(' · ')[0]) + '</span><span class="tag">קושי ' + sec.level + '/5</span><b>' + ok + '/' + sec.ids.length + '</b><span class="muted">' + plClock(sec.ms) + (sec.timeUp ? ' · נגמר הזמן' : '') + '</span></li>';
+    }).join('');
+    var review = p.sections.map(function (sec, i) {
+      return '<details class="pl-rev"><summary>פרק ' + (i + 1) + ' · ' + esc(sec.title.split(' · ')[0]) + '</summary>' + sec.ids.map(function (id, n) {
+        var q = questionById(id);
+        if (!q) return '';
+        var mine = p.answers.hasOwnProperty(id) ? p.answers[id] : null, right = mine === q.answer;
+        return '<article class="pl-rq ' + (mine === null ? 'skip' : right ? 'ok' : 'no') + '"><h4>שאלה ' + (n + 1) + ' · ' + (mine === null ? 'לא נענתה' : right ? 'נכון' : 'לא נכון') + '</h4>' +
+          (q.passage && n === 0 ? '<details class="pl-pass"><summary>הקטע</summary><p class="english-text" dir="ltr">' + esc(q.passage) + '</p></details>' : '') +
+          '<p class="english-text" dir="ltr">' + esc(q.prompt) + '</p><ol class="pl-ropts">' + q.options.map(function (o, k) {
+            return '<li class="' + (k === q.answer ? 'right' : k === mine ? 'mine' : '') + '" dir="ltr">' + esc(o) + (k === q.answer ? ' <span dir="rtl">✓ התשובה</span>' : k === mine ? ' <span dir="rtl">· הבחירה שלך</span>' : '') + '</li>';
+          }).join('') + '</ol><p class="pl-why">' + esc(q.explanation || '') + '</p></article>';
+      }).join('') + '</details>';
+    }).join('');
+    var vocabRows = (p.vocab || []).map(function (it) {
+      var right = it.selected === it.answer;
+      return '<li class="' + (right ? 'ok' : 'no') + '"><b dir="ltr">' + esc(it.word) + '</b> = ' + esc(it.options[it.answer]) + (right ? '' : ' <span class="muted">(' + (it.selected === -1 ? 'לא ידעת' : 'בחרת: ' + esc(it.options[it.selected])) + ')</span>') + '</li>';
+    }).join('');
+    reportScreen.innerHTML = '<div class="panel report-card pl-report"><p class="eyebrow">תוצאות מבדק הרמה</p>' +
+      '<div class="pl-score"><div><span class="pl-num">' + p.score + '</span><span class="pl-range">טווח משוער <bdi dir="ltr">' + lo + '–' + hi + '</bdi></span></div><div><span class="pl-band">' + esc(p.band) + '</span><span class="muted">' + esc(p.readiness) + '</span></div></div>' +
+      '<div class="pl-scale"><span class="pl-pin" style="--x:' + pin + '%"></span><ol>' + scale + '</ol></div>' +
+      '<p class="muted small">הערכה לפי ' + p.total + ' שאלות ברמות קושי שהותאמו לך, על סולם 50–150 של אמירנט. החלוקה לרמות היא הנפוצה במוסדות; את סף הפטור קובע כל מוסד. זה לא ציון רשמי.</p>' +
+      '<h2>לפי סוג שאלה</h2><ul class="pl-types">' + types + '</ul>' +
+      '<p><b>הכי חזק:</b> ' + esc(skillLabel(strong)) + ' · <b>הכי כדאי לחזק:</b> ' + esc(skillLabel(weak)) + '. התרגול, המילים והסימולציות כבר מותאמים לרמות האלה ויתעדכנו אחרי כל תשובה.</p>' +
+      '<h2>מסלול המבדק</h2><ul class="pl-path">' + path + '</ul>' +
+      '<h2>כל השאלות, עם הסברים</h2>' + review +
+      (vocabRows ? '<details class="pl-rev"><summary>אוצר מילים · ' + p.stats.vocabulary.correct + '/' + p.stats.vocabulary.answered + '</summary><ul class="pl-vlist">' + vocabRows + '</ul></details>' : '') +
+      '<div class="pl-modes"><button class="button primary" type="button" data-action="open-dashboard">לסביבת הלמידה</button><button class="button secondary" type="button" data-action="start-recommended-practice">לתרגל עכשיו: ' + esc(skillLabel(weak)) + '</button><button class="button secondary" type="button" data-action="retake-placement">מבדק נוסף</button></div></div>';
+    reportScreen.scrollIntoView({block:'start'});
   }
 
   function metricsFor(skill) {
@@ -578,7 +770,7 @@
     var qCount = state.history.length;
     var correct = state.history.filter(function (entry) { return entry.correct; }).length;
     var accuracy = qCount ? Math.round((correct / qCount) * 100) : null;
-    var placementLevel = state.placement ? levelNames[state.placement.level] : '—';
+    var placementLevel = state.placement ? (state.placement.v === 2 ? state.placement.score + ' · ' + state.placement.band : levelNames[state.placement.level]) : '—';
     var vocabTotal = content.words.length;
     var simRows = state.simulations.slice(-3).reverse().map(function (sim) {
       return '<li>' + formatDate(sim.at) + ' · ' + sim.correct + '/' + sim.total + ' תשובות נכונות</li>';
@@ -589,7 +781,7 @@
       (courseState.next ? '<p>השיעור הבא: <b>' + esc(courseState.next.title) + '</b> · ' + esc(courseState.next.subtitle) + '</p><button class="button primary" type="button" data-action="open-course" data-lesson="' + esc(courseState.next.id) + '">להמשיך בקורס</button>' :
         '<p>סיימתם את כל השיעורים. עכשיו מתרגלים: סימולציות מלאות ותרגול בתחום החלש.</p><button class="button secondary" type="button" data-view="course">לחזור לשיעורים</button>') + '</article>' : '';
     root.innerHTML = '<div class="view-title"><div><h2>הסקירה שלי</h2><p>התקדמות והצעד הבא, על סמך המבדק והתרגולים שלך.</p></div></div>' +
-      '<div class="grid"><article class="panel"><div class="metric">' + esc(placementLevel) + '</div><div class="metric-label">רמת אנגלית משוערת</div></article>' +
+      '<div class="grid"><article class="panel"><div class="metric">' + esc(placementLevel) + '</div><div class="metric-label">' + (state.placement.v === 2 ? 'ציון משוער במבדק (<bdi dir="ltr">' + Math.max(50,state.placement.score - state.placement.margin) + '–' + Math.min(150,state.placement.score + state.placement.margin) + '</bdi>)' : 'רמה משוערת · <button class="linkish" type="button" data-action="retake-placement">למבדק החדש</button>') + '</div></article>' +
       '<article class="panel"><div class="metric">' + esc(state.placement.readiness) + '</div><div class="metric-label">מוכנות לתרגול · לא ציון רשמי</div></article>' +
       '<article class="panel"><div class="metric">' + qCount + '</div><div class="metric-label">שאלות תרגול שנענו</div></article>' +
       '<article class="panel"><div class="metric">' + (accuracy === null ? '—' : accuracy + '%') + '</div><div class="metric-label">דיוק בתרגול</div></article>' +
@@ -1784,6 +1976,17 @@
       renderView('practice');
       return nextPracticeQuestion();
     }
+    if (action === 'pl-start') return plBegin(target.dataset.mode);
+    if (action === 'pl-go') return plGo(Number(target.dataset.q));
+    if (action === 'pl-prev') return plGo(state.placementSession.q - 1);
+    if (action === 'pl-next') return plGo(state.placementSession.q + 1);
+    if (action === 'pl-end') return plEndSection(false);
+    if (action === 'pl-flag') {
+      var fs = state.placementSession, fid = fs.sections[fs.sec].ids[fs.q];
+      if (fs.flags[fid]) delete fs.flags[fid]; else fs.flags[fid] = true;
+      saveState();
+      return renderPlacement();
+    }
     if (action === 'resume-placement') {
       renderPlacement();
       return testScreen.scrollIntoView({block:'start'});
@@ -1947,7 +2150,6 @@
   }
 
   document.getElementById('placement-start').addEventListener('click',startPlacement);
-  document.getElementById('test-next').addEventListener('click',submitPlacementAnswer);
   document.getElementById('retake-placement').addEventListener('click',function () {
     state.placementSession = null;
     startPlacement();
@@ -1967,16 +2169,15 @@
       handleAction(target.dataset.action,target);
       return;
     }
-    if (target.hasAttribute('data-answer')) {
-      if (state.placementSession && !state.placementSession.answers[state.placementSession.currentQuestionId]) {
-        activePlacementChoice = Number(target.dataset.answer);
-        document.querySelectorAll('#test-question [data-answer]').forEach(function (button) {
-          button.setAttribute('aria-pressed',String(button === target));
-        });
-        document.getElementById('test-next').disabled = false;
-      }
+    if (target.hasAttribute('data-pl-answer') && state.placementSession && state.placementSession.phase === 'core') {
+      var plSession = state.placementSession, plSec = plSession.sections[plSession.sec], plId = plSec.ids[plSession.q], plChoice = Number(target.dataset.plAnswer);
+      if (plSession.answers[plId] === plChoice) delete plSession.answers[plId]; else plSession.answers[plId] = plChoice;  // a second tap clears the choice
+      saveState();
+      document.querySelectorAll('#placement-test [data-pl-answer]').forEach(function (button) { button.setAttribute('aria-pressed', String(plSession.answers[plId] === Number(button.dataset.plAnswer))); });
+      var plDot = document.querySelector('#placement-test .pl-dot.on'); if (plDot) plDot.classList.toggle('done', plSession.answers.hasOwnProperty(plId));
       return;
     }
+    if (target.hasAttribute('data-pl-vocab')) { plAnswerVocab(Number(target.dataset.plVocab)); return; }
     if (target.hasAttribute('data-practice-answer') && activePractice && !activePractice.answered) {
       activePractice.selected = Number(target.dataset.practiceAnswer);
       renderPractice();

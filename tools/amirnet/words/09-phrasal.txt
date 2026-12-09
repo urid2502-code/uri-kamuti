@@ -1,0 +1,55 @@
+# Phrasal verbs and expressions
+account for|phrase|3|להסביר; להוות|explain, make up|Students account for half the population.
+back up|phrase|3|לגבות; לתמוך|support, copy|Back up your files regularly.
+break down|phrase|3|להתקלקל; להתמוטט; לפרק|fail, collapse|The car broke down on the highway.
+break out|phrase|3|לפרוץ|start suddenly|War broke out in 1939.
+bring about|phrase|4|לגרום ל־|cause, produce|The war brought about great changes.
+bring up|phrase|3|לגדל; להעלות (נושא)|raise, mention|She was brought up by her grandmother.
+call off|phrase|3|לבטל|cancel|The game was called off because of rain.
+carry on|phrase|3|להמשיך|continue|Carry on with your work.
+carry out|phrase|3|לבצע|perform, conduct|They carried out an experiment.
+come across|phrase|3|להיתקל ב־|find, encounter|I came across an old photo.
+come up with|phrase|3|להגות; להמציא|think of, invent|She came up with a great idea.
+cope with|phrase|3|להתמודד עם|deal with, handle|He could not cope with the pressure.
+count on|phrase|3|לסמוך על|rely on, depend on|You can count on me.
+cut down on|phrase|3|לצמצם|reduce|You should cut down on sugar.
+deal with|phrase|2|לטפל ב־; לעסוק ב־|handle, address|The book deals with war.
+do away with|phrase|4|לבטל; להיפטר מ־|abolish, eliminate|They did away with the old rules.
+figure out|phrase|3|להבין; לפענח|understand, solve|I cannot figure out the answer.
+fall apart|phrase|3|להתפרק|collapse, break|The old book fell apart.
+get over|phrase|3|להתגבר על; להחלים|recover, overcome|She got over the flu.
+give in|phrase|3|להיכנע|surrender, yield|He finally gave in to their demands.
+give up|phrase|2|לוותר; להפסיק|quit, abandon|Never give up.
+go through|phrase|3|לעבור (חוויה); לבדוק|experience, examine|She went through a difficult time.
+hold back|phrase|4|לעצור; לרסן|restrain, hesitate|Fear held him back.
+keep up with|phrase|3|לעמוד בקצב של|stay level with|It is hard to keep up with technology.
+lay off|phrase|4|לפטר|dismiss, fire|The factory laid off 200 workers.
+look down on|phrase|4|לזלזל ב־|despise, scorn|He looks down on poor people.
+look into|phrase|3|לבדוק; לחקור|investigate, examine|Police are looking into the case.
+look up to|phrase|3|להעריץ; להעריך|admire, respect|Children look up to their parents.
+make up|phrase|3|להמציא; להרכיב; להשלים|invent, form|Women make up half the workforce.
+make up for|phrase|4|לפצות על|compensate for|Nothing can make up for the loss.
+point out|phrase|3|להצביע על; לציין|indicate, mention|She pointed out a mistake.
+put off|phrase|3|לדחות|postpone, delay|Do not put off your homework.
+put up with|phrase|3|לסבול; להשלים עם|tolerate, bear|I cannot put up with the noise.
+rule out|phrase|4|לשלול|exclude, eliminate|Police ruled out murder.
+run out of|phrase|2|להיגמר (מלאי)|use up, exhaust|We ran out of milk.
+set up|phrase|3|להקים|establish, found|They set up a new company.
+stand for|phrase|3|לייצג; לסמל|represent, mean|UN stands for United Nations.
+take after|phrase|4|לדמות ל־ (בן משפחה)|resemble|She takes after her mother.
+take over|phrase|3|להשתלט; לקבל אחריות|seize control, assume|The army took over the government.
+take up|phrase|3|להתחיל (תחביב); לתפוס (מקום)|start, occupy|He took up painting.
+turn down|phrase|3|לדחות (הצעה); להנמיך|reject, refuse|She turned down the offer.
+turn out|phrase|3|להתברר|prove, emerge|It turned out that he was right.
+wear out|phrase|3|להישחק; להתיש|exhaust, use up|The shoes wore out quickly.
+work out|phrase|3|לפתור; להתאמן; להסתדר|solve, exercise|Things will work out.
+as a result|phrase|2|כתוצאה מכך|consequently, therefore|He missed the bus and, as a result, was late.
+by no means|phrase|4|בשום אופן לא|not at all|It is by no means certain.
+in spite of|phrase|3|למרות|despite|In spite of the rain, we went out.
+on behalf of|phrase|4|בשם; למען|for, representing|I am speaking on behalf of the team.
+on the contrary|phrase|4|להפך|conversely|It is not easy; on the contrary, it is very hard.
+in terms of|phrase|4|מבחינת|regarding|In terms of price, it is the best.
+with regard to|phrase|4|בנוגע ל־|concerning, regarding|With regard to your request, we agree.
+for the sake of|phrase|4|למען|for the benefit of|They stayed together for the sake of the children.
+in the long run|phrase|4|בטווח הארוך|eventually, ultimately|It will save money in the long run.
+take for granted|phrase|4|לקבל כמובן מאליו|assume|We take clean water for granted.

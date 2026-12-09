@@ -301,3 +301,58 @@
 .pl-intro .eyebrow,.pl-head .eyebrow,.pl-report .eyebrow{font-family:var(--ui);letter-spacing:0;text-transform:none}
 .pl-scale li span{white-space:nowrap}
 @media(max-width:560px){.pl-scale li{padding:7px 2px}.pl-scale li span{font-size:.58rem}}
+/* ---- study plan to exam day ---- */
+.sp-count{display:grid;justify-items:center;min-width:96px;padding:10px 14px;border:1px solid var(--en-line);border-radius:14px;background:var(--paper)}
+.sp-count b{font:700 2rem/1 var(--display,inherit);color:var(--en-ac)}
+.sp-count span{font-size:.8rem;color:var(--mute)}
+.sp-phases{display:flex;gap:4px;margin:0 0 16px;padding:0;list-style:none}
+.sp-phase{min-width:84px;padding:9px 10px 8px;border-top:4px solid var(--line2);background:var(--paper);border-radius:4px 4px 10px 10px}
+.sp-phase b{display:block;font-size:.85rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sp-phase small{display:block;color:var(--mute);font-size:.72rem;direction:ltr;text-align:right;white-space:nowrap}
+.sp-phase.past{border-top-color:var(--en-line);opacity:.65}
+.sp-phase.on{border-top-color:var(--en-ac);box-shadow:0 1px 0 var(--en-line) inset}
+.sp-phase.on b{color:var(--en-ac)}
+.sp-today{border-color:var(--en-ac)}
+.sp-today-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.sp-today-head h3{margin:0}
+.sp-tasks{display:grid;gap:8px;margin:12px 0;padding:0;list-style:none}
+.sp-task{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:10px;padding:11px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+.sp-task label{display:flex;align-items:flex-start;gap:10px;min-width:0;cursor:pointer}
+.sp-task input{width:19px;height:19px;margin-top:2px;flex:none;accent-color:var(--en-ac)}
+.sp-task b{display:block;font-size:.95rem}
+.sp-task small{display:block;color:var(--mute);font-size:.82rem;margin-top:2px}
+.sp-task.done b{text-decoration:line-through;text-decoration-color:var(--en-ac);color:var(--mute)}
+.sp-min{font-size:.8rem;color:var(--mute);white-space:nowrap}
+.sp-go{padding:7px 12px;font-size:.85rem}
+.sp-focus ol{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0;padding:0;list-style:none}
+.sp-focus li{display:flex;align-items:center;gap:8px;padding:7px 11px;border:1px solid var(--line);border-radius:999px;background:var(--paper);font-size:.9rem}
+.sp-focus li span{display:grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--en-ac-soft);color:var(--en-ac);font-size:.75rem;font-weight:700}
+.sp-focus li:first-child{border-color:var(--en-ac)}
+.sp-focus small{color:var(--mute)}
+.sp-day,.sp-week{border-bottom:1px solid var(--line)}
+.sp-day:last-child,.sp-week:last-child{border-bottom:0}
+.sp-day summary,.sp-week summary{display:flex;align-items:center;gap:10px;padding:11px 2px;cursor:pointer;list-style:none}
+.sp-day summary::-webkit-details-marker,.sp-week summary::-webkit-details-marker{display:none}
+.sp-day summary::after,.sp-week summary::after{content:"";flex:none;width:7px;height:7px;margin-inline-start:4px;border:solid var(--mute);border-width:0 0 2px 2px;transform:rotate(-45deg);transition:transform .15s}
+.sp-day[open]>summary::after,.sp-week[open]>summary::after{transform:rotate(135deg)}
+.sp-week summary{font-weight:700}
+.sp-week summary small{margin-inline-start:auto;font-weight:400;color:var(--mute);font-size:.8rem}
+.sp-week .sp-day{margin-inline-start:12px}
+.sp-date{flex:none;min-width:62px;font-weight:700;font-size:.88rem}
+.sp-sum{flex:1;min-width:0;color:var(--mute);font-size:.85rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sp-day.full .sp-date{color:var(--en-ac)}
+.sp-day.past{opacity:.7}
+.sp-day .sp-tasks{margin-top:0}
+.sp-setup .sp-form{display:flex;flex-wrap:wrap;align-items:flex-end;gap:12px;margin:14px 0}
+.sp-setup label{display:grid;gap:5px;font-size:.88rem;font-weight:600}
+.sp-setup input,.sp-setup select{min-height:42px;padding:8px 10px;border:1px solid var(--line2);border-radius:10px;background:var(--paper);color:var(--ink);font:inherit}
+.vocab-more{margin-top:12px}
+@media(max-width:560px){
+  .sp-task{grid-template-columns:1fr auto}
+  .sp-task .sp-go{grid-column:1/-1;justify-self:start}
+  .sp-phase{padding:8px 6px;min-width:78px}
+  .sp-phase b{font-size:.75rem}
+  .sp-phase small{font-size:.65rem}
+  .sp-sum{font-size:.78rem}
+  .sp-day summary .sp-min{margin-inline-start:auto}
+}

@@ -1,0 +1,96 @@
+# Adverbs and degree
+abroad|adverb|2|בחוץ לארץ|overseas|She studied abroad.
+absolutely|adverb|2|לחלוטין|completely, totally|I absolutely agree.
+accidentally|adverb|3|בטעות; במקרה|by chance, unintentionally|He accidentally deleted the file.
+adequately|adverb|4|במידה מספקת|sufficiently, properly|The workers were not adequately trained.
+allegedly|adverb|5|לכאורה|supposedly, reportedly|He allegedly stole the money.
+almost|adverb|1|כמעט|nearly, practically|The work is almost done.
+apparently|adverb|3|כנראה; ככל הנראה|seemingly, evidently|Apparently, the meeting was cancelled.
+arguably|adverb|5|ניתן לטעון ש־|possibly, perhaps|She is arguably the best writer of her time.
+briefly|adverb|2|בקצרה|shortly, concisely|He spoke briefly.
+completely|adverb|1|לגמרי|totally, entirely|The house was completely destroyed.
+considerably|adverb|4|במידה ניכרת|significantly, greatly|Prices rose considerably.
+constantly|adverb|3|כל הזמן|continually, always|He is constantly complaining.
+currently|adverb|2|כרגע|now, presently|She is currently in Paris.
+deliberately|adverb|4|בכוונה|intentionally, on purpose|He deliberately ignored me.
+directly|adverb|2|ישירות|straight, immediately|Contact us directly.
+eagerly|adverb|3|בלהיטות|keenly, enthusiastically|The children waited eagerly.
+entirely|adverb|3|לחלוטין|completely, wholly|The decision is entirely yours.
+equally|adverb|2|באופן שווה|evenly, just as|The money was shared equally.
+especially|adverb|1|במיוחד|particularly, specially|It is especially cold today.
+essentially|adverb|4|ביסודו; למעשה|basically, fundamentally|The two plans are essentially the same.
+eventually|adverb|2|בסופו של דבר|finally, ultimately|He eventually agreed.
+exactly|adverb|1|בדיוק|precisely, accurately|That is exactly what I meant.
+excessively|adverb|4|במידה מופרזת|too much, overly|He drinks excessively.
+explicitly|adverb|4|במפורש|clearly, openly|The law explicitly forbids it.
+extremely|adverb|2|ביותר; מאוד|very, highly|It was extremely hot.
+fairly|adverb|2|די; בהגינות|quite, justly|The test was fairly easy.
+formerly|adverb|4|בעבר|previously, once|The building was formerly a school.
+frequently|adverb|2|לעתים קרובות|often, regularly|He frequently travels abroad.
+fully|adverb|2|במלואו|completely, entirely|I fully understand.
+gradually|adverb|3|בהדרגה|slowly, step by step|The pain gradually disappeared.
+greatly|adverb|3|במידה רבה|very much, considerably|Her health greatly improved.
+hardly|adverb|3|בקושי; כמעט לא|barely, scarcely|I can hardly hear you.
+heavily|adverb|3|בכבדות; במידה רבה|greatly, intensely|The country relies heavily on tourism.
+highly|adverb|2|מאוד; במידה רבה|very, extremely|The drug is highly effective.
+immediately|adverb|2|מיד|at once, instantly|Call a doctor immediately.
+increasingly|adverb|3|יותר ויותר|more and more|The job is increasingly difficult.
+indeed|adverb|3|אכן; ואכן|in fact, truly|It was indeed a great success.
+independently|adverb|3|באופן עצמאי|separately, alone|They worked independently.
+inevitably|adverb|4|באופן בלתי נמנע|unavoidably, necessarily|Prices will inevitably rise.
+initially|adverb|3|בתחילה|at first, originally|Initially, the plan worked.
+merely|adverb|4|רק; גרידא|only, simply|It was merely a joke.
+mostly|adverb|2|בעיקר|mainly, largely|The audience was mostly young.
+mutually|adverb|4|באופן הדדי|reciprocally, jointly|The agreement is mutually beneficial.
+naturally|adverb|2|באופן טבעי; כמובן|of course, normally|Naturally, she was upset.
+nearly|adverb|1|כמעט|almost, practically|Nearly half the students failed.
+necessarily|adverb|3|בהכרח|inevitably, certainly|Expensive is not necessarily better.
+notably|adverb|4|בייחוד; באופן בולט|especially, remarkably|Several countries, notably Japan, agreed.
+occasionally|adverb|3|מדי פעם|sometimes, now and then|We occasionally eat out.
+originally|adverb|3|במקור|initially, at first|The house was originally white.
+partially|adverb|4|באופן חלקי|partly, incompletely|The road is partially closed.
+particularly|adverb|3|במיוחד|especially, specifically|I am particularly interested in history.
+permanently|adverb|3|לצמיתות|forever, for good|He moved abroad permanently.
+possibly|adverb|2|אולי; ייתכן|perhaps, maybe|It is possibly the best book I have read.
+practically|adverb|3|כמעט; באופן מעשי|almost, virtually|The theater was practically empty.
+precisely|adverb|4|בדיוק|exactly, accurately|That is precisely the problem.
+predominantly|adverb|5|בעיקר; ברובו|mainly, mostly|The area is predominantly rural.
+previously|adverb|3|קודם לכן|before, earlier|She had previously worked in a bank.
+primarily|adverb|4|בעיקר; בראש ובראשונה|mainly, chiefly|The course is primarily for beginners.
+probably|adverb|1|כנראה|likely, presumably|It will probably rain.
+promptly|adverb|4|מיד; בזמן|quickly, on time|She paid the bill promptly.
+purely|adverb|4|אך ורק; לגמרי|only, completely|It was purely a coincidence.
+radically|adverb|5|באופן קיצוני; מן היסוד|fundamentally, drastically|The plan was radically changed.
+rarely|adverb|2|לעתים רחוקות|seldom, hardly ever|He rarely eats meat.
+readily|adverb|4|בנכונות; בקלות|willingly, easily|She readily agreed.
+relatively|adverb|3|באופן יחסי|comparatively, fairly|The test was relatively easy.
+reluctantly|adverb|4|בלית ברירה; בחוסר רצון|unwillingly|He reluctantly agreed.
+repeatedly|adverb|3|שוב ושוב|again and again|She repeatedly asked for help.
+respectively|adverb|5|בהתאמה|in that order|Tom and Ann are 20 and 25, respectively.
+scarcely|adverb|5|בקושי|hardly, barely|There was scarcely any food left.
+seemingly|adverb|4|לכאורה; כפי הנראה|apparently, outwardly|The task was seemingly simple.
+seldom|adverb|4|לעתים רחוקות|rarely, hardly ever|He seldom visits his parents.
+severely|adverb|3|באופן חמור|badly, harshly|The building was severely damaged.
+sharply|adverb|3|בחדות|steeply, suddenly|Prices fell sharply.
+simply|adverb|2|פשוט; רק|just, merely|It is simply not true.
+slightly|adverb|3|קצת; במעט|a little, somewhat|Prices rose slightly.
+solely|adverb|5|אך ורק; בלעדית|only, exclusively|He is solely responsible.
+somewhat|adverb|4|במידה מסוימת|rather, slightly|The results were somewhat disappointing.
+specifically|adverb|3|במיוחד; במפורש|particularly, explicitly|The book is specifically for children.
+steadily|adverb|3|בהתמדה; ביציבות|gradually, constantly|Sales grew steadily.
+strictly|adverb|3|באופן מחמיר; אך ורק|rigidly, exactly|Smoking is strictly forbidden.
+substantially|adverb|5|באופן ניכר|considerably, significantly|Costs rose substantially.
+successfully|adverb|2|בהצלחה|effectively|The operation was completed successfully.
+suddenly|adverb|1|פתאום|abruptly, unexpectedly|The lights suddenly went out.
+sufficiently|adverb|4|במידה מספקת|adequately, enough|The patient has not sufficiently recovered.
+supposedly|adverb|4|כביכול; כפי שנטען|allegedly, apparently|The cure supposedly works in a week.
+temporarily|adverb|3|באופן זמני|briefly, for now|The shop is temporarily closed.
+thereafter|adverb|5|לאחר מכן|afterward, subsequently|He left in May and returned soon thereafter.
+thoroughly|adverb|4|ביסודיות|completely, carefully|Wash your hands thoroughly.
+typically|adverb|3|בדרך כלל; באופן טיפוסי|usually, normally|The journey typically takes an hour.
+undoubtedly|adverb|4|ללא ספק|certainly, definitely|She is undoubtedly talented.
+unexpectedly|adverb|3|באופן בלתי צפוי|suddenly, surprisingly|He arrived unexpectedly.
+unfortunately|adverb|2|לרוע המזל|sadly, unluckily|Unfortunately, the train was late.
+virtually|adverb|4|כמעט; למעשה|almost, practically|The town was virtually destroyed.
+widely|adverb|3|באופן נרחב|broadly, extensively|The book is widely read.
+willingly|adverb|3|ברצון|gladly, voluntarily|She willingly helped us.

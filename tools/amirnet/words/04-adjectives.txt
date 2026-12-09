@@ -1,0 +1,337 @@
+# Adjectives
+absolute|adjective|3|מוחלט|complete, total|The meeting was an absolute disaster.
+absurd|adjective|3|אבסורדי; מגוחך|ridiculous, illogical|The idea seemed absurd.
+abrupt|adjective|4|פתאומי; חד|sudden, sharp|The road came to an abrupt end.
+academic|adjective|2|אקדמי; עיוני|scholarly, theoretical|She has a strong academic record.
+acute|adjective|4|חריף; חד|severe, sharp|There is an acute shortage of nurses.
+adjacent|adjective|5|סמוך|neighboring, next to|The school is adjacent to the park.
+affluent|adjective|5|אמיד; עשיר|wealthy, rich|They live in an affluent suburb.
+aggressive|adjective|3|תוקפני|hostile, forceful|The dog became aggressive.
+alert|adjective|3|ערני|watchful, awake|Stay alert while driving.
+ancient|adjective|2|עתיק|old, prehistoric|They found ancient coins.
+annual|adjective|2|שנתי|yearly|The annual report was published.
+anonymous|adjective|4|אנונימי|unnamed, unknown|The money came from an anonymous donor.
+anxious|adjective|3|חרד; משתוקק|worried, eager|She was anxious about the exam.
+apt|adjective|5|הולם; נוטה|suitable, likely|It was an apt description.
+arrogant|adjective|4|יהיר|proud, conceited|He is too arrogant to apologize.
+artificial|adjective|3|מלאכותי|synthetic, fake|The drink contains artificial sweeteners.
+ashamed|adjective|3|מבויש|embarrassed, guilty|He was ashamed of his behavior.
+astonishing|adjective|4|מדהים|amazing, surprising|The results were astonishing.
+attentive|adjective|4|קשוב|alert, careful|The students were very attentive.
+average|adjective|1|ממוצע|typical, ordinary|The average age was forty.
+aware|adjective|2|מודע|conscious, informed|Are you aware of the risks?
+awkward|adjective|3|מביך; מסורבל|embarrassing, clumsy|There was an awkward silence.
+bizarre|adjective|4|מוזר; משונה|strange, weird|He told a bizarre story.
+bleak|adjective|5|קודר; עגום|gloomy, grim|The future looks bleak.
+blunt|adjective|4|בוטה; קהה|direct, dull|She gave a blunt answer.
+bold|adjective|3|נועז|brave, daring|It was a bold decision.
+brilliant|adjective|2|מבריק|clever, bright|She is a brilliant scientist.
+brutal|adjective|4|אכזרי|cruel, harsh|It was a brutal war.
+bulky|adjective|5|מגושם; תופס מקום|large, heavy|The machine is too bulky to move.
+casual|adjective|3|מזדמן; לא רשמי|informal, relaxed|He wore casual clothes.
+chronic|adjective|4|כרוני|long-lasting, persistent|She suffers from chronic pain.
+civil|adjective|3|אזרחי; מנומס|civic, polite|The country was torn by civil war.
+clumsy|adjective|4|מגושם|awkward, careless|He is clumsy and often drops things.
+coarse|adjective|5|גס; מחוספס|rough, crude|The fabric is coarse.
+cognitive|adjective|5|קוגניטיבי|mental, intellectual|Age affects cognitive abilities.
+compatible|adjective|4|תואם|consistent, suitable|The software is compatible with older systems.
+competent|adjective|4|כשיר; מוכשר|capable, skilled|She is a competent manager.
+competitive|adjective|3|תחרותי|ambitious, rival|The market is very competitive.
+complacent|adjective|5|שאנן; שבע רצון מעצמו|smug, self-satisfied|We cannot become complacent about safety.
+compulsory|adjective|4|חובה|mandatory, required|Education is compulsory until sixteen.
+conceivable|adjective|5|אפשרי; מתקבל על הדעת|possible, imaginable|It is conceivable that he lied.
+confident|adjective|2|בטוח בעצמו|sure, self-assured|She felt confident before the exam.
+confidential|adjective|4|חסוי; סודי|secret, private|The files are confidential.
+conscious|adjective|3|מודע; בהכרה|aware, awake|He was conscious of the danger.
+conservative|adjective|3|שמרני|traditional, cautious|He has conservative views.
+conspicuous|adjective|5|בולט|noticeable, obvious|She felt conspicuous in her red dress.
+constant|adjective|2|קבוע; מתמיד|continuous, steady|The machine needs constant care.
+contagious|adjective|4|מדבק|infectious, catching|The disease is highly contagious.
+content|adjective|3|מרוצה|satisfied, pleased|He was content with his life.
+continuous|adjective|3|רציף; מתמשך|constant, uninterrupted|There was continuous rain for days.
+convenient|adjective|2|נוח|handy, suitable|The shop is in a convenient location.
+convincing|adjective|3|משכנע|persuasive, plausible|She gave a convincing argument.
+corrupt|adjective|4|מושחת|dishonest, crooked|The corrupt official took bribes.
+costly|adjective|3|יקר; גובה מחיר|expensive, harmful|The mistake proved costly.
+courageous|adjective|3|אמיץ|brave, bold|The courageous soldier saved his friends.
+critical|adjective|3|ביקורתי; קריטי|crucial, judgmental|The next few days are critical.
+crude|adjective|4|גולמי; גס|raw, rough|Crude oil prices rose.
+cumulative|adjective|5|מצטבר|accumulated, growing|The cumulative effect of stress is harmful.
+cynical|adjective|5|ציני|skeptical, distrustful|He is cynical about politicians.
+decent|adjective|3|הגון; סביר|respectable, adequate|He earns a decent salary.
+decisive|adjective|4|מכריע; החלטי|crucial, determined|The battle was decisive.
+defective|adjective|4|פגום|faulty, broken|The company recalled defective cars.
+defensive|adjective|4|מתגונן|protective, wary|He became defensive when criticized.
+deficient|adjective|5|חסר; לקוי|lacking, inadequate|The diet is deficient in iron.
+definite|adjective|3|מוגדר; ברור|clear, certain|We need a definite answer.
+delicate|adjective|3|עדין; רגיש|fragile, sensitive|It is a delicate situation.
+dense|adjective|3|צפוף; סמיך|thick, compact|The forest was dense.
+dependent|adjective|3|תלוי|reliant, conditional|Children are dependent on their parents.
+desirable|adjective|3|רצוי|attractive, preferable|A degree is desirable but not essential.
+desperate|adjective|3|נואש|hopeless, urgent|They were desperate for food.
+destructive|adjective|3|הרסני|harmful, damaging|Hurricanes are very destructive.
+devoted|adjective|3|מסור|dedicated, loyal|He is a devoted father.
+diplomatic|adjective|4|דיפלומטי; טקטי|tactful, political|She gave a diplomatic answer.
+distinct|adjective|4|נבדל; ברור|separate, clear|There are two distinct groups.
+domestic|adjective|3|ביתי; מקומי|household, national|Domestic flights are cheaper.
+dominant|adjective|3|דומיננטי; שולט|leading, ruling|The dominant species in the lake is trout.
+drastic|adjective|4|דרסטי; קיצוני|extreme, radical|Drastic measures were needed.
+durable|adjective|4|עמיד|long-lasting, sturdy|The material is very durable.
+dynamic|adjective|3|דינמי|energetic, active|She is a dynamic leader.
+eager|adjective|2|להוט|keen, enthusiastic|The children were eager to begin.
+eccentric|adjective|5|אקסצנטרי; מוזר|odd, unconventional|He was an eccentric old man.
+economical|adjective|4|חסכוני|thrifty, efficient|The car is economical to run.
+effective|adjective|2|יעיל; אפקטיבי|successful, efficient|The drug is effective against pain.
+elaborate|adjective|4|מפורט; משוכלל|detailed, complex|They made elaborate plans.
+elementary|adjective|3|בסיסי; יסודי|basic, simple|The problem is elementary.
+eligible|adjective|4|זכאי; כשיר|qualified, entitled|Students are eligible for a discount.
+eloquent|adjective|5|רהוט|articulate, expressive|She gave an eloquent speech.
+eminent|adjective|5|דגול; נודע|distinguished, famous|He is an eminent scientist.
+empirical|adjective|5|אמפירי|experimental, observed|There is no empirical evidence for the claim.
+endangered|adjective|3|בסכנת הכחדה|threatened, at risk|The panda is an endangered species.
+enormous|adjective|2|עצום|huge, vast|The project cost an enormous sum.
+equivalent|adjective|4|שקול; שווה ערך|equal, comparable|One mile is equivalent to 1.6 kilometers.
+erratic|adjective|5|לא יציב; הפכפך|unpredictable, irregular|His behavior became erratic.
+essential|adjective|2|חיוני|vital, crucial|Water is essential for life.
+eternal|adjective|4|נצחי|everlasting, permanent|They swore eternal love.
+ethical|adjective|4|אתי; מוסרי|moral, principled|Is it ethical to test drugs on animals?
+evasive|adjective|5|מתחמק|elusive, vague|He gave an evasive answer.
+exceptional|adjective|3|יוצא דופן|outstanding, unusual|She is an exceptional student.
+exclusive|adjective|4|בלעדי; יוקרתי|sole, elite|The paper has exclusive rights to the story.
+exotic|adjective|3|אקזוטי|foreign, unusual|They sell exotic fruit.
+explicit|adjective|4|מפורש|clear, direct|He gave explicit instructions.
+extensive|adjective|3|נרחב|wide, comprehensive|The storm caused extensive damage.
+external|adjective|3|חיצוני|outer, outside|The external walls are made of stone.
+extinct|adjective|3|נכחד|dead, vanished|Dinosaurs are extinct.
+extravagant|adjective|5|בזבזני; מופרז|wasteful, excessive|They lived an extravagant life.
+extreme|adjective|2|קיצוני|severe, intense|The region has extreme weather.
+fair|adjective|1|הוגן|just, impartial|The trial was fair.
+faithful|adjective|3|נאמן|loyal, devoted|The dog was faithful to its master.
+fatal|adjective|3|קטלני|deadly, lethal|The accident was fatal.
+favorable|adjective|3|נוח; חיובי|positive, advantageous|The weather was favorable.
+fertile|adjective|4|פורה|fruitful, productive|The valley has fertile soil.
+fierce|adjective|3|עז; פראי|intense, violent|There is fierce competition for jobs.
+finite|adjective|4|סופי; מוגבל|limited, restricted|Oil is a finite resource.
+firm|adjective|2|יציב; תקיף|solid, steady|She gave a firm answer.
+formal|adjective|2|רשמי|official, proper|He sent a formal complaint.
+former|adjective|2|לשעבר; הראשון|previous, earlier|The former president spoke.
+fortunate|adjective|3|בר מזל|lucky, blessed|We were fortunate to survive.
+frail|adjective|5|שביר; חלש|weak, fragile|The old man was frail.
+frank|adjective|3|גלוי; כן|honest, open|Let me be frank with you.
+frequent|adjective|2|תכוף|common, regular|He is a frequent visitor.
+fruitful|adjective|4|פורה; מועיל|productive, successful|The meeting was fruitful.
+genuine|adjective|3|אמיתי; כן|real, authentic|Is the painting genuine?
+global|adjective|2|גלובלי; כלל עולמי|worldwide, universal|Climate change is a global problem.
+graphic|adjective|4|גרפי; מפורש וחי|vivid, explicit|The film contains graphic violence.
+grateful|adjective|2|אסיר תודה|thankful, appreciative|I am grateful for your help.
+gross|adjective|4|ברוטו; בוטה|total, flagrant|Gross income was two million.
+harsh|adjective|3|קשה; קשוח|severe, cruel|The climate is harsh.
+harmful|adjective|2|מזיק|damaging, dangerous|Smoking is harmful to health.
+harmless|adjective|3|לא מזיק|safe, innocent|The snake is harmless.
+hasty|adjective|4|נמהר; פזיז|hurried, rash|Do not make a hasty decision.
+hectic|adjective|4|קדחתני|busy, frantic|It was a hectic day.
+hereditary|adjective|5|תורשתי|inherited, genetic|The disease is hereditary.
+homogeneous|adjective|5|הומוגני; אחיד|uniform, similar|The population is homogeneous.
+honorable|adjective|4|מכובד; הגון|honest, noble|He is an honorable man.
+humble|adjective|3|צנוע|modest, simple|Despite his fame, he remained humble.
+ideal|adjective|2|אידאלי|perfect, model|The weather was ideal for sailing.
+identical|adjective|3|זהה|same, alike|The twins are identical.
+idle|adjective|4|בטל; לא פעיל|inactive, lazy|Machines stood idle during the strike.
+illegal|adjective|2|לא חוקי|unlawful, banned|It is illegal to park here.
+illiterate|adjective|4|אנאלפבית|unable to read|Many adults are illiterate.
+immediate|adjective|2|מיידי|instant, prompt|We need an immediate answer.
+imminent|adjective|5|קרב ובא|impending, approaching|The storm is imminent.
+immune|adjective|4|חסין|resistant, protected|Some people are immune to the disease.
+impartial|adjective|4|לא משוחד|neutral, fair|The judge must be impartial.
+imperative|adjective|5|הכרחי; חיוני|essential, urgent|It is imperative that we act now.
+implicit|adjective|5|משתמע; מרומז|implied, unspoken|There was an implicit threat in his words.
+impressive|adjective|2|מרשים|striking, remarkable|The results are impressive.
+incompatible|adjective|5|לא תואם|conflicting, mismatched|Their goals are incompatible.
+inconsistent|adjective|4|לא עקבי; סותר|contradictory, irregular|His statements were inconsistent.
+incredible|adjective|2|לא ייאמן|unbelievable, amazing|The view was incredible.
+indifferent|adjective|4|אדיש|unconcerned, apathetic|He was indifferent to her pain.
+indigenous|adjective|5|ילידי; מקומי|native, local|The indigenous people lost their land.
+industrious|adjective|5|חרוץ|hardworking, diligent|The industrious farmer worked all day.
+inferior|adjective|3|נחות|lower, worse|The goods were of inferior quality.
+infinite|adjective|4|אינסופי|endless, limitless|The universe may be infinite.
+influential|adjective|3|בעל השפעה|powerful, important|She is an influential writer.
+informal|adjective|3|לא רשמי|casual, relaxed|It was an informal meeting.
+initial|adjective|3|ראשוני; התחלתי|first, early|The initial results were positive.
+innate|adjective|5|מולד|inborn, natural|Language ability may be innate.
+innocent|adjective|2|חף מפשע; תמים|blameless, naive|He was found innocent.
+innovative|adjective|4|חדשני|creative, original|The company is known for innovative products.
+insane|adjective|4|מטורף|crazy, mad|It was an insane idea.
+insignificant|adjective|4|חסר חשיבות|trivial, minor|The difference is insignificant.
+intact|adjective|4|שלם; ללא פגע|whole, undamaged|The ancient vase was found intact.
+integral|adjective|5|אינטגרלי; חיוני|essential, central|Music is an integral part of the culture.
+intellectual|adjective|3|אינטלקטואלי|mental, academic|He enjoys intellectual challenges.
+intentional|adjective|4|מכוון|deliberate, planned|The damage was intentional.
+intermediate|adjective|3|ביניים|middle, medium|The course is for intermediate students.
+internal|adjective|3|פנימי|inner, inside|The company held an internal review.
+irrational|adjective|4|לא רציונלי|illogical, unreasonable|He has an irrational fear of dogs.
+irregular|adjective|3|לא סדיר|uneven, erratic|She has an irregular heartbeat.
+irreversible|adjective|5|בלתי הפיך|permanent, final|The damage is irreversible.
+legal|adjective|2|חוקי; משפטי|lawful, legitimate|Is it legal to drive at sixteen?
+lethal|adjective|5|קטלני|deadly, fatal|The poison is lethal.
+liable|adjective|5|אחראי (משפטית); עלול|responsible, likely|The company is liable for the damage.
+literal|adjective|4|מילולי|exact, word-for-word|The literal meaning differs from the intended one.
+logical|adjective|3|הגיוני|rational, reasonable|There must be a logical explanation.
+loyal|adjective|3|נאמן|faithful, devoted|He is a loyal friend.
+luxurious|adjective|4|מפואר|lavish, rich|They stayed in a luxurious hotel.
+major|adjective|2|עיקרי; משמעותי|main, significant|Traffic is a major problem.
+mature|adjective|3|בוגר|adult, grown-up|She is mature for her age.
+maximum|adjective|3|מרבי|highest, greatest|The maximum speed is 100 km/h.
+medieval|adjective|4|ימי־ביניימי|of the Middle Ages|They visited a medieval castle.
+mental|adjective|2|נפשי; שכלי|psychological, intellectual|Exercise improves mental health.
+mild|adjective|3|מתון; עדין|gentle, moderate|The winter was mild.
+minimal|adjective|4|מזערי|minimum, slight|The damage was minimal.
+minor|adjective|2|משני; קטן|small, slight|He suffered minor injuries.
+miserable|adjective|3|אומלל|unhappy, wretched|He felt miserable.
+mobile|adjective|3|נייד|movable, portable|The library is mobile.
+modest|adjective|3|צנוע; מתון|humble, moderate|There was a modest increase in sales.
+monotonous|adjective|5|חדגוני|dull, repetitive|The work is monotonous.
+moral|adjective|3|מוסרי|ethical, principled|It is a moral duty to help.
+multiple|adjective|3|מרובה|many, several|The patient had multiple injuries.
+mutual|adjective|3|הדדי|shared, common|They have mutual respect.
+naive|adjective|4|תמים; נאיבי|innocent, gullible|It was naive to trust him.
+narrow|adjective|2|צר|thin, limited|The street is narrow.
+native|adjective|2|יליד; מקומי|local, indigenous|English is her native language.
+negative|adjective|2|שלילי|harmful, pessimistic|The drug has negative side effects.
+nominal|adjective|5|סמלי; נקוב|token, small|They paid a nominal fee.
+noble|adjective|3|אצילי|honorable, aristocratic|It was a noble act.
+nostalgic|adjective|4|נוסטלגי|sentimental|The song made her nostalgic.
+noticeable|adjective|3|בולט; ניכר|visible, marked|There was a noticeable improvement.
+nuclear|adjective|3|גרעיני|atomic|They built a nuclear power plant.
+obedient|adjective|4|צייתן|compliant, dutiful|The dog is very obedient.
+obligatory|adjective|5|חובה|compulsory, mandatory|Attendance is obligatory.
+obsessive|adjective|4|אובססיבי|compulsive, fixated|He is obsessive about cleanliness.
+occasional|adjective|3|מזדמן; לעתים|infrequent, periodic|We had occasional showers.
+offensive|adjective|4|פוגעני; התקפי|insulting, aggressive|His remarks were offensive.
+optimal|adjective|5|מיטבי|best, ideal|The optimal temperature is 20 degrees.
+optimistic|adjective|3|אופטימי|hopeful, positive|She is optimistic about the future.
+optional|adjective|3|רשות; לא חובה|voluntary, elective|The course is optional.
+ordinary|adjective|2|רגיל|normal, common|It was an ordinary day.
+outstanding|adjective|3|יוצא מן הכלל; שטרם נפרע|excellent, unpaid|She is an outstanding athlete.
+overall|adjective|2|כולל; כללי|total, general|The overall cost was high.
+overwhelming|adjective|4|מכריע; עצום|huge, crushing|An overwhelming majority voted yes.
+parallel|adjective|4|מקביל|similar, side by side|The road runs parallel to the river.
+partial|adjective|4|חלקי; משוחד|incomplete, biased|The plan was only a partial success.
+passive|adjective|3|סביל; פסיבי|inactive, submissive|He took a passive role.
+peculiar|adjective|4|מוזר; ייחודי|strange, unique|There was a peculiar smell.
+permanent|adjective|3|קבוע|lasting, enduring|He found a permanent job.
+persistent|adjective|4|מתמיד; עיקש|constant, determined|She has a persistent cough.
+pessimistic|adjective|4|פסימי|negative, gloomy|He is pessimistic about the economy.
+physical|adjective|2|גופני; פיזי|bodily, material|Physical exercise is important.
+pioneering|adjective|4|חלוצי|innovative, groundbreaking|She did pioneering work in genetics.
+plain|adjective|2|פשוט; ברור|simple, clear|The instructions are written in plain English.
+pleasant|adjective|1|נעים|nice, agreeable|We had a pleasant evening.
+polite|adjective|1|מנומס|courteous, civil|Please be polite to the guests.
+popular|adjective|1|פופולרי|well-liked, common|The song is very popular.
+portable|adjective|3|נייד|movable, light|He bought a portable computer.
+positive|adjective|1|חיובי|good, optimistic|The test results were positive.
+powerful|adjective|2|חזק; רב עוצמה|strong, mighty|The country has a powerful army.
+pragmatic|adjective|5|פרגמטי; מעשי|practical, realistic|We need a pragmatic solution.
+precious|adjective|3|יקר ערך|valuable, treasured|Time is precious.
+premature|adjective|4|מוקדם מדי|early, hasty|It is premature to celebrate.
+previous|adjective|2|קודם|earlier, prior|He had no previous experience.
+primitive|adjective|3|פרימיטיבי|basic, early|They used primitive tools.
+prior|adjective|4|קודם|previous, earlier|No prior knowledge is required.
+private|adjective|1|פרטי|personal, confidential|This is a private matter.
+productive|adjective|3|פורה; יצרני|efficient, fruitful|It was a productive meeting.
+professional|adjective|2|מקצועי|expert, skilled|He sought professional advice.
+profitable|adjective|3|רווחי|lucrative, rewarding|The business is profitable.
+progressive|adjective|4|מתקדם; הדרגתי|forward-looking, gradual|The disease is progressive.
+prompt|adjective|4|מהיר; מיידי|quick, immediate|Thank you for your prompt reply.
+proper|adjective|2|נאות; ראוי|appropriate, correct|Use the proper tools.
+prosperous|adjective|4|משגשג|wealthy, thriving|The town became prosperous.
+provisional|adjective|5|זמני|temporary, tentative|A provisional government was formed.
+prudent|adjective|5|נבון; זהיר|wise, careful|It would be prudent to wait.
+punctual|adjective|4|דייקן|on time, prompt|She is always punctual.
+radical|adjective|4|קיצוני; יסודי|extreme, fundamental|They proposed radical changes.
+random|adjective|3|אקראי|chance, arbitrary|Participants were chosen at random.
+reasonable|adjective|2|סביר; הגיוני|sensible, fair|The price is reasonable.
+recent|adjective|2|אחרון; עדכני|new, latest|Recent studies show the opposite.
+reckless|adjective|4|פזיז|careless, rash|He was arrested for reckless driving.
+redundant|adjective|5|מיותר; מפוטר|unnecessary, superfluous|The word is redundant here.
+relative|adjective|3|יחסי|comparative|They live in relative comfort.
+remarkable|adjective|3|מרשים; ראוי לציון|extraordinary, notable|She made a remarkable recovery.
+remote|adjective|3|מרוחק|distant, isolated|They live in a remote village.
+repetitive|adjective|4|חוזר על עצמו|monotonous, recurring|The work is repetitive.
+respective|adjective|5|בהתאמה; של כל אחד|individual, own|They returned to their respective homes.
+responsible|adjective|2|אחראי|accountable, reliable|Who is responsible for this?
+restless|adjective|4|חסר מנוחה|uneasy, agitated|The children grew restless.
+retail|adjective|4|קמעונאי|consumer|Retail prices rose.
+rigid|adjective|4|נוקשה|stiff, strict|The rules are too rigid.
+rival|adjective|3|יריב; מתחרה|competing, opposing|The rival company lowered its prices.
+routine|adjective|3|שגרתי|regular, ordinary|It was a routine check.
+rural|adjective|3|כפרי|country, agricultural|They moved to a rural area.
+ruthless|adjective|5|חסר רחמים|merciless, cruel|He was a ruthless dictator.
+sacred|adjective|4|קדוש|holy, revered|The river is sacred to Hindus.
+scientific|adjective|2|מדעי|systematic, technical|There is no scientific proof.
+secure|adjective|3|בטוח; מאובטח|safe, protected|Keep your password secure.
+selective|adjective|4|סלקטיבי; בררני|choosy, discriminating|The university is very selective.
+sensible|adjective|3|נבון; הגיוני|reasonable, wise|It was a sensible decision.
+sensitive|adjective|3|רגיש|delicate, responsive|The skin is sensitive to light.
+sentimental|adjective|4|סנטימנטלי|emotional, nostalgic|The ring has sentimental value.
+sequential|adjective|5|רציף; לפי סדר|ordered, successive|The steps are sequential.
+shallow|adjective|3|רדוד|superficial, not deep|The water is shallow.
+sheer|adjective|5|מוחלט; תלול|utter, steep|It was sheer luck.
+simultaneous|adjective|5|בו־זמני|concurrent, parallel|There were simultaneous explosions.
+sincere|adjective|3|כן|genuine, honest|Please accept my sincere apologies.
+slight|adjective|3|קל; מועט|small, minor|There is a slight difference.
+sole|adjective|4|יחיד; בלעדי|only, exclusive|He was the sole survivor.
+solid|adjective|2|מוצק; איתן|firm, reliable|The table is made of solid wood.
+sophisticated|adjective|4|מתוחכם|advanced, complex|They used sophisticated equipment.
+sound|adjective|4|מבוסס; תקין|valid, healthy|The argument is sound.
+spacious|adjective|4|מרווח|roomy, large|The apartment is spacious.
+spectacular|adjective|3|מרהיב|impressive, dramatic|The view was spectacular.
+spiritual|adjective|4|רוחני|religious, inner|He is a spiritual leader.
+sporadic|adjective|5|ספורדי; לא סדיר|occasional, irregular|There was sporadic fighting.
+static|adjective|4|סטטי; קבוע|unchanging, still|Prices remained static.
+steep|adjective|3|תלול; חד|sharp, sudden|There was a steep rise in prices.
+sterile|adjective|5|סטרילי; עקר|sterilized, infertile|Use sterile needles.
+stiff|adjective|3|נוקשה|rigid, firm|My neck is stiff.
+strict|adjective|2|קפדני; מחמיר|severe, rigid|The teacher is very strict.
+striking|adjective|4|בולט; מרשים|remarkable, noticeable|There is a striking resemblance between them.
+stubborn|adjective|3|עקשן|obstinate, inflexible|He is too stubborn to change.
+subjective|adjective|4|סובייקטיבי|personal, biased|Taste is subjective.
+substantial|adjective|4|ניכר; משמעותי|considerable, large|They received a substantial grant.
+superior|adjective|3|עדיף; עליון|better, higher|The new model is superior.
+supplementary|adjective|5|משלים; נוסף|additional, extra|Supplementary materials are online.
+supreme|adjective|4|עליון|highest, greatest|The Supreme Court ruled.
+surplus|adjective|4|עודף|excess, extra|Surplus food was given away.
+suspicious|adjective|3|חשוד; חשדן|doubtful, wary|Police found a suspicious package.
+swift|adjective|4|מהיר|quick, rapid|The response was swift.
+symbolic|adjective|4|סמלי|representative, token|The gesture was symbolic.
+systematic|adjective|4|שיטתי|methodical, orderly|They made a systematic search.
+temporary|adjective|2|זמני|short-term, provisional|He found a temporary job.
+thrifty|adjective|5|חסכן|economical, frugal|The thrifty family saved money.
+tidy|adjective|2|מסודר|neat, orderly|Keep your room tidy.
+tiny|adjective|1|זעיר|small, minute|The insect is tiny.
+tolerant|adjective|4|סובלני|open-minded, patient|We must be tolerant of other views.
+toxic|adjective|4|רעיל|poisonous, harmful|The waste is toxic.
+traditional|adjective|2|מסורתי|customary, conventional|They wore traditional clothes.
+tragic|adjective|3|טרגי|sad, disastrous|It was a tragic accident.
+transparent|adjective|4|שקוף|clear, open|The process must be transparent.
+tremendous|adjective|3|עצום|huge, enormous|He made a tremendous effort.
+typical|adjective|2|טיפוסי|usual, characteristic|It was a typical summer day.
+unanimous|adjective|5|פה אחד; מאוחד|united, undivided|The decision was unanimous.
+uniform|adjective|4|אחיד|consistent, even|The houses are uniform in size.
+unique|adjective|2|ייחודי|distinctive, one of a kind|Each fingerprint is unique.
+universal|adjective|3|אוניברסלי|general, worldwide|Music is a universal language.
+unpredictable|adjective|4|בלתי צפוי|erratic, uncertain|The weather is unpredictable.
+upright|adjective|4|זקוף; ישר|vertical, honest|Keep your back upright.
+urgent|adjective|2|דחוף|pressing, critical|This is an urgent matter.
+utmost|adjective|5|מרבי; עליון|greatest, maximum|It is of the utmost importance.
+valuable|adjective|2|יקר ערך|precious, useful|She gave valuable advice.
+various|adjective|1|שונים; מגוונים|different, diverse|There are various ways to solve it.
+verbal|adjective|4|מילולי|spoken, oral|They made a verbal agreement.
+vertical|adjective|4|אנכי|upright, perpendicular|Draw a vertical line.
+vital|adjective|3|חיוני|essential, crucial|Exercise is vital for health.
+vivid|adjective|4|חי; ברור|bright, clear|She has vivid memories of the war.
+voluntary|adjective|3|התנדבותי; וולונטרי|optional, willing|Participation is voluntary.
+weird|adjective|2|מוזר|strange, odd|He has weird habits.
+wholesome|adjective|5|מזין; בריא|healthy, nourishing|They serve wholesome food.
+wicked|adjective|4|רשע|evil, wrong|The wicked witch cursed the princess.
+widespread|adjective|3|נפוץ|common, extensive|The disease is widespread.
+worthwhile|adjective|4|כדאי; שווה|valuable, useful|It is a worthwhile investment.

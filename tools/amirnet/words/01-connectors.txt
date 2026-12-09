@@ -1,0 +1,73 @@
+# word|pos|level 1-5|Hebrew|synonyms|example
+however|connector|1|אולם; עם זאת|but, yet|The plan was cheap; however, it was slow.
+because of|connector|1|בגלל|due to, owing to|The game was cancelled because of the rain.
+in addition|connector|1|בנוסף|also, furthermore|In addition, the study measured sleep quality.
+for example|connector|1|לדוגמה|for instance|Some birds, for example penguins, cannot fly.
+instead|connector|1|במקום זאת|rather|He did not call; instead, he sent a letter.
+unless|connector|2|אלא אם כן|except if|The seeds will not grow unless they get water.
+even though|connector|2|למרות ש־|although, though|Even though it was late, the shop was open.
+therefore|connector|2|לכן|thus, hence|The bridge was damaged; therefore, it was closed.
+while|connector|2|בעוד ש־; בזמן ש־|whereas, during|While some critics praised the film, others hated it.
+in contrast|connector|2|לעומת זאת|by contrast, conversely|Cats sleep a lot; dogs, in contrast, sleep less.
+as a result|connector|2|כתוצאה מכך|consequently|Prices rose; as a result, sales fell.
+due to|connector|2|עקב; בשל|because of, owing to|The delay was due to heavy traffic.
+in order to|connector|2|כדי ל־|so as to|She saved money in order to travel.
+similarly|connector|2|באופן דומה|likewise|Wolves hunt in packs; similarly, lions hunt in groups.
+furthermore|connector|3|יתרה מזו; זאת ועוד|moreover, in addition|The method is cheap; furthermore, it is safe.
+likewise|connector|3|כמו כן; באותו אופן|similarly|The first test failed, and the second test likewise failed.
+thus|connector|3|לכן; כך|therefore, hence|The metal expands when heated and thus bends.
+whereby|connector|4|שבאמצעותו; לפיו|by which|They signed an agreement whereby both sides cut tariffs.
+owing to|connector|3|בשל; עקב|due to, because of|Owing to the storm, the flight was cancelled.
+provided that|connector|3|בתנאי ש־|as long as, on condition that|You may borrow the book provided that you return it.
+as long as|connector|2|כל עוד; בתנאי ש־|provided that|Plants survive as long as they have light.
+in spite of|connector|2|למרות|despite|In spite of the noise, she fell asleep.
+regardless of|connector|3|בלי קשר ל־; ללא תלות ב־|irrespective of|The rule applies regardless of age.
+irrespective of|connector|4|בלי קשר ל־|regardless of|Everyone pays the same fee irrespective of income.
+notwithstanding|connector|5|על אף; למרות|despite, nevertheless|Notwithstanding its flaws, the report is useful.
+albeit|connector|5|אם כי|although, though|The economy grew, albeit slowly.
+whilst|connector|4|בעוד ש־|while, whereas|Some agreed, whilst others objected.
+in other words|connector|2|במילים אחרות|that is|He was fired; in other words, he lost his job.
+that is|connector|2|כלומר|namely, in other words|The fee is low, that is, under ten dollars.
+namely|connector|3|כלומר; דהיינו|that is, specifically|Two countries, namely France and Spain, objected.
+on the other hand|connector|2|מצד שני|in contrast|The job pays well; on the other hand, the hours are long.
+on the contrary|connector|3|להפך|quite the opposite|He is not lazy; on the contrary, he works very hard.
+otherwise|connector|2|אחרת; אם לא כן|or else|Leave now; otherwise, you will miss the bus.
+meanwhile|connector|2|בינתיים; באותו זמן|in the meantime|The water boiled. Meanwhile, she chopped the onions.
+subsequently|connector|3|לאחר מכן|later, afterwards|He was arrested and subsequently released.
+hitherto|connector|5|עד כה|until now, so far|The study revealed a hitherto unknown species.
+thereafter|connector|4|לאחר מכן; מאז|afterwards|He moved to Paris in 1920 and lived there thereafter.
+henceforth|connector|5|מעתה ואילך|from now on|Henceforth, all reports must be submitted online.
+in turn|connector|3|בתורו; כתוצאה מכך|consequently|Higher prices reduced demand, which in turn lowered profits.
+by contrast|connector|3|לעומת זאת|in contrast, conversely|Summers are dry; by contrast, winters are wet.
+as opposed to|connector|3|בניגוד ל־|unlike, rather than|Use facts as opposed to rumors.
+rather than|connector|2|במקום; ולא|instead of|He chose to walk rather than drive.
+let alone|connector|4|קל וחומר; שלא לדבר על|not to mention|He can barely walk, let alone run.
+not to mention|connector|3|שלא לדבר על|let alone, besides|The house is huge, not to mention the garden.
+in light of|connector|3|לאור|considering, given|In light of the new evidence, the case was reopened.
+given that|connector|3|בהינתן ש־; מאחר ש־|since, considering that|Given that the data were limited, the results are tentative.
+in the event of|connector|3|במקרה של|in case of|In the event of fire, use the stairs.
+so that|connector|2|כדי ש־|in order that|Speak slowly so that everyone understands.
+lest|connector|5|פן; שמא|in case, for fear that|She wrote it down lest she forget.
+whereas|connector|3|בעוד ש־|while, by contrast|Some birds migrate, whereas others stay all year.
+nonetheless|connector|4|אף על פי כן|nevertheless, still|The task was hard; nonetheless, they finished it.
+accordingly|connector|4|בהתאם לכך|consequently, appropriately|The rules changed, and we acted accordingly.
+in short|connector|2|בקיצור|in brief, to sum up|In short, the plan failed.
+on the whole|connector|3|בסך הכול; בדרך כלל|overall, generally|On the whole, the reviews were positive.
+by and large|connector|4|ברוב המקרים; בדרך כלל|generally, mostly|By and large, the students were satisfied.
+in particular|connector|2|בפרט|especially, specifically|Children, in particular, are at risk.
+above all|connector|2|מעל הכול|most importantly|Above all, the method must be safe.
+as well as|connector|1|וגם; כמו גם|in addition to|She speaks French as well as Arabic.
+in terms of|connector|3|מבחינת|regarding, with respect to|In terms of cost, the second plan is better.
+with regard to|connector|3|בנוגע ל־|regarding, concerning|With regard to safety, no problems were found.
+as for|connector|3|באשר ל־|regarding, concerning|As for the budget, it will be discussed tomorrow.
+thereby|connector|4|ובכך|thus, by that means|He cut costs, thereby increasing profit.
+in effect|connector|4|למעשה|in practice, virtually|The new rule is, in effect, a ban.
+by means of|connector|3|באמצעות|by using, through|The message was sent by means of a code.
+on behalf of|connector|3|בשם; מטעם|for, representing|She accepted the prize on behalf of her team.
+in accordance with|connector|4|בהתאם ל־|according to, in line with|The work was done in accordance with the law.
+so as to|connector|3|כדי ל־|in order to|He whispered so as not to wake the baby.
+even if|connector|2|גם אם|even though|Even if it rains, we will go.
+whether or not|connector|3|בין אם ובין אם לא|regardless of whether|Whether or not you agree, the decision is final.
+inasmuch as|connector|5|מאחר ש־; במידה ש־|since, insofar as|He is guilty inasmuch as he knew the truth.
+insofar as|connector|5|במידה ש־|to the extent that|The theory is useful insofar as it explains the data.
+whereupon|connector|5|ואז; ומיד לאחר מכן|after which|He insulted the judge, whereupon he was removed.

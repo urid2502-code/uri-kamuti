@@ -1,0 +1,103 @@
+# Society, politics, economy and law
+abolish|verb|4|לבטל (חוק, מנהג)|end, cancel|Slavery was abolished in 1865.
+accusation|noun|4|האשמה|charge, allegation|He denied the accusation.
+acquit|verb|5|לזכות (בדין)|clear, free|The jury acquitted him.
+activist|noun|3|פעיל|campaigner|Activists protested outside the building.
+alliance|noun|4|ברית|union, coalition|The two countries formed an alliance.
+ambassador|noun|4|שגריר|diplomat, envoy|The ambassador met the president.
+amendment|noun|4|תיקון (לחוק)|change, revision|Congress passed an amendment.
+asset|noun|4|נכס|property, advantage|Her experience is a great asset.
+asylum|noun|5|מקלט (מדיני)|refuge, shelter|He asked for political asylum.
+bankrupt|adjective|4|פושט רגל|insolvent, broke|The company went bankrupt.
+bargain|noun|3|מציאה; עסקה|deal, agreement|The car was a real bargain.
+bias|noun|4|הטיה; משוא פנים|prejudice, partiality|The report shows a clear bias.
+boycott|verb|4|להחרים|ban, avoid|Consumers boycotted the product.
+bribe|noun|4|שוחד|payoff|The official accepted a bribe.
+budget|noun|2|תקציב|funds, allowance|The project went over budget.
+bureaucracy|noun|5|בירוקרטיה|administration, red tape|Bureaucracy slows everything down.
+campaign|noun|3|מערכה; קמפיין|drive, operation|The election campaign began.
+candidate|noun|3|מועמד|applicant, nominee|There are three candidates for the job.
+capitalism|noun|4|קפיטליזם|free market|Capitalism is based on private ownership.
+census|noun|5|מפקד אוכלוסין|population count|The census is taken every ten years.
+citizen|noun|2|אזרח|national, resident|Every citizen has the right to vote.
+coalition|noun|4|קואליציה|alliance, union|The parties formed a coalition.
+commerce|noun|4|מסחר|trade, business|The city is a center of commerce.
+commodity|noun|5|סחורה; מצרך|product, goods|Oil is a valuable commodity.
+compensation|noun|4|פיצוי|payment, reward|Victims received compensation.
+consumer|noun|3|צרכן|buyer, customer|Consumers want lower prices.
+convict|verb|4|להרשיע|find guilty|He was convicted of murder.
+corruption|noun|4|שחיתות|dishonesty, bribery|The government promised to fight corruption.
+currency|noun|3|מטבע|money|The euro is a common currency.
+custody|noun|5|משמורת; מעצר|care, detention|The mother got custody of the children.
+debt|noun|3|חוב|loan, obligation|He is in debt.
+deficit|noun|5|גירעון|shortfall, loss|The budget deficit grew.
+democracy|noun|3|דמוקרטיה|self-government|Democracy depends on free elections.
+deport|verb|5|לגרש (ממדינה)|expel, exile|He was deported to his home country.
+diplomacy|noun|4|דיפלומטיה|negotiation, tact|The conflict was solved through diplomacy.
+discrimination|noun|4|אפליה|prejudice, bias|The law forbids discrimination.
+dividend|noun|5|דיבידנד|share, profit|The company paid a dividend.
+election|noun|2|בחירות|vote, poll|The election will be held in May.
+embargo|noun|5|אמברגו|ban, boycott|They imposed an embargo on oil.
+emigrate|verb|4|להגר (מארץ)|move abroad, leave|They emigrated to Canada.
+enterprise|noun|4|מפעל; יוזמה|business, venture|It is a joint enterprise.
+equality|noun|3|שוויון|fairness, parity|They fought for equality.
+evidence|noun|3|ראיה; הוכחה|proof, testimony|There is no evidence against him.
+expenditure|noun|5|הוצאה|spending, cost|Government expenditure rose.
+export|verb|3|לייצא|sell abroad|The country exports wine.
+federal|adjective|4|פדרלי|national, central|It is a federal law.
+finance|noun|3|כספים; מימון|money, funding|She works in finance.
+fraud|noun|4|הונאה|deception, swindle|He was charged with fraud.
+guilty|adjective|2|אשם|culpable, responsible|He was found guilty.
+immigrant|noun|3|מהגר|newcomer, settler|Immigrants built the city.
+import|verb|3|לייבא|bring in|They import cars from Japan.
+income|noun|2|הכנסה|earnings, salary|His income is low.
+inflation|noun|4|אינפלציה|price rise|Inflation reached ten percent.
+inherit|verb|3|לרשת|receive|He inherited a fortune.
+investment|noun|3|השקעה|funding, stake|It was a good investment.
+jury|noun|4|חבר מושבעים|panel|The jury reached a verdict.
+justice|noun|3|צדק; משפט|fairness, law|They demanded justice.
+labor|noun|3|עבודה; כוח עבודה|work, workforce|There is a shortage of labor.
+lawsuit|noun|4|תביעה משפטית|case, suit|She filed a lawsuit against the company.
+legislation|noun|4|חקיקה|law, statute|New legislation protects workers.
+loan|noun|2|הלוואה|credit, advance|He took a loan from the bank.
+majority|noun|3|רוב|most, bulk|The majority voted in favor.
+merchant|noun|3|סוחר|trader, dealer|The merchant sold silk.
+minority|noun|3|מיעוט|smaller group|They are a religious minority.
+monarchy|noun|4|מלוכה|kingdom|Britain is a constitutional monarchy.
+monopoly|noun|4|מונופול|exclusive control|The company has a monopoly on electricity.
+mortgage|noun|4|משכנתא|home loan|They took out a mortgage.
+negotiation|noun|4|משא ומתן|discussion, bargaining|The negotiations failed.
+oppression|noun|5|דיכוי|tyranny, persecution|The people suffered years of oppression.
+parliament|noun|3|פרלמנט|legislature|Parliament passed the law.
+penalty|noun|3|עונש; קנס|punishment, fine|The penalty for theft is prison.
+pension|noun|4|פנסיה; קצבה|retirement income|He lives on his pension.
+petition|noun|4|עצומה; עתירה|appeal, request|Thousands signed the petition.
+policy|noun|3|מדיניות|plan, strategy|The government changed its policy.
+poverty|noun|3|עוני|need, hardship|Many families live in poverty.
+prejudice|noun|4|דעה קדומה|bias, intolerance|He fought racial prejudice.
+propaganda|noun|4|תעמולה|misinformation|The posters were wartime propaganda.
+prosecute|verb|5|להעמיד לדין|charge, sue|Trespassers will be prosecuted.
+protest|noun|2|מחאה|demonstration, objection|Thousands joined the protest.
+recession|noun|4|מיתון|downturn, slump|The country is in recession.
+reform|noun|4|רפורמה|change, improvement|The government promised tax reform.
+refugee|noun|3|פליט|exile, displaced person|Refugees fled the war.
+regime|noun|4|משטר|government, rule|The regime collapsed.
+regulation|noun|4|תקנה; פיקוח|rule, control|Safety regulations were ignored.
+revenue|noun|4|הכנסה (של גוף)|income, earnings|Tax revenue fell.
+revolution|noun|3|מהפכה|uprising, revolt|The revolution changed the country.
+sanction|noun|5|סנקציה; אישור|penalty, approval|The UN imposed sanctions.
+shareholder|noun|5|בעל מניות|stockholder, investor|The shareholders met.
+sovereignty|noun|5|ריבונות|independence, rule|The nation defended its sovereignty.
+subsidy|noun|5|סובסידיה|grant, aid|Farmers receive subsidies.
+suspect|noun|3|חשוד|accused|Police arrested a suspect.
+tariff|noun|5|מכס|tax, duty|They imposed tariffs on imports.
+tax|noun|1|מס|duty, levy|Taxes went up again.
+testimony|noun|4|עדות|evidence, statement|The witness gave testimony.
+trial|noun|3|משפט; ניסוי|court case, test|The trial lasted a month.
+unemployment|noun|3|אבטלה|joblessness|Unemployment is rising.
+verdict|noun|4|פסק דין|judgment, decision|The jury returned a verdict.
+violation|noun|4|הפרה|breach, offense|It was a violation of human rights.
+wage|noun|3|שכר|pay, salary|The minimum wage was raised.
+wealth|noun|3|עושר|riches, fortune|The family's wealth came from oil.
+welfare|noun|4|רווחה|well-being, aid|The state is responsible for welfare.
+witness|noun|3|עד|observer, onlooker|The witness saw the crime.

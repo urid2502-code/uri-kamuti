@@ -1,0 +1,59 @@
+# Mind, emotion and character
+admiration|noun|3|הערצה|respect, esteem|She looked at him with admiration.
+ambition|noun|3|שאפתנות; שאיפה|aspiration, drive|His ambition is to become a doctor.
+ambivalent|adjective|5|אמביוולנטי; דו־ערכי|uncertain, mixed|She was ambivalent about the move.
+anguish|noun|5|ייסורים|agony, distress|She cried out in anguish.
+anticipation|noun|4|ציפייה|expectation|The crowd waited in anticipation.
+apathy|noun|5|אדישות|indifference|Voter apathy is high.
+compassion|noun|4|חמלה|sympathy, kindness|She showed compassion for the poor.
+conscience|noun|4|מצפון|morals, scruples|He had a guilty conscience.
+contempt|noun|5|בוז|scorn, disdain|He looked at them with contempt.
+curiosity|noun|3|סקרנות|interest, inquisitiveness|Children are full of curiosity.
+delight|noun|3|עונג; שמחה|joy, pleasure|To my delight, she agreed.
+depression|noun|3|דיכאון; שפל|sadness, slump|He suffers from depression.
+despair|noun|4|ייאוש|hopelessness|He was in despair.
+dignity|noun|4|כבוד; הדר|honor, self-respect|She faced death with dignity.
+disgust|noun|4|גועל|revulsion, distaste|She turned away in disgust.
+empathy|noun|4|אמפתיה|understanding, sympathy|Good doctors show empathy.
+envy|noun|4|קנאה|jealousy|He felt envy at her success.
+frustration|noun|3|תסכול|annoyance, disappointment|He shouted in frustration.
+generosity|noun|4|נדיבות|kindness, charity|We thanked them for their generosity.
+gratitude|noun|4|הכרת תודה|thankfulness|She expressed her gratitude.
+grief|noun|4|אבל; צער|sorrow, sadness|She was overcome with grief.
+guilt|noun|3|אשמה|shame, remorse|He felt guilt for lying.
+hostility|noun|4|עוינות|antagonism, aggression|There was hostility between the groups.
+humiliation|noun|4|השפלה|embarrassment, shame|He suffered a public humiliation.
+hypocrisy|noun|5|צביעות|insincerity, double standards|The speech was full of hypocrisy.
+impulse|noun|4|דחף|urge, instinct|She bought the dress on impulse.
+indignation|noun|5|זעם מוצדק|anger, outrage|He expressed indignation at the decision.
+insight|noun|4|תובנה|understanding, perception|The book offers insight into his mind.
+instinct|noun|3|אינסטינקט|intuition, impulse|Trust your instincts.
+integrity|noun|4|יושרה|honesty, principle|He is a man of integrity.
+intuition|noun|4|אינטואיציה|instinct, feeling|Her intuition told her to wait.
+jealousy|noun|3|קנאה|envy|His jealousy destroyed the relationship.
+loneliness|noun|3|בדידות|isolation, solitude|Old people often suffer from loneliness.
+melancholy|noun|5|מלנכוליה; עצב|sadness, gloom|A feeling of melancholy came over him.
+modesty|noun|4|צניעות|humility|She spoke with modesty about her success.
+motivation|noun|3|מוטיבציה|drive, incentive|He lacks motivation.
+nostalgia|noun|4|נוסטלגיה|longing, sentimentality|He felt nostalgia for his childhood.
+optimism|noun|4|אופטימיות|hope, positivity|There is new optimism about the economy.
+patience|noun|2|סבלנות|tolerance, calm|Teaching requires patience.
+perception|noun|4|תפיסה|view, awareness|Public perception of the police changed.
+perseverance|noun|5|התמדה|persistence, determination|Success requires perseverance.
+pride|noun|2|גאווה|self-respect, arrogance|She takes pride in her work.
+regret|noun|3|חרטה|remorse, sorrow|He has no regrets.
+remorse|noun|5|חרטה|regret, guilt|The killer showed no remorse.
+resentment|noun|5|טינה|bitterness, anger|She felt resentment toward her boss.
+resilience|noun|5|חוסן|toughness, flexibility|Children show remarkable resilience.
+sarcasm|noun|4|סרקזם; לגלוג|irony, mockery|"Great job," she said with sarcasm.
+shame|noun|3|בושה|embarrassment, guilt|He felt shame for his actions.
+sorrow|noun|4|צער|sadness, grief|She expressed sorrow for his loss.
+stress|noun|2|לחץ|pressure, tension|Exams cause stress.
+sympathy|noun|3|אהדה; השתתפות בצער|compassion, pity|You have my sympathy.
+temper|noun|3|מזג; כעס|mood, anger|He has a bad temper.
+tension|noun|3|מתח|stress, strain|There is tension between the two countries.
+tolerance|noun|4|סובלנות|acceptance, patience|We need more tolerance.
+trait|noun|4|תכונה|characteristic, quality|Honesty is his best trait.
+vanity|noun|5|יוהרה; הבל|conceit, pride|Her vanity made her spend hours at the mirror.
+wisdom|noun|3|חוכמה|knowledge, judgment|He spoke with wisdom.
+zeal|noun|5|להט|enthusiasm, passion|He worked with great zeal.

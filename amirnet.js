@@ -368,6 +368,14 @@
     var pool = content.questions.filter(function (q) {
       return q.type === type && !isTyped(q) && Array.isArray(q.options) && q.options.length === 4 && used.indexOf(q.id) === -1;
     });
+    var plMem = questionMemory();
+    var plFresh = pool.filter(function (q) { return !plMem[q.id]; });
+    if (type === 'reading') {
+      var plTouched = {};
+      pool.forEach(function (q) { if (plMem[q.id]) plTouched[q.passage] = true; });
+      var plWhole = pool.filter(function (q) { return !plTouched[q.passage]; });
+      if (plWhole.length >= count) pool = plWhole;
+    } else if (plFresh.length >= count) pool = plFresh;
     if (type === 'reading') {
       var groups = {};
       pool.forEach(function (q) { (groups[q.passage] = groups[q.passage] || []).push(q); });
@@ -1199,6 +1207,49 @@
     return Math.max(1,Math.min(5,Math.round(abilityFor(skill))));
   }
 
+  // What the learner has already seen: practice and simulations (history) and every placement test.
+  function questionMemory() {
+    var m = {};
+    var note = function (id, correct, at) { if (!m[id] || (m[id].at || 0) <= at) m[id] = {correct:correct, at:at}; };
+    (state.placementAttempts || []).forEach(function (a) { (a.ids || []).forEach(function (id) { note(id, null, a.at || 0); }); });
+    var pa = state.placement && state.placement.answers;
+    if (pa) Object.keys(pa).forEach(function (id) { var q = questionById(id); note(id, q ? pa[id] === q.answer : null, state.placement.completedAt || 0); });
+    if (state.placement && Array.isArray(state.placement.sections)) state.placement.sections.forEach(function (sec) { (sec.ids || []).forEach(function (id) { if (!m[id]) note(id, null, state.placement.completedAt || 0); }); });
+    state.history.forEach(function (h) { note(h.id, h.correct, h.at || 0); });
+    return m;
+  }
+
+  // Next question from a pool: questions never seen come first (closest to the level). Now and then, a mistake
+  // from an earlier day comes back, marked as such. Only when every question was seen: mistakes, then the oldest.
+  function pickQuestion(pool, skip, previous) {
+    if (!pool.length) return null;
+    var mem = questionMemory(), dayStart = new Date(todayKey() + 'T00:00:00').getTime();
+    var avail = pool.filter(function (q) { return !skip[q.id]; });
+    if (!avail.length) avail = pool.slice();
+    if (previous && previous.passage) {
+      var sibling = avail.filter(function (q) { return q.passage === previous.passage && !mem[q.id]; })[0];
+      if (sibling) return {q:sibling};
+    }
+    var fresh = avail.filter(function (q) { return !mem[q.id]; });
+    var oldMistakes = avail.filter(function (q) { return mem[q.id] && mem[q.id].correct === false && mem[q.id].at < dayStart; });
+    if (oldMistakes.length && (!fresh.length || Math.random() < .2)) return {q:shuffle(oldMistakes)[0], review:true};
+    if (fresh.length) {
+      // A reading passage is started from its first unseen question, so the questions come in order.
+      fresh.sort(function (a, b) { return Math.abs(a.difficulty - targetDifficulty(a.skill)) - Math.abs(b.difficulty - targetDifficulty(b.skill)); });
+      var close = fresh.filter(function (q) { return Math.abs(q.difficulty - targetDifficulty(q.skill)) <= 1; });
+      return {q:shuffle((close.length ? close : fresh).slice(0, 8))[0]};
+    }
+    var wrong = avail.filter(function (q) { return mem[q.id] && mem[q.id].correct === false; });
+    if (wrong.length) return {q:shuffle(wrong)[0], review:true};
+    avail.sort(function (a, b) { return (mem[a.id] ? mem[a.id].at : 0) - (mem[b.id] ? mem[b.id].at : 0); });
+    return {q:avail[0], review:true, repeat:true};
+  }
+
+  function freshCount(filter) {
+    var mem = questionMemory();
+    return content.questions.filter(function (q) { return q.type !== 'listening' && !isTyped(q) && filter(q) && !mem[q.id]; }).length;
+  }
+
   function renderPractice() {
     var activeHtml = '';
     if (activePractice) activeHtml = practiceQuestionMarkup(activePractice.question);
@@ -1246,7 +1297,7 @@
           '▼ הרמה ב' + esc(skillLabel(q.skill)) + ' ירדה ל־' + activePractice.levelAfter + ' מתוך 5, כדי לחזק את היסודות.') + '</p>' : '');
     }
     var ready = isTyped(q) ? true : activePractice.selected !== null;
-    return '<article class="question-card practice-question"><div class="question-meta"><span class="tag">' + esc(skillLabel(q.skill)) + '</span><span class="tag">רמה ' + esc(q.difficulty) + '</span>' + (activePractice.review ? '<span class="tag review-tag">חזרה על טעות</span>' : '') + (q.category ? '<span class="tag">' + esc({vocabulary:'משמעות',connector:'מילת קישור',phrase:'צירוף'}[q.category] || q.category) + '</span>' : '') + '</div>' +
+    return '<article class="question-card practice-question"><div class="question-meta"><span class="tag">' + esc(skillLabel(q.skill)) + '</span><span class="tag">רמה ' + esc(q.difficulty) + '</span>' + (activePractice.review ? '<span class="tag review-tag">' + (activePractice.repeat ? 'חזרה · כל השאלות בסוג הזה נפתרו' : 'חזרה על שאלה שטעית בה') + '</span>' : '') + (q.category ? '<span class="tag">' + esc({vocabulary:'משמעות',connector:'מילת קישור',phrase:'צירוף'}[q.category] || q.category) + '</span>' : '') + '</div>' +
       audio + passage + promptMarkup(q) + answerArea + feedback +
       '<div class="question-actions">' + (activePractice.answered ? '<button class="button primary" type="button" data-action="next-practice">לשאלה הבאה</button>' :
       '<button class="button primary" type="button" data-action="submit-practice" ' + (ready ? '' : 'disabled') + '>בדיקת תשובה</button>') + '</div></article>';
@@ -1308,34 +1359,15 @@
         var weakPool = pool.filter(function (entry) { return entry.skill === weak; });
         if (weakPool.length) pool = weakPool;
       }
-      var last = {};
-      state.history.forEach(function (entry,index) { last[entry.id] = {correct:entry.correct,index:index}; });
-      var reviewDue = pool.filter(function (entry) {
-        var seen = last[entry.id];
-        return seen && !seen.correct && state.history.length - seen.index >= 6 && !practiceSeen[entry.id];
-      });
-      if (reviewDue.length && practiceType !== 'listening' && Math.random() < 0.35) {
-        var reviewPick = shuffle(reviewDue)[0];
-        practiceSeen[reviewPick.id] = true;
-        activePractice = {question:reviewPick,selected:null,answered:false,startedAt:Date.now(),review:true};
+      var picked = pickQuestion(pool, practiceSeen, readingPassageId ? null : activePractice && activePractice.question);
+      var chosen = picked && picked.q;
+      if (picked && picked.review) {
+        practiceSeen[chosen.id] = true;
+        activePractice = {question:chosen,selected:null,answered:false,startedAt:Date.now(),review:true,repeat:picked.repeat};
         stopAudio();
         renderPractice();
         return;
       }
-      var notMastered = pool.filter(function (entry) { return !(last[entry.id] && last[entry.id].correct); });
-      if (notMastered.length) pool = notMastered;
-      var recentIds = state.history.slice(-8).map(function (entry) { return entry.id; });
-      var available = pool.filter(function (entry) { return !practiceSeen[entry.id] && recentIds.indexOf(entry.id) === -1; });
-      if (!available.length) available = pool.filter(function (entry) { return !practiceSeen[entry.id]; });
-      if (!available.length) {
-        practiceSeen = {};
-        available = pool;
-      }
-      available.sort(function (a,b) {
-        return Math.abs(a.difficulty - targetDifficulty(a.skill)) - Math.abs(b.difficulty - targetDifficulty(b.skill));
-      });
-      var close = available.filter(function (entry) { return Math.abs(entry.difficulty - targetDifficulty(entry.skill)) <= 1; });
-      var chosen = shuffle((close.length ? close : available).slice(0,Math.min(8,(close.length ? close : available).length)))[0];
       if (chosen) {
         practiceSeen[chosen.id] = true;
         q = chosen;
@@ -1455,6 +1487,14 @@
       return question.type === type && !isTyped(question) && used.indexOf(question.id) === -1;
     });
     var target = function (question) { return level || targetDifficulty(question.skill); };
+    var mem = questionMemory();
+    var unseen = pool.filter(function (question) { return !mem[question.id]; });
+    if (type === 'reading') {
+      var freshPassage = {};
+      pool.forEach(function (question) { freshPassage[question.passage] = (freshPassage[question.passage] !== false) && !mem[question.id]; });
+      var whole = pool.filter(function (question) { return freshPassage[question.passage]; });
+      if (whole.length >= count) pool = whole;
+    } else if (unseen.length >= count) pool = unseen;
     pool.sort(function (a,b) {
       return Math.abs(a.difficulty - target(a)) - Math.abs(b.difficulty - target(b));
     });
@@ -2108,30 +2148,15 @@
     var pool = content.questions.filter(function (q) {
       return q.type !== 'listening' && !isTyped(q) && (skill === 'mixed' || q.skill === skill || q.type === skill);
     });
-    if (!pool.length) return null;
-    var last = {};
-    state.history.forEach(function (h, i) { last[h.id] = {correct:h.correct, index:i}; });
-    var prev = session.qPrev;
-    if (prev && prev.passage && (skill === 'reading' || skill === 'mixed')) {
-      var sib = pool.filter(function (q) { return q.passage === prev.passage && !session.qSeen[q.id] && !(last[q.id] && last[q.id].correct); })[0];
-      if (sib) return sib;
-    }
-    var review = pool.filter(function (q) { var s = last[q.id]; return s && !s.correct && state.history.length - s.index >= 6 && !session.qSeen[q.id]; });
-    if (review.length && Math.random() < .35) return shuffle(review)[0];
     if (skill === 'mixed') { var wp = pool.filter(function (q) { return q.skill === weak; }); if (wp.length) pool = wp; }
-    var open = pool.filter(function (q) { return !session.qSeen[q.id] && !(last[q.id] && last[q.id].correct); });
-    if (!open.length) open = pool.filter(function (q) { return !session.qSeen[q.id]; });
-    if (!open.length) { session.qSeen = {}; open = pool; }
-    open.sort(function (a, b) { return Math.abs(a.difficulty - targetDifficulty(a.skill)) - Math.abs(b.difficulty - targetDifficulty(b.skill)); });
-    var close = open.filter(function (q) { return Math.abs(q.difficulty - targetDifficulty(q.skill)) <= 1; });
-    return shuffle((close.length ? close : open).slice(0, 8))[0];
+    return pickQuestion(pool, session.qSeen, session.qPrev);
   }
 
   function sessionQuestion(t) {
     if (session.q && session.q.key === t.key) return session.q;
-    var q = sessionPick(t.skill);
-    session.q = q ? {key:t.key, q:q, picked:null, checked:false, startedAt:Date.now()} : null;
-    if (q) session.qSeen[q.id] = true;
+    var pk = sessionPick(t.skill), q = pk && pk.q;
+    session.q = q ? {key:t.key, q:q, review:!!pk.review, repeat:!!pk.repeat, picked:null, checked:false, startedAt:Date.now()} : null;
+    if (q) { session.qSeen[q.id] = true; session.qPrev = q; }
     return session.q;
   }
 
@@ -2199,7 +2224,8 @@
       var fb2 = s.checked ? '<div class="ss-fb ' + (s.picked === qq.answer ? 'ok' : 'no') + '"><p class="ss-fb-t">' + (s.picked === qq.answer ? 'נכון!' : 'התשובה הנכונה: ' + (qq.answer + 1)) + '</p><p>' + esc(qq.explanation || '') + '</p>' + trapsMarkup(qq) +
         (s.level === 'up' ? '<p class="level-change up">▲ עלית לרמה ' + targetDifficulty(qq.skill) + ' ב' + esc(skillLabel(qq.skill)) + '.</p>' : s.level === 'down' ? '<p class="level-change down">▼ הרמה ירדה ל־' + targetDifficulty(qq.skill) + ', כדי לחזק את הבסיס.</p>' : '') +
         '<button class="button primary" type="button" data-action="ss-q-next">' + (have >= t.n ? 'סיום השלב ←' : 'לשאלה הבאה ←') + '</button></div>' : '';
-      return head + '<div class="ss-count"><span>' + esc(skillLabel(qq.skill)) + ' · רמה ' + qq.difficulty + '</span><span><bdi dir="ltr">' + Math.min(have + (s.checked ? 0 : 1), t.n) + ' / ' + t.n + '</bdi></span></div>' +
+      return head + (s.review ? '<p class="ss-review">' + (s.repeat ? 'כבר פתרת את כל השאלות בסוג הזה, אז זו חזרה על השאלה שפתרת הכי מזמן.' : '↺ חזרה על שאלה שטעית בה. הפעם נסה לזהות את המלכודת.') + '</p>' : '') +
+        '<div class="ss-count"><span>' + esc(skillLabel(qq.skill)) + ' · רמה ' + qq.difficulty + '</span><span><bdi dir="ltr">' + Math.min(have + (s.checked ? 0 : 1), t.n) + ' / ' + t.n + '</bdi></span></div>' +
         '<div class="ss-bar"><span style="width:' + Math.round(have / t.n * 100) + '%"></span></div>' +
         '<div class="ss-card">' + (qq.passage ? '<details class="ss-passage"' + (s.checked ? '' : ' open') + '><summary>הקטע</summary><p class="english-text" dir="ltr" lang="en">' + esc(qq.passage) + '</p></details>' : '') +
         promptMarkup(qq) + '<ol class="ss-opts">' + opts2 + '</ol>' +

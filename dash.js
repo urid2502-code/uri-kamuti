@@ -77,15 +77,23 @@
       '<div class="pf-sec"><h3>הצבע שלך</h3><p>משנה את צבע הכפתורים, הבחירות וההדגשות בכל האתר. נשמר בחשבון.</p><div id="ac-picker"></div></div>'+(U.UID?'<div class="pf-sec pf-out"><h3>החשבון</h3><p>מחובר/ת עם Google'+(pf&&pf.email?' · '+esc(pf.email):'')+'. הפרופיל וההתקדמות הכמותית נשמרים בחשבון.</p><button type="button" class="cta line" data-signout>התנתקות</button></div>':'')+'</section>';
     var bms=Object.keys(store.bm||{}).sort(function(a,b){ var x=a.split('-'),y=b.split('-'); return x[0]-y[0]||x[1]-y[1]; });
     var bmPanel='<section class="panel"><div class="ph"><h2>שאלות שסימנת</h2><p>'+(bms.length===1?'שאלה אחת':bms.length?bms.length+' שאלות':'עוד אין')+'</p></div>'+(bms.length?'<div class="ids refs" style="margin-bottom:16px">'+bms.map(function(i){ return '<a href="'+setHref(i)+'">'+i+'</a>'; }).join('')+'</div><a class="cta line" href="review.html?bm=1">לתרגל את השאלות המסומנות</a>':'<p style="color:var(--mute);margin:0;line-height:1.6">בכל שאלה יש כפתור סימנייה. סמנו שאלות קשות כדי לחזור אליהן מכאן.</p>')+'</section>';
+    // one clear split: overview / quantitative / English, the same tab bar on every view
+    var paTabs=function(on){ return '<nav class="pa-tabs" aria-label="חלקי האזור האישי">'+[['all','dashboard.html','סקירה'],['quant','dashboard.html?track=quantitative','כמותי'],['eng','amirnet.html?view=dashboard','אנגלית']].map(function(t){ return '<a href="'+t[1]+'"'+(t[0]===on?' aria-current="page"':'')+'>'+t[2]+'</a>'; }).join('')+'</nav>'; };
+    var eng={}; try{ eng=JSON.parse(localStorage.getItem('uri-learning:amirnet:v1')||'{}')||{}; }catch(e){}
+    var LV={1:'מתחיל',2:'יסודי',3:'בינוני',4:'בינוני-גבוה',5:'מתקדם',6:'מומחה'};
+    var engWords=Object.keys(eng.wordProgress||{}).filter(function(k){ var w=eng.wordProgress[k]; return w&&(w.box>=4||w.status==='mastered'); }).length;
+    var engLevel=eng.placement?(eng.placement.score?'~'+eng.placement.score+' · '+(eng.placement.band||''):(LV[eng.placement.level]||'')):'';
+    var qAcc=r.ok+r.no+r.sk?Math.round(100*r.ok/(r.ok+r.no+r.sk)):0;
     if(!quantitative){
-      box.innerHTML='<section class="panel personal-channels" aria-labelledby="channels-h"><h2 id="channels-h">באיזה מסלול ממשיכים?</h2><p>בחרו מסלול כדי לראות את ההתקדמות וכלי הלמידה שלו.</p><div class="channel-grid">'+
-        '<a class="channel-card channel-quant" href="dashboard.html?track=quantitative"><strong>כמותי</strong><span>הגשות, דיוק ותרגול טעויות</span><b>לאזור הכמותי ←</b></a>'+
-        '<a class="channel-card channel-english" href="amirnet.html?view=dashboard"><strong>אנגלית</strong><span>רמה, אוצר מילים ותרגול לאמירנט · ההתקדמות נשמרת בדפדפן בלבד</span><b>לאזור האנגלית ←</b></a></div></section>'+banner+profile;
+      document.getElementById('dash-sub').textContent='סקירה של שני המסלולים, ומתחת הפרופיל שלך.';
+      box.innerHTML=paTabs('all')+'<section class="personal-channels" aria-label="המסלולים שלי"><div class="channel-grid">'+
+        '<a class="channel-card channel-quant" href="dashboard.html?track=quantitative"><span class="cc-k">מסלול 01</span><strong>כמותי</strong><dl class="cc-stats"><div><dt>מקבצים שהוגשו</dt><dd>'+r.sub+' / '+sets().length+'</dd></div><div><dt>דיוק</dt><dd>'+(r.sub?qAcc+'%':'—')+'</dd></div><div><dt>לחזרה</dt><dd>'+r.mis.length+'</dd></div></dl><b>לאזור הכמותי ←</b></a>'+
+        '<a class="channel-card channel-english" href="amirnet.html?view=dashboard"><span class="cc-k">מסלול 02</span><strong>אנגלית</strong><dl class="cc-stats"><div><dt>רמה משוערת</dt><dd>'+(engLevel||'עוד אין מבדק')+'</dd></div><div><dt>מילים שנלמדו</dt><dd>'+engWords+'</dd></div></dl><b>לאזור האנגלית ←</b></a></div></section>'+banner+'<h2 class="pa-h">הפרופיל שלי</h2>'+profile;
     } else if(!r.sub){
       document.getElementById('dash-h').textContent='כמותי';
       document.getElementById('dash-sub').textContent='הנתונים כאן מחושבים מהמקבצים שהגשת, ולא מהערכות.';
       var st1=sets()[0];
-      box.innerHTML='<a class="channel-back" href="dashboard.html">→ חזרה לאזור שלי ובחירת מסלול</a>'+banner+bmPanel.replace('class="panel"','class="panel" style="margin-bottom:18px"')+'<div class="panel empty-st"><h2>עוד לא הגשת מקבץ</h2><p>הנתונים כאן נבנים רק מהגשות אמיתיות. אחרי שתגישו מקבץ ראשון יופיעו כאן הציון, הדיוק לפי נושא והשאלות לחזרה.</p><a class="cta solid" href="sets/'+pad(+st1)+'.html">להתחיל ממקבץ '+st1+'</a></div>';
+      box.innerHTML=paTabs('quant')+banner+bmPanel.replace('class="panel"','class="panel" style="margin-bottom:18px"')+'<div class="panel empty-st"><h2>עוד לא הגשת מקבץ</h2><p>הנתונים כאן נבנים רק מהגשות אמיתיות. אחרי שתגישו מקבץ ראשון יופיעו כאן הציון, הדיוק לפי נושא והשאלות לחזרה.</p><a class="cta solid" href="sets/'+pad(+st1)+'.html">להתחיל ממקבץ '+st1+'</a></div>';
     } else {
       document.getElementById('dash-h').textContent='כמותי';
       document.getElementById('dash-sub').textContent='הנתונים כאן מחושבים מהמקבצים שהגשת, ולא מהערכות.';
@@ -94,11 +102,11 @@
       var weakHtml=wt.length?wt.slice(0,6).map(function(x){ var p=Math.round(100*x.acc); return '<li><a href="lessons.html#t-'+x.t+'"><span class="wn">'+esc(TN[x.t]||x.t)+'</span><span class="wv">'+p+'%</span><span class="wb"><i class="'+(p<60?'lo':'')+'" style="--w:'+p+'%"></i></span><small>'+x.ok+' נכונות מתוך '+x.n+' שאלות</small></a></li>'; }).join(''):'<li style="color:var(--faint)">צריך לפחות שתי שאלות בנושא כדי לחשב דיוק.</li>';
       var ids=r.mis.slice().sort(function(a,b){ var x=a.split('-'),y=b.split('-'); return x[0]-y[0]||x[1]-y[1]; });
       var misHtml='<div class="big"><b>'+ids.length+'</b><span>שאלות לחזרה</span></div><div class="ids refs">'+ids.map(function(i){ return '<a href="'+setHref(i)+'">'+i+'</a>'; }).join('')+'</div>'+
-        (ids.length?'<a class="cta solid" href="review.html">תרגול הטעויות</a>':'<p style="color:var(--mute);margin:0">אין כרגע שאלות לחזרה. כל הכבוד.</p>');
+        (ids.length?'<a class="cta solid" href="review.html">תרגול הטעויות</a> <a class="cta line" href="solutions.html">הפתרונות שלי</a>':'<p style="color:var(--mute);margin:0">אין כרגע שאלות לחזרה. כל הכבוד.</p>');
       var recHtml=recs.length?recs.map(function(x){ return '<a class="rec" href="sets/'+pad(+x.s)+'.html"><b>מקבץ '+x.s+'</b><span>'+esc(x.why)+'</span></a>'; }).join(''):'<p style="color:var(--mute)">הגשת את כל המקבצים. אפשר לאפס מקבץ ולפתור שוב.</p>';
       var rows=hist.slice().reverse().slice(0,30).map(function(h){ return '<tr><td>'+fmtDate(h.at)+'</td><td><a href="sets/'+pad(h.n)+'.html">מקבץ '+h.n+'</a></td><td class="n">'+h.ok+' / '+h.tot+'</td><td class="n">'+(h.tot?Math.round(100*h.ok/h.tot):0)+'%</td><td class="n">'+(h.el?U.fmt(h.el):'—')+'</td></tr>'; }).join('');
       var rl=store.rl||[], rlok=rl.filter(function(x){ return x.ok; }).length;
-      box.innerHTML='<a class="channel-back" href="dashboard.html">→ חזרה לאזור שלי ובחירת מסלול</a>'+banner+
+      box.innerHTML=paTabs('quant')+banner+
         '<section class="kpis" aria-label="סיכום">'+
         '<div class="kpi"><b>'+r.sub+'<small> / '+sets().length+'</small></b><span>מקבצים שהוגשו</span></div>'+
         '<div class="kpi"><b>'+r.ans+'</b><span>שאלות שנענו</span></div>'+

@@ -618,6 +618,26 @@
     }
   })();
 
+  /* ---- solutions open only for questions you already submitted (in any set: real, topic, improvement, shared) ---- */
+  function answeredIds(){ var o={}; Object.keys(store.sets).forEach(function(n){ var st=store.sets[n]; if(st&&st.sub) idsOf(n).forEach(function(id){ o[id]=1; }); }); return o; }
+  if(body.classList.contains('solpage')){
+    (function(){
+      var done=answeredIds(), open=0, total=0;
+      document.querySelectorAll('.sq-item').forEach(function(a){ total++; if(done[a.id.slice(3)]) open++; else a.classList.add('locked'); });
+      document.querySelectorAll('.sset').forEach(function(sec){
+        var n=sec.id.slice(1), all=sec.querySelectorAll('.sq-item').length, op=sec.querySelectorAll('.sq-item:not(.locked)').length; if(!all) return;
+        var j=document.querySelector('.jump a[href="#s'+n+'"]'); if(j&&!op) j.classList.add('lk');
+        if(op===all) return;
+        var row=document.createElement('p'); row.className='sset-lock';
+        row.innerHTML=(op?'עוד '+(all-op)+' פתרונות במקבץ הזה נעולים':'🔒 הפתרונות ייפתחו אחרי שתגישו את המקבץ')+' <a href="sets/'+pageOf(n+'-1')+'.html">למקבץ '+n+' ←</a>';
+        sec.appendChild(row);
+      });
+      var info=document.createElement('p'); info.className='sol-info';
+      info.innerHTML=open?'<b>'+open+' מתוך '+total+'</b> פתרונות פתוחים. פתרון נפתח רק אחרי שמגישים את השאלה, כדי שלא תראו תשובות מראש.':'<b>עוד אין פתרונות פתוחים.</b> פתרון נפתח רק אחרי שמגישים את השאלה, כדי שלא תראו תשובות מראש. <a href="sets.html">למקבצים ←</a>';
+      var hero=document.querySelector('.solpage .hero'); if(hero) hero.insertAdjacentElement('afterend',info);
+      body.classList.add('sol-ready');
+    })();
+  }
   /* ---- solutions: by set or by topic ---- */
   if(body.classList.contains('solpage')&&document.querySelector('.solview')){
     (function(){
@@ -630,13 +650,13 @@
         var ts=ORDER.filter(function(t){ return by[t]; }).concat(Object.keys(by).filter(function(t){ return ORDER.indexOf(t)<0; }));
         built=ts.map(function(t){ var sec=document.createElement('section'); sec.className='sset tset'; sec.id='t-'+t; sec.hidden=true;
           sec.innerHTML='<h2>'+(names[t]||t)+' <small>'+by[t].length+' שאלות</small></h2>'; sec._arts=by[t]; main.appendChild(sec); return sec; });
-        built.jump=ts.map(function(t){ return '<a class="tj" href="#t-'+t+'">'+(names[t]||t)+'</a>'; }).join('');
+        built.jump=ts.filter(function(t){ return by[t].some(function(a){ return !a.classList.contains('locked'); }); }).map(function(t){ return '<a class="tj" href="#t-'+t+'">'+(names[t]||t)+'</a>'; }).join('');
       }
       function show(v){
         if(v==='topics'&&!built) build();
         document.querySelectorAll('.sv-btn').forEach(function(b){ b.setAttribute('aria-pressed',b.dataset.view===v?'true':'false'); });
         body.classList.toggle('by-topic',v==='topics');
-        if(v==='topics'){ built.forEach(function(sec){ sec._arts.forEach(function(a){ sec.appendChild(a); }); sec.hidden=false; }); setSecs.forEach(function(s){ s.hidden=true; }); if(jump){ jump.innerHTML=built.jump; jump.setAttribute('aria-label','מעבר לנושא'); } }
+        if(v==='topics'){ built.forEach(function(sec){ sec._arts.forEach(function(a){ sec.appendChild(a); }); sec.hidden=!sec._arts.some(function(a){ return !a.classList.contains('locked'); }); }); setSecs.forEach(function(s){ s.hidden=true; }); if(jump){ jump.innerHTML=built.jump; jump.setAttribute('aria-label','מעבר לנושא'); } }
         else { arts.forEach(function(a,i){ home[i].appendChild(a); }); setSecs.forEach(function(s){ s.hidden=false; }); if(built) built.forEach(function(sec){ sec.hidden=true; }); if(jump){ jump.innerHTML=setJump; jump.setAttribute('aria-label','מעבר למקבץ'); } }
         try{ localStorage.setItem('uriq:solview',v); }catch(e){}
       }

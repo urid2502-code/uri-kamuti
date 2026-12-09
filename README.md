@@ -17,7 +17,9 @@
 
 **נתונים**
 - `data/questions.json`: 400 השאלות (`status: missing` = לא צולמה). `data/solutions/*.json`: הפתרונות, `v: false` = דורש בדיקה מול הספר.
-- `data/amirnet-content.js`: מאגר התחלתי של 60 רשומות מילים שנכתבו עבור URI Learning ו־61 שאלות תרגול מקוריות. אין מדובר במאגר רשמי מלא של אמירנט; התוכן אינו מועתק ממאגרי מילים מסחריים.
+- `data/amirnet-content.js`: מאגר לימוד מקורי ומצומצם של 60 רשומות מילים ו־61 שאלות תרגול. הוא אינו מאגר רשמי מלא של אמירנט, והמילים שבו משמשות לתרגול האדפטיבי.
+- `data/amirnet-wiktionary.js`: מילון עזר לחיפוש של 12,010 מונחים באנגלית מול 16,068 קישורים לערכים בעברית, שנבנה מ־[נתוני Wiktionary דרך Kaikki/Wiktextract](https://kaikki.org/dictionary/Hebrew/). [תורמי Wiktionary](https://en.wiktionary.org/wiki/Wiktionary:Copyrights) הם מקורות התוכן; נתוני המקור נגזרו מ־dump מ־2026-10-01 ועובדו ב־2026-10-30. ערכים עברו סינון, נרמול והיפוך glosses מעברית→אנגלית לכיוון חיפוש אנגלית→עברית; ערכי שמות פרטיים וחושים המסומנים כפוגעניים או גסים הושמטו. התוכן הנגזר מופץ לפי [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) ו־[GFDL](https://www.gnu.org/licenses/fdl.html); השינויים, המקור והייחוס מצוינים גם בעמוד אמירנט. זהו מילון רחב, לא אוצר מילים רשמי או מותאם לרמת הבחינה, ולכן הוא אינו נכנס לשאלות המבדק או לבוחני המילים.
+- לבנייה מחדש של המילון: הורידו את קובץ ה־JSONL מדף [Kaikki Hebrew](https://kaikki.org/dictionary/Hebrew/) והריצו `python tools/amirnet/import_wiktionary.py path/to/kaikki.org-dictionary-Hebrew.jsonl`.
 - `data/lessons.json`: נוצר מחדש עם `python tools/lessons/lessons.py`. השאלות והמפתח הם מהספר. הכללים, ההסברים והמוקשים נכתבו ב־urIQ ומסומנים כך באתר.
 - `AUDIT.md`: אילו שאלות עוד חסרות.
 - הסברים מפורטים: `data/explain/NN.json` – לכל שאלה רשימת שלבים (שורה שמתחילה ב־`> ` ממשיכה את השלב שלפניה), מוקשים והערות. סימון מתמטי: `[a/b]` שבר, `x^(…)` חזקה, `√(…)` שורש. אחרי עריכה: `python3 tools/solutions/explain.py` (ובדיקה: `python3 tools/solutions/check.py`).

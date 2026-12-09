@@ -1,6 +1,8 @@
 (function () {
   'use strict';
   var content = window.AMIRNET_CONTENT;
+  var wiktionary = window.AMIRNET_WIKTIONARY;
+  var wiktionaryEntries = wiktionary && Array.isArray(wiktionary.entries) ? wiktionary.entries : [];
   var storageKey = 'uri-learning:amirnet:v1';
   var skills = ['vocabulary', 'sentence', 'restatement', 'reading', 'grammar'];
   var skillNames = {
@@ -57,6 +59,9 @@
     gate.hidden = false;
     document.getElementById('placement-start').disabled = true;
     return;
+  }
+  if (!wiktionaryEntries.length) {
+    showNotice('מילון העזר לא נטען. אפשר להמשיך בתרגול המקורי, אך חיפוש Wiktionary לא יהיה זמין.');
   }
 
   function readState() {
@@ -487,6 +492,47 @@
     return {new:'חדשה',learning:'בלמידה',mastered:'משולטת',due:'לחזרה'}[status] || status;
   }
 
+  function normalizeDictionaryText(value) {
+    return String(value || '').normalize('NFD').replace(/[\u0591-\u05c7]/g, '').toLowerCase().trim();
+  }
+
+  function renderWiktionaryResults(query) {
+    var results = document.getElementById('wiktionary-search-results');
+    if (!results) return;
+    if (!wiktionaryEntries.length) {
+      results.innerHTML = '<p class="empty-state">מילון העזר לא זמין כרגע.</p>';
+      return;
+    }
+    var normalized = normalizeDictionaryText(query);
+    if (normalized.length < 2) {
+      results.innerHTML = '<p class="muted small">הקלידו לפחות שתי אותיות כדי לחפש במילון.</p>';
+      return;
+    }
+    var matches = wiktionaryEntries.filter(function (entry) {
+      return normalizeDictionaryText(entry.term).indexOf(normalized) !== -1 ||
+        entry.translations.some(function (translation) {
+          return normalizeDictionaryText(translation.word).indexOf(normalized) !== -1;
+        });
+    });
+    var visible = matches.slice(0, 20);
+    var rows = visible.map(function (entry) {
+      var words = [];
+      var parts = [];
+      var romanizations = [];
+      entry.translations.forEach(function (translation) {
+        if (words.indexOf(translation.word) === -1) words.push(translation.word);
+        if (translation.partOfSpeech && parts.indexOf(translation.partOfSpeech) === -1) parts.push(translation.partOfSpeech);
+        if (translation.romanization && romanizations.indexOf(translation.romanization) === -1) romanizations.push(translation.romanization);
+      });
+      return '<article class="wiktionary-row"><div class="wiktionary-term">' + esc(entry.term) + '</div>' +
+        '<p class="wiktionary-translation" dir="rtl">' + words.map(esc).join(' · ') + '</p>' +
+        '<p class="wiktionary-meta">' + esc(parts.join(', ')) + (romanizations.length ? ' · ' + esc(romanizations.join(', ')) : '') + '</p></article>';
+    }).join('');
+    results.innerHTML = '<p class="muted small">מוצגות ' + visible.length + ' מתוך ' + matches.length + ' התאמות' +
+      (matches.length > visible.length ? ' (עד 20 בכל חיפוש).' : '.') + '</p>' +
+      (rows || '<p class="empty-state">לא נמצאו התאמות. נסו מונח אחר באנגלית או בעברית.</p>');
+  }
+
   function renderVocabulary() {
     var units = Array.from(new Set(content.words.map(function (word) { return word.unit; }))).sort();
     var parts = Array.from(new Set(content.words.map(function (word) { return word.partOfSpeech; }))).sort();
@@ -538,6 +584,11 @@
       '<select id="vocab-frequency" aria-label="סינון לפי שכיחות"><option value="">כל התדירויות</option><option value="high">גבוהה</option><option value="medium">בינונית</option><option value="low">נמוכה</option></select>' +
       '<select id="vocab-status" aria-label="סינון לפי מצב למידה"><option value="">כל המצבים</option><option value="new">חדשות</option><option value="learning">בלמידה</option><option value="due">לחזרה</option><option value="mastered">משולטות</option><option value="favorites">מועדפות</option></select></div>' +
       '<p class="muted small">מוצגות ' + filtered.length + ' מתוך ' + content.words.length + ' מילים.</p><div class="vocab-list">' + (rows || '<div class="empty-state">לא נמצאו מילים לפי המסננים. נסו לשנות את החיפוש.</div>') + '</div></section>' +
+      '<section class="panel wiktionary-browser"><h3>מילון עזר אנגלית–עברית · Wiktionary</h3>' +
+      '<p>' + wiktionaryEntries.length.toLocaleString('he-IL') + ' מונחי חיפוש ממאגר רחב. המילון אינו מותאם לרמת אמירנט, והמילים שבו אינן חלק מבוחני הלימוד.</p>' +
+      '<label class="sr-only" for="wiktionary-search">חיפוש במילון Wiktionary</label>' +
+      '<div class="vocab-tools"><input id="wiktionary-search" type="search" placeholder="חיפוש באנגלית או בעברית" aria-label="חיפוש במילון Wiktionary"></div>' +
+      '<div id="wiktionary-search-results" class="wiktionary-results" role="status" aria-live="polite"></div></section>' +
       '<section class="panel practice-vocab"><h3>בדיקת אוצר מילים</h3><p>בחרו כיוון תרגול. האתגר היומי כולל עד 10 מילים ברמה שלך ומילים שממתינות לחזרה.</p><div class="practice-tools"><select id="vocab-mode" aria-label="סוג תרגול אוצר מילים">' +
       '<option value="en-he">אנגלית לעברית</option><option value="he-en">עברית לאנגלית</option><option value="synonym">מילים נרדפות</option><option value="fill">השלמת מילה במשפט</option><option value="context">משמעות בהקשר</option><option value="mixed">אתגר משולב</option><option value="daily">אתגר יומי · 10 מילים</option></select>' +
       '<button class="button primary" type="button" data-action="start-vocab-quiz">להתחיל בוחן מילים</button></div></section>';
@@ -547,6 +598,7 @@
     document.getElementById('vocab-frequency').value = vocabFilters.frequency || '';
     document.getElementById('vocab-status').value = vocabFilters.status || '';
     document.getElementById('vocab-mode').value = vocabMode;
+    renderWiktionaryResults('');
   }
 
   function flashcardMarkup(word) {
@@ -1328,6 +1380,10 @@
     if (field.id === 'sim-writing' && state.activeSimulation) {
       state.activeSimulation.writingDraft = field.value;
       saveState();
+      return;
+    }
+    if (field.id === 'wiktionary-search') {
+      renderWiktionaryResults(field.value);
       return;
     }
     if (field.id === 'vocab-search') {

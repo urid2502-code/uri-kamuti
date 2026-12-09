@@ -13,7 +13,7 @@ import os
 import re
 
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-PAGES = ['index.html', 'sets.html', 'topics.html', 'lessons.html', 'dashboard.html', 'review.html', 'sets/improve.html']
+PAGES = ['index.html', 'amirnet.html', 'sets.html', 'topics.html', 'lessons.html', 'dashboard.html', 'review.html', 'sets/improve.html']
 
 
 def main():

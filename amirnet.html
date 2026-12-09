@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#F8FAFC">
+  <meta name="description" content="סביבת תרגול אישית לאנגלית ולאמירנט: מבדק רמה, אוצר מילים, תרגול ותוכנית לימוד.">
+  <title>הכנה לאמירנט · URI LEARNING</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=d7eb11da">
+  <link rel="stylesheet" href="amirnet.css">
+</head>
+<body class="amirnet-page">
+  <a class="skip" href="#main">דילוג לתוכן</a>
+  <header class="top">
+    <div class="top-in">
+      <a class="brand" href="index.html">URI <span>LEARNING</span></a>
+      <nav class="english-nav" aria-label="ניווט סביבת האנגלית">
+        <a href="index.html">בחירת מסלול</a>
+        <a href="sets.html">לסביבה הכמותית</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="english-shell">
+    <div id="storage-message" class="storage-message" role="status" hidden></div>
+    <section id="placement-gate" class="placement-gate" aria-labelledby="placement-title">
+      <div class="gate-card">
+        <p class="eyebrow">AMIRNET · YOUR ENGLISH TRACK</p>
+        <h1 id="placement-title">נתחיל מהמקום שמתאים לך</h1>
+        <p>מבדק אישי בן 30 שאלות יעריך אוצר מילים, השלמת משפטים, ניסוח מחדש, הבנת הנקרא ודקדוק. רמת הקושי תשתנה לפי התשובות שלך.</p>
+        <p class="notice">זהו מבדק פנימי ללמידה בלבד — לא בחינת אמירנט רשמית ולא תחזית לציון רשמי. ההתקדמות נשמרת בדפדפן שלך.</p>
+        <div id="placement-resume" class="placement-resume" hidden></div>
+        <button id="placement-start" class="button primary" type="button">להתחיל מבדק רמה</button>
+        <a class="back-link" href="index.html">חזרה לבחירת מסלול</a>
+      </div>
+    </section>
+    <section id="placement-test" class="placement-test" aria-live="polite" hidden>
+      <div class="test-top">
+        <div><p class="eyebrow">מבדק רמה אדפטיבי</p><h1 id="test-category">שאלה</h1></div>
+        <span id="test-progress" class="pill"></span>
+      </div>
+      <div class="progress-track"><span id="test-progress-bar"></span></div>
+      <article id="test-question" class="question-card" dir="rtl"></article>
+      <p id="test-feedback" class="feedback" aria-live="polite" hidden></p>
+      <div class="question-actions">
+        <span id="test-adaptive-note" class="muted small"></span>
+        <button id="test-next" class="button primary" type="button" disabled>בדיקת תשובה</button>
+      </div>
+    </section>
+    <section id="placement-report" class="placement-report" aria-live="polite" hidden></section>
+    <div id="learning-app" hidden>
+      <section class="app-heading">
+        <div>
+          <p class="eyebrow">URI LEARNING · AMIRNET</p>
+          <h1>סביבת האנגלית שלך</h1>
+          <p class="muted">תרגול מקורי, התאמה לפי הביצועים שלך והתקדמות שנשמרת במכשיר.</p>
+        </div>
+        <button id="retake-placement" class="button secondary" type="button">מבדק רמה מחדש</button>
+      </section>
+      <nav id="learning-nav" class="learning-nav" aria-label="כלי למידה">
+        <button type="button" data-view="dashboard" aria-current="page">הסקירה שלי</button>
+        <button type="button" data-view="vocabulary">אוצר מילים</button>
+        <button type="button" data-view="practice">תרגול</button>
+        <button type="button" data-view="simulation">סימולציה</button>
+        <button type="button" data-view="plan">תוכנית 14 יום</button>
+        <button type="button" data-view="analytics">התקדמות</button>
+      </nav>
+      <section id="view-content" class="view-content" aria-live="polite"></section>
+    </div>
+    <footer class="english-footer">
+      <p>כל התרגילים וההגדרות נכתבו עבור סביבת הלמידה הזו. אין כאן מאגר רשמי מלא או שאלות שהועתקו מבחינות.</p>
+      <p>מבנה השאלה נשען על תיאור הבחינה באתר <a href="https://www.nite.org.il/amirnet/" target="_blank" rel="noopener noreferrer">מאל״ו</a>. רשומות המילים והתרגילים נכתבו עבור URI Learning; לא יובאו רשימות ממאגרי מילים מסחריים, ואין טענה שמילה מסוימת צפויה להופיע בבחינה. תכני הבחינה עשויים להשתנות.</p>
+    </footer>
+  </main>
+  <script src="data/amirnet-content.js"></script>
+  <script src="amirnet.js"></script>
+</body>
+</html>

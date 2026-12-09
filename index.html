@@ -12,23 +12,31 @@
   <link rel="preload" href="fonts/IBMPlexSansHebrew-Regular.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="fonts/Karantina-Bold.woff" as="font" type="font/woff" crossorigin>
   <link rel="stylesheet" href="style.css?v=d7eb11da">
-  <link rel="stylesheet" href="learning.css?v=6">
+  <link rel="stylesheet" href="learning.css?v=9">
+  <link rel="stylesheet" href="profile-menu.css">
 </head>
 <body class="track-selector">
   <a class="skip" href="#main">דילוג לתוכן</a>
   <header class="selector-header">
-    <a class="selector-brand" href="index.html" aria-label="URI Learning — דף הבית"><span>URI</span> LEARNING<i>.</i></a>
-    <span class="selector-header-note">YOUR LEARNING SPACE <span>✳</span></span>
+    <a class="selector-brand" href="index.html" aria-label="urIQ — דף הבית"><img src="brand/logo-dark.svg" alt="" width="120" height="33"></a>
+    <details class="account-menu">
+      <summary><span class="account-avatar" aria-hidden="true"></span>האזור שלי <span aria-hidden="true">⌄</span></summary>
+      <div class="account-menu-panel"><p>בחירת אזור אישי</p><a href="dashboard.html">כמותי</a><a href="amirnet.html?view=dashboard">אנגלית</a><a href="dashboard.html#avatar">דמות, אביזרים ופרופיל</a></div>
+    </details>
   </header>
   <main id="main" class="selector-main">
     <div class="selector-orbit orbit-one" aria-hidden="true"></div>
     <div class="selector-orbit orbit-two" aria-hidden="true"></div>
     <div class="selector-intro">
       <p class="selector-kicker"><span></span> מרחב למידה אחד. שתי דרכים להתקדם.</p>
-      <h1>לאן לומדים <em>היום?</em></h1>
+      <h1>מה לומדים <em>היום?</em></h1>
       <p>בוחרים מסלול, נכנסים לקצב שלכם ומתקדמים צעד אחר צעד.</p>
     </div>
     <section class="track-carousel" aria-label="בחירת מסלול לימוד" aria-roledescription="קרוסלה">
+      <div class="track-tabs" role="group" aria-label="בחירת מסלול">
+        <button type="button" data-track="0" aria-current="true"><span>01</span><strong>כמותי</strong><small>פסיכומטרי</small></button>
+        <button type="button" data-track="1" aria-current="false"><span>02</span><strong>אנגלית</strong><small>אמירנט</small></button>
+      </div>
       <div class="track-slides" id="track-slides">
         <article class="track-slide track-quant" role="group" aria-roledescription="שקופית" aria-label="1 מתוך 2: כמותי">
           <div class="track-copy">
@@ -54,18 +62,14 @@
             <span class="track-caption">ENGLISH PRACTICE / 02</span>
           </div>
           <div class="track-art english-art" aria-hidden="true">
-            <div class="art-grid"></div>
-            <div class="art-ring"><div class="art-diamond"></div><div class="art-circle"></div><span class="art-letter">Aa</span></div>
+            <span class="art-letter">Aa</span>
             <span class="art-label">WORDS<br>IN MOTION<span>.</span></span>
             <span class="art-index">02 / 02</span>
           </div>
         </article>
       </div>
       <div class="track-controls">
-        <div class="track-tabs" role="group" aria-label="בחירת שקופית">
-          <button type="button" data-track="0" aria-label="כמותי" aria-current="true"><span>01</span> כמותי</button>
-          <button type="button" data-track="1" aria-label="אנגלית" aria-current="false"><span>02</span> אנגלית</button>
-        </div>
+        <span class="track-hint">בחרו מסלול למעלה או עברו עם החצים</span>
         <div class="track-arrows">
           <span class="track-count" aria-live="polite">01 <span>/</span> 02</span>
           <button type="button" class="track-previous" aria-label="המסלול הקודם">→</button>
@@ -76,5 +80,7 @@
   </main>
   <footer class="selector-footer"><span>DESIGNED TO HELP YOU MOVE FORWARD.</span><span>URI LEARNING © <span id="selector-year">2026</span></span></footer>
   <script src="track-selector.js"></script>
+  <script src="avatars.js?v=ddffb053"></script>
+  <script src="profile-chip.js"></script>
 </body>
 </html>

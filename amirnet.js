@@ -51,6 +51,7 @@
   }));
   var dictionaryRevealed = false;
   var practiceType = 'mixed';
+  var readingPassageId = '';
   var vocabMode = 'en-he';
   var activePractice = null;
   var practiceSeen = {};
@@ -290,7 +291,7 @@
     var passage = q.passage ? '<blockquote class="question-passage">' + esc(q.passage) + '</blockquote>' : '';
     var options = q.options.map(function (option, index) {
       var pressed = selected === index;
-      return '<li><button class="option-button" type="button" data-answer="' + index + '" aria-pressed="' + pressed + '"' + (locked ? ' disabled' : '') + '><span class="option-letter">' + String.fromCharCode(65 + index) + '</span><span class="option-text">' + esc(option) + '</span></button></li>';
+      return '<li><button class="option-button" type="button" data-answer="' + index + '" aria-pressed="' + pressed + '"' + (locked ? ' disabled' : '') + '><span class="option-letter">' + String.fromCharCode(65 + index) + '</span><span class="option-text" dir="auto">' + esc(option) + '</span></button></li>';
     }).join('');
     return '<div class="question-meta"><span class="tag">' + esc(skillLabel(q.skill)) + '</span><span class="tag">רמה ' + q.difficulty + '</span></div>' +
       passage + '<p class="question-prompt english-text">' + esc(q.prompt) + '</p><ol class="options">' + options + '</ol>';
@@ -457,6 +458,7 @@
       '<article class="panel wide recommendation"><h3>Your Next Best Action · הצעד הבא שלך</h3><p>' + esc(recommendation()) + '</p><button class="button primary" type="button" data-action="start-recommended-practice">לתרגל עכשיו: ' + esc(skillLabel(weak)) + '</button></article>' +
       '<article class="panel wide"><h3>ביצועים לפי מיומנות</h3><div class="level-list">' + skillsHtml + '</div><p class="muted small">כשעוד אין תרגולי המשך, המדדים נשענים על מבדק הרמה.</p></article>' +
       '<article class="panel"><h3>למידה רציפה</h3><div class="metric">' + streakCount() + '</div><div class="metric-label">ימי פעילות ברצף</div></article>' +
+      '<article class="panel"><h3>הדמות והפרופיל שלי</h3><p>בחרו דמות ואביזרים משותפים לשני המסלולים.</p><a class="button secondary" href="dashboard.html#avatar">לעיצוב הדמות והפרופיל</a><p class="muted small">חלק מהאביזרים נפתחים לפי ההתקדמות הכמותית.</p></article>' +
       '<article class="panel"><h3>סימולציות אחרונות</h3><ul class="result-list">' + simRows + '</ul></article></div>';
   }
 
@@ -789,6 +791,7 @@
       '<option value="mixed">תרגול מותאם · כל התחומים</option><option value="sentence">השלמת משפטים</option><option value="restatement">ניסוח מחדש</option><option value="reading">הבנת הנקרא</option><option value="grammar">דקדוק בהקשר</option><option value="wordFormation">יצירת מילים</option><option value="vocabulary">בוחן אוצר מילים</option></select></label>' +
       '<label>סוג בוחן מילים <select id="practice-vocab-mode"><option value="en-he">אנגלית לעברית</option><option value="he-en">עברית לאנגלית</option><option value="synonym">מילים נרדפות</option><option value="fill">השלמת מילה במשפט</option><option value="context">משמעות בהקשר</option><option value="mixed">אתגר משולב</option><option value="daily">אתגר יומי · 10 מילים</option></select></label>' +
       '<button class="button primary" type="button" data-action="next-practice">' + (activePractice ? 'שאלה חדשה' : 'התחלת תרגול') + '</button></div>' +
+      (readingPassageId ? '<p class="notice">מתרגלים שאלות על הקטע שנבחר. כדי לחזור לכל השאלות בחרו תחום אחר בתפריט.</p>' : '') +
       '<p class="muted small">התחום המומלץ כרגע: ' + esc(skillLabel(getWeakSkill())) + ' · רמת קושי מותאמת: ' + esc(levelNames[targetDifficulty(getWeakSkill())] || 'בינונית') + '</p>' +
       (activeHtml || dailySummary || '<div class="empty-state">בחרו תחום והתחילו. התשובות והזמן לכל שאלה יישמרו בהיסטוריה האישית.</div>') + '</section>' +
       '<section class="panel"><h3>תרגול הבנת הנשמע · ניסיוני</h3><p>אין בקובץ הזה אודיו. הפעילות הבאה מבוססת על תמליל כתוב בלבד ואינה תרגול האזנה אמיתי.</p>' +
@@ -806,7 +809,7 @@
     var options = q.options.map(function (option,index) {
       var selected = activePractice.selected === index;
       var disabled = activePractice.answered ? ' disabled' : '';
-      return '<li><button class="option-button" type="button" data-practice-answer="' + index + '" aria-pressed="' + selected + '"' + disabled + '><span class="option-letter">' + String.fromCharCode(65 + index) + '</span><span class="option-text">' + esc(option) + '</span></button></li>';
+      return '<li><button class="option-button" type="button" data-practice-answer="' + index + '" aria-pressed="' + selected + '"' + disabled + '><span class="option-letter">' + String.fromCharCode(65 + index) + '</span><span class="option-text" dir="auto">' + esc(option) + '</span></button></li>';
     }).join('');
     var feedback = activePractice.answered ?
       '<p class="feedback ' + (activePractice.correct ? 'correct' : 'incorrect') + '">' +
@@ -849,7 +852,8 @@
       if (word) q = createWordQuiz(word,vocabMode === 'daily' ? 'en-he' : vocabMode);
     } else {
       var pool = content.questions.filter(function (entry) {
-        return entry.type !== 'listening' && (practiceType === 'mixed' || entry.type === practiceType);
+        return entry.type !== 'listening' && (practiceType === 'mixed' || entry.type === practiceType) &&
+          (!readingPassageId || entry.passage === content.passages[readingPassageId]);
       });
       if (practiceType === 'mixed') {
         var weak = getWeakSkill();
@@ -917,7 +921,7 @@
   function listeningMarkup() {
     var q = questionById('listen01');
     var options = q.options.map(function (option,index) {
-      return '<li><button class="option-button" type="button" data-listening-answer="' + index + '" aria-pressed="' + (listeningChoice === index) + '"' + (listeningAnswered ? ' disabled' : '') + '><span class="option-letter">' + String.fromCharCode(65 + index) + '</span><span class="option-text">' + esc(option) + '</span></button></li>';
+      return '<li><button class="option-button" type="button" data-listening-answer="' + index + '" aria-pressed="' + (listeningChoice === index) + '"' + (listeningAnswered ? ' disabled' : '') + '><span class="option-letter">' + String.fromCharCode(65 + index) + '</span><span class="option-text" dir="auto">' + esc(option) + '</span></button></li>';
     }).join('');
     var feedback = listeningAnswered ? '<p class="feedback ' + (listeningChoice === q.answer ? 'correct' : 'incorrect') + '">' +
       (listeningChoice === q.answer ? 'נכון. ' : 'תשובה נכונה: ' + esc(q.options[q.answer]) + '. ') + esc(q.explanation) + '</p>' : '';
@@ -1080,7 +1084,7 @@
 
   function simulationOptions(question,selected) {
     return question.options.map(function (option,index) {
-      return '<li><button class="option-button" type="button" data-sim-answer="' + index + '" aria-pressed="' + (selected === index) + '"><span class="option-letter">' + String.fromCharCode(65 + index) + '</span><span class="option-text">' + esc(option) + '</span></button></li>';
+      return '<li><button class="option-button" type="button" data-sim-answer="' + index + '" aria-pressed="' + (selected === index) + '"><span class="option-letter">' + String.fromCharCode(65 + index) + '</span><span class="option-text" dir="auto">' + esc(option) + '</span></button></li>';
     }).join('');
   }
 
@@ -1226,6 +1230,17 @@
       '<div class="panel"><p>המלצת זמן: כ־20–50 דקות ביום, לפי הפעילות המתוכננת. אפשר לפצל את המשימות למקטעים קצרים.</p><div class="progress-track"><span style="width:' + Math.round((completed / days.length) * 100) + '%"></span></div><div class="plan-list">' + rows + '</div></div>';
   }
 
+  function renderReading() {
+    var titles = {p1:'Urban trees',p2:'Restoring wetlands',p3:'Historical sources',p4:'Sleep and routine',p5:'A community garden',p6:'A library of tools',p7:'Learning with recordings'};
+    var passages = Object.keys(content.passages).map(function (id) {
+      return '<details><summary dir="ltr">' + esc(titles[id] || id) + '</summary>' +
+        '<p class="question-passage" lang="en">' + esc(content.passages[id]) + '</p>' +
+        '<button class="button secondary" type="button" data-action="practice-reading" data-passage="' + esc(id) + '">לשאלות על הקטע</button></details>';
+    }).join('');
+    root.innerHTML = '<div class="view-title"><div><h2>טקסטים באנגלית</h2><p>קטעי קריאה מקוריים לתרגול, עם שאלות והסברים. בחרו קטע כדי לקרוא ולתרגל.</p></div></div>' +
+      '<section class="reading-passages" aria-label="קטעי קריאה באנגלית">' + passages + '</section>';
+  }
+
   function renderView(view) {
     currentView = view;
     document.querySelectorAll('#learning-nav [data-view]').forEach(function (button) {
@@ -1238,6 +1253,7 @@
     }
     if (view === 'dashboard') renderDashboard();
     else if (view === 'vocabulary') renderVocabulary();
+    else if (view === 'reading') renderReading();
     else if (view === 'practice') renderPractice();
     else if (view === 'simulation') renderSimulation();
     else if (view === 'plan') renderPlan();
@@ -1284,6 +1300,7 @@
     var picker = document.getElementById('vocab-mode');
     if (picker) vocabMode = picker.value;
     practiceType = 'vocabulary';
+    readingPassageId = '';
     activePractice = null;
     practiceSeen = {};
     renderView('practice');
@@ -1291,7 +1308,11 @@
   }
 
   function handleAction(action, target) {
-    if (action === 'show-english-landing') return showEnglishLanding();
+    if (action === 'show-english-landing') {
+      var menu = target.closest('.account-menu');
+      if (menu) menu.open = false;
+      return showEnglishLanding();
+    }
     if (action === 'enter-learning') {
       if (state.placementSession) {
         renderPlacement();
@@ -1312,6 +1333,20 @@
       openDashboard();
       return renderView('vocabulary');
     }
+    if (action === 'open-reading') {
+      if (!requirePlacement()) return;
+      openDashboard();
+      return renderView('reading');
+    }
+    if (action === 'practice-reading') {
+      if (!Object.prototype.hasOwnProperty.call(content.passages,target.dataset.passage)) return;
+      readingPassageId = target.dataset.passage;
+      practiceType = 'reading';
+      activePractice = null;
+      practiceSeen = {};
+      renderView('practice');
+      return nextPracticeQuestion();
+    }
     if (action === 'resume-placement') {
       renderPlacement();
       return testScreen.scrollIntoView({block:'start'});
@@ -1319,6 +1354,7 @@
     if (action === 'open-dashboard') return openDashboard();
     if (action === 'start-recommended-practice') {
       practiceType = getWeakSkill();
+      readingPassageId = '';
       activePractice = null;
       practiceSeen = {};
       renderView('practice');
@@ -1547,6 +1583,7 @@
     else if (field.id === 'vocab-mode' || field.id === 'practice-vocab-mode') vocabMode = field.value;
     else if (field.id === 'practice-type') {
       practiceType = field.value;
+      readingPassageId = '';
       activePractice = null;
       practiceSeen = {};
     } else if (field.dataset.planDay) {
@@ -1560,6 +1597,12 @@
   });
 
   function boot() {
+    if (new URLSearchParams(location.search).get('view') === 'dashboard') {
+      if (state.placement && !state.placementSession) return openDashboard();
+      showGate();
+      gate.scrollIntoView({block:'start'});
+      return;
+    }
     showEnglishLanding();
   }
 

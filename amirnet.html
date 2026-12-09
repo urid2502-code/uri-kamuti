@@ -9,35 +9,26 @@
   <script>document.documentElement.classList.add('js');</script>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css?v=d7eb11da">
-  <link rel="stylesheet" href="amirnet.css?v=2">
+  <link rel="stylesheet" href="amirnet.css?v=6">
+  <link rel="stylesheet" href="profile-menu.css">
 </head>
 <body class="amirnet-page">
   <a class="skip" href="#main">דילוג לתוכן</a>
   <header class="top">
     <div class="top-in">
-      <a class="brand" href="index.html">URI <span>LEARNING</span></a>
+      <a class="brand english-brand" href="index.html" aria-label="urIQ — דף הבית"><img src="brand/logo-dark.svg" alt="" width="100" height="28"></a>
       <nav class="english-nav" aria-label="ניווט סביבת האנגלית">
         <button type="button" data-action="show-english-landing">דף האנגלית</button>
         <a href="index.html">בחירת מסלול</a>
-        <a href="quantitative.html">לסביבה הכמותית</a>
+        <details class="account-menu">
+          <summary><span class="account-avatar" aria-hidden="true"></span>האזור שלי <span aria-hidden="true">⌄</span></summary>
+          <div class="account-menu-panel"><p>בחירת אזור אישי</p><a href="dashboard.html">כמותי</a><a href="amirnet.html?view=dashboard">אנגלית</a><a href="dashboard.html#avatar">דמות, אביזרים ופרופיל</a><button class="english-home-shortcut" type="button" data-action="show-english-landing">דף האנגלית</button></div>
+        </details>
       </nav>
     </div>
   </header>
   <main id="main">
   <section id="english-landing" class="stage english-stage" aria-labelledby="english-hero-title">
-    <div class="geo" aria-hidden="true">
-      <div class="glow"></div>
-      <div class="lyr l1" data-depth="0.35"><svg viewBox="0 0 800 800"><g class="spin">
-        <circle class="s d" cx="400" cy="400" r="300" style="--len:1900;stroke-opacity:.5" stroke-width="1.2"/>
-        <rect class="s d" x="188" y="188" width="424" height="424" transform="rotate(45 400 400)" style="--len:1700;--dl:.25s;stroke-opacity:.28"/>
-        <circle class="s d" cx="400" cy="400" r="212" style="--len:1340;--dl:.4s;stroke-opacity:.22" stroke-dasharray="4 7"/>
-      </g></svg></div>
-      <div class="lyr l2" data-depth="0.7"><svg viewBox="0 0 800 800"><g class="spin2">
-        <path class="s d" d="M400 140 L625 530 L175 530 Z" style="--len:1360;--dl:.6s;stroke-opacity:.85" stroke-width="1.5"/>
-        <circle class="s d" cx="400" cy="400" r="130" style="--len:820;--dl:.9s;stroke-opacity:.6"/>
-      </g><circle cx="400" cy="140" r="4" fill="#fff"/><circle cx="625" cy="530" r="4" fill="#fff"/><circle cx="175" cy="530" r="4" fill="#fff"/></svg></div>
-    </div>
-    <div class="floor" aria-hidden="true"><i><b></b></i></div>
     <div class="demo" id="demo" aria-hidden="true" data-depth="0.5"><div class="demo-card">
       <div class="dm-top"><span class="dm-k">השלמת משפטים · תרגול</span><span class="dm-time">00:<b id="dm-s">38</b></span></div>
       <p class="dm-q" dir="ltr">The path was wet ______ it had rained during the night.</p>
@@ -73,6 +64,7 @@
         <article class="english-shortcut"><span>01 / SENTENCE COMPLETION</span><h3>השלמת משפטים</h3><p>מקבץ קצר של 4 שאלות עם תוצאות בסיום.</p><button class="button secondary" type="button" data-action="quick-section" data-section="sentence">למקבץ השלמות <b aria-hidden="true">←</b></button></article>
         <article class="english-shortcut"><span>02 / RESTATEMENTS</span><h3>ניסוח מחדש</h3><p>מקבץ קצר של 3 שאלות על שמירת משמעות המשפט.</p><button class="button secondary" type="button" data-action="quick-section" data-section="restatement">למקבץ ניסוח מחדש <b aria-hidden="true">←</b></button></article>
         <article class="english-shortcut"><span>03 / VOCABULARY</span><h3>אוצר מילים</h3><p>מילים לתרגול ומילון עזר לחיפוש באנגלית ובעברית.</p><button class="button secondary" type="button" data-action="open-vocabulary">לאוצר המילים <b aria-hidden="true">←</b></button></article>
+        <article class="english-shortcut"><span>04 / READING</span><h3>טקסטים באנגלית</h3><p>קטעי קריאה מקוריים ושאלות הבנת הנקרא לכל קטע.</p><button class="button secondary" type="button" data-action="open-reading">לטקסטים <b aria-hidden="true">←</b></button></article>
       </div>
     </section>
     <section id="placement-test" class="placement-test" aria-live="polite" hidden>
@@ -101,6 +93,7 @@
       <nav id="learning-nav" class="learning-nav" aria-label="כלי למידה">
         <button type="button" data-view="dashboard" aria-current="page">הסקירה שלי</button>
         <button type="button" data-view="vocabulary">אוצר מילים</button>
+        <button type="button" data-view="reading">טקסטים</button>
         <button type="button" data-view="practice">תרגול</button>
         <button type="button" data-view="simulation">סימולציה</button>
         <button type="button" data-view="plan">תוכנית 14 יום</button>
@@ -114,9 +107,11 @@
     </footer>
   </div>
   </main>
-  <script src="data/amirnet-content.js"></script>
+  <script src="data/amirnet-content.js?v=2"></script>
   <script src="data/amirnet-wiktionary.js"></script>
-  <script src="amirnet.js?v=3"></script>
+  <script src="amirnet.js?v=6"></script>
+  <script src="avatars.js?v=ddffb053"></script>
+  <script src="profile-chip.js"></script>
   <script src="landing.js?v=274ec6f7"></script>
 </body>
 </html>

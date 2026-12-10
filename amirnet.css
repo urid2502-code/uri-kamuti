@@ -476,8 +476,8 @@
 .option-button[aria-pressed=true],.ss-opt.is-picked{border-color:#0e3553;background:#f3f7fd;box-shadow:inset 0 0 0 1px #0e3553,0 4px 14px rgba(14,53,83,.12)}
 .option-button.is-correct,.ss-opt.is-correct{border-color:#16a34a;background:#effcf3;box-shadow:inset 0 0 0 1px #16a34a}
 .option-button.is-wrong,.ss-opt.is-wrong{border-color:#dc2626;background:#fef3f3;box-shadow:inset 0 0 0 1px #dc2626}
-.option-button.is-correct .option-letter,.ss-opt.is-correct .ss-letter{background:#16a34a;color:#fff}
-.option-button.is-wrong .option-letter,.ss-opt.is-wrong .ss-letter{background:#dc2626;color:#fff}
+.options li .option-button.is-correct .option-letter,.ss-opts li .ss-opt.is-correct .ss-letter{background:#16a34a;color:#fff}
+.options li .option-button.is-wrong .option-letter,.ss-opts li .ss-opt.is-wrong .ss-letter{background:#dc2626;color:#fff}
 .question-actions .button.primary,.ss-check,.pl-actions .button.primary,.lesson-actions .button.primary,.sim-card .button.primary{border-color:#0e3553;background:#0e3553;border-radius:999px;padding-inline:26px;box-shadow:0 6px 16px rgba(14,53,83,.22)}
 .question-actions .button.primary:hover,.ss-check:hover,.pl-actions .button.primary:hover{background:#15476e;border-color:#15476e}
 .question-actions .button.secondary,.pl-actions .button.secondary{border-radius:999px}
@@ -835,3 +835,42 @@
 .coach-card li small{color:var(--en-mute)}
 .coach-card .up{color:#15803d}.coach-card .down{color:#b42318}
 @media(max-width:800px){.coach-grid{grid-template-columns:1fr}}
+/* ---- Answer feedback: right answer marked on the options, one tidy explanation box ---- */
+.option-button.is-correct,.ss-opt.is-correct{border-color:var(--ok);background:var(--ok-bg);box-shadow:inset 0 0 0 1px var(--ok)}
+.option-button.is-wrong,.ss-opt.is-wrong{border-color:var(--no);background:var(--no-bg);box-shadow:inset 0 0 0 1px var(--no)}
+.option-button.is-dim,.ss-opt.is-dim{opacity:.55}
+.options li .option-button.is-correct .option-letter,.ss-opts li .ss-opt.is-correct .ss-letter{background:var(--ok);border-color:var(--ok);color:#fff}
+.options li .option-button.is-wrong .option-letter,.ss-opts li .ss-opt.is-wrong .ss-letter{background:var(--no);border-color:var(--no);color:#fff}
+.option-button.is-correct::after,.option-button.is-wrong::after{margin-inline-start:auto;font-weight:800;font-size:1.05rem;align-self:center}
+.option-button.is-correct::after{content:'✓';color:var(--ok)}
+.option-button.is-wrong::after{content:'✗';color:var(--no)}
+.afb{margin:14px 0 0;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:var(--paper);color:var(--ink);line-height:1.65}
+.afb.ok{border-color:var(--ok)}
+.afb.no{border-color:var(--no)}
+.afb-head{margin:0 0 8px;font-weight:800;font-size:1.05rem}
+.afb.ok .afb-head{color:var(--ok)}
+.afb.no .afb-head{color:var(--no)}
+.afb-ans{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin:0 0 6px;padding:8px 10px;border-radius:9px;background:var(--ok-bg)}
+.afb-ans span{font-size:.8rem;opacity:.7;min-width:5.5em}
+.afb-ans b{color:var(--ink);font-size:1rem}
+.afb-ans em{font-style:normal;color:var(--ink)}
+.afb-you{background:var(--no-bg)}
+.afb-why{margin:10px 0 0}
+.afb-why b{display:block;font-size:.85rem;margin-bottom:2px}
+.afb-why p{margin:0}
+.afb-opts{margin:10px 0 0;padding:0;list-style:none;display:grid;gap:4px;font-size:.88rem}
+.afb-opts li{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;padding:5px 8px;border-radius:8px;background:color-mix(in srgb,var(--line) 35%,transparent)}
+.afb-opts li.is-answer{background:var(--ok-bg)}
+.afb-opts li.is-picked{background:var(--no-bg)}
+.afb-n{display:inline-grid;place-items:center;min-width:1.5em;height:1.5em;border-radius:6px;font-weight:700;font-size:.78rem;background:var(--paper);border:1px solid var(--line)}
+.afb-o{font-weight:700}
+.afb-g{color:var(--ink)}
+.afb-t{opacity:.75;font-size:.82rem}
+.afb-opts li.is-answer .afb-t{color:var(--ok);font-weight:700}
+.afb-next{margin:10px 0 0;font-size:.85rem;opacity:.8}
+.afb .button{margin-top:12px}
+.fu-tag{background:#fff4d6;color:#7a5200}
+:root[data-theme="dark"] .fu-tag{background:#3d3214;color:#ffd987}
+.afb-why ul{margin:4px 0 0;padding:0 18px 0 0;display:grid;gap:5px}
+.afb-why li{line-height:1.55}
+.afb-why li::marker{color:var(--muted,#888)}

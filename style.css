@@ -1083,6 +1083,8 @@ body.landing .sitefoot .fb{color:#fff}
 
 /* ---------- personal accent colours (chosen in the account) ---------- */
 :root{--on-ac:#fff}
+:root[data-accent="green"]{--ac:#12805C;--ac-ink:#0E6B4C;--ac-soft:#E5F3EC;--ac-line:#8CCBB0;--grid:rgba(18,128,92,.05)}
+:root[data-theme="dark"][data-accent="green"]{--ac:#3DDC97;--ac-ink:#5BE5A9;--ac-soft:#10291F;--ac-line:#1E6B4C;--grid:rgba(61,220,151,.05)}
 :root[data-accent="violet"]{--ac:#7339F0;--ac-ink:#6A2FE6;--ac-soft:#F0EAFF;--ac-line:#B9A2FA;--grid:rgba(115,57,240,.055)}
 :root[data-accent="pink"]{--ac:#D9339A;--ac-ink:#B8237F;--ac-soft:#FDE9F5;--ac-line:#F0A3D2;--grid:rgba(217,51,154,.05)}
 :root[data-accent="teal"]{--ac:#0B8A7D;--ac-ink:#08766B;--ac-soft:#E2F6F3;--ac-line:#7FCFC5;--grid:rgba(11,138,125,.055)}
@@ -1148,14 +1150,14 @@ body.landing .top{transition:background var(--t2)}
 :root{
   --bg:#F4F5F3; --paper:#FFFFFF; --ink:#0F0F0F; --ink2:#2A2A2A; --mute:#525252; --faint:#6B6B6B;
   --line:#E3E5E1; --line2:#CDD1CB; --hover:#EDEFEB;
-  --ac:#12805C; --ac-ink:#0E6B4C; --ac-soft:#E5F3EC; --ac-line:#8CCBB0; --on-ac:#fff;
+  --ac:#7339F0; --ac-ink:#6A2FE6; --ac-soft:#F0EAFF; --ac-line:#B9A2FA; --on-ac:#fff;
   --grid:rgba(0,0,0,.035); --navy:#0F0F0F; --green:#3DDC97;
   --lift:0 1px 1px rgba(0,0,0,.04),0 18px 40px -18px rgba(0,0,0,.22);
 }
 :root[data-theme="dark"]{
   --bg:#0A0A0A; --paper:#151515; --ink:#F2F2F0; --ink2:#DCDCDA; --mute:#A3A3A3; --faint:#8F8F8F;
   --line:#262626; --line2:#383838; --hover:#1C1C1C;
-  --ac:#3DDC97; --ac-ink:#5BE5A9; --ac-soft:#10291F; --ac-line:#1E6B4C; --on-ac:#06140E;
+  --ac:#B39BFF; --ac-ink:#C4B1FF; --ac-soft:#22184F; --ac-line:#5B44B8; --on-ac:#12082E;
   --grid:rgba(255,255,255,.03); --lift:0 0 0 1px #262626;
 }
 :root[data-accent="blue"]{--ac:#2B3BFF;--ac-ink:#2230E0;--ac-soft:#E8EBFF;--ac-line:#9AA3FF;--grid:rgba(43,59,255,.045)}
@@ -1200,8 +1202,8 @@ body.landing .acct .av{background:var(--green);color:#06140E}
 .dm-o.ok{background:#E9F9F1;border-color:#3DDC97;color:#0B5E3F}
 .dm-o.ok b{background:#12805C;border-color:#12805C}
 .dm-bar{background:#ECEDEA}
-.dm-bar i{background:#12805C}
-.demo.press .dm-sub{background:#12805C}
+.dm-bar i{background:var(--acD)}
+.demo.press .dm-sub{background:var(--acD)}
 .dm-sub{background:#0F0F0F}
 .dm-res{background:#0F0F0F;box-shadow:0 20px 40px -16px rgba(0,0,0,.8),0 0 0 1px #262626}
 .dm-ok{background:var(--green)}
@@ -1209,14 +1211,14 @@ body.landing .acct .av{background:var(--green);color:#06140E}
 
 /* carousel band */
 .dest{background:#0A0A0A;border-top:1px solid #1A1A1A}
-.slide .s-k{color:#12805C}
+.slide .s-k{color:var(--acD)}
 .slide h3{color:#0F0F0F}
 .slide .s-vis{background-color:#F2F3F1;background-image:linear-gradient(rgba(0,0,0,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(0,0,0,.045) 1px,transparent 1px)}
 .slide .cta.solid{background:#0F0F0F;border-color:#0F0F0F;color:#fff}
-.slide .cta.solid:hover{background:#12805C;border-color:#12805C}
-.slide ul li::before{background:#12805C}
-.pv-grid .done{background:#12805C;border-color:#12805C;color:#fff}
-.pv-grid .part{background:linear-gradient(to top,#12805C var(--p),#fff var(--p))}
+.slide .cta.solid:hover{background:var(--acD);border-color:var(--acD)}
+.slide ul li::before{background:var(--acD)}
+.pv-grid .done{background:var(--acD);border-color:var(--acD);color:#fff}
+.pv-grid .part{background:linear-gradient(to top,var(--acD) var(--p),#fff var(--p))}
 .pv-grid a:hover{border-color:#0F0F0F;color:#0F0F0F}
 .car-arrows button{border-color:#333}
 .car-arrows button:hover{background:var(--green);border-color:var(--green);color:#06140E}
@@ -1249,12 +1251,13 @@ body.landing .top.solid{background:rgba(10,10,10,.97)}
    urIQ v4 — one theme everywhere: a dark frame, bright cards for reading.
    Every accent follows the colour the user picked in "האזור שלי".
    ===================================================================== */
-/* accent families: deep (on white cards) + high (on the dark frame) */
+/* accent families: deep (on white cards) + high (on the dark frame). Violet is the default; green is one of the choices */
 :root{
-  --acD:#12805C;--acD-ink:#0E6B4C;--acD-soft:#E5F3EC;--acD-line:#8CCBB0;
-  --hi:#3DDC97;--hi-ink:#5BE5A9;--hi-soft:#10291F;--hi-line:#1E6B4C;--on-hi:#06140E;
+  --acD:#7339F0;--acD-ink:#6A2FE6;--acD-soft:#F0EAFF;--acD-line:#B9A2FA;
+  --hi:#B39BFF;--hi-ink:#C4B1FF;--hi-soft:#22184F;--hi-line:#5B44B8;--on-hi:#12082E;
   --green:var(--hi);
 }
+:root[data-accent="green"]{--acD:#12805C;--acD-ink:#0E6B4C;--acD-soft:#E5F3EC;--acD-line:#8CCBB0;--hi:#3DDC97;--hi-ink:#5BE5A9;--hi-soft:#10291F;--hi-line:#1E6B4C;--on-hi:#06140E}
 :root[data-accent="blue"]{--acD:#2B3BFF;--acD-ink:#2230E0;--acD-soft:#E8EBFF;--acD-line:#9AA3FF;--hi:#8F9AFF;--hi-ink:#A9B1FF;--hi-soft:#18205A;--hi-line:#4652C8;--on-hi:#060A24}
 :root[data-accent="violet"]{--acD:#7339F0;--acD-ink:#6A2FE6;--acD-soft:#F0EAFF;--acD-line:#B9A2FA;--hi:#B39BFF;--hi-ink:#C4B1FF;--hi-soft:#22184F;--hi-line:#5B44B8;--on-hi:#12082E}
 :root[data-accent="pink"]{--acD:#D9339A;--acD-ink:#B8237F;--acD-soft:#FDE9F5;--acD-line:#F0A3D2;--hi:#FF7AC8;--hi-ink:#FF96D4;--hi-soft:#3A1432;--hi-line:#8E3373;--on-hi:#2A0720}
@@ -1857,8 +1860,3 @@ body.landing .acct .av{box-shadow:0 0 0 2px #111,0 0 0 3.5px var(--ac)}
 .sol-info{margin:0 0 18px;padding:14px 16px;border-radius:12px;background:var(--paper);border:1px solid var(--line);line-height:1.6}
 .jump a.lk{opacity:.4}
 .by-topic .sset-lock{display:none}
-
-/* Personal area ("האזור שלי") has its own colour, violet, separate from quant green and English blue.
-   A colour the user picks in the personal area still wins (it sets data-accent). */
-:root:not([data-accent]) body.dashpage,:root:not([data-accent]) .acct{--ac:#7339F0;--ac-ink:#6A2FE6;--ac-soft:#F0EAFF;--ac-line:#B9A2FA;--grid:rgba(115,57,240,.055);--on-ac:#fff;--hi:#B9A2FA;--on-hi:#1B0F3D}
-:root[data-theme="dark"]:not([data-accent]) body.dashpage,:root[data-theme="dark"]:not([data-accent]) .acct{--ac:#A98BFF;--ac-ink:#BCA5FF;--ac-soft:#22184F;--ac-line:#5B44B8;--grid:rgba(169,139,255,.06);--on-ac:#14102b;--hi:#B9A2FA;--on-hi:#1B0F3D}

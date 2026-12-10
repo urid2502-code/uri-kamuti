@@ -85,6 +85,40 @@
   }
   function same(a,b){ return JSON.stringify(a)===JSON.stringify(b); }
 
+  /* ---------- English (Amirnet) progress rides in the same account row under data.en ---------- */
+  var ENK='uri-learning:amirnet:v1';
+  function unionBy(x,y,key){ var seen={}, out=[]; (x||[]).concat(y||[]).forEach(function(r){ if(!r) return; var k=key(r); if(!seen[k]){ seen[k]=1; out.push(r); } }); return out.sort(function(p,q){ return (p.at||0)-(q.at||0); }); }
+  function objUnion(older,newer){ var o={}; [older||{},newer||{}].forEach(function(m){ Object.keys(m).forEach(function(k){ o[k]=m[k]; }); }); return o; }
+  function canon(v){ return JSON.stringify(v,function(k,x){ if(x&&typeof x==='object'&&!Array.isArray(x)){ var o={}; Object.keys(x).sort().forEach(function(y){ o[y]=x[y]; }); return o; } return x; }); }
+  function sameEn(a,b){ return canon(a)===canon(b); }
+  /* newest save wins for settings; answer logs and per-item maps are combined so no device loses work */
+  function mergeEn(local,remote){
+    var a=local&&local.schema===1?local:null, b=remote&&remote.schema===1?remote:null;
+    if(!a||!b) return a||b||null;
+    var newer=(a.savedAt||0)>=(b.savedAt||0)?a:b, older=newer===a?b:a, out=JSON.parse(JSON.stringify(newer));
+    function list(k,key){ if(a[k]||b[k]) out[k]=unionBy(a[k],b[k],key); }
+    function map(k){ if(older[k]||newer[k]) out[k]=objUnion(older[k],newer[k]); }
+    function keepLocal(k){ if(k in a) out[k]=a[k]; else delete out[k]; }   // in-progress work stays on its own device
+    list('history',function(h){ return h.id+'@'+h.at; }); if(out.history&&out.history.length>10000) out.history=out.history.slice(-10000);
+    list('simulations',function(r){ return r.at+'|'+(r.fixedId||r.type); });
+    list('placementAttempts',function(r){ return String(r.at); });
+    map('wordProgress'); map('activityDays'); map('saved');
+    if(older.course||newer.course) out.course={completed:objUnion((older.course||{}).completed,(newer.course||{}).completed),checks:objUnion((older.course||{}).checks,(newer.course||{}).checks)};
+    keepLocal('activeSimulation'); keepLocal('placementSession');
+    return out;
+  }
+  /* account rows are capped (supabase/migrations/001_progress.sql), so the synced copy keeps only recent answers */
+  function packEn(en,room){
+    if(!en) return undefined;
+    var caps=[1500,600,200,0];
+    for(var i=0;i<caps.length;i++){
+      var c=JSON.parse(JSON.stringify(en)); delete c.activeSimulation; delete c.placementSession;
+      c.history=caps[i]?(c.history||[]).slice(-caps[i]):[];
+      if(JSON.stringify(c).length<room) return c;
+    }
+    return undefined;
+  }
+
   var s=document.createElement('script'); s.src=root+'vendor/supabase-2.119.2.js'; s.async=true;
   s.onerror=function(){ if(isLogin){ busy(false); say('err','לא הצלחתי לטעון את רכיב ההתחברות. בדקו את החיבור לאינטרנט ונסו שוב.'); } };
   s.onload=init; document.head.appendChild(s);
@@ -95,7 +129,7 @@
     var pushT=null, uid=null;
     function profileOf(u){ var m=u.user_metadata||{}; return {name:m.full_name||m.name||'',email:u.email||'',avatar:m.avatar_url||m.picture||''}; }
     function pull(){ return sb.from('progress').select('data').eq('user_id',uid).maybeSingle().then(function(r){ if(r.error) throw r.error; return r.data?r.data.data:null; }); }
-    function push(){ if(!uid) return Promise.resolve(); var data=J(BASE+':'+uid)||{sets:{}}; return sb.from('progress').upsert({user_id:uid,data:data,updated_at:new Date().toISOString()}).then(function(r){ if(r.error) throw r.error; }); }
+    function push(){ if(!uid) return Promise.resolve(); var data=J(BASE+':'+uid)||{sets:{}}; delete data.en; var en=packEn(J(ENK),420000-JSON.stringify(data).length); if(en) data.en=en; return sb.from('progress').upsert({user_id:uid,data:data,updated_at:new Date().toISOString()}).then(function(r){ if(r.error) throw r.error; }); }
     /* new accounts wait for the site owner's approval (public.members, see supabase/migrations/002_members.sql) */
     function approved(){ return sb.from('members').select('approved').eq('user_id',uid).maybeSingle().then(function(r){ if(r.error) throw r.error; return !!(r.data&&r.data.approved); }); }
     function pending(p){
@@ -132,7 +166,10 @@
         else merged=merge(local,remote);
         var changed=!same(merged,local||{});
         localStorage.setItem(mine,JSON.stringify(merged));
-        var needPush=!same(merged,remote||{});
+        var remoteEn=remote&&remote.en, remoteQ=remote?JSON.parse(JSON.stringify(remote)):null; if(remoteQ) delete remoteQ.en;
+        var enLocal=J(ENK), enMerged=mergeEn(enLocal,remoteEn);
+        if(enMerged&&!sameEn(enMerged,enLocal)){ localStorage.setItem(ENK,JSON.stringify(enMerged)); if(body.classList.contains('amirnet-page')) changed=true; }
+        var needPush=!same(merged,remoteQ||{})||!sameEn(packEn(enMerged,420000-JSON.stringify(merged).length),remoteEn);
         var p=needPush?push():Promise.resolve();
         return p.then(function(){
           if(stored!==uid){ set(UIDK,uid); set(BASE,null); /* anonymous progress now lives in the account, so the next person on this device starts clean */ if(!isLogin){ location.reload(); return; } location.replace(nextUrl()); return; }
@@ -156,14 +193,14 @@
       var x=e.target.closest('[data-forget]'); if(x){ forget(x.dataset.forget); var row=x.closest('.acc-row'); row.classList.add('gone'); setTimeout(function(){ row.remove(); if(!accounts().length){ who.hidden=true; who.innerHTML=''; head('כניסה ל־urIQ','עם חשבון, ההתקדמות, הציונים והטעויות שלך נשמרים ומסונכרנים בין המחשב לטלפון. רק את/ה רואה אותם.'); if(gbtn){ gbtn.classList.remove('alt'); busy(false); } } },260); return; }
       var c=e.target.closest('[data-hint]'); if(c){ google(c.dataset.hint,c); return; }
       if(e.target.closest('#other-acct')){ var b=e.target.closest('#other-acct'); b.disabled=true; var flush=pushT?push():Promise.resolve(); clearTimeout(pushT); pushT=null;
-        flush.catch(function(){}).then(function(){ return sb.auth.signOut(); }).then(function(){ set(BASE+':'+uid,null); set(UIDK,null); set(PROF,null); google(''); }); }
+        flush.catch(function(){}).then(function(){ return sb.auth.signOut(); }).then(function(){ set(BASE+':'+uid,null); set(ENK,null); set(UIDK,null); set(PROF,null); google(''); }); }
     });
     document.addEventListener('click',function(e){
       if(!e.target.closest('#logout,[data-signout]')) return;
       var b=e.target.closest('#logout,[data-signout]'); b.disabled=true; b.textContent='מתנתק…';
       var flush=pushT?push():Promise.resolve(); clearTimeout(pushT); pushT=null;
       flush.catch(function(){}).then(function(){ return sb.auth.signOut(); }).then(function(){
-        set(BASE+':'+uid,null); set(UIDK,null); set(PROF,null); location.replace(root+'index.html'); // the account keeps the progress; this device keeps nothing of it
+        set(BASE+':'+uid,null); set(ENK,null); set(UIDK,null); set(PROF,null); location.replace(root+'index.html'); // the account keeps the progress; this device keeps nothing of it
       });
     });
   }

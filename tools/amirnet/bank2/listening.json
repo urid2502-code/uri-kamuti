@@ -1,0 +1,1779 @@
+[
+  {
+    "id": "lc2001",
+    "skill": "listening",
+    "type": "listening",
+    "format": "continuation",
+    "difficulty": 2,
+    "context": "Listen to part of a lecture on coral reefs.",
+    "speakers": [
+      {
+        "voice": "female",
+        "text": "Coral reefs cover only a tiny part of the ocean floor, yet they are home to roughly a quarter of all marine species. Many people assume that corals are plants, mainly because they stay fixed in one place. In fact, corals are animals. Unlike plants, they cannot produce all of their own food, so they must"
+      }
+    ],
+    "prompt": "Choose the best continuation.",
+    "options": [
+      "grow taller in order to reach the sunlight",
+      "move to a new reef every few weeks",
+      "catch tiny organisms that float past them",
+      "rest on the sea floor during the day"
+    ],
+    "answer": 2,
+    "explanation": "המילה so בסוף ההקלטה מציגה תוצאה: מכיוון שהאלמוגים אינם מייצרים את כל מזונם בעצמם, הם חייבים להשיג מזון ממקור חיצוני – ללכוד יצורים זעירים שצפים לידם (3). תשובה (1) מפתה כי היא מתאימה לצמחים, אך הדוברת הדגישה שהאלמוגים אינם צמחים; תשובה (2) סותרת את העובדה שהם stay fixed in one place.",
+    "terms": [
+      "so",
+      "unlike"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lc2002",
+    "skill": "listening",
+    "type": "listening",
+    "format": "continuation",
+    "difficulty": 2,
+    "context": "Listen to part of a talk about sleep and memory.",
+    "speakers": [
+      {
+        "voice": "male",
+        "text": "Students often stay up all night before an exam, hoping that a few extra hours of study will improve their grades. Unfortunately, this strategy usually backfires. While we sleep, the brain sorts through the information we took in during the day and stores the most important parts. If we skip sleep, therefore, much of what we studied is"
+      }
+    ],
+    "prompt": "Choose the best continuation.",
+    "options": [
+      "never properly stored and soon forgotten",
+      "remembered even more clearly the next morning",
+      "organized faster than usual by the brain",
+      "easy to recall during the exam itself"
+    ],
+    "answer": 0,
+    "explanation": "המילה therefore מציגה מסקנה מהמשפט הקודם: השינה היא הזמן שבו המוח מאחסן מידע, ולכן מי שמוותר עליה אינו מאחסן את החומר ושוכח אותו (1). תשובה (2) מפתה כי היא מתאימה לתקווה של הסטודנטים שתוארה בהתחלה, אך הדובר אמר במפורש שהאסטרטגיה הזאת backfires – כלומר פוגעת בתוצאה.",
+    "terms": [
+      "therefore",
+      "backfire"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lc2003",
+    "skill": "listening",
+    "type": "listening",
+    "format": "continuation",
+    "difficulty": 2,
+    "context": "Listen to part of a lecture on the history of the bicycle.",
+    "speakers": [
+      {
+        "voice": "female",
+        "text": "The first bicycles, built in the early eighteen hundreds, had no pedals at all. Riders sat on a wooden frame and pushed themselves forward with their feet. Later designs added pedals to the front wheel, but this created a new problem. To go faster, the front wheel had to be made larger and larger, which made the bicycle"
+      }
+    ],
+    "prompt": "Choose the best continuation.",
+    "options": [
+      "cheaper to produce in large numbers",
+      "popular with older riders",
+      "easier to steer on narrow roads",
+      "very difficult and dangerous to ride"
+    ],
+    "answer": 3,
+    "explanation": "הדוברת הכריזה ש-this created a new problem, ולכן ההמשך חייב לתאר בעיה: גלגל קדמי ענק הפך את האופניים לקשים ומסוכנים לרכיבה (4). תשובות (1), (2) ו-(3) מתארות יתרונות, ובפרט (3) סותרת את ההיגיון – גלגל ענק אינו מקל על ההיגוי.",
+    "terms": [
+      "new problem",
+      "which made"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lc2004",
+    "skill": "listening",
+    "type": "listening",
+    "format": "continuation",
+    "difficulty": 2,
+    "context": "Listen to part of a talk about honeybees.",
+    "speakers": [
+      {
+        "voice": "male",
+        "text": "When a honeybee finds a good patch of flowers, it does not keep the discovery to itself. Instead, it flies back to the hive and performs a special dance. The angle of the dance shows the direction of the flowers, and the length of the dance shows how far away they are. In this way, other bees can"
+      }
+    ],
+    "prompt": "Choose the best continuation.",
+    "options": [
+      "protect the hive from hungry birds",
+      "find the food without searching",
+      "learn to dance more quickly than their parents",
+      "avoid flowers that have already been visited"
+    ],
+    "answer": 1,
+    "explanation": "הביטוי In this way מסכם את מטרת הריקוד: הוא מוסר כיוון ומרחק, ולכן הדבורות האחרות יכולות להגיע אל המזון בלי לחפש בעצמן (2). תשובה (4) נשמעת הגיונית, אך הריקוד כפי שתואר מעביר מידע על מיקום הפרחים, ולא על פרחים שכבר ביקרו בהם.",
+    "terms": [
+      "instead",
+      "in this way"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lc2005",
+    "skill": "listening",
+    "type": "listening",
+    "format": "continuation",
+    "difficulty": 2,
+    "context": "Listen to part of a lecture on desert plants.",
+    "speakers": [
+      {
+        "voice": "female",
+        "text": "Plants in the desert face a simple but serious challenge: water is scarce, and the sun is extremely hot. Cactuses deal with this in several clever ways. Their thick stems store water for months, and instead of broad leaves, they have sharp spines. Because spines have far less surface than leaves, the plant"
+      }
+    ],
+    "prompt": "Choose the best continuation.",
+    "options": [
+      "needs to be watered every single day",
+      "loses much less water to the hot air",
+      "grows faster than plants in rainy areas",
+      "cannot survive more than a few weeks"
+    ],
+    "answer": 1,
+    "explanation": "המילה Because מציגה סיבה: לקוצים יש שטח פנים קטן בהרבה מלעלים, ולכן הצמח מאבד פחות מים לאוויר החם (2). תשובה (1) הפוכה להיגיון – הדוברת תיארה צמח שמסתגל למחסור במים ואוגר מים במשך חודשים, ולא צמח שזקוק להשקיה יומית.",
+    "terms": [
+      "because",
+      "instead of"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lc2006",
+    "skill": "listening",
+    "type": "listening",
+    "format": "continuation",
+    "difficulty": 2,
+    "context": "Listen to part of a talk about public libraries.",
+    "speakers": [
+      {
+        "voice": "male",
+        "text": "A generation ago, many experts predicted that the internet would make public libraries disappear. After all, why would anyone visit a library when information is available at home? Yet in many cities, libraries are busier than ever. People come to use computers, join reading groups, attend free classes, and meet neighbors. In other words, the library has become"
+      }
+    ],
+    "prompt": "Choose the best continuation.",
+    "options": [
+      "a quiet place used mainly by researchers",
+      "less important than it was in the past",
+      "too expensive for most cities to maintain",
+      "a center for the whole community"
+    ],
+    "answer": 3,
+    "explanation": "הביטוי In other words מסכם את הרשימה שקדמה לו – מחשבים, קבוצות קריאה, שיעורים ומפגשים עם שכנים – ולכן ההמשך הוא שהספרייה הפכה למרכז קהילתי (4). תשובה (2) מתאימה לתחזית של המומחים, אבל המילה Yet מסמנת שהמציאות הפוכה: הספריות עמוסות מתמיד.",
+    "terms": [
+      "yet",
+      "in other words"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lc2007",
+    "skill": "listening",
+    "type": "listening",
+    "format": "continuation",
+    "difficulty": 3,
+    "context": "Listen to part of a lecture on urban heat.",
+    "speakers": [
+      {
+        "voice": "female",
+        "text": "On a summer afternoon, the center of a large city can be several degrees warmer than the countryside around it. Scientists call this the urban heat island effect. Dark roofs and roads absorb sunlight during the day and release the heat slowly at night. Planting trees can reduce the problem, not only because they provide shade, but also because they"
+      }
+    ],
+    "prompt": "Choose the best continuation.",
+    "options": [
+      "release water that cools the surrounding air",
+      "absorb more sunlight than dark roads do",
+      "make the city look more attractive to tourists",
+      "need very little water during the summer"
+    ],
+    "answer": 0,
+    "explanation": "המבנה not only ... but also דורש סיבה נוספת שקשורה גם היא לקירור: עצים משחררים מים שמקררים את האוויר (1). תשובה (2) מפתה כי היא חוזרת על המילה absorb, אבל ספיגת אור היא בדיוק מה שגורם לחימום ולכן אינה מסבירה הפחתה של הבעיה; תשובה (3) אינה קשורה לטמפרטורה.",
+    "terms": [
+      "not only ... but also",
+      "urban heat island"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lc2008",
+    "skill": "listening",
+    "type": "listening",
+    "format": "continuation",
+    "difficulty": 3,
+    "context": "Listen to part of a talk about learning a second language.",
+    "speakers": [
+      {
+        "voice": "male",
+        "text": "It is widely believed that children learn languages more easily than adults. In some ways this is true: young children are better at picking up a native accent. However, studies of classroom learning tell a more complicated story. Over short periods, older learners often make faster progress, because they can use grammar rules and study strategies that"
+      }
+    ],
+    "prompt": "Choose the best continuation.",
+    "options": [
+      "only native speakers are able to understand",
+      "make it harder to pronounce new sounds",
+      "young children have not yet developed",
+      "teachers no longer recommend in class"
+    ],
+    "answer": 2,
+    "explanation": "ההקלטה מסבירה מדוע לומדים מבוגרים מתקדמים מהר יותר: הם יכולים להשתמש בכללי דקדוק ובאסטרטגיות למידה שילדים צעירים עדיין לא פיתחו (3). תשובה (2) מפתה כי היא מזכירה את היתרון של הילדים במבטא, אך היא מתארת חיסרון, בעוד שהמשפט שאחרי because מסביר יתרון של המבוגרים.",
+    "terms": [
+      "however",
+      "because"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lc2009",
+    "skill": "listening",
+    "type": "listening",
+    "format": "continuation",
+    "difficulty": 3,
+    "context": "Listen to part of a lecture on ancient Egyptian writing.",
+    "speakers": [
+      {
+        "voice": "female",
+        "text": "For centuries, no one could read Egyptian hieroglyphs. The breakthrough came with the Rosetta Stone, which carried the same message in three scripts, one of them ancient Greek. Since scholars could already read Greek, they were able to compare the texts. Even so, the work took more than twenty years, mainly because hieroglyphs turned out to"
+      }
+    ],
+    "prompt": "Choose the best continuation.",
+    "options": [
+      "combine signs for sounds with signs for ideas",
+      "be identical to the letters of the Greek alphabet",
+      "appear on only a few ancient objects",
+      "have been invented by Greek scholars"
+    ],
+    "answer": 0,
+    "explanation": "הביטוי Even so מסמן ניגוד: למרות שהיה טקסט יווני להשוואה, העבודה נמשכה שנים רבות. הסיבה צריכה להסביר קושי – ההירוגליפים שילבו סימנים לצלילים עם סימנים לרעיונות (1). תשובה (2) הפוכה: אילו היו זהים לאלפבית היווני, הפענוח היה מהיר וקל.",
+    "terms": [
+      "even so",
+      "mainly because"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lc2010",
+    "skill": "listening",
+    "type": "listening",
+    "format": "continuation",
+    "difficulty": 3,
+    "context": "Listen to part of a talk about recycling plastic.",
+    "speakers": [
+      {
+        "voice": "male",
+        "text": "Many people believe that when they put a plastic bottle in the recycling bin, it will simply become a new bottle. Unfortunately, the reality is less encouraging. Plastic loses quality every time it is melted down, so most recycled plastic is turned into lower grade products, such as carpets or park benches. Eventually, even these products"
+      }
+    ],
+    "prompt": "Choose the best continuation.",
+    "options": [
+      "can be recycled again and again without limit",
+      "are turned back into high quality bottles",
+      "end up being thrown away as waste",
+      "become stronger as they get older"
+    ],
+    "answer": 2,
+    "explanation": "הדובר מתאר תהליך של ירידה באיכות בכל מחזור, והמילים Eventually, even these מובילות לסוף התהליך: גם המוצרים האלה נזרקים בסופו של דבר כפסולת (3). תשובות (1) ו-(2) מתאימות לאמונה הרווחת שהוצגה בהתחלה, אך הדובר אמר שהמציאות less encouraging ושהפלסטיק מאבד מאיכותו.",
+    "terms": [
+      "unfortunately",
+      "eventually"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lc2011",
+    "skill": "listening",
+    "type": "listening",
+    "format": "continuation",
+    "difficulty": 3,
+    "context": "Listen to part of a lecture on migrating birds.",
+    "speakers": [
+      {
+        "voice": "female",
+        "text": "Every autumn, billions of birds fly thousands of kilometers to warmer regions, often at night and over open sea. How they find their way has puzzled scientists for a long time. We now know that birds rely on several sources of information at once. They use the position of the sun and the stars, and some species can even"
+      }
+    ],
+    "prompt": "Choose the best continuation.",
+    "options": [
+      "get lost whenever the weather is cloudy or stormy",
+      "sense the magnetic field of the Earth",
+      "stay in the same place all year",
+      "fly without stopping to rest"
+    ],
+    "answer": 1,
+    "explanation": "ההקלטה מונה מקורות מידע לניווט, והמילה even מציגה מקור מפתיע נוסף באותה רשימה: חישת השדה המגנטי של כדור הארץ (2). תשובה (4) מתארת יכולת מרשימה, אך היא אינה מקור מידע לניווט ולכן אינה ממשיכה את הרשימה; תשובה (1) מציגה חולשה ולא יכולת.",
+    "terms": [
+      "several sources",
+      "even"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lc2012",
+    "skill": "listening",
+    "type": "listening",
+    "format": "continuation",
+    "difficulty": 3,
+    "context": "Listen to part of a talk about working from home.",
+    "speakers": [
+      {
+        "voice": "male",
+        "text": "When companies first allowed employees to work from home, many managers worried that productivity would fall. In many cases, the opposite happened. Without a long daily commute, workers had more time and energy. Still, working from home is not without costs. Employees who rarely see their colleagues in person often report that they"
+      }
+    ],
+    "prompt": "Choose the best continuation.",
+    "options": [
+      "complete their tasks much more quickly",
+      "enjoy having more free time in the morning",
+      "spend less money on travel each month",
+      "feel lonely and cut off from the team"
+    ],
+    "answer": 3,
+    "explanation": "המילה Still והביטוי not without costs מסמנים מעבר מהיתרונות לחסרונות, ולכן ההמשך חייב להיות מחיר שלילי: תחושת בדידות וניתוק מהצוות (4). תשובות (1), (2) ו-(3) הן יתרונות של עבודה מהבית, והן מתאימות לחלק הראשון של ההקלטה ולא לחלק שאחרי Still.",
+    "terms": [
+      "still",
+      "not without costs"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lc2013",
+    "skill": "listening",
+    "type": "listening",
+    "format": "continuation",
+    "difficulty": 3,
+    "context": "Listen to part of a lecture on volcanoes.",
+    "speakers": [
+      {
+        "voice": "female",
+        "text": "Volcanoes are usually seen as purely destructive forces, and it is true that eruptions can bury entire towns. But over long periods, volcanoes also give something back. Volcanic ash is rich in minerals that plants need. That is why some of the most productive farmland in the world lies on the slopes of volcanoes, even though farmers there"
+      }
+    ],
+    "prompt": "Choose the best continuation.",
+    "options": [
+      "grow a wide range of crops",
+      "rarely need to add fertilizer",
+      "benefit from the rich soil",
+      "face the risk of a future eruption"
+    ],
+    "answer": 3,
+    "explanation": "הביטוי even though מציג ויתור וניגוד: החקלאים עובדים שם למרות סכנה – הסיכון להתפרצות עתידית (4). תשובות (1), (2) ו-(3) מתארות יתרונות שמתיישבים עם האדמה הפורייה, ולכן אינן יוצרות את הניגוד ש-even though מחייב.",
+    "terms": [
+      "even though",
+      "that is why"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lc2014",
+    "skill": "listening",
+    "type": "listening",
+    "format": "continuation",
+    "difficulty": 3,
+    "context": "Listen to part of a talk about the history of coffee.",
+    "speakers": [
+      {
+        "voice": "male",
+        "text": "Coffee is so common today that it is hard to imagine a time when it was unknown. Yet coffee drinking spread from the Arabian Peninsula to Europe only in the sixteen hundreds. At first, some people were suspicious of the dark, bitter drink. Within a few decades, however, coffee houses had opened in London, Paris and Vienna, and they"
+      }
+    ],
+    "prompt": "Choose the best continuation.",
+    "options": [
+      "quickly became popular places to meet",
+      "were soon closed because no one visited them",
+      "served only tea and other cold drinks",
+      "were open only to doctors and scientists"
+    ],
+    "answer": 0,
+    "explanation": "המילה however מסמנת מעבר מהחשדנות הראשונית להצלחה: בתוך עשורים ספורים נפתחו בתי קפה בערים מרכזיות, ולכן ההמשך הוא שהם הפכו במהירות למקומות מפגש פופולריים (1). תשובה (2) מתאימה לחשדנות של At first, אך however מבטל את הכיוון הזה.",
+    "terms": [
+      "at first",
+      "however"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lc2015",
+    "skill": "listening",
+    "type": "listening",
+    "format": "continuation",
+    "difficulty": 3,
+    "context": "Listen to part of a lecture on the human immune system.",
+    "speakers": [
+      {
+        "voice": "female",
+        "text": "Vaccines work by training the immune system before a real infection occurs. A vaccine contains a weakened or harmless version of a germ, or just a small piece of it. The body reacts as if it were under attack and produces defenses. Then, if the real germ appears months or even years later, the immune system"
+      }
+    ],
+    "prompt": "Choose the best continuation.",
+    "options": [
+      "has completely forgotten how to respond",
+      "becomes weaker than it was before",
+      "recognizes it and fights it off quickly",
+      "needs to be trained again from the beginning"
+    ],
+    "answer": 2,
+    "explanation": "כל ההקלטה מתארת חיסון כאימון מוקדם של מערכת החיסון, ולכן כשהחיידק האמיתי מגיע, המערכת מזהה אותו ונלחמת בו במהירות (3). תשובות (1) ו-(4) מפתות בגלל הביטוי months or even years later, שעשוי לרמוז על שכחה, אך הן סותרות את כל מטרת האימון שתוארה.",
+    "terms": [
+      "training",
+      "then"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lc2016",
+    "skill": "listening",
+    "type": "listening",
+    "format": "continuation",
+    "difficulty": 3,
+    "context": "Listen to part of a talk about online reviews.",
+    "speakers": [
+      {
+        "voice": "male",
+        "text": "Before buying a product or booking a hotel, most of us check the online reviews. But how reliable are they? Researchers have found that the people who write reviews are not typical customers. They tend to be either very satisfied or very angry. Customers whose experience was simply average usually don't bother to write anything, so the reviews"
+      }
+    ],
+    "prompt": "Choose the best continuation.",
+    "options": [
+      "give an accurate picture of most customers",
+      "may not reflect the typical experience",
+      "are written mainly by the companies themselves",
+      "are usually neither positive nor negative"
+    ],
+    "answer": 1,
+    "explanation": "המילה so מציגה תוצאה: מכיוון שרק לקוחות קיצוניים כותבים ביקורות, הביקורות אינן משקפות בהכרח את החוויה הטיפוסית (2). תשובה (4) הפוכה למה שנאמר – הכותבים הם מרוצים מאוד או כועסים מאוד; תשובה (3) מוסיפה מידע שלא הוזכר בהקלטה.",
+    "terms": [
+      "so",
+      "not typical"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lc2017",
+    "skill": "listening",
+    "type": "listening",
+    "format": "continuation",
+    "difficulty": 4,
+    "context": "Listen to part of a lecture on the placebo effect.",
+    "speakers": [
+      {
+        "voice": "female",
+        "text": "In medical trials, some patients receive a real drug while others receive a placebo, a pill with no active ingredient. Remarkably, many patients who take the placebo report feeling better. For a long time, this was explained simply as patients imagining their improvement. Recent research, however, suggests that the effect is more than imagination, since brain scans"
+      }
+    ],
+    "prompt": "Choose the best continuation.",
+    "options": [
+      "are too expensive to use in most trials",
+      "reveal measurable changes in patients who take placebos",
+      "show that the placebo patients were not really ill",
+      "cannot tell the difference between real drugs and placebos"
+    ],
+    "answer": 1,
+    "explanation": "המילה since מציגה ראיה התומכת בטענה שהאפקט הוא more than imagination, ולכן ההמשך חייב להצביע על שינוי ממשי ומדיד במוח (2). תשובה (3) מחזירה את ההסבר הישן – שהשיפור אינו אמיתי – ובכך סותרת את however; תשובה (1) אינה מהווה ראיה כלל.",
+    "terms": [
+      "however",
+      "since"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lc2018",
+    "skill": "listening",
+    "type": "listening",
+    "format": "continuation",
+    "difficulty": 4,
+    "context": "Listen to part of a lecture on the Industrial Revolution.",
+    "speakers": [
+      {
+        "voice": "male",
+        "text": "Textbooks often present the Industrial Revolution as a period of rapid progress, and in terms of production, it certainly was. Factories could make goods faster and more cheaply than ever before. For the workers themselves, however, the early decades were harsh. Wages were low, hours were long, and in crowded industrial towns, life expectancy actually"
+      }
+    ],
+    "prompt": "Choose the best continuation.",
+    "options": [
+      "rose to its highest level in history",
+      "remained exactly the same as before",
+      "fell below that of the countryside",
+      "became impossible for historians to measure"
+    ],
+    "answer": 2,
+    "explanation": "המילה actually מסמנת תוצאה מפתיעה שמנוגדת לציפייה של התקדמות, והיא ממשיכה את רשימת הקשיים – שכר נמוך ושעות ארוכות: תוחלת החיים בערי התעשייה ירדה אל מתחת לזו של הכפר (3). תשובה (1) מתאימה לתמונת ה-progress מספרי הלימוד, אך however מעביר את הדיון לצד הקשה של התקופה.",
+    "terms": [
+      "however",
+      "actually"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lc2019",
+    "skill": "listening",
+    "type": "listening",
+    "format": "continuation",
+    "difficulty": 4,
+    "context": "Listen to part of a talk about decision making.",
+    "speakers": [
+      {
+        "voice": "female",
+        "text": "We like to think that having more options always makes us happier. Psychologists who study decision making have questioned this assumption. In one well known experiment, shoppers were offered either six or twenty four kinds of jam to taste. The larger display attracted more attention, yet shoppers who saw only six kinds were far more likely to"
+      }
+    ],
+    "prompt": "Choose the best continuation.",
+    "options": [
+      "walk past the display without stopping",
+      "complain about the lack of choice",
+      "taste every single kind on offer",
+      "actually buy a jar of jam"
+    ],
+    "answer": 3,
+    "explanation": "המילה yet מציגה ניגוד ליתרון של התצוגה הגדולה, שמשכה יותר תשומת לב: דווקא מי שראה שישה סוגים בלבד נטה הרבה יותר לקנות בפועל (4). תשובות (1) ו-(2) מתארות התנהגות שלילית שסותרת את הכיוון החיובי של far more likely, והתוצאה הנכונה מחזקת את הספק שהוצג בהתחלה לגבי היתרון של ריבוי אפשרויות.",
+    "terms": [
+      "yet",
+      "assumption"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lc2020",
+    "skill": "listening",
+    "type": "listening",
+    "format": "continuation",
+    "difficulty": 4,
+    "context": "Listen to part of a lecture on the history of maps.",
+    "speakers": [
+      {
+        "voice": "male",
+        "text": "Every flat map of the world involves a compromise, because it is impossible to show the surface of a sphere on flat paper without distortion. The famous Mercator map, designed for sailors in the fifteen hundreds, kept directions accurate, which made navigation much easier. The price of this accuracy, though, was that regions far from the equator"
+      }
+    ],
+    "prompt": "Choose the best continuation.",
+    "options": [
+      "appear much larger than they really are",
+      "were left off the map completely to save space",
+      "became easier for sailors to reach",
+      "are shown in their true proportions"
+    ],
+    "answer": 0,
+    "explanation": "הביטוי The price of this accuracy מבשר על מחיר – עיוות – ומתיישב עם הטענה שכל מפה שטוחה כרוכה בפשרה: אזורים רחוקים מקו המשווה נראים גדולים בהרבה מגודלם האמיתי (1). תשובה (4) סותרת את רעיון העיוות, ותשובה (3) היא יתרון ולא מחיר.",
+    "terms": [
+      "compromise",
+      "the price of"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lc2021",
+    "skill": "listening",
+    "type": "listening",
+    "format": "continuation",
+    "difficulty": 4,
+    "context": "Listen to part of a lecture on invasive species.",
+    "speakers": [
+      {
+        "voice": "female",
+        "text": "When a species is introduced to a new environment, it usually fails to survive. Occasionally, however, it does far too well. In its original home, a plant or animal is kept in check by predators and diseases that evolved alongside it. In the new location, those natural enemies are often absent, so the population can"
+      }
+    ],
+    "prompt": "Choose the best continuation.",
+    "options": [
+      "adapt to its predators over time",
+      "return to its original home",
+      "grow rapidly without any natural limit",
+      "survive only with human help"
+    ],
+    "answer": 2,
+    "explanation": "המילה so מציגה תוצאה של היעדר אויבים טבעיים: אין מה שיבלום את האוכלוסייה, ולכן היא יכולה לגדול במהירות ללא גבול טבעי (3). תשובה (1) מפתה כי היא מזכירה טורפים, אך הדוברת אמרה שבמקום החדש האויבים הטבעיים absent, כך שאין למה להסתגל.",
+    "terms": [
+      "kept in check",
+      "so"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lc2022",
+    "skill": "listening",
+    "type": "listening",
+    "format": "continuation",
+    "difficulty": 4,
+    "context": "Listen to part of a talk about the economics of free apps.",
+    "speakers": [
+      {
+        "voice": "male",
+        "text": "Most phone apps cost nothing to download, and yet the companies that make them earn billions. How is that possible? The answer is that the user is not really the customer. These companies collect detailed information about how people use the app, and then sell advertisers the chance to reach exactly the right audience. In this sense, users are"
+      }
+    ],
+    "prompt": "Choose the best continuation.",
+    "options": [
+      "the main source of income through their payments",
+      "protected from advertising by the design of the app",
+      "customers who pay a hidden monthly fee",
+      "less the buyers than the product being sold"
+    ],
+    "answer": 3,
+    "explanation": "הביטוי In this sense מסכם את הטענה שהמשתמש אינו הלקוח: החברות מוכרות למפרסמים גישה למשתמשים, ולכן המשתמשים הם המוצר הנמכר ולא הקונים (4). תשובות (1) ו-(3) סותרות את העובדה שהאפליקציות חינמיות ושהמשתמש not really the customer; תשובה (2) סותרת את מכירת הגישה למפרסמים.",
+    "terms": [
+      "and yet",
+      "in this sense"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lc2023",
+    "skill": "listening",
+    "type": "listening",
+    "format": "continuation",
+    "difficulty": 4,
+    "context": "Listen to part of a lecture on the history of medicine.",
+    "speakers": [
+      {
+        "voice": "female",
+        "text": "In the eighteen forties, a Hungarian doctor named Ignaz Semmelweis noticed that women giving birth in one hospital ward died far more often than those in another. He realized that doctors in the first ward often came straight from examining dead bodies. When he required them to wash their hands, deaths dropped sharply. Surprisingly, many of his colleagues"
+      }
+    ],
+    "prompt": "Choose the best continuation.",
+    "options": [
+      "rejected his idea and refused to change",
+      "adopted hand washing immediately",
+      "had made the same discovery years earlier",
+      "asked him to lead the hospital"
+    ],
+    "answer": 0,
+    "explanation": "המילה Surprisingly מסמנת תגובה שאינה צפויה לאור ההצלחה: למרות הירידה החדה בתמותה, רבים מעמיתיו דחו את רעיונו (1). תשובה (2) היא התגובה הצפויה וההגיונית, ולכן אינה מתאימה למילה Surprisingly; גם (4) היא תגובה חיובית צפויה.",
+    "terms": [
+      "surprisingly",
+      "dropped sharply"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lc2024",
+    "skill": "listening",
+    "type": "listening",
+    "format": "continuation",
+    "difficulty": 4,
+    "context": "Listen to part of a talk about memory and eyewitnesses.",
+    "speakers": [
+      {
+        "voice": "male",
+        "text": "Courts have traditionally given great weight to eyewitness testimony. After all, what could be more convincing than someone who saw what happened with their own eyes? Psychologists, however, have shown that memory does not work like a video camera. Each time we recall an event, we partly rebuild it, and details we learn afterwards can"
+      }
+    ],
+    "prompt": "Choose the best continuation.",
+    "options": [
+      "be stored in a separate part of the brain",
+      "quietly become part of the memory itself",
+      "help us remember the event exactly as it was",
+      "make it impossible to recall anything at all"
+    ],
+    "answer": 1,
+    "explanation": "הדובר טוען שהזיכרון אינו מצלמת וידאו ושאנו בונים מחדש אירוע בכל פעם שאנו נזכרים בו; לכן פרטים שלמדנו מאוחר יותר עלולים להשתלב בזיכרון עצמו (2). תשובה (3) מתאימה לתפיסה המסורתית של בתי המשפט, אך however מסמן שהפסיכולוגים חולקים עליה; תשובה (4) מוגזמת.",
+    "terms": [
+      "however",
+      "rebuild"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lc2025",
+    "skill": "listening",
+    "type": "listening",
+    "format": "continuation",
+    "difficulty": 4,
+    "context": "Listen to part of a lecture on renewable energy.",
+    "speakers": [
+      {
+        "voice": "female",
+        "text": "Solar and wind power have become cheaper than coal in many places. So why haven't they completely replaced it? One major obstacle is that the sun does not always shine and the wind does not always blow, while demand for electricity continues around the clock. For this reason, engineers are now focusing less on producing energy and more on"
+      }
+    ],
+    "prompt": "Choose the best continuation.",
+    "options": [
+      "storing it for later use",
+      "building new coal power stations",
+      "reducing the price of solar panels",
+      "finding places with stronger winds"
+    ],
+    "answer": 0,
+    "explanation": "המבנה less on producing energy and more on מחייב פעולה שאינה ייצור, ו-For this reason מקשר אותה לבעיה שהוצגה – אי־התאמה בין זמני הייצור לבין הביקוש. לכן הפתרון הוא אגירת אנרגיה לזמן שבו צריך אותה (1). תשובה (4) היא עדיין ייצור אנרגיה, ותשובה (3) אינה פותרת את בעיית הזמינות, כי המחיר כבר נמוך.",
+    "terms": [
+      "for this reason",
+      "less on ... more on"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lc2026",
+    "skill": "listening",
+    "type": "listening",
+    "format": "continuation",
+    "difficulty": 4,
+    "context": "Listen to part of a talk about animal intelligence.",
+    "speakers": [
+      {
+        "voice": "male",
+        "text": "For a long time, tool use was considered a uniquely human ability. Then, in the nineteen sixties, researchers observed wild chimpanzees using sticks to pull insects out of their nests. Since then, tool use has been documented in many other species, including crows and even some fish. As a result, scientists have had to"
+      }
+    ],
+    "prompt": "Choose the best continuation.",
+    "options": [
+      "stop studying the behavior of wild animals",
+      "rethink what makes human beings unique",
+      "prove that chimpanzees cannot really use tools",
+      "limit their research to apes and monkeys"
+    ],
+    "answer": 1,
+    "explanation": "הביטוי As a result מציג תוצאה של הגילויים: אם שימוש בכלים אינו ייחודי לבני אדם, המדענים נאלצו לחשוב מחדש מה מייחד את האדם (2). תשובה (3) סותרת את התצפיות שתוארו, ותשובה (4) סותרת את העובדה שהתופעה נמצאה גם בעורבים ובדגים.",
+    "terms": [
+      "uniquely",
+      "as a result"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lc2027",
+    "skill": "listening",
+    "type": "listening",
+    "format": "continuation",
+    "difficulty": 5,
+    "context": "Listen to part of a lecture on the philosophy of science.",
+    "speakers": [
+      {
+        "voice": "female",
+        "text": "Many people assume that science proves theories by collecting confirming evidence. The philosopher Karl Popper argued that this gets things backwards. No number of white swans can prove that all swans are white, whereas a single black swan is enough to refute the claim. What distinguishes a scientific theory, then, is not that it can be confirmed, but that it"
+      }
+    ],
+    "prompt": "Choose the best continuation.",
+    "options": [
+      "has been supported by many observations",
+      "is accepted by most leading scientists",
+      "can never be shown to be mistaken",
+      "could in principle be shown to be false"
+    ],
+    "answer": 3,
+    "explanation": "המבנה not ... but מחייב ניגוד לאישוש (confirmed), ובהמשך לדוגמת הברבור השחור – מה שמאפיין תיאוריה מדעית הוא שאפשר, עקרונית, להפריך אותה (4). תשובה (3) מפתה כי גם היא עוסקת בהפרכה, אך היא הפוכה לרעיון של Popper: תיאוריה שלעולם אי אפשר להפריך אינה מדעית לפי גישתו. תשובה (1) חוזרת בדיוק על התפיסה שהוא דחה.",
+    "terms": [
+      "whereas",
+      "not ... but",
+      "refute"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lc2028",
+    "skill": "listening",
+    "type": "listening",
+    "format": "continuation",
+    "difficulty": 5,
+    "context": "Listen to part of a lecture on economic history.",
+    "speakers": [
+      {
+        "voice": "male",
+        "text": "Economists sometimes speak of the resource curse. One might expect that countries rich in oil or minerals would grow faster than countries without such wealth. Yet historically, many resource rich nations have grown more slowly. One explanation is that easy income from exports discourages investment in other industries, so that when world prices eventually fall, these economies"
+      }
+    ],
+    "prompt": "Choose the best continuation.",
+    "options": [
+      "benefit from having diverse industries",
+      "are protected by their large reserves",
+      "have little else to fall back on",
+      "quickly attract foreign investment"
+    ],
+    "answer": 2,
+    "explanation": "ההקלטה מסבירה שהכנסה קלה מייצוא מרתיעה השקעה בענפים אחרים; לכן כשהמחירים יורדים, לכלכלות האלה אין כמעט על מה להישען (3). תשובה (1) סותרת ישירות את הטענה שלא הושקע בתעשיות אחרות, ותשובה (2) מתאימה לציפייה התמימה שהוצגה בתחילה ונשללה במילה Yet.",
+    "terms": [
+      "yet",
+      "discourages",
+      "fall back on"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lc2029",
+    "skill": "listening",
+    "type": "listening",
+    "format": "continuation",
+    "difficulty": 5,
+    "context": "Listen to part of a lecture on linguistics.",
+    "speakers": [
+      {
+        "voice": "female",
+        "text": "Languages are constantly borrowing words from one another, and English is a striking example. Words like coffee, algebra and kindergarten all came from other languages. What is less obvious is that borrowed words rarely keep their original meaning intact. Once a word enters a new language, it is shaped by the needs of new speakers, and its meaning may"
+      }
+    ],
+    "prompt": "Choose the best continuation.",
+    "options": [
+      "be protected by strict official rules",
+      "remain exactly what it was before",
+      "be forgotten by the original speakers",
+      "narrow, widen or shift entirely"
+    ],
+    "answer": 3,
+    "explanation": "הדוברת אמרה שמילים שאולות rarely keep their original meaning intact ושהן מעוצבות לפי צורכי הדוברים החדשים; לכן המשמעות עשויה להצטמצם, להתרחב או להשתנות לגמרי (4). תשובה (2) הפוכה לטענה, ותשובה (3) עוסקת בשפת המקור ולא במה שקורה למילה בשפה החדשה.",
+    "terms": [
+      "less obvious",
+      "rarely",
+      "intact"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lc2030",
+    "skill": "listening",
+    "type": "listening",
+    "format": "continuation",
+    "difficulty": 5,
+    "context": "Listen to part of a lecture on astronomy.",
+    "speakers": [
+      {
+        "voice": "male",
+        "text": "Consider an old puzzle. If the universe were infinite, unchanging, and evenly filled with stars, then every line of sight would eventually end on the surface of a star. In that case, the night sky should be as bright as the surface of the sun. The simple fact that the night sky is dark therefore suggests that the universe"
+      }
+    ],
+    "prompt": "Choose the best continuation.",
+    "options": [
+      "is not infinite and unchanging after all",
+      "contains far more stars than we can count",
+      "is evenly filled with bright stars",
+      "is lit only by our own sun"
+    ],
+    "answer": 0,
+    "explanation": "זהו טיעון בדרך השלילה: אילו היקום היה אינסופי, בלתי משתנה ומלא כוכבים באופן אחיד, השמיים היו בהירים. מכיוון שהם חשוכים (therefore), לפחות אחת ההנחות שגויה – היקום אינו אינסופי ובלתי משתנה (1). תשובות (2) ו-(3) מאששות דווקא את ההנחות שהובילו למסקנה של שמיים בהירים, ולכן אינן מסבירות את החושך.",
+    "terms": [
+      "in that case",
+      "therefore"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lc2031",
+    "skill": "listening",
+    "type": "listening",
+    "format": "continuation",
+    "difficulty": 5,
+    "context": "Listen to part of a lecture on sociology.",
+    "speakers": [
+      {
+        "voice": "female",
+        "text": "Sociologists use the term unintended consequences for outcomes that no one planned. Consider a city that widens its highways to reduce traffic. At first, driving becomes faster. But faster roads encourage people to drive more often and to live farther from work. Within a few years, the new lanes are as crowded as the old ones, so the policy has"
+      }
+    ],
+    "prompt": "Choose the best continuation.",
+    "options": [
+      "permanently solved the traffic problem",
+      "reduced the number of cars in the city",
+      "ended up generating new traffic of its own",
+      "made people move closer to their jobs"
+    ],
+    "answer": 2,
+    "explanation": "המילה so מסכמת את התהליך שתואר: הכבישים הרחבים עודדו נסיעות נוספות, ולכן המדיניות יצרה בעצמה תנועה חדשה – דוגמה ל-unintended consequences (3). תשובה (1) מתאימה רק לשלב של At first, ותשובה (4) הפוכה למה שנאמר: אנשים עברו לגור רחוק יותר מהעבודה.",
+    "terms": [
+      "unintended consequences",
+      "at first",
+      "so"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lc2032",
+    "skill": "listening",
+    "type": "listening",
+    "format": "continuation",
+    "difficulty": 5,
+    "context": "Listen to part of a lecture on the history of science.",
+    "speakers": [
+      {
+        "voice": "male",
+        "text": "We often picture great discoveries as sudden flashes of genius by a single individual. The history of science suggests otherwise. Calculus, for instance, was developed independently by Newton and Leibniz at roughly the same time, and the theory of evolution by natural selection occurred to both Darwin and Wallace. Such cases suggest that discoveries depend less on lone genius than on"
+      }
+    ],
+    "prompt": "Choose the best continuation.",
+    "options": [
+      "the luck of a single brilliant thinker",
+      "the ideas and tools available at a given time",
+      "the willingness of scientists to work entirely alone",
+      "sudden moments of inspiration"
+    ],
+    "answer": 1,
+    "explanation": "המבנה less on lone genius than on מחייב גורם שאינו גאונות של יחיד. העובדה שכמה אנשים הגיעו לאותו גילוי באותה תקופה מרמזת שהגילויים תלויים ברעיונות ובכלים שהיו זמינים בזמן נתון (2). תשובות (1), (3) ו-(4) חוזרות כולן לתמונת הגאון הבודד, שהדובר שלל במילים suggests otherwise.",
+    "terms": [
+      "otherwise",
+      "less on ... than on"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lq2001",
+    "skill": "listening",
+    "type": "listening",
+    "format": "lecture",
+    "group": "LL01",
+    "length": "short",
+    "difficulty": 3,
+    "context": "Listen to part of a lecture on dolphins.",
+    "speakers": [
+      {
+        "voice": "female",
+        "text": "Dolphins face an unusual problem when it comes to sleep. Unlike humans, they must consciously decide to come to the surface in order to breathe, so falling completely asleep could be fatal. Their solution is remarkable. A dolphin rests only one half of its brain at a time, while the other half stays alert enough to control breathing and watch for danger. After a couple of hours, the two halves switch roles."
+      }
+    ],
+    "prompt": "What is the lecture mainly about?",
+    "options": [
+      "Why dolphins need more sleep than humans",
+      "How dolphins sleep without stopping breathing",
+      "How dolphins communicate while they are resting",
+      "Why dolphins sleep only during the night"
+    ],
+    "answer": 1,
+    "explanation": "ההרצאה מציגה בעיה – דולפינים חייבים להחליט באופן מודע לעלות לנשום – ואת הפתרון: מנוחה של חצי מוח בכל פעם. לכן הנושא המרכזי הוא איך הם ישנים בלי להפסיק לנשום (2). תשובות (1) ו-(4) עוסקות בכמות השינה ובזמנה, שלא הוזכרו, ותשובה (3) עוסקת בתקשורת, שלא נאמר עליה דבר.",
+    "terms": [
+      "consciously",
+      "switch roles"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lq2002",
+    "skill": "listening",
+    "type": "listening",
+    "format": "lecture",
+    "group": "LL02",
+    "length": "short",
+    "difficulty": 3,
+    "context": "Listen to a conversation between two students.",
+    "speakers": [
+      {
+        "voice": "female",
+        "text": "Hi Daniel, are you coming to the study group for the statistics exam tonight?"
+      },
+      {
+        "voice": "male",
+        "text": "I was planning to, but I just found out my shift at the library was moved to the evening."
+      },
+      {
+        "voice": "female",
+        "text": "Oh no. Can't you ask someone to swap with you?"
+      },
+      {
+        "voice": "male",
+        "text": "I already tried. Everyone's busy this week. Do you think you could send me the notes afterwards?"
+      },
+      {
+        "voice": "female",
+        "text": "Sure, and if you want, we can go over them together on Thursday morning."
+      }
+    ],
+    "prompt": "What will the man most likely do on Thursday morning?",
+    "options": [
+      "Work an extra shift at the library",
+      "Take the statistics exam",
+      "Lead the study group by himself",
+      "Review the notes with the woman"
+    ],
+    "answer": 3,
+    "explanation": "האישה מציעה: we can go over them together on Thursday morning – לעבור יחד על הסיכומים. לכן סביר שביום חמישי בבוקר הוא יחזור איתה על החומר (4). תשובה (1) מפתה כי המשמרת בספרייה הוזכרה, אך היא הועברה לערב של אותו יום ולא ליום חמישי; גם מועד המבחן לא נאמר.",
+    "terms": [
+      "swap",
+      "go over"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lq2003",
+    "skill": "listening",
+    "type": "listening",
+    "format": "lecture",
+    "group": "LL03",
+    "length": "short",
+    "difficulty": 4,
+    "context": "Listen to part of a lecture on architecture.",
+    "speakers": [
+      {
+        "voice": "male",
+        "text": "When architects talk about passive cooling, they mean keeping a building comfortable without air conditioning. Traditional houses in hot regions offer many examples. Thick stone walls absorb heat during the day and release it at night, when it is cooler. Narrow streets keep walls in the shade. And in parts of the Middle East, tall towers known as wind catchers draw breezes down into the rooms below. Modern architects are now rediscovering these old ideas."
+      }
+    ],
+    "prompt": "What does the lecturer mean by passive cooling?",
+    "options": [
+      "Keeping buildings cool without machines",
+      "Cooling a building only during the night",
+      "Using less electricity to run air conditioners",
+      "Building houses only in cooler regions"
+    ],
+    "answer": 0,
+    "explanation": "המרצה מגדיר את המונח בתחילת ההרצאה: keeping a building comfortable without air conditioning, ומדגים באמצעים טבעיים כמו קירות עבים, רחובות צרים ומגדלי רוח (1). תשובה (3) מפתה כי גם היא חוסכת באנרגיה, אך היא עדיין מניחה שימוש במזגנים; תשובה (2) נשענת על פרט אחד – שחרור החום בלילה – ואינה ההגדרה.",
+    "terms": [
+      "passive cooling",
+      "wind catchers"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lq2004",
+    "skill": "listening",
+    "type": "listening",
+    "format": "lecture",
+    "group": "LL04",
+    "length": "short",
+    "difficulty": 4,
+    "context": "Listen to a conversation between a student and a professor.",
+    "speakers": [
+      {
+        "voice": "male",
+        "text": "Professor Levin, I wanted to ask about my research paper. I'm not sure my topic is narrow enough."
+      },
+      {
+        "voice": "female",
+        "text": "What's your topic right now?"
+      },
+      {
+        "voice": "male",
+        "text": "The effects of social media on teenagers."
+      },
+      {
+        "voice": "female",
+        "text": "That's a whole field, not a paper. Pick one platform, one age group and one specific effect, like sleep. You'll find it much easier to build a clear argument."
+      },
+      {
+        "voice": "male",
+        "text": "So something like how late night video apps affect sleep in fifteen year olds?"
+      },
+      {
+        "voice": "female",
+        "text": "Exactly. Now you have a question you can actually answer."
+      }
+    ],
+    "prompt": "Why does the professor say, \"That's a whole field, not a paper\"?",
+    "options": [
+      "To praise the student for choosing an important subject",
+      "To suggest that the student move to a different field",
+      "To point out that the topic is too broad for one paper",
+      "To explain that the topic has already been studied enough"
+    ],
+    "answer": 2,
+    "explanation": "הסטודנט חושש שהנושא אינו ממוקד מספיק, והפרופסורית מאשרת זאת: הנושא רחב כמו תחום מחקר שלם, ולכן היא מציעה לצמצם אותו לפלטפורמה אחת, קבוצת גיל אחת והשפעה אחת (3). תשובה (2) מפתה בגלל המילה field, אך היא אינה מציעה לעבור לתחום אחר אלא לצמצם את אותו נושא.",
+    "terms": [
+      "narrow",
+      "a whole field"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lq2005",
+    "skill": "listening",
+    "type": "listening",
+    "format": "lecture",
+    "group": "LL05",
+    "length": "medium",
+    "difficulty": 4,
+    "context": "Listen to a conversation between two students about a group project.",
+    "speakers": [
+      {
+        "voice": "female",
+        "text": "Omer, have you looked at the survey results for our project? Something seems off."
+      },
+      {
+        "voice": "male",
+        "text": "I glanced at them. Ninety percent of people said they recycle regularly. That sounds great, doesn't it?"
+      },
+      {
+        "voice": "female",
+        "text": "That's exactly what worries me. The national figures are much lower. I think people gave the answer they thought we wanted to hear."
+      },
+      {
+        "voice": "male",
+        "text": "You mean they weren't being honest?"
+      },
+      {
+        "voice": "female",
+        "text": "Not deliberately. It's a well known problem in surveys. When a question has an obviously good answer, people tend to choose it, even without meaning to mislead anyone."
+      },
+      {
+        "voice": "male",
+        "text": "So what can we do? We've already collected all the data."
+      },
+      {
+        "voice": "female",
+        "text": "We can't fix this survey, but we can discuss the problem openly in our report. And for the second part, maybe we could observe what people actually put in the bins, instead of just asking them."
+      },
+      {
+        "voice": "male",
+        "text": "That's more work, but I agree it would be far more convincing."
+      }
+    ],
+    "prompt": "Why is the woman concerned about the survey results?",
+    "options": [
+      "Too few people answered the survey",
+      "The questions were too difficult to understand",
+      "The results are probably higher than the true figure",
+      "The national figures were calculated incorrectly"
+    ],
+    "answer": 2,
+    "explanation": "האישה מציינת שהנתונים הארציים נמוכים בהרבה ומעריכה שהמשיבים בחרו בתשובה שנראתה להם רצויה; כלומר התוצאות של הסקר כנראה גבוהות מהמציאות (3). תשובה (4) הופכת את היחס – היא דווקא סומכת על הנתונים הארציים ומטילה ספק בסקר שלהם; מספר המשיבים (1) לא הוזכר כלל.",
+    "terms": [
+      "something seems off",
+      "deliberately"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lq2006",
+    "skill": "listening",
+    "type": "listening",
+    "format": "lecture",
+    "group": "LL05",
+    "length": "medium",
+    "difficulty": 4,
+    "context": "Listen to a conversation between two students about a group project.",
+    "speakers": [
+      {
+        "voice": "female",
+        "text": "Omer, have you looked at the survey results for our project? Something seems off."
+      },
+      {
+        "voice": "male",
+        "text": "I glanced at them. Ninety percent of people said they recycle regularly. That sounds great, doesn't it?"
+      },
+      {
+        "voice": "female",
+        "text": "That's exactly what worries me. The national figures are much lower. I think people gave the answer they thought we wanted to hear."
+      },
+      {
+        "voice": "male",
+        "text": "You mean they weren't being honest?"
+      },
+      {
+        "voice": "female",
+        "text": "Not deliberately. It's a well known problem in surveys. When a question has an obviously good answer, people tend to choose it, even without meaning to mislead anyone."
+      },
+      {
+        "voice": "male",
+        "text": "So what can we do? We've already collected all the data."
+      },
+      {
+        "voice": "female",
+        "text": "We can't fix this survey, but we can discuss the problem openly in our report. And for the second part, maybe we could observe what people actually put in the bins, instead of just asking them."
+      },
+      {
+        "voice": "male",
+        "text": "That's more work, but I agree it would be far more convincing."
+      }
+    ],
+    "prompt": "What does the woman suggest doing in the second part of the project?",
+    "options": [
+      "Watching what people actually throw away",
+      "Asking people the same questions again",
+      "Removing the survey from the report",
+      "Collecting the national figures themselves"
+    ],
+    "answer": 0,
+    "explanation": "היא מציעה: observe what people actually put in the bins, instead of just asking them – לצפות במה שאנשים זורקים בפועל (1). תשובה (2) היא בדיוק מה שהיא רוצה להימנע ממנו (just asking them), ותשובה (3) סותרת את הצעתה לדון בבעיה בגלוי בדוח.",
+    "terms": [
+      "observe",
+      "instead of"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lq2007",
+    "skill": "listening",
+    "type": "listening",
+    "format": "lecture",
+    "group": "LL06",
+    "length": "medium",
+    "difficulty": 4,
+    "context": "Listen to part of a lecture on the history of writing materials.",
+    "speakers": [
+      {
+        "voice": "female",
+        "text": "Today we take paper for granted, but for most of history, writing materials were expensive and hard to obtain. The ancient Egyptians wrote on papyrus, made from a plant that grew along the Nile. Papyrus worked well in a dry climate, but in damper regions it tended to rot. In Europe, scribes later turned to parchment, which was made from animal skin. Parchment was durable, yet a single large book could require the skins of dozens of animals, so books were rare and valuable. Paper itself was invented in China around two thousand years ago, and the technique slowly spread westward over many centuries. When paper finally became common in Europe, it did more than lower the cost of books. Combined with the printing press, it made it possible for ideas to circulate faster than ever before, and that, in turn, helped reshape science and education."
+      }
+    ],
+    "prompt": "According to the lecture, what was the main drawback of parchment?",
+    "options": [
+      "It rotted quickly whenever it was kept in damp regions",
+      "It could only be produced in China",
+      "It was too fragile to last for long",
+      "It required a large number of animal skins"
+    ],
+    "answer": 3,
+    "explanation": "המרצה אמרה שהקלף היה עמיד (durable), yet ספר אחד דרש עורות של עשרות בעלי חיים – וזה החיסרון (4). תשובה (1) מתאימה לפפירוס ולא לקלף, ותשובה (3) סותרת את המילה durable.",
+    "terms": [
+      "durable",
+      "yet"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lq2008",
+    "skill": "listening",
+    "type": "listening",
+    "format": "lecture",
+    "group": "LL06",
+    "length": "medium",
+    "difficulty": 5,
+    "context": "Listen to part of a lecture on the history of writing materials.",
+    "speakers": [
+      {
+        "voice": "female",
+        "text": "Today we take paper for granted, but for most of history, writing materials were expensive and hard to obtain. The ancient Egyptians wrote on papyrus, made from a plant that grew along the Nile. Papyrus worked well in a dry climate, but in damper regions it tended to rot. In Europe, scribes later turned to parchment, which was made from animal skin. Parchment was durable, yet a single large book could require the skins of dozens of animals, so books were rare and valuable. Paper itself was invented in China around two thousand years ago, and the technique slowly spread westward over many centuries. When paper finally became common in Europe, it did more than lower the cost of books. Combined with the printing press, it made it possible for ideas to circulate faster than ever before, and that, in turn, helped reshape science and education."
+      }
+    ],
+    "prompt": "What point does the lecturer make about the spread of paper in Europe?",
+    "options": [
+      "It was less important than the invention of papyrus",
+      "Its effects went far beyond making books cheaper",
+      "It made the printing press unnecessary",
+      "It caused the price of books to rise"
+    ],
+    "answer": 1,
+    "explanation": "הביטוי it did more than lower the cost of books מלמד שההשפעה הייתה רחבה יותר: יחד עם הדפוס, הנייר האיץ את תפוצת הרעיונות ושינה את המדע ואת החינוך (2). תשובה (3) סותרת את המילים Combined with the printing press, ותשובה (4) הפוכה – הנייר הוזיל ספרים.",
+    "terms": [
+      "did more than",
+      "circulate"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lq2009",
+    "skill": "listening",
+    "type": "listening",
+    "format": "lecture",
+    "group": "LL07",
+    "length": "medium",
+    "difficulty": 2,
+    "context": "Listen to a conversation between a student and an academic advisor.",
+    "speakers": [
+      {
+        "voice": "female",
+        "text": "Hi, I'm thinking about dropping my chemistry course. I'm in my first year, and I'm falling behind."
+      },
+      {
+        "voice": "male",
+        "text": "I see. Before you decide, can you tell me what exactly is difficult? Is it the lectures, the lab work, or the exams?"
+      },
+      {
+        "voice": "female",
+        "text": "Mostly the lab reports. They take me hours, and I still get low grades."
+      },
+      {
+        "voice": "male",
+        "text": "That's actually a very common problem in first year. The writing center offers workshops specifically on lab reports. Many students find that after two or three sessions, the reports take half the time."
+      },
+      {
+        "voice": "female",
+        "text": "I didn't know that existed. But the deadline for dropping courses is next week, isn't it?"
+      },
+      {
+        "voice": "male",
+        "text": "It is. So here's what I'd suggest. Go to a workshop this week and talk to your lab instructor. If you still feel overwhelmed by Friday, come back and we'll handle the paperwork together."
+      },
+      {
+        "voice": "female",
+        "text": "Okay, that sounds reasonable. Thanks."
+      }
+    ],
+    "prompt": "What part of the course is the woman finding most difficult?",
+    "options": [
+      "Writing lab reports",
+      "Understanding the lectures",
+      "Preparing for the exams",
+      "Finding a lab partner"
+    ],
+    "answer": 0,
+    "explanation": "בתשובה לשאלת היועץ היא אומרת במפורש: Mostly the lab reports (1). ההרצאות והמבחנים (2), (3) הוזכרו רק כאפשרויות בשאלה של היועץ ולא כקושי שלה, ובן זוג למעבדה (4) לא הוזכר כלל.",
+    "terms": [
+      "falling behind",
+      "lab reports"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lq2010",
+    "skill": "listening",
+    "type": "listening",
+    "format": "lecture",
+    "group": "LL07",
+    "length": "medium",
+    "difficulty": 5,
+    "context": "Listen to a conversation between a student and an academic advisor.",
+    "speakers": [
+      {
+        "voice": "female",
+        "text": "Hi, I'm thinking about dropping my chemistry course. I'm in my first year, and I'm falling behind."
+      },
+      {
+        "voice": "male",
+        "text": "I see. Before you decide, can you tell me what exactly is difficult? Is it the lectures, the lab work, or the exams?"
+      },
+      {
+        "voice": "female",
+        "text": "Mostly the lab reports. They take me hours, and I still get low grades."
+      },
+      {
+        "voice": "male",
+        "text": "That's actually a very common problem in first year. The writing center offers workshops specifically on lab reports. Many students find that after two or three sessions, the reports take half the time."
+      },
+      {
+        "voice": "female",
+        "text": "I didn't know that existed. But the deadline for dropping courses is next week, isn't it?"
+      },
+      {
+        "voice": "male",
+        "text": "It is. So here's what I'd suggest. Go to a workshop this week and talk to your lab instructor. If you still feel overwhelmed by Friday, come back and we'll handle the paperwork together."
+      },
+      {
+        "voice": "female",
+        "text": "Okay, that sounds reasonable. Thanks."
+      }
+    ],
+    "prompt": "What is the advisor's attitude toward the woman's plan to drop the course?",
+    "options": [
+      "He thinks she should drop it immediately",
+      "He believes the decision is not his concern",
+      "He insists that she must not drop it",
+      "He wants her to try other solutions first"
+    ],
+    "answer": 3,
+    "explanation": "היועץ אינו פוסל את האפשרות – הוא מציע להשתתף בסדנה ולדבר עם מדריך המעבדה, ואם עד יום שישי עדיין יהיה לה קשה, לטפל יחד בעזיבת הקורס (4). תשובה (3) מוגזמת, כי הוא משאיר את האפשרות פתוחה; תשובה (1) סותרת את Before you decide.",
+    "terms": [
+      "overwhelmed",
+      "before you decide"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lq2011",
+    "skill": "listening",
+    "type": "listening",
+    "format": "lecture",
+    "group": "LL08",
+    "length": "medium",
+    "difficulty": 4,
+    "context": "Listen to part of a lecture on the psychology of habits.",
+    "speakers": [
+      {
+        "voice": "male",
+        "text": "Psychologists who study habits describe them as a loop with three parts. First there is a cue, something in the environment that triggers the behavior, such as the time of day or a particular place. Then comes the routine, the behavior itself. Finally, there is a reward, which makes the brain more likely to repeat the loop next time. What makes habits so powerful is that, once they are established, they require very little conscious thought. That is useful when the habit is brushing your teeth, but much less so when it is checking your phone every few minutes. Interestingly, research suggests that the most effective way to change a habit is not to rely on willpower alone. Instead, people tend to succeed when they keep the same cue and the same reward, but deliberately replace the routine in the middle with something new."
+      }
+    ],
+    "prompt": "In the lecture, what is a cue?",
+    "options": [
+      "The pleasant feeling that follows a behavior",
+      "Something in the surroundings that starts a habit",
+      "The effort needed to break a habit",
+      "A behavior that is repeated many times"
+    ],
+    "answer": 1,
+    "explanation": "המרצה מגדיר: something in the environment that triggers the behavior – גורם בסביבה שמפעיל את ההרגל (2). תשובה (1) מתארת את ה-reward ותשובה (4) את ה-routine – שני חלקים אחרים של הלולאה.",
+    "terms": [
+      "cue",
+      "trigger"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lq2012",
+    "skill": "listening",
+    "type": "listening",
+    "format": "lecture",
+    "group": "LL08",
+    "length": "medium",
+    "difficulty": 5,
+    "context": "Listen to part of a lecture on the psychology of habits.",
+    "speakers": [
+      {
+        "voice": "male",
+        "text": "Psychologists who study habits describe them as a loop with three parts. First there is a cue, something in the environment that triggers the behavior, such as the time of day or a particular place. Then comes the routine, the behavior itself. Finally, there is a reward, which makes the brain more likely to repeat the loop next time. What makes habits so powerful is that, once they are established, they require very little conscious thought. That is useful when the habit is brushing your teeth, but much less so when it is checking your phone every few minutes. Interestingly, research suggests that the most effective way to change a habit is not to rely on willpower alone. Instead, people tend to succeed when they keep the same cue and the same reward, but deliberately replace the routine in the middle with something new."
+      }
+    ],
+    "prompt": "According to the lecture, which approach is most likely to help someone change a habit?",
+    "options": [
+      "Removing every cue from the environment",
+      "Relying mainly on strong willpower",
+      "Keeping the cue and reward but changing the behavior",
+      "Giving up the reward that follows the routine"
+    ],
+    "answer": 2,
+    "explanation": "בסוף ההרצאה נאמר שאנשים מצליחים כשהם שומרים על אותו cue ואותו reward ומחליפים את ה-routine שבאמצע (3). תשובה (2) נשללת במפורש – not to rely on willpower alone – ותשובות (1) ו-(4) הפוכות להמלצה לשמור על הרמז ועל התגמול.",
+    "terms": [
+      "routine",
+      "reward",
+      "willpower"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lq2013",
+    "skill": "listening",
+    "type": "listening",
+    "format": "lecture",
+    "group": "LL09",
+    "length": "long",
+    "difficulty": 4,
+    "context": "Listen to part of a lecture on the ocean and climate.",
+    "speakers": [
+      {
+        "voice": "female",
+        "text": "Most discussions of climate focus on the atmosphere, but the ocean plays an equally important role, and in some ways a more important one. Water can store far more heat than air. In fact, scientists estimate that the upper few meters of the ocean hold as much heat as the entire atmosphere above it. This means that the ocean acts as a giant buffer. It absorbs heat in summer and releases it slowly in winter, which is why coastal cities usually have milder climates than places far inland. The ocean also moves heat around the planet. Huge currents carry warm water from the tropics toward the poles, and cold water back again. One of the best known, the Gulf Stream, helps explain why western Europe is considerably warmer than parts of Canada at the same latitude. In recent decades, the ocean has absorbed most of the extra heat trapped by greenhouse gases. In one sense, this has been fortunate, since it has slowed the warming of the air. But the benefit comes at a price. Warmer water expands, raising sea levels, and it holds less oxygen, which puts stress on marine life. And because the ocean releases heat so slowly, the warming already stored there will continue to affect the climate for a very long time, even if emissions were to stop tomorrow."
+      }
+    ],
+    "prompt": "What is the main point of the lecture?",
+    "options": [
+      "Coastal cities are warmer than inland cities",
+      "Ocean currents are slowing down because of climate change",
+      "The atmosphere stores more heat than people realize",
+      "The ocean strongly influences the climate"
+    ],
+    "answer": 3,
+    "explanation": "המרצה פותחת בטענה שהאוקיינוס ממלא תפקיד חשוב לא פחות מהאטמוספרה, ומפרטת: אגירת חום, הובלת חום בזרמים וספיגת החום העודף (4). תשובה (1) היא פרט חלקי, ובנוסף נאמר שהאקלים שם מתון יותר ולא חם יותר; תשובה (2) לא נאמרה; תשובה (3) הפוכה – המים אוגרים הרבה יותר חום מהאוויר.",
+    "terms": [
+      "buffer",
+      "latitude"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lq2014",
+    "skill": "listening",
+    "type": "listening",
+    "format": "lecture",
+    "group": "LL09",
+    "length": "long",
+    "difficulty": 5,
+    "context": "Listen to part of a lecture on the ocean and climate.",
+    "speakers": [
+      {
+        "voice": "female",
+        "text": "Most discussions of climate focus on the atmosphere, but the ocean plays an equally important role, and in some ways a more important one. Water can store far more heat than air. In fact, scientists estimate that the upper few meters of the ocean hold as much heat as the entire atmosphere above it. This means that the ocean acts as a giant buffer. It absorbs heat in summer and releases it slowly in winter, which is why coastal cities usually have milder climates than places far inland. The ocean also moves heat around the planet. Huge currents carry warm water from the tropics toward the poles, and cold water back again. One of the best known, the Gulf Stream, helps explain why western Europe is considerably warmer than parts of Canada at the same latitude. In recent decades, the ocean has absorbed most of the extra heat trapped by greenhouse gases. In one sense, this has been fortunate, since it has slowed the warming of the air. But the benefit comes at a price. Warmer water expands, raising sea levels, and it holds less oxygen, which puts stress on marine life. And because the ocean releases heat so slowly, the warming already stored there will continue to affect the climate for a very long time, even if emissions were to stop tomorrow."
+      }
+    ],
+    "prompt": "Why does the lecturer say that the absorption of heat by the ocean \"comes at a price\"?",
+    "options": [
+      "It has harmful effects of its own, such as rising seas",
+      "It has made the air warm up much faster",
+      "It is very expensive for scientists to measure",
+      "It means that emissions have already stopped"
+    ],
+    "answer": 0,
+    "explanation": "אחרי שאמרה שהספיגה האטה את התחממות האוויר, המרצה מציגה את המחיר: מים חמים מתפשטים ומעלים את מפלס הים, מכילים פחות חמצן ומשפיעים על האקלים לאורך זמן (1). תשובה (2) הפוכה – הספיגה האטה את התחממות האוויר; תשובה (3) מפרשת את price כמחיר כספי, וזו משמעות אחרת של המילה.",
+    "terms": [
+      "comes at a price",
+      "fortunate"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lq2015",
+    "skill": "listening",
+    "type": "listening",
+    "format": "lecture",
+    "group": "LL10",
+    "length": "long",
+    "difficulty": 4,
+    "context": "Listen to a conversation between two students about a guest lecture they attended.",
+    "speakers": [
+      {
+        "voice": "female",
+        "text": "So what did you think of the guest lecture on artificial sweeteners? I found it really confusing."
+      },
+      {
+        "voice": "male",
+        "text": "Confusing in what way? I thought the speaker made her main point pretty clearly."
+      },
+      {
+        "voice": "female",
+        "text": "Well, at the beginning she said sweeteners help people cut calories, and then later she said they might make some people eat more. Those two ideas seem to contradict each other."
+      },
+      {
+        "voice": "male",
+        "text": "I don't think they do, actually. Both can be true at the same time. A diet soda has almost no calories, so in that narrow sense, it does reduce what you consume."
+      },
+      {
+        "voice": "female",
+        "text": "Right, that part I understood."
+      },
+      {
+        "voice": "male",
+        "text": "But her argument was about what happens next. Some studies suggest that when the brain tastes something sweet and doesn't receive the energy it expects, it may increase appetite later on. So the drink itself saves calories, but the person might make up for them at the next meal."
+      },
+      {
+        "voice": "female",
+        "text": "I see. So it's not a contradiction, it's two different stages."
+      },
+      {
+        "voice": "male",
+        "text": "Exactly. And she was careful to say that the evidence is still mixed. Some studies found the effect and others didn't."
+      },
+      {
+        "voice": "female",
+        "text": "That's probably why she kept saying more research is needed. I wrote that down about five times."
+      },
+      {
+        "voice": "male",
+        "text": "Ha, me too. I think that was the real message. She wasn't telling us to avoid sweeteners, just not to assume they're a simple solution."
+      }
+    ],
+    "prompt": "Why was the woman confused by the lecture?",
+    "options": [
+      "The speaker used too many technical terms",
+      "The speaker did not mention any studies",
+      "Two of her claims seemed contradictory",
+      "The speaker spoke too quickly to take notes"
+    ],
+    "answer": 2,
+    "explanation": "האישה אומרת במפורש: Those two ideas seem to contradict each other – הטענה שממתיקים חוסכים קלוריות מול הטענה שהם עלולים לגרום לאכול יותר (3). תשובה (2) נשללת, כי המרצה הזכירה מחקרים; תשובה (4) מפתה בגלל ההערה על הרישום, אבל האישה דווקא רשמה הרבה.",
+    "terms": [
+      "contradict",
+      "make up for"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lq2016",
+    "skill": "listening",
+    "type": "listening",
+    "format": "lecture",
+    "group": "LL10",
+    "length": "long",
+    "difficulty": 5,
+    "context": "Listen to a conversation between two students about a guest lecture they attended.",
+    "speakers": [
+      {
+        "voice": "female",
+        "text": "So what did you think of the guest lecture on artificial sweeteners? I found it really confusing."
+      },
+      {
+        "voice": "male",
+        "text": "Confusing in what way? I thought the speaker made her main point pretty clearly."
+      },
+      {
+        "voice": "female",
+        "text": "Well, at the beginning she said sweeteners help people cut calories, and then later she said they might make some people eat more. Those two ideas seem to contradict each other."
+      },
+      {
+        "voice": "male",
+        "text": "I don't think they do, actually. Both can be true at the same time. A diet soda has almost no calories, so in that narrow sense, it does reduce what you consume."
+      },
+      {
+        "voice": "female",
+        "text": "Right, that part I understood."
+      },
+      {
+        "voice": "male",
+        "text": "But her argument was about what happens next. Some studies suggest that when the brain tastes something sweet and doesn't receive the energy it expects, it may increase appetite later on. So the drink itself saves calories, but the person might make up for them at the next meal."
+      },
+      {
+        "voice": "female",
+        "text": "I see. So it's not a contradiction, it's two different stages."
+      },
+      {
+        "voice": "male",
+        "text": "Exactly. And she was careful to say that the evidence is still mixed. Some studies found the effect and others didn't."
+      },
+      {
+        "voice": "female",
+        "text": "That's probably why she kept saying more research is needed. I wrote that down about five times."
+      },
+      {
+        "voice": "male",
+        "text": "Ha, me too. I think that was the real message. She wasn't telling us to avoid sweeteners, just not to assume they're a simple solution."
+      }
+    ],
+    "prompt": "According to the man, what was the speaker's main message?",
+    "options": [
+      "People should stop using artificial sweeteners",
+      "Artificial sweeteners are not a simple way to cut calories",
+      "Diet drinks contain more calories than people think",
+      "The studies on sweeteners have been completely wrong"
+    ],
+    "answer": 1,
+    "explanation": "בסוף השיחה הגבר מסכם: She wasn't telling us to avoid sweeteners, just not to assume they're a simple solution (2). תשובה (1) נשללת במפורש באותו משפט, ותשובה (3) סותרת את הקביעה שלמשקה דיאט יש almost no calories.",
+    "terms": [
+      "mixed",
+      "the real message"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lq2017",
+    "skill": "listening",
+    "type": "listening",
+    "format": "lecture",
+    "group": "LL11",
+    "length": "long",
+    "difficulty": 4,
+    "context": "Listen to part of a lecture on the history of timekeeping.",
+    "speakers": [
+      {
+        "voice": "male",
+        "text": "Today, a clock in Tel Aviv and a clock in London differ by an exact number of hours, and we rarely think about why. But until the eighteen hundreds, every town kept its own local time, based on the position of the sun. When the sun was highest in the sky, it was noon. Since the sun reaches that point at slightly different moments in different places, a town less than a hundred kilometers to the west could be a few minutes behind. For most of history, this caused no real problems. People rarely traveled far or fast enough to notice. The railways changed everything. Trains connected distant cities on fixed schedules, and with each station keeping its own time, timetables became extremely confusing and, at times, dangerous. Railway companies in Britain responded by adopting a single standard time for all their lines, and in North America the railways divided the continent into time zones in eighteen eighty three. Eventually, governments followed the railways' lead, and an international system of time zones developed. What is striking about this story is that something as personal as the time on our own watch was reshaped not by scientists or politicians, but by the practical needs of a new technology. In that sense, time zones are a reminder that technology often changes society in ways that its inventors never planned."
+      }
+    ],
+    "prompt": "Why does the lecturer mention the railways?",
+    "options": [
+      "To explain what led to the creation of standard time",
+      "To show that trains in the past were often late and unreliable",
+      "To compare travel in Britain and North America",
+      "To argue that railways were dangerous to passengers"
+    ],
+    "answer": 0,
+    "explanation": "הרכבות הן נקודת המפנה בסיפור (The railways changed everything): הזמן המקומי יצר בלבול בלוחות הזמנים, וחברות הרכבת אימצו זמן אחיד ואזורי זמן (1). תשובה (4) מפתה כי המרצה אמר at times, dangerous, אך הסכנה נבעה מהבלבול בזמנים, וזה פרט תומך ולא מטרת האזכור.",
+    "terms": [
+      "local time",
+      "time zones"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lq2018",
+    "skill": "listening",
+    "type": "listening",
+    "format": "lecture",
+    "group": "LL11",
+    "length": "long",
+    "difficulty": 5,
+    "context": "Listen to part of a lecture on the history of timekeeping.",
+    "speakers": [
+      {
+        "voice": "male",
+        "text": "Today, a clock in Tel Aviv and a clock in London differ by an exact number of hours, and we rarely think about why. But until the eighteen hundreds, every town kept its own local time, based on the position of the sun. When the sun was highest in the sky, it was noon. Since the sun reaches that point at slightly different moments in different places, a town less than a hundred kilometers to the west could be a few minutes behind. For most of history, this caused no real problems. People rarely traveled far or fast enough to notice. The railways changed everything. Trains connected distant cities on fixed schedules, and with each station keeping its own time, timetables became extremely confusing and, at times, dangerous. Railway companies in Britain responded by adopting a single standard time for all their lines, and in North America the railways divided the continent into time zones in eighteen eighty three. Eventually, governments followed the railways' lead, and an international system of time zones developed. What is striking about this story is that something as personal as the time on our own watch was reshaped not by scientists or politicians, but by the practical needs of a new technology. In that sense, time zones are a reminder that technology often changes society in ways that its inventors never planned."
+      }
+    ],
+    "prompt": "Which of the following best expresses the lecturer's conclusion?",
+    "options": [
+      "Scientists should have designed the system of time zones",
+      "Local time was more accurate than standard time",
+      "Governments were the first to see the need for time zones",
+      "New technologies can have unplanned effects on everyday life"
+    ],
+    "answer": 3,
+    "explanation": "המרצה מסיים במשפט: technology often changes society in ways that its inventors never planned (4). תשובה (3) הפוכה לסדר שתואר – הממשלות followed the railways' lead; תשובה (1) מפתה בגלל האזכור של scientists, אך המרצה רק ציין שלא הם הובילו את השינוי.",
+    "terms": [
+      "followed the lead",
+      "never planned"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lq2019",
+    "skill": "listening",
+    "type": "listening",
+    "format": "lecture",
+    "group": "LL12",
+    "length": "long",
+    "difficulty": 4,
+    "context": "Listen to a conversation between a student and her professor about a research proposal.",
+    "speakers": [
+      {
+        "voice": "female",
+        "text": "Professor Katz, thanks for meeting with me. I got your comments on my research proposal, and I have to admit I was a bit discouraged."
+      },
+      {
+        "voice": "male",
+        "text": "I'm sorry to hear that. I actually think the proposal has real potential. What worried you?"
+      },
+      {
+        "voice": "female",
+        "text": "You wrote that my sample was too small. I was planning to interview twelve nurses about how they cope with night shifts."
+      },
+      {
+        "voice": "male",
+        "text": "Right. Twelve interviews can be perfectly reasonable, depending on your goal. The problem is that in your introduction, you promise to show how common certain coping strategies are among all hospital nurses. That's a claim about numbers, and twelve people can't support it."
+      },
+      {
+        "voice": "female",
+        "text": "So I need to interview many more people?"
+      },
+      {
+        "voice": "male",
+        "text": "That's one option, but it would change the whole project. The other option is to change the claim. Interviews are excellent for understanding experiences in depth, the reasons behind people's choices. If your question were about how nurses themselves explain their strategies, twelve interviews would be quite strong."
+      },
+      {
+        "voice": "female",
+        "text": "That actually sounds closer to what I'm interested in. I care more about the why than the how many."
+      },
+      {
+        "voice": "male",
+        "text": "Then rewrite the introduction and the research question to reflect that. The methods section can stay almost the same. Send me the new version by next Wednesday, and we'll take another look."
+      },
+      {
+        "voice": "female",
+        "text": "Thank you. That's a relief."
+      }
+    ],
+    "prompt": "According to the professor, what is the main problem with the woman's proposal?",
+    "options": [
+      "Nurses are unwilling to be interviewed about their work",
+      "Her research question does not match her method",
+      "Her methods section is poorly written",
+      "Interviews are not an accepted research method"
+    ],
+    "answer": 1,
+    "explanation": "הפרופסור מסביר שהבעיה אינה במספר הראיונות כשלעצמו, אלא בכך שבמבוא היא מבטיחה טענה כמותית על כל האחיות, ושנים עשר ראיונות אינם יכולים לתמוך בה – כלומר שאלת המחקר אינה מתאימה לשיטה (2). תשובה (4) הפוכה – הוא משבח ראיונות ככלי להבנה מעמיקה; תשובה (3) נשללת, כי the methods section can stay almost the same.",
+    "terms": [
+      "sample",
+      "claim about numbers"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "lq2020",
+    "skill": "listening",
+    "type": "listening",
+    "format": "lecture",
+    "group": "LL12",
+    "length": "long",
+    "difficulty": 5,
+    "context": "Listen to a conversation between a student and her professor about a research proposal.",
+    "speakers": [
+      {
+        "voice": "female",
+        "text": "Professor Katz, thanks for meeting with me. I got your comments on my research proposal, and I have to admit I was a bit discouraged."
+      },
+      {
+        "voice": "male",
+        "text": "I'm sorry to hear that. I actually think the proposal has real potential. What worried you?"
+      },
+      {
+        "voice": "female",
+        "text": "You wrote that my sample was too small. I was planning to interview twelve nurses about how they cope with night shifts."
+      },
+      {
+        "voice": "male",
+        "text": "Right. Twelve interviews can be perfectly reasonable, depending on your goal. The problem is that in your introduction, you promise to show how common certain coping strategies are among all hospital nurses. That's a claim about numbers, and twelve people can't support it."
+      },
+      {
+        "voice": "female",
+        "text": "So I need to interview many more people?"
+      },
+      {
+        "voice": "male",
+        "text": "That's one option, but it would change the whole project. The other option is to change the claim. Interviews are excellent for understanding experiences in depth, the reasons behind people's choices. If your question were about how nurses themselves explain their strategies, twelve interviews would be quite strong."
+      },
+      {
+        "voice": "female",
+        "text": "That actually sounds closer to what I'm interested in. I care more about the why than the how many."
+      },
+      {
+        "voice": "male",
+        "text": "Then rewrite the introduction and the research question to reflect that. The methods section can stay almost the same. Send me the new version by next Wednesday, and we'll take another look."
+      },
+      {
+        "voice": "female",
+        "text": "Thank you. That's a relief."
+      }
+    ],
+    "prompt": "What does the woman mean when she says she cares more about \"the why than the how many\"?",
+    "options": [
+      "She wants to interview more nurses than she planned",
+      "She is not interested in nurses who work night shifts",
+      "She cares more about reasons than numbers",
+      "She prefers to study hospitals rather than individuals"
+    ],
+    "answer": 2,
+    "explanation": "הביטוי מתייחס להבחנה של הפרופסור: ראיונות מתאימים להבנת the reasons behind people's choices, ואילו טענה על שכיחות היא claim about numbers. היא מעדיפה להבין סיבות ולא לספור (3). תשובה (1) הפוכה – ראיון של אנשים רבים יותר נועד בדיוק לשאלת ה-how many.",
+    "terms": [
+      "in depth",
+      "the why"
+    ],
+    "source": "URI Learning original practice content"
+  }
+]

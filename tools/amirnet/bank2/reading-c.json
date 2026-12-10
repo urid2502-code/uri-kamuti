@@ -1,0 +1,622 @@
+{
+  "passages": [
+    {
+      "id": "pc1",
+      "title": "Procrastination: A Problem of Mood, Not of Time",
+      "topic": "פסיכולוגיה",
+      "difficulty": 3,
+      "text": "Most people have, at some point, put off an important task while doing something far less useful, such as tidying a desk or checking messages. For a long time, this habit was seen mainly as a problem of poor time management. The usual advice was simple: make a schedule, set deadlines and stick to them. Yet many people who follow such advice still find themselves delaying the very tasks they planned so carefully.\n\nIn recent years, psychologists have offered a different explanation. According to this view, procrastination is less about managing time and more about managing feelings. When a task makes us feel anxious, bored or unsure of ourselves, avoiding it brings quick relief. The problem is that this relief is short-lived. The task remains, the deadline comes closer, and the unpleasant feelings usually return even stronger, often joined by guilt.\n\nResearchers have also noticed that procrastinators are not simply lazy. Many of them care deeply about doing well. In fact, a strong fear of failure can make a task seem so threatening that starting it feels almost impossible. For such people, delay protects their self-image: if the work is done at the last minute and turns out badly, they can blame the lack of time rather than their own ability.\n\nIf procrastination is an emotional problem, then the solutions should be emotional as well. Some studies suggest that people who forgive themselves for past delays are less likely to procrastinate again, perhaps because they feel less shame when they return to the task. It can also help to notice the feeling behind the urge to delay and to name it, rather than simply pushing it away. Another useful strategy is to make the first step very small, for example, writing a single sentence. Once the initial discomfort fades, continuing is often much easier than people expect."
+    },
+    {
+      "id": "pc2",
+      "title": "The Doctor Who Asked Doctors to Wash Their Hands",
+      "topic": "רפואה",
+      "difficulty": 3,
+      "text": "In the 1840s, Ignaz Semmelweis, a young Hungarian doctor, was working in a large maternity hospital in Vienna. The hospital had two clinics for women giving birth. One was staffed by doctors and medical students, and the other by midwives. Semmelweis noticed something disturbing: women in the doctors' clinic died of a disease called childbed fever far more often than women in the midwives' clinic. The difference was so well known that some women begged not to be admitted to the first clinic.\n\nSemmelweis searched for an explanation. A key clue came when a colleague died after being cut accidentally during an autopsy, showing signs very similar to those of the women who had died of the fever. Semmelweis reasoned that doctors and students, who often came directly from examining dead bodies, were carrying some kind of harmful material on their hands to the women they treated. The midwives, by contrast, did not perform autopsies.\n\nIn 1847 he required staff to wash their hands in a chlorine solution before examining patients. Deaths in the doctors' clinic soon fell sharply. Yet many senior doctors rejected his ideas. Germs had not yet been discovered, so there was no accepted theory to explain why washing should help. Some doctors were also offended by the suggestion that they themselves were causing their patients' deaths. Semmelweis did not help his cause: he was slow to publish his findings and often attacked his critics angrily.\n\nOnly years after his death in 1865 did the work of scientists such as Louis Pasteur and Joseph Lister make the role of germs clear. Today Semmelweis is remembered as a pioneer of hand hygiene, and his story is often told as a warning: good evidence may be ignored when it lacks a convincing explanation or when it threatens the pride of those who must accept it."
+    },
+    {
+      "id": "pc3",
+      "title": "The Quiet Power of Default Options",
+      "topic": "כלכלה התנהגותית",
+      "difficulty": 4,
+      "text": "Every day people make choices without realizing that a choice has already been made for them. When a new phone arrives with certain settings switched on, or when an employer enrolls new workers in a savings plan unless they ask to leave it, the pre-selected option is known as the default. Classical economic theory paid little attention to defaults. If people are rational and the cost of changing an option is merely a few minutes of paperwork, it should hardly matter which option is pre-selected; each person will simply pick whatever suits him or her best.\n\nBehavioural economists, however, have repeatedly found that defaults matter a great deal. In studies of workplace retirement savings, participation tends to be far higher when employees are enrolled automatically than when they must actively sign up, even though the plans themselves are identical. Similar patterns have been reported for organ donation: countries in which citizens are presumed to be donors unless they opt out generally record much higher consent rates than countries that require people to opt in.\n\nSeveral explanations have been proposed for this powerful effect. The first is simple inertia: changing a setting requires effort, and people tend to postpone tasks whose benefits lie in the distant future. A second explanation is that a default is often perceived as an implicit recommendation; people may assume that whoever designed the system chose the pre-selected option for good reasons. Finally, the default can serve as a reference point, so that moving away from it feels like giving something up, and losses, as many studies have shown, tend to loom larger than equivalent gains.\n\nBecause defaults are so influential, those who set them carry considerable responsibility. Supporters of \"nudging\" argue that well-chosen defaults can help people act in their own long-term interest while leaving them free to choose otherwise. Critics are more cautious. They point out that a default that benefits most people may harm a minority whose circumstances are unusual, and that the same techniques can be used by companies to steer customers toward options that serve the company rather than the customer. Defaults, in other words, are never neutral; the real question is not whether to have them but how to design them responsibly."
+    },
+    {
+      "id": "pc4",
+      "title": "Does Language Shape Thought?",
+      "topic": "בלשנות",
+      "difficulty": 4,
+      "text": "Does the language we speak influence the way we think? The question is an old one, but it is most closely associated with the American linguist Benjamin Lee Whorf, who argued in the first half of the twentieth century that speakers of very different languages perceive and understand the world in different ways. In its strongest form, this idea, often called linguistic relativity, suggests that language actually determines thought, so that people cannot think about concepts for which their language has no words.\n\nFew researchers today accept this strong version. People regularly understand ideas for which they have no single word, and new words are coined precisely because speakers can grasp concepts before a name for them exists. Moreover, much of Whorf's own evidence, particularly his claims about the Hopi language, was later criticized as being based on limited or inaccurate data.\n\nNevertheless, a weaker version of the idea has gained support in recent decades. Rather than asking whether language determines thought, researchers ask whether it influences habits of attention and memory. Studies of colour perception provide an example. Russian, unlike English, has two basic words for what English speakers call \"blue\": one for lighter shades and one for darker shades. Some experiments suggest that Russian speakers are slightly faster at distinguishing shades that fall on opposite sides of this boundary, an advantage that disappears when they are asked to perform a task that occupies their verbal memory at the same time.\n\nOther research has examined spatial language. In some communities, people describe locations using absolute directions such as north and south rather than terms like \"left\" and \"right\". Speakers of such languages often keep track of compass directions with remarkable accuracy, even indoors. However, it remains debated whether their language causes this skill or whether both reflect the demands of the environment in which they live.\n\nTaken together, these findings suggest that language is less a prison than a set of well-worn paths: it does not prevent speakers from thinking in other ways, but it may make certain distinctions easier, faster or more habitual."
+    },
+    {
+      "id": "pc5",
+      "title": "Beyond Access: Rethinking the Digital Divide",
+      "topic": "טכנולוגיה וחברה",
+      "difficulty": 4,
+      "text": "When the term \"digital divide\" first became popular in the 1990s, it referred to a fairly simple problem: some people had access to computers and the internet, while others did not. The gap tended to follow familiar social lines, separating rich from poor, urban from rural and young from old. Policymakers responded accordingly, investing in public computer centres, cheaper equipment and wider network coverage. The assumption was that once the necessary hardware and connections were in place, the divide would close by itself.\n\nIn many countries, access has indeed expanded dramatically, largely thanks to inexpensive smartphones. Yet researchers soon noticed that the divide had not disappeared; it had merely changed shape. Scholars began to speak of a \"second-level\" divide, concerning differences in skills and patterns of use. Two people with the same device and the same connection may use it in very different ways. One may search for job openings, compare medical information and complete official forms online, while the other uses the device mainly for entertainment, or lacks the confidence to attempt more demanding tasks.\n\nMore recently, attention has shifted to a \"third-level\" divide, which concerns outcomes. The question here is who actually benefits from being online, in terms of income, education, health or political participation. Studies suggest that people who already enjoy social and economic advantages tend to convert their internet use into further advantages more effectively than others do. If so, the spread of technology may, under certain conditions, widen existing inequalities rather than reduce them.\n\nThese findings have important implications for policy. Distributing devices remains necessary, but it is clearly insufficient. Programmes that combine access with training, ongoing support and services designed for users with varying levels of skill are more likely to make a lasting difference. Libraries, schools and community organizations, which already enjoy the trust of local residents, are often well placed to provide such help. The history of the digital divide is thus a cautionary tale about the limits of purely technical solutions to problems that are, at their root, social."
+    },
+    {
+      "id": "pc6",
+      "title": "The Paradoxical Strength of Weak Ties",
+      "topic": "סוציולוגיה",
+      "difficulty": 5,
+      "text": "Intuition suggests that the people most likely to help us in a moment of need are those closest to us: family members, intimate friends and long-standing colleagues. In a widely cited paper published in 1973, the sociologist Mark Granovetter proposed a counterintuitive refinement of this assumption. Distinguishing between \"strong ties\", characterized by frequent contact and emotional intensity, and \"weak ties\", such as acquaintances encountered only sporadically, he argued that the latter may be disproportionately valuable in certain respects, most notably as conduits of novel information.\n\nThe reasoning behind this claim is essentially structural. Close friends tend to know one another and to move in the same circles; consequently, the information circulating among them is largely redundant, since whatever one member knows, the others are likely to have heard already. Acquaintances, by contrast, frequently belong to different social clusters and therefore function as bridges between otherwise disconnected networks. In Granovetter's own research on how professionals in an American suburb had obtained their positions, a considerable proportion reported having learned of the opening through someone they saw only occasionally rather than through a close associate. Strong ties, in other words, may offer loyalty and warmth, whereas weak ties are more likely to offer news.\n\nSubsequent scholarship has both corroborated and qualified the original thesis. Large-scale analyses of online professional networks have yielded findings broadly consistent with it, though some suggest that the most useful connections are moderately weak rather than extremely tenuous, presumably because a total stranger has little incentive to pass on an opportunity. Other researchers have stressed that the benefits of weak ties are unevenly distributed: individuals whose acquaintances are themselves poorly connected or economically marginal may gain comparatively little from them. Moreover, when the resource at stake is not information but emotional support or substantial material assistance, strong ties appear to retain their primacy.\n\nThe enduring appeal of Granovetter's argument lies perhaps less in any single empirical finding than in the conceptual shift it encouraged. By directing attention away from the attributes of individuals and toward the architecture of the relationships connecting them, it helped establish network analysis as a central method in the social sciences, one whose implications now extend to fields as diverse as epidemiology, marketing and the study of political mobilization."
+    },
+    {
+      "id": "pc7",
+      "title": "Mindset Interventions: Promise and Caution",
+      "topic": "חינוך",
+      "difficulty": 5,
+      "text": "Few ideas in educational psychology have travelled as rapidly from the laboratory to the classroom as the notion of a \"growth mindset\". Popularized by the psychologist Carol Dweck, the concept distinguishes between students who regard intelligence as a fixed endowment and those who view it as a capacity that can be cultivated through effort, effective strategies and guidance. Early studies suggested that students holding the latter belief were more resilient in the face of setbacks, interpreting failure as information rather than as an indictment of their ability, and that brief interventions designed to instil this belief could improve academic performance.\n\nThe appeal of such findings is not difficult to comprehend. An intervention that is inexpensive, short and easily scaled would be an extraordinarily attractive tool for schools with limited resources. Unsurprisingly, the idea was rapidly incorporated into teacher training, classroom posters and commercial programmes, often in forms considerably more simplified than the original research warranted. Some teachers, for instance, came to equate the concept with simply praising effort, regardless of whether that effort was productive.\n\nSubsequent investigations have presented a more ambiguous picture. Several large studies and syntheses of the literature have reported that the average effect of mindset interventions on academic achievement is modest, and in some analyses negligible. Advocates respond that averages may obscure meaningful heterogeneity: a large, nationally representative experiment in the United States found that a short online programme produced small improvements in grades, concentrated chiefly among lower-achieving students, and that the effect depended partly on whether the school environment reinforced the message. Critics counter that effects of this magnitude, though not trivial, scarcely justify the sweeping claims that accompanied the concept's popularization.\n\nWhat emerges from this debate is not a straightforward verdict but a more nuanced understanding. A belief, however beneficial, is unlikely to transform achievement if students return to classrooms where mistakes are penalized and effort goes unrewarded. Dweck herself has cautioned against what she has termed a \"false growth mindset\", in which praising effort becomes a substitute for helping students develop better strategies. Perhaps the most defensible conclusion, then, is that mindset interventions may be a useful ingredient within a broader educational approach, provided that expectations remain realistic and that implementation remains faithful to the evidence."
+    },
+    {
+      "id": "pc8",
+      "title": "From Hygiene to Old Friends: Rethinking Allergy",
+      "topic": "בריאות הציבור",
+      "difficulty": 5,
+      "text": "Over the past several decades, the prevalence of allergic disorders such as hay fever, eczema and asthma appears to have increased markedly in many industrialized countries. Because genetic change within a few generations is far too slow to account for so rapid a shift, researchers have looked instead to alterations in the environment and in patterns of daily life. One of the most influential proposals, advanced by the epidemiologist David Strachan in 1989, was prompted by the observation that children from larger families seemed less prone to hay fever. Strachan speculated that frequent exposure to infections, transmitted by older siblings, might somehow protect against allergy; the idea soon became known as the \"hygiene hypothesis\".\n\nThe label proved both memorable and, in certain respects, misleading. It implied that cleanliness itself was the culprit, and thereby invited the inference that rigorous handwashing or household cleaning might be harmful. Subsequent research has offered little support for such a conclusion. Indeed, many of the common childhood infections originally implicated do not appear to confer the anticipated protection, and some may even exacerbate certain conditions.\n\nPartly in response, a number of immunologists have reformulated the original proposal as the \"old friends\" hypothesis. According to this view, what matters is not exposure to infections in general but contact with the diverse microorganisms with which humans co-evolved over many millennia, organisms found in soil, in natural environments, on animals and in the human gut. Such organisms are thought to help \"educate\" the developing immune system, so that it learns to tolerate harmless substances rather than react against them. Modern conditions, including urban living, reduced contact with animals, certain dietary changes and the frequent use of antibiotics, may limit this exposure. Studies comparing children raised on traditional farms with their urban counterparts, which have generally found lower rates of allergy among the former, are frequently cited in support.\n\nPublic health specialists have consequently urged greater precision in how these ideas are communicated. Hygiene practices that prevent the spread of dangerous pathogens, such as washing hands before preparing food, remain essential and should not be abandoned. The challenge, rather, is to identify which beneficial exposures modern life has diminished and whether they can be restored safely, a question that, for now, remains largely unresolved."
+    }
+  ],
+  "questions": [
+    {
+      "id": "rcq01", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pc1", "qtype": "main-idea",
+      "prompt": "The main purpose of the passage is to -",
+      "options": [
+        "explain why schedules and deadlines are the most effective cure for delay",
+        "present a view of procrastination as a way of coping with unpleasant feelings",
+        "compare the work habits of successful and unsuccessful students",
+        "argue that people who procrastinate are usually lazy"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 2 נאמר כי procrastination is \"less about managing time and more about managing feelings\", ושאר הקטע מפתח רעיון זה: הסיבות הרגשיות (פסקה 3) והפתרונות הרגשיים (פסקה 4). לכן התשובה הנכונה היא (2). אפשרות (1) מפתה, אך לוחות זמנים מוצגים בפסקה 1 רק כגישה הישנה, והקטע מראה שהיא אינה מספיקה. אפשרות (4) סותרת את פסקה 3: \"procrastinators are not simply lazy\".",
+      "terms": ["procrastination", "managing feelings", "relief"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq02", "skill": "reading", "type": "reading", "difficulty": 2, "passageId": "pc1", "qtype": "detail",
+      "prompt": "According to paragraph 2, avoiding an unpleasant task -",
+      "options": [
+        "makes the deadline seem further away",
+        "reduces feelings of guilt over a long period",
+        "helps people understand their feelings better",
+        "provides relief that does not last"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 2 נאמר: \"avoiding it brings quick relief. The problem is that this relief is short-lived\", כלומר ההקלה אינה נמשכת, ולכן (4) נכונה. אפשרות (2) מפתה, אך היא סותרת את הפסקה: הרגשות השליליים חוזרים חזקים יותר, \"often joined by guilt\", כך שתחושת האשמה דווקא מתגברת.",
+      "terms": ["short-lived", "relief", "guilt"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq03", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pc1", "qtype": "vocabulary",
+      "prompt": "The word \"threatening\" in paragraph 3 is closest in meaning to -",
+      "options": [
+        "frightening",
+        "boring",
+        "complicated",
+        "unimportant"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 3 נאמר ש-\"a strong fear of failure can make a task seem so threatening that starting it feels almost impossible\". ההקשר הוא פחד, ולכן threatening (מאיים) קרובה במשמעותה ל-frightening, אפשרות (1). אפשרות (3) complicated מפתה, אך הקושי המתואר בפסקה הוא רגשי (fear of failure) ולא מורכבות המשימה.",
+      "terms": ["threatening", "fear of failure"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq04", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pc1", "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 3 that, for some procrastinators, failing because of a lack of time is -",
+      "options": [
+        "more embarrassing than failing after hard work",
+        "a sign that they do not care about the task",
+        "less damaging to their self-image than failing after a full effort",
+        "the main reason they usually start working early"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 3 נאמר: \"if the work is done at the last minute and turns out badly, they can blame the lack of time rather than their own ability\". מכאן אפשר להסיק שכישלון בגלל חוסר זמן פוגע פחות בדימוי העצמי מכישלון לאחר מאמץ מלא, ולכן (3) נכונה. אפשרות (2) מפתה, אך היא סותרת את הפסקה, שבה נאמר במפורש כי רבים מהם \"care deeply about doing well\".",
+      "terms": ["self-image", "blame", "ability"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq05", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pc1", "qtype": "except",
+      "prompt": "Paragraph 4 mentions all of the following as possible ways to reduce procrastination EXCEPT -",
+      "options": [
+        "forgiving oneself for earlier delays",
+        "rewarding oneself after finishing a task",
+        "beginning with a very small step",
+        "identifying the emotion behind the wish to delay"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 4 מוזכרות שלוש דרכים: סליחה עצמית (\"forgive themselves for past delays\"), זיהוי הרגש (\"notice the feeling... and to name it\") וצעד ראשון קטן (\"make the first step very small\"). תגמול עצמי לאחר סיום משימה אינו מוזכר כלל, ולכן (2) היא התשובה. אפשרות (4) עשויה להיראות כתוספת של הקורא, אך היא מופיעה במפורש בפסקה ולכן אינה התשובה.",
+      "terms": ["forgive", "urge", "discomfort"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq06", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pc2", "qtype": "main-idea",
+      "prompt": "The passage mainly deals with -",
+      "options": [
+        "a doctor's discovery and the resistance it met",
+        "the training of midwives in nineteenth-century Vienna",
+        "the scientific work of Louis Pasteur and Joseph Lister",
+        "the dangers involved in performing autopsies"
+      ],
+      "answer": 0,
+      "explanation": "הקטע מתאר את תגליתו של Semmelweis (פסקאות 1-3) ואת ההתנגדות שעוררה: \"many senior doctors rejected his ideas\" (פסקה 3). לכן (1) נכונה. אפשרות (3) מפתה משום ש-Pasteur ו-Lister מוזכרים, אך רק בפסקה 4 ובאופן אגבי, ולכן היא צרה מדי ואינה מתארת את הקטע כולו.",
+      "terms": ["discovery", "resistance", "hand hygiene"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq07", "skill": "reading", "type": "reading", "difficulty": 2, "passageId": "pc2", "qtype": "detail",
+      "prompt": "According to paragraph 1, women in the hospital's first clinic -",
+      "options": [
+        "were treated mainly by midwives",
+        "preferred it to the second clinic",
+        "were more likely to die of childbed fever than those in the second clinic",
+        "received better care than those in the second clinic"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 1 נאמר: \"women in the doctors' clinic died of a disease called childbed fever far more often than women in the midwives' clinic\", והמרפאה הראשונה היא מרפאת הרופאים. לכן (3) נכונה. אפשרות (2) סותרת את הפסקה: נשים \"begged not to be admitted to the first clinic\", כלומר העדיפו דווקא את המרפאה השנייה.",
+      "terms": ["childbed fever", "midwives", "admitted"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq08", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pc2", "qtype": "purpose",
+      "prompt": "The death of Semmelweis's colleague is mentioned in paragraph 2 in order to -",
+      "options": [
+        "show how dangerous autopsies were for medical students",
+        "explain why the midwives refused to perform autopsies",
+        "prove that childbed fever was caused by germs",
+        "describe the event that led Semmelweis to his explanation"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 2 נאמר: \"A key clue came when a colleague died...\", כלומר מותו של העמית היה הרמז שהוביל את Semmelweis להסבר על חומר מזיק העובר בידיים. לכן (4) נכונה. אפשרות (3) מפתה, אך היא קיצונית ואינה נכונה: חיידקים עדיין לא היו ידועים (\"Germs had not yet been discovered\", פסקה 3), ולכן האירוע לא \"הוכיח\" דבר כזה.",
+      "terms": ["key clue", "autopsy", "reasoned"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq09", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pc2", "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 3 that the fact that germs had not yet been discovered -",
+      "options": [
+        "caused the number of deaths in the first clinic to rise",
+        "made it harder for Semmelweis to convince other doctors",
+        "was the only reason why Semmelweis's ideas were rejected",
+        "led Semmelweis to stop requiring hand washing"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 3 נאמר: \"Germs had not yet been discovered, so there was no accepted theory to explain why washing should help\". מכאן שבהיעדר תאוריה מקובלת היה לו קשה יותר לשכנע את הרופאים, ולכן (2) נכונה. אפשרות (3) מפתה אך קיצונית: הפסקה מונה גם סיבות נוספות, כמו העלבון של הרופאים והתנהגותו של Semmelweis, ולכן זו אינה הסיבה היחידה.",
+      "terms": ["germs", "accepted theory", "rejected"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq10", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pc2", "qtype": "except",
+      "prompt": "Paragraph 3 mentions all of the following as reasons why Semmelweis's ideas were not accepted EXCEPT -",
+      "options": [
+        "the failure of hand washing to reduce deaths",
+        "his angry responses to criticism",
+        "doctors' unwillingness to see themselves as responsible",
+        "his delay in publishing his results"
+      ],
+      "answer": 0,
+      "explanation": "פסקה 3 מונה כסיבות לדחייה את כעסו כלפי המבקרים (\"attacked his critics angrily\"), את העלבון של הרופאים (\"offended by the suggestion\") ואת העיכוב בפרסום (\"slow to publish\"). לעומת זאת, נאמר במפורש: \"Deaths in the doctors' clinic soon fell sharply\", ולכן (1) סותרת את הקטע והיא התשובה. אפשרות (3) עשויה להיראות כפרשנות של הקורא, אך היא מנוסחת מחדש מן המשפט על הרופאים שנעלבו, ולכן מופיעה בקטע.",
+      "terms": ["offended", "critics", "fell sharply"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq11", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pc3", "qtype": "main-idea",
+      "prompt": "The passage mainly discusses -",
+      "options": [
+        "the history of classical economic theory",
+        "the ethical problems of organ donation policies",
+        "methods that companies use to attract new customers",
+        "why pre-selected options influence choices and what this implies"
+      ],
+      "answer": 3,
+      "explanation": "הקטע מראה שברירות מחדל משפיעות מאוד על בחירות (פסקה 2), מסביר מדוע (פסקה 3) ודן במשמעות לגבי מי שקובע אותן (פסקה 4). לכן (4) נכונה. אפשרות (2) מפתה משום שתרומת איברים מוזכרת, אך רק כדוגמה בפסקה 2; היא צרה מדי, והקטע אינו עוסק בבעיות האתיות שלה.",
+      "terms": ["default", "pre-selected", "nudging"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq12", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pc3", "qtype": "detail",
+      "prompt": "According to paragraph 1, classical economic theory would predict that -",
+      "options": [
+        "most people would keep whatever option was pre-selected",
+        "the choice of default would have little effect on people's final decisions",
+        "defaults would lead people to make irrational choices",
+        "employers would avoid enrolling workers automatically"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 1 נאמר שלפי התאוריה הקלאסית \"it should hardly matter which option is pre-selected\", כי כל אדם יבחר את מה שמתאים לו. לכן (2) נכונה. אפשרות (1) מפתה, אך זהו דווקא ממצא הכלכלה ההתנהגותית בפסקה 2, והוא סותר את ניבוי התאוריה הקלאסית.",
+      "terms": ["classical economic theory", "rational", "hardly matter"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq13", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pc3", "qtype": "purpose",
+      "prompt": "The example of organ donation in paragraph 2 is mentioned in order to -",
+      "options": [
+        "show that defaults affect only financial decisions",
+        "criticize countries that require citizens to opt in",
+        "show that the effect of defaults is not limited to retirement savings",
+        "explain why people are reluctant to become organ donors"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 2 מוצגים תחילה מחקרים על חיסכון לפנסיה, ואחר כך נאמר: \"Similar patterns have been reported for organ donation\". הדוגמה נועדה להראות שההשפעה אינה מוגבלת לתחום אחד, ולכן (3) נכונה. אפשרות (1) סותרת את מטרת הדוגמה, שהרי תרומת איברים אינה החלטה כספית. אפשרות (2) אינה נכונה, כי הכותב אינו מבקר אף מדינה.",
+      "terms": ["opt out", "opt in", "consent rates"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq14", "skill": "reading", "type": "reading", "difficulty": 5, "passageId": "pc3", "qtype": "inference",
+      "prompt": "Based on paragraph 3, which of the following would most likely REDUCE the power of a default?",
+      "options": [
+        "Telling people that the default was chosen at random",
+        "Making the process of changing the option longer",
+        "Informing people that experts selected the default",
+        "Presenting the alternative as a loss of something already owned"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 3 נאמר שברירת מחדל נתפסת לעיתים כ-\"implicit recommendation\", כי אנשים מניחים שמי שבחר בה עשה זאת \"for good reasons\". אם ייאמר להם שהיא נבחרה באקראי, הסיבה הזאת תיעלם וכוחה ייחלש, ולכן (1) נכונה. אפשרות (3) מפתה, אך מידע שמומחים בחרו את האפשרות דווקא מחזק את תחושת ההמלצה ולכן מגביר את כוחה של ברירת המחדל.",
+      "terms": ["inertia", "implicit recommendation", "reference point"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq15", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pc3", "qtype": "attitude",
+      "prompt": "The author's attitude toward defaults, as expressed in paragraph 4, can best be described as -",
+      "options": [
+        "enthusiastic support for their use by companies",
+        "complete rejection of their use in public policy",
+        "indifference to the way in which they are chosen",
+        "recognition of their value combined with concern about their misuse"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 4 הכותב מציג את היתרונות (\"can help people act in their own long-term interest\") וגם את הסכנות, כמו שימוש של חברות לטובתן, ומסכם כי השאלה היא \"how to design them responsibly\". זוהי הכרה בערכן לצד דאגה מניצול לרעה, ולכן (4) נכונה. אפשרות (2) קיצונית: הכותב אינו פוסל את ברירות המחדל, ואף קובע: \"the real question is not whether to have them\".",
+      "terms": ["responsibility", "steer", "neutral"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq16", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pc4", "qtype": "main-idea",
+      "prompt": "The main purpose of the passage is to -",
+      "options": [
+        "prove that Whorf's research on the Hopi language was accurate",
+        "argue that people cannot think about ideas they have no words for",
+        "describe how the idea that language affects thought has been refined",
+        "compare the colour vocabulary of Russian and English"
+      ],
+      "answer": 2,
+      "explanation": "הקטע מציג את הגרסה החזקה של Whorf (פסקה 1), את דחייתה (פסקה 2), ואת הגרסה המתונה והמחקרים התומכים בה (פסקאות 3-5). לכן (3) נכונה. אפשרות (4) צרה מדי: ההשוואה בין רוסית לאנגלית היא רק דוגמה בפסקה 3. אפשרות (2) מתארת את הגרסה החזקה, שהכותב מציין כי \"Few researchers today accept\".",
+      "terms": ["linguistic relativity", "determines", "refined"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq17", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pc4", "qtype": "detail",
+      "prompt": "According to paragraph 2, one reason for rejecting the strong version of linguistic relativity is that -",
+      "options": [
+        "people can understand a concept before they have a word for it",
+        "the Hopi language has more words than English",
+        "Whorf never studied any language other than English",
+        "new words are rarely added to languages"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 2 נאמר: \"new words are coined precisely because speakers can grasp concepts before a name for them exists\", כלומר אנשים מבינים מושגים עוד לפני שיש להם מילה, ולכן (1) נכונה. אפשרות (4) סותרת את אותו משפט עצמו, שהרי נאמר בו שמילים חדשות נוצרות.",
+      "terms": ["coined", "grasp", "strong version"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq18", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pc4", "qtype": "reference",
+      "prompt": "In paragraph 3, the word \"they\" (in \"when they are asked\") refers to -",
+      "options": [
+        "shades of blue",
+        "Russian speakers",
+        "English speakers",
+        "experiments"
+      ],
+      "answer": 1,
+      "explanation": "במשפט \"an advantage that disappears when they are asked to perform a task\" מדובר במי שנהנה מהיתרון ומתבקש לבצע משימה, כלומר הדוברים הרוסים שהוזכרו קודם באותו משפט (\"Russian speakers are slightly faster\"). לכן (2) נכונה. אפשרות (1) מפתה משום ש-shades הוא שם עצם ברבים הקרוב יותר במשפט, אך גוונים אינם יכולים \"to perform a task\".",
+      "terms": ["boundary", "verbal memory", "advantage"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq19", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pc4", "qtype": "except",
+      "prompt": "According to paragraphs 3 and 4, all of the following are true EXCEPT -",
+      "options": [
+        "Russian has separate basic words for light and dark blue",
+        "a verbal task can cancel the advantage of Russian speakers",
+        "some languages describe locations by compass directions",
+        "speakers who use compass directions lose their sense of direction indoors"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 4 נאמר שדוברי שפות כאלה עוקבים אחר כיווני המצפן \"with remarkable accuracy, even indoors\", כלומר הם אינם מאבדים את חוש הכיוון בתוך מבנים, ולכן (4) סותרת את הקטע והיא התשובה. אפשרות (2) מפתה משום שהיא נשמעת מפתיעה, אך היא מופיעה בפסקה 3: \"an advantage that disappears\" כאשר מוטלת משימה מילולית.",
+      "terms": ["absolute directions", "compass", "remarkable accuracy"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq20", "skill": "reading", "type": "reading", "difficulty": 5, "passageId": "pc4", "qtype": "inference",
+      "prompt": "By comparing language to \"a set of well-worn paths\" (paragraph 5), the author implies that language -",
+      "options": [
+        "forces speakers to think in only one way",
+        "has no real effect on how people think",
+        "makes some ways of thinking more natural without ruling out others",
+        "changes rapidly as speakers explore new ideas"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 5 נאמר שהשפה \"does not prevent speakers from thinking in other ways, but it may make certain distinctions easier, faster or more habitual\". שבילים well-worn הם שבילים שנוח ללכת בהם, אך אפשר לסטות מהם, ולכן (3) נכונה. אפשרות (1) מפתה, אך היא מתאימה לדימוי שהכותב דוחה במפורש: \"less a prison\". אפשרות (2) קיצונית בכיוון ההפוך, כי השפה כן \"may make certain distinctions easier\".",
+      "terms": ["well-worn", "prison", "habitual"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq21", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pc5", "qtype": "main-idea",
+      "prompt": "The passage mainly discusses -",
+      "options": [
+        "the reasons why smartphones became cheaper",
+        "how the understanding of the digital divide has broadened over time",
+        "the advantages of public computer centres over private devices",
+        "the use of the internet for political participation"
+      ],
+      "answer": 1,
+      "explanation": "הקטע מתאר כיצד המושג התרחב מפער בגישה (פסקה 1) לפער במיומנויות (\"second-level\", פסקה 2) ולפער בתוצאות (\"third-level\", פסקה 3). לכן (2) נכונה. אפשרות (4) צרה מדי: השתתפות פוליטית מוזכרת רק כדוגמה אחת בפסקה 3.",
+      "terms": ["digital divide", "access", "outcomes"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq22", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pc5", "qtype": "detail",
+      "prompt": "According to paragraph 2, the \"second-level\" divide refers to differences in -",
+      "options": [
+        "the price of digital devices",
+        "the speed of internet connections",
+        "the benefits people gain from being online",
+        "how skilfully and for what purposes people use technology"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 2 נאמר שהפער מהרמה השנייה עוסק ב-\"differences in skills and patterns of use\", כלומר במיומנות ובמטרות השימוש, ולכן (4) נכונה. אפשרות (3) מפתה, אך היא מתארת את הפער מהרמה השלישית, שבו עוסקת פסקה 3 (\"which concerns outcomes\"), ולכן זו פסקה אחרת.",
+      "terms": ["second-level", "skills", "patterns of use"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq23", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pc5", "qtype": "vocabulary",
+      "prompt": "The word \"convert\" in paragraph 3 is closest in meaning to -",
+      "options": [
+        "turn",
+        "persuade",
+        "hide",
+        "limit"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 3 נאמר שאנשים מבוססים \"convert their internet use into further advantages\", כלומר הופכים את השימוש באינטרנט ליתרונות נוספים; convert into פירושו turn into, ולכן (1) נכונה. אפשרות (2) persuade היא מלכודת של משמעות אחרת של המילה (לשכנע או להמיר דת), שאינה מתאימה להקשר.",
+      "terms": ["convert", "further advantages"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq24", "skill": "reading", "type": "reading", "difficulty": 5, "passageId": "pc5", "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 3 that expanding internet access -",
+      "options": [
+        "always reduces the gap between rich and poor",
+        "has no effect on people's income or health",
+        "might benefit advantaged groups more than disadvantaged ones",
+        "is the main cause of social inequality"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 3 נאמר שבעלי יתרונות ממירים את השימוש ביתרונות \"more effectively than others do\", ולכן התפשטות הטכנולוגיה \"may... widen existing inequalities\". מכאן שהרחבת הגישה עשויה להועיל יותר לקבוצות המבוססות, ולכן (3) נכונה. אפשרות (4) קיצונית: הכותב אומר רק שהטכנולוגיה עלולה להרחיב פערים קיימים, ולא שהיא הגורם העיקרי לאי-השוויון.",
+      "terms": ["widen", "inequalities", "under certain conditions"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq25", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pc5", "qtype": "attitude",
+      "prompt": "The author's attitude toward policies that focus only on distributing devices can best be described as -",
+      "options": [
+        "critical, since such policies are needed but not enough",
+        "enthusiastic, since such policies have closed the divide",
+        "neutral, since the author does not evaluate such policies",
+        "completely dismissive, since devices are of no use"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 4 הכותב קובע: \"Distributing devices remains necessary, but it is clearly insufficient\", ומכנה את ההיסטוריה \"a cautionary tale about the limits of purely technical solutions\". זוהי ביקורת מאוזנת, ולכן (1) נכונה. אפשרות (4) קיצונית: הכותב אינו פוסל את חלוקת המכשירים, שהרי לדבריו היא \"remains necessary\".",
+      "terms": ["insufficient", "cautionary tale", "technical solutions"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq26", "skill": "reading", "type": "reading", "difficulty": 5, "passageId": "pc6", "qtype": "main-idea",
+      "prompt": "The passage is mainly concerned with -",
+      "options": [
+        "demonstrating that close friends are of little value in times of crisis",
+        "describing Granovetter's methods for studying online networks",
+        "presenting an influential theory about acquaintances and later refinements of it",
+        "explaining how professionals in American suburbs find jobs"
+      ],
+      "answer": 2,
+      "explanation": "פסקאות 1-2 מציגות את טענתו של Granovetter על ערכם של קשרים חלשים, פסקה 3 מתארת כיצד מחקרים מאוחרים \"both corroborated and qualified\" אותה, ופסקה 4 מסבירה את השפעתה. לכן (3) נכונה. אפשרות (4) צרה מדי: המחקר על מציאת עבודה בפרבר אמריקני הוא רק עדות אחת בפסקה 2.",
+      "terms": ["weak ties", "strong ties", "corroborated", "qualified"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq27", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pc6", "qtype": "detail",
+      "prompt": "According to paragraph 2, information shared among close friends tends to be of limited value because -",
+      "options": [
+        "close friends rarely discuss professional matters",
+        "members of the same circle usually already know the same things",
+        "close friends are often unwilling to share opportunities",
+        "such information is usually inaccurate"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 2 נאמר שחברים קרובים מכירים זה את זה, ולכן המידע ביניהם \"largely redundant, since whatever one member knows, the others are likely to have heard already\". לכן (2) נכונה. אפשרות (3) מפתה, אך חוסר רצון להעביר הזדמנויות מוזכר בפסקה 3 ובהקשר של זרים גמורים (\"a total stranger has little incentive\"), ולא של חברים קרובים.",
+      "terms": ["redundant", "circles", "bridges"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq28", "skill": "reading", "type": "reading", "difficulty": 5, "passageId": "pc6", "qtype": "vocabulary",
+      "prompt": "The word \"tenuous\" in paragraph 3 is closest in meaning to -",
+      "options": [
+        "valuable",
+        "recent",
+        "hostile",
+        "slight"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 3 מוצגת השוואה בין קשרים \"moderately weak\" לבין קשרים \"extremely tenuous\", ומיד מוסבר שמדובר ב-\"a total stranger\". כלומר tenuous פירושה חלש או קלוש, ולכן (4) slight נכונה. אפשרות (1) valuable מפתה משום שהפסקה עוסקת בשאלה אילו קשרים מועילים, אך נאמר בה שקשרים כאלה דווקא מועילים פחות.",
+      "terms": ["tenuous", "moderately weak", "incentive"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq29", "skill": "reading", "type": "reading", "difficulty": 5, "passageId": "pc6", "qtype": "except",
+      "prompt": "Paragraph 3 mentions all of the following as qualifications of the original thesis EXCEPT that -",
+      "options": [
+        "acquaintances rarely belong to different social clusters",
+        "extremely distant contacts may be less helpful than moderately weak ones",
+        "people whose acquaintances are poorly connected may benefit less",
+        "strong ties remain more important for emotional support"
+      ],
+      "answer": 0,
+      "explanation": "פסקה 3 מציינת שקשרים חלשים מאוד מועילים פחות ממתונים, שמי שמכריו \"poorly connected\" מרוויח פחות, ושקשרים חזקים \"retain their primacy\" בתמיכה רגשית. הטענה באפשרות (1) אינה מופיעה בפסקה ואף סותרת את פסקה 2: \"Acquaintances... frequently belong to different social clusters\", ולכן היא התשובה. אפשרות (2) עשויה להיראות כתמיכה בתזה, אך היא מוצגת בפסקה 3 כהסתייגות ממנה (\"though some suggest\"), ולכן אינה התשובה.",
+      "terms": ["qualification", "unevenly distributed", "primacy"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq30", "skill": "reading", "type": "reading", "difficulty": 5, "passageId": "pc6", "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 4 that the author regards Granovetter's most lasting contribution as -",
+      "options": [
+        "his precise data about how people find jobs",
+        "a change in the way social scientists study relationships",
+        "his criticism of research in epidemiology and marketing",
+        "the finding that strong ties are of no importance"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 4 נאמר שערכו של הטיעון נובע \"less in any single empirical finding than in the conceptual shift it encouraged\", כלומר במעבר מתכונות של יחידים אל מבנה הקשרים ביניהם. מכאן שהתרומה המתמשכת היא שינוי בדרך החקירה של קשרים חברתיים, ולכן (2) נכונה. אפשרות (1) מפתה, אך היא סותרת את המשפט, שלפיו התרומה אינה טמונה בממצא אמפירי מסוים.",
+      "terms": ["conceptual shift", "architecture", "network analysis"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq31", "skill": "reading", "type": "reading", "difficulty": 5, "passageId": "pc7", "qtype": "main-idea",
+      "prompt": "The main purpose of the passage is to -",
+      "options": [
+        "explain how Carol Dweck first developed the concept of a growth mindset",
+        "argue that mindset interventions should be removed from schools",
+        "describe how teachers can design effective classroom materials",
+        "assess the evidence for an educational idea and the debate it has generated"
+      ],
+      "answer": 3,
+      "explanation": "הקטע מציג את רעיון ה-growth mindset (פסקה 1), את התפשטותו (פסקה 2), את הוויכוח על הראיות (פסקה 3) ומסקנה זהירה (פסקה 4). לכן (4) נכונה. אפשרות (2) קיצונית: הכותב אינו קורא להוציא את התכניות מבתי הספר, אלא רואה בהן \"a useful ingredient\".",
+      "terms": ["growth mindset", "intervention", "evidence"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq32", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pc7", "qtype": "detail",
+      "prompt": "According to paragraph 1, students with a growth mindset tend to -",
+      "options": [
+        "view failure as a source of information",
+        "believe that intelligence cannot be changed",
+        "avoid difficult tasks in order to protect their image",
+        "need less guidance from their teachers"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 1 נאמר שתלמידים כאלה מתאפיינים ב-\"interpreting failure as information rather than as an indictment of their ability\", ולכן (1) נכונה. אפשרות (2) מתארת דווקא את התלמידים שרואים באינטליגנציה \"a fixed endowment\", ולכן היא סותרת את התיאור.",
+      "terms": ["resilient", "setbacks", "indictment", "endowment"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq33", "skill": "reading", "type": "reading", "difficulty": 5, "passageId": "pc7", "qtype": "purpose",
+      "prompt": "The national experiment described in paragraph 3 is mentioned in order to -",
+      "options": [
+        "show that mindset interventions have no effect at all",
+        "prove that the original claims about mindset were fully justified",
+        "illustrate the claim that average results may hide differences between groups",
+        "demonstrate that online programmes are cheaper than classroom ones"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 3 התומכים טוענים ש-\"averages may obscure meaningful heterogeneity\", ומיד מובא הניסוי הארצי שבו השיפור היה \"concentrated chiefly among lower-achieving students\", כלומר דוגמה לכך שהממוצע מסתיר הבדלים בין קבוצות. לכן (3) נכונה. אפשרות (2) קיצונית: הניסוי מצא שיפור קטן בלבד, והמבקרים טוענים שהוא אינו מצדיק את \"the sweeping claims\".",
+      "terms": ["obscure", "heterogeneity", "magnitude"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq34", "skill": "reading", "type": "reading", "difficulty": 5, "passageId": "pc7", "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 4 that a \"false growth mindset\" would most likely be shown by a teacher who -",
+      "options": [
+        "gives students challenging tasks and teaches them new strategies",
+        "praises students for trying hard without showing them how to improve",
+        "penalizes students for making mistakes",
+        "refuses to praise students' effort under any circumstances"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 4 מוגדר false growth mindset כמצב שבו \"praising effort becomes a substitute for helping students develop better strategies\". מורה המשבח מאמץ בלי ללמד כיצד להשתפר מתאים לכך, ולכן (2) נכונה. אפשרות (3) מפתה משום שענישה על טעויות מוזכרת באותה פסקה, אך היא מתארת סביבה כיתתית בעייתית באופן כללי ולא את המושג עצמו.",
+      "terms": ["false growth mindset", "substitute", "penalized"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq35", "skill": "reading", "type": "reading", "difficulty": 5, "passageId": "pc7", "qtype": "attitude",
+      "prompt": "The author's attitude toward mindset interventions can best be described as -",
+      "options": [
+        "dismissive, because they have been shown to have no effect",
+        "uncritically enthusiastic, because they are cheap and easy to scale",
+        "indifferent, because the author presents only other people's views",
+        "cautiously positive, because they may help if expectations are realistic"
+      ],
+      "answer": 3,
+      "explanation": "הכותב מכיר בכך שהתכניות \"may be a useful ingredient\", אך מסייג זאת ב-\"provided that expectations remain realistic\" ומבקר את הפישוטים שבפסקה 2. זוהי עמדה חיובית זהירה, ולכן (4) נכונה. אפשרות (1) מפתה בגלל הביקורת בפסקאות 2-3, אך היא קיצונית: הכותב אינו מבטל את הרעיון כליל, ובפסקה 3 נאמר שההשפעות \"not trivial\".",
+      "terms": ["nuanced", "defensible", "realistic"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq36", "skill": "reading", "type": "reading", "difficulty": 5, "passageId": "pc8", "qtype": "main-idea",
+      "prompt": "The passage is mainly concerned with -",
+      "options": [
+        "how an explanation for the rise in allergies has been revised over time",
+        "the genetic causes of allergic disorders",
+        "the dangers of excessive handwashing",
+        "the differences between life on farms and life in cities"
+      ],
+      "answer": 0,
+      "explanation": "הקטע מתאר את ההסבר המקורי של Strachan (פסקה 1), את הבעייתיות שבשמו (פסקה 2), את ניסוחו מחדש כ-\"old friends\" hypothesis (פסקה 3) ואת ההשלכות (פסקה 4). לכן (1) נכונה. אפשרות (4) צרה מדי: ההשוואה בין ילדי חוות לילדי ערים היא רק ראיה אחת בסוף פסקה 3. אפשרות (3) סותרת את פסקה 4, שבה נאמר כי רחיצת ידיים \"remain essential\".",
+      "terms": ["hygiene hypothesis", "reformulated", "allergy"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq37", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pc8", "qtype": "detail",
+      "prompt": "According to paragraph 1, researchers looked for environmental causes of the rise in allergies because -",
+      "options": [
+        "Strachan proved that infections cause allergy",
+        "allergic disorders are more common in larger families",
+        "genetic change could not occur quickly enough to explain the increase",
+        "children in industrialized countries suffer from more infections"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 1 נאמר: \"genetic change within a few generations is far too slow to account for so rapid a shift\", ולכן חיפשו גורמים סביבתיים, וזו אפשרות (3). אפשרות (2) מפתה משום שהיא מתייחסת לתצפית של Strachan, אך היא סותרת אותה: ילדים ממשפחות גדולות היו דווקא \"less prone to hay fever\".",
+      "terms": ["prevalence", "account for", "prone"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq38", "skill": "reading", "type": "reading", "difficulty": 5, "passageId": "pc8", "qtype": "attitude",
+      "prompt": "The author's attitude toward the term \"hygiene hypothesis\" (paragraph 2) is best described as -",
+      "options": [
+        "approving, because it accurately describes the role of cleanliness",
+        "critical, because it may lead people to draw wrong conclusions",
+        "neutral, because the author does not evaluate the term",
+        "hostile, because the author believes Strachan's observation was false"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 2 הכותב קובע שהשם \"proved both memorable and, in certain respects, misleading\", משום שהוא \"invited the inference\" שניקיון מזיק. זוהי עמדה ביקורתית כלפי המונח, ולכן (2) נכונה. אפשרות (4) קיצונית: הכותב מבקר את השם, אך אינו טוען שהתצפית של Strachan שגויה; היא מוצגת כבסיס לניסוח המחודש בפסקה 3.",
+      "terms": ["misleading", "culprit", "inference"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq39", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pc8", "qtype": "reference",
+      "prompt": "In paragraph 3, the word \"former\" refers to -",
+      "options": [
+        "urban children",
+        "studies of allergy",
+        "rates of allergy",
+        "children raised on traditional farms"
+      ],
+      "answer": 3,
+      "explanation": "במשפט \"Studies comparing children raised on traditional farms with their urban counterparts... have generally found lower rates of allergy among the former\" המילה former מתייחסת לראשון מבין שני הדברים שהוזכרו, כלומר לילדים שגדלו בחוות, ולכן (4) נכונה. אפשרות (1) מפתה, אך ילדי הערים הם the latter, השני בזוג.",
+      "terms": ["former", "counterparts"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rcq40", "skill": "reading", "type": "reading", "difficulty": 5, "passageId": "pc8", "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 3 that, according to the \"old friends\" hypothesis, the frequent use of antibiotics might -",
+      "options": [
+        "help educate the immune system to tolerate harmless substances",
+        "protect children against hay fever",
+        "contribute to a higher risk of allergy",
+        "increase contact with beneficial microorganisms"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 3 נאמר שמיקרואורגניזמים \"help 'educate' the developing immune system\", ושגורמים מודרניים, ובהם \"the frequent use of antibiotics, may limit this exposure\". מכאן שלפי ההשערה שימוש תכוף באנטיביוטיקה עלול להגביר את הסיכון לאלרגיה, ולכן (3) נכונה. אפשרות (4) מפתה, אך היא הפוכה לנאמר: האנטיביוטיקה מצמצמת את המגע עם המיקרואורגניזמים ואינה מגבירה אותו.",
+      "terms": ["microorganisms", "co-evolved", "tolerate", "antibiotics"],
+      "source": "URI Learning original practice content"
+    }
+  ]
+}

@@ -1,0 +1,2702 @@
+[
+  {
+    "id": "r2b001",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Because bats use echoes to locate insects in the dark, they can hunt successfully even on nights when there is no moonlight at all.",
+    "options": [
+      "Bats rely on echoes to find insects because they usually hunt on nights when there is no moonlight at all.",
+      "Although bats use echoes to locate insects in the dark, they cannot hunt successfully on nights without any moonlight.",
+      "Since bats find insects by means of echoes, they hunt more successfully on moonless nights than on bright ones.",
+      "Even when the moon is completely absent, bats are able to catch insects effectively, since they find their prey by means of echoes."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שמכיוון שעטלפים מאתרים חרקים באמצעות הדים, הם מצליחים לצוד גם בלילות שאין בהם אור ירח כלל. הרכיבים המרכזיים: סיבה (שימוש בהדים), תוצאה (ציד מוצלח) והדגשה (even – גם בחושך מוחלט). תשובה (4) מקדימה את התוצאה ומציגה את הסיבה בעזרת since, ושומרת על כל הרכיבים. (1) הופכת את הסיבה והתוצאה – הציד בלילות חשוכים הוא שגורם לשימוש בהדים; (2) טוענת שהעטלפים אינם מצליחים לצוד בלילות כאלה, בניגוד למקור; (3) מוסיפה השוואה שאינה במקור – שהציד מוצלח יותר דווקא בלילות ללא ירח.",
+    "traps": [
+      "היפוך סיבה ותוצאה",
+      "היפוך שלילה",
+      "הוספת מידע",
+      "—"
+    ],
+    "terms": [
+      "because → since",
+      "even on nights",
+      "locate = find"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b002",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Vaccines protect people by training the immune system to recognize a specific germ before the person is ever exposed to it.",
+    "options": [
+      "Vaccines protect people by training the immune system to recognize a specific germ after the person has already been infected by it.",
+      "Vaccines protect people by training the immune system to recognize a wide range of germs before any exposure to them occurs.",
+      "Vaccines may protect some people if their immune system happens to recognize a specific germ before they are exposed to it.",
+      "The protection that vaccines offer comes from teaching the body's defenses to identify a particular germ in advance of any contact with it."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שחיסונים מגינים על אנשים בכך שהם מלמדים את מערכת החיסון לזהות חיידק מסוים עוד לפני שהאדם נחשף אליו. הרכיבים: הדרך (אימון מערכת החיסון), המושא (חיידק ספציפי אחד) והזמן (before – לפני כל חשיפה). תשובה (4) הופכת את הפועל לשם עצם (protection) ומחליפה מילים במילים נרדפות (identify, in advance of), בלי לשנות דבר. (1) משנה את הזמן – הזיהוי מתרחש אחרי ההדבקה; (2) הופכת חיידק מסוים למגוון רחב של חיידקים; (3) מוסיפה תנאי וספק (may, if… happens to) במקום קביעה ודאית.",
+    "traps": [
+      "שינוי זמן",
+      "שינוי מידה או כמות",
+      "שינוי תנאי או ודאות",
+      "—"
+    ],
+    "terms": [
+      "before … ever exposed",
+      "specific",
+      "recognize = identify"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b003",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "During photosynthesis, green plants use energy from sunlight to turn carbon dioxide and water into sugar, releasing oxygen as a by-product.",
+    "options": [
+      "During photosynthesis, green plants use energy from sunlight to turn oxygen and water into sugar, releasing carbon dioxide as a by-product.",
+      "During photosynthesis, green plants use energy from sunlight to turn carbon dioxide and water into sugar, which they then store mainly in their roots.",
+      "In the process of photosynthesis, sugar is produced by green plants from water and carbon dioxide with the help of solar energy, and oxygen is given off along the way.",
+      "During photosynthesis, green plants turn carbon dioxide and water into sugar and oxygen without needing any outside source of energy."
+    ],
+    "answer": 2,
+    "explanation": "המשפט מתאר את הפוטוסינתזה: צמחים ירוקים משתמשים באנרגיית השמש כדי להפוך פחמן דו-חמצני ומים לסוכר, ומשחררים חמצן כתוצר לוואי. הרכיבים: מקור האנרגיה (אור השמש), חומרי המוצא (CO2 ומים), התוצר (סוכר) ותוצר הלוואי (חמצן). תשובה (3) עוברת לסביל (sugar is produced) ומשתמשת בצירופים נרדפים (solar energy, given off), ושומרת על כל הרכיבים. (1) מחליפה את תפקידי החמצן והפחמן הדו-חמצני; (2) מוסיפה מידע על אחסון הסוכר בשורשים שאינו במקור; (4) משמיטה את אנרגיית השמש ואף טוענת שאין צורך באנרגיה חיצונית.",
+    "traps": [
+      "החלפת נושא או תפקידים",
+      "הוספת מידע",
+      "—",
+      "השמטת מידע מרכזי"
+    ],
+    "terms": [
+      "by-product",
+      "turn … into",
+      "passive voice"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b004",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Most earthquakes occur along the boundaries of tectonic plates, where huge sections of the Earth's crust grind past or push against each other.",
+    "options": [
+      "Every earthquake takes place along a plate boundary, where huge sections of the Earth's crust grind past or push against each other.",
+      "The majority of earthquakes take place at the edges of tectonic plates, where enormous pieces of the Earth's crust rub alongside or press into one another.",
+      "Huge sections of the Earth's crust grind past each other along plate boundaries because earthquakes occur there.",
+      "Most earthquakes occurred along plate boundaries in the distant past, when sections of the crust used to grind against each other."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר שרוב רעידות האדמה מתרחשות לאורך גבולות הלוחות הטקטוניים, במקום שבו חלקים עצומים של קרום כדור הארץ מתחככים זה בזה או נדחפים זה אל זה. הרכיבים: כמות (most – רוב, לא כולן), מיקום (גבולות הלוחות) והסבר (תנועת הקרום). תשובה (2) מחליפה כל רכיב במילה נרדפת (the majority, edges, rub, press) ושומרת על המשמעות. (1) הופכת את 'רוב' ל'כל' רעידות האדמה; (3) הופכת סיבה ותוצאה – הרעידות הן שגורמות לתנועת הקרום; (4) מעבירה את התופעה לעבר הרחוק, בעוד שבמקור מדובר בתופעה הנמשכת גם היום.",
+    "traps": [
+      "שינוי מידה או כמות",
+      "—",
+      "היפוך סיבה ותוצאה",
+      "שינוי זמן"
+    ],
+    "terms": [
+      "most → the majority",
+      "boundaries = edges",
+      "where"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b005",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Antibiotics are effective against bacterial infections, but they have no effect on illnesses caused by viruses, such as the common cold.",
+    "options": [
+      "Antibiotics are effective against both bacterial infections and illnesses caused by viruses, such as the common cold.",
+      "Antibodies are effective against bacterial infections, but they have no effect on illnesses caused by viruses, such as the common cold.",
+      "Antibiotics are effective against viral infections, but they have no effect on illnesses caused by bacteria, such as the common cold.",
+      "While bacterial infections can be treated successfully with antibiotics, these drugs are useless against viral diseases like the common cold."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שאנטיביוטיקה יעילה נגד זיהומים חיידקיים אך אינה משפיעה כלל על מחלות שנגרמות על ידי נגיפים, כמו הצטננות. הרכיבים: יעילות נגד חיידקים, חוסר השפעה על נגיפים, ודוגמה (הצטננות). תשובה (4) פותחת ב-While, עוברת לסביל (can be treated) ומחליפה את no effect ב-useless, והמשמעות זהה. (1) מבטלת את השלילה וטוענת שהאנטיביוטיקה יעילה גם נגד נגיפים; (2) מחליפה את antibiotics במילה הדומה antibodies (נוגדנים), שמשמעותה שונה; (3) מחליפה בין התפקידים של חיידקים ונגיפים.",
+    "traps": [
+      "היפוך שלילה",
+      "מלכודת מילה דומה",
+      "החלפת נושא או תפקידים",
+      "—"
+    ],
+    "terms": [
+      "have no effect on",
+      "useless",
+      "antibiotics vs. antibodies"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b006",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "When ocean water becomes too warm, corals expel the tiny algae living in their tissues and, as a result, turn white.",
+    "options": [
+      "When corals turn white, they expel the tiny algae living in their tissues, and the ocean water around them becomes too warm.",
+      "When ocean water becomes too warm, corals simply turn white.",
+      "When ocean water becomes too warm, corals expel the tiny algae living in their tissues, turn white and die within a few days.",
+      "Excessively high sea temperatures cause corals to eject the microscopic algae that inhabit their tissues, which leads to the corals losing their color."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שכאשר מי האוקיינוס מתחממים יותר מדי, האלמוגים פולטים את האצות הזעירות שחיות ברקמותיהם, וכתוצאה מכך הם מלבינים. הרכיבים: הגורם (חימום המים), התהליך (פליטת האצות) והתוצאה (הלבנה). תשובה (4) מנסחת את הקשר במבנה cause … to ומחליפה מילים (eject, inhabit, losing their color), ושומרת על שרשרת הסיבה והתוצאה. (1) הופכת את הסדר – ההלבנה היא שגורמת להתחממות המים; (2) משמיטה את פליטת האצות, שהיא לב התהליך; (3) מוסיפה מידע שאינו במקור – שהאלמוגים מתים בתוך ימים ספורים.",
+    "traps": [
+      "היפוך סיבה ותוצאה",
+      "השמטת מידע מרכזי",
+      "הוספת מידע",
+      "—"
+    ],
+    "terms": [
+      "expel = eject",
+      "as a result",
+      "too warm"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b007",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Sound cannot travel through the vacuum of space, because it needs a medium such as air or water to carry its vibrations.",
+    "options": [
+      "Sound can travel through the vacuum of space, although it usually needs a medium such as air or water to carry its vibrations.",
+      "Since its vibrations must be transmitted by a substance like air or water, sound is unable to move across empty space.",
+      "Sound can travel only a short distance through space, because there is little air or water there to carry its vibrations.",
+      "Sound cannot travel through the vacuum of space because it needs a medium such as air or water, which is also why light cannot cross space."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר שקול אינו יכול לעבור בריק של החלל, משום שהוא זקוק לתווך כמו אוויר או מים שיישא את תנודותיו. הרכיבים: שלילה מוחלטת (cannot), הסיבה (צורך בתווך) ודוגמאות לתווך. תשובה (2) מקדימה את הסיבה בעזרת Since ומחליפה medium ב-substance ו-vacuum ב-empty space, בלי שינוי משמעות. (1) מבטלת את השלילה וטוענת שקול כן עובר בחלל; (3) משנה את המידה – הקול עובר מרחק קצר במקום שאינו עובר כלל; (4) מוסיפה טענה על אור שאינה מופיעה במקור (ואף שגויה).",
+    "traps": [
+      "היפוך שלילה",
+      "—",
+      "שינוי מידה או כמות",
+      "הוספת מידע"
+    ],
+    "terms": [
+      "medium",
+      "vacuum = empty space",
+      "cannot → unable"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b008",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Over the past century, many mountain glaciers have shrunk considerably, largely as a result of rising average temperatures around the world.",
+    "options": [
+      "In the coming century, many mountain glaciers will shrink considerably, largely as a result of rising average temperatures around the world.",
+      "Over the past century, many mountain glaciers have shrunk considerably, entirely as a result of rising average temperatures around the world.",
+      "Over the past century, the considerable shrinking of mountain glaciers has been the main cause of rising average temperatures around the world.",
+      "Global warming is mainly responsible for the significant shrinking that numerous mountain glaciers have undergone during the last hundred years."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שבמאה האחרונה קרחוני הרים רבים הצטמקו במידה ניכרת, בעיקר בגלל עליית הטמפרטורות הממוצעות בעולם. הרכיבים: זמן (המאה האחרונה), כמות (many), סיבה עיקרית אך לא בלעדית (largely). תשובה (4) הופכת את הסיבה לנושא המשפט (Global warming is mainly responsible) ושומרת על mainly = largely ועל הזמן. (1) מעבירה את התהליך לעתיד; (2) משנה את largely ל-entirely, כלומר הופכת סיבה עיקרית לסיבה בלעדית; (3) הופכת סיבה ותוצאה – הצטמקות הקרחונים היא שגורמת להתחממות.",
+    "traps": [
+      "שינוי זמן",
+      "שינוי מידה או כמות",
+      "היפוך סיבה ותוצאה",
+      "—"
+    ],
+    "terms": [
+      "largely",
+      "as a result of",
+      "shrink → shrinking"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b009",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Penicillin, the first widely used antibiotic, was discovered by accident when Alexander Fleming noticed that a mould had killed bacteria in a dish.",
+    "options": [
+      "Penicillin, the first widely used antibiotic, was discovered by accident when Alexander Fleming noticed that bacteria had killed a mould in a dish.",
+      "Penicillin, the first widely used antibiotic, was discovered by accident when Fleming noticed a mould killing bacteria in a dish he had left near an open window.",
+      "Penicillin, the first widely used antibiotic, was discovered when Alexander Fleming suggested that a mould might be able to kill bacteria in a dish.",
+      "Alexander Fleming came upon penicillin, the earliest antibiotic to be used on a large scale, unintentionally, after observing that bacteria in a dish had been destroyed by a mould."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שהפניצילין, האנטיביוטיקה הראשונה שנעשה בה שימוש נרחב, התגלה במקרה כשאלכסנדר פלמינג הבחין שעובש המית חיידקים בצלחת. הרכיבים: מעמד הפניצילין, אופן הגילוי (by accident) והתצפית (העובש הוא שהמית את החיידקים). תשובה (4) הופכת את פלמינג לנושא, מחליפה by accident ב-unintentionally ומשתמשת בסביל (had been destroyed by a mould), והמשמעות נשמרת. (1) מחליפה את התפקידים – החיידקים המיתו את העובש; (2) מוסיפה פרט על חלון פתוח שאינו במקור; (3) הופכת תצפית ודאית להשערה (suggested, might) ומשמיטה את המקריות.",
+    "traps": [
+      "החלפת נושא או תפקידים",
+      "הוספת מידע",
+      "שינוי תנאי או ודאות",
+      "—"
+    ],
+    "terms": [
+      "by accident = unintentionally",
+      "noticed = observed",
+      "passive voice"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b010",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Bees play a vital role in agriculture, since many crops depend on them to carry pollen from one flower to another.",
+    "options": [
+      "Bees play a vital role in agriculture, since all crops depend on them to carry pollen from one flower to another.",
+      "Because numerous crops rely on bees to transfer pollen between flowers, these insects are essential to farming.",
+      "Many crops depend on bees to carry pollen from flower to flower because bees play a vital role in agriculture.",
+      "Bees play a vital role in agriculture, since they depend on many crops to carry pollen from one flower to another."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר שלדבורים תפקיד חיוני בחקלאות, משום שגידולים רבים תלויים בהן להעברת אבקה מפרח לפרח. הרכיבים: הטענה (תפקיד חיוני), הסיבה (תלות של גידולים רבים בדבורים) והכמות (many). תשובה (2) מקדימה את הסיבה, מחליפה depend on ב-rely on ו-vital ב-essential, ושומרת על הכול. (1) משנה את הכמות מ'רבים' ל'כל' הגידולים; (3) הופכת את הסיבה והתוצאה – החשיבות לחקלאות היא שגורמת לתלות; (4) מחליפה את התפקידים – הדבורים תלויות בגידולים ולא להפך.",
+    "traps": [
+      "שינוי מידה או כמות",
+      "—",
+      "היפוך סיבה ותוצאה",
+      "החלפת נושא או תפקידים"
+    ],
+    "terms": [
+      "vital = essential",
+      "depend on = rely on",
+      "since"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b011",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Volcanic eruptions can temporarily cool the planet, because the ash and gases they release block part of the sunlight reaching the surface.",
+    "options": [
+      "Volcanic eruptions can permanently cool the planet, because the ash and gases they release block part of the sunlight reaching the surface.",
+      "Volcanic eruptions can temporarily cool the planet, because the ash and gases they release block all of the sunlight reaching the surface.",
+      "The ash and gases emitted by volcanoes may lower global temperatures for a while by preventing some of the sun's rays from reaching the ground.",
+      "Volcanoes release ash and gases because the planet cools temporarily whenever part of the sunlight is blocked."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שהתפרצויות געשיות עשויות לקרר את כדור הארץ באופן זמני, משום שהאפר והגזים שהן פולטות חוסמים חלק מקרינת השמש. הרכיבים: אפשרות (can), משך (temporarily), מנגנון (חסימה) וכמות (part of). תשובה (3) הופכת את האפר והגזים לנושא ומחליפה temporarily ב-for a while ו-part ב-some, בלי שינוי משמעות. (1) משנה את משך ההשפעה לקבוע (permanently); (2) משנה את הכמות – כל אור השמש נחסם; (4) הופכת את הקשר הסיבתי – הקירור הוא שגורם להתפרצות.",
+    "traps": [
+      "שינוי זמן",
+      "שינוי מידה או כמות",
+      "—",
+      "היפוך סיבה ותוצאה"
+    ],
+    "terms": [
+      "temporarily = for a while",
+      "block",
+      "part of = some of"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b012",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Malaria is not passed directly from one person to another; instead, it is spread by the bites of infected mosquitoes.",
+    "options": [
+      "Rather than being transmitted straight between people, malaria reaches humans when they are bitten by mosquitoes that carry the disease.",
+      "Malaria is passed directly from one person to another, as well as through the bites of infected mosquitoes.",
+      "Malaria is not passed directly from one person to another.",
+      "Malaria is probably not passed directly between people; it may instead be spread by the bites of infected mosquitoes."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שמלריה אינה עוברת ישירות מאדם לאדם, אלא מופצת באמצעות עקיצות של יתושים נגועים. הרכיבים: שלילת הדבקה ישירה, החלופה (instead) ודרך ההפצה (עקיצת יתושים). תשובה (1) ממירה את not … instead במבנה Rather than ומחליפה passed ב-transmitted, והמשמעות זהה. (2) מבטלת את השלילה וטוענת שהמחלה כן עוברת ישירות בין בני אדם; (3) משמיטה את דרך ההפצה – היתושים – שהיא מידע מרכזי; (4) מוסיפה הסתייגות (probably, may) והופכת עובדה ודאית להשערה.",
+    "traps": [
+      "—",
+      "היפוך שלילה",
+      "השמטת מידע מרכזי",
+      "שינוי תנאי או ודאות"
+    ],
+    "terms": [
+      "not … instead",
+      "rather than",
+      "pass = transmit"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b013",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "The tides in the oceans are caused mainly by the gravitational pull of the Moon, with the Sun having a smaller effect.",
+    "options": [
+      "The tides in the oceans are caused mainly by the gravitational pull of the Sun, with the Moon having a smaller effect.",
+      "The ocean tides are caused entirely by the Moon's gravitational pull, and the Sun has no effect on them at all.",
+      "The tides were once caused mainly by the Moon, but today the Sun has a greater effect on them.",
+      "Although the Sun also influences ocean tides, it is chiefly the Moon's gravity that produces them."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שהגאות והשפל באוקיינוסים נגרמים בעיקר בגלל משיכת הכבידה של הירח, ולשמש השפעה קטנה יותר. הרכיבים: הגורם העיקרי (הירח), הגורם המשני (השמש) והמידה (mainly, smaller). תשובה (4) משתמשת במבנה ויתור (Although) ובמשפט מודגש (it is … that) ושומרת על היחס בין שני הגורמים. (1) מחליפה בין תפקידי הירח והשמש; (2) משנה את המידה – הירח הוא הגורם היחיד ולשמש אין השפעה; (3) מוסיפה שינוי לאורך זמן שאינו קיים במקור.",
+    "traps": [
+      "החלפת נושא או תפקידים",
+      "שינוי מידה או כמות",
+      "שינוי זמן",
+      "—"
+    ],
+    "terms": [
+      "mainly = chiefly",
+      "cleft sentence",
+      "smaller effect"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b014",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "By counting the rings in a tree trunk, scientists can estimate the age of the tree, since one ring usually forms each year.",
+    "options": [
+      "By counting the rings in a tree trunk, scientists can determine the exact age of any tree, since one ring always forms each year.",
+      "Since scientists count the rings in tree trunks, one new ring forms in each tree every year.",
+      "Because a single ring is generally added to a tree's trunk annually, researchers are able to work out roughly how old the tree is by counting them.",
+      "By counting the rings in a tree trunk, scientists can estimate the age of the tree, since several rings usually form each year."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שבאמצעות ספירת הטבעות בגזע עץ מדענים יכולים להעריך את גילו, משום שבדרך כלל נוצרת טבעת אחת בכל שנה. הרכיבים: השיטה (ספירה), אופי התוצאה (הערכה, estimate), הכמות (טבעת אחת לשנה) וההסתייגות (usually). תשובה (3) מקדימה את הסיבה ומחליפה מילים (generally, annually, roughly), ושומרת גם על ההסתייגויות. (1) הופכת הערכה לקביעה מדויקת ו-usually ל-always; (2) הופכת את הסיבה והתוצאה – הספירה כביכול גורמת להיווצרות הטבעות; (4) משנה את הכמות לכמה טבעות בשנה.",
+    "traps": [
+      "שינוי תנאי או ודאות",
+      "היפוך סיבה ותוצאה",
+      "—",
+      "שינוי מידה או כמות"
+    ],
+    "terms": [
+      "estimate",
+      "usually = generally",
+      "each year = annually"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b015",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Most scientists now believe that a huge asteroid striking the Earth about 66 million years ago led to the extinction of the dinosaurs.",
+    "options": [
+      "Scientists have now proven beyond any doubt that a huge asteroid striking the Earth about 66 million years ago led to the extinction of the dinosaurs.",
+      "According to the view currently held by the majority of scientists, the dinosaurs died out as a consequence of an enormous asteroid's impact on Earth roughly 66 million years ago.",
+      "A few scientists now believe that a huge asteroid striking the Earth about 66 million years ago led to the extinction of the dinosaurs.",
+      "Most scientists once believed that a huge asteroid striking the Earth about 66 million years ago wiped out the dinosaurs, but they no longer do."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר שרוב המדענים סבורים כיום שאסטרואיד ענק שפגע בכדור הארץ לפני כ-66 מיליון שנה גרם להכחדת הדינוזאורים. הרכיבים: מי מחזיק בדעה (רוב המדענים), מעמד הטענה (believe – אמונה ולא הוכחה), זמן (now) והקשר הסיבתי. תשובה (2) מנסחת זאת כ-'לפי הדעה המקובלת כיום על רוב המדענים' ומחליפה led to ב-as a consequence of, בלי לשנות דבר. (1) הופכת אמונה להוכחה ודאית; (3) משנה את הכמות מ'רוב' ל'מעטים'; (4) משנה את הזמן – הדעה הייתה מקובלת בעבר ונזנחה.",
+    "traps": [
+      "שינוי תנאי או ודאות",
+      "—",
+      "שינוי מידה או כמות",
+      "שינוי זמן"
+    ],
+    "terms": [
+      "most → the majority",
+      "believe",
+      "led to = as a consequence of"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b016",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Researchers have found that a good night's sleep helps the brain store new information, so students who sleep well tend to remember more.",
+    "options": [
+      "Studies show that because adequate sleep assists the brain in retaining newly learned material, well-rested students generally recall more.",
+      "Researchers have found that students who remember more tend to sleep better, because storing new information makes the brain tired.",
+      "Researchers have found that a good night's sleep helps the brain store new information, so students who sleep well always remember everything they learn.",
+      "Researchers have found that a good night's sleep does not help the brain store new information, so sleeping well makes little difference to memory."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שחוקרים מצאו ששינה טובה עוזרת למוח לאחסן מידע חדש, ולכן תלמידים שישנים היטב נוטים לזכור יותר. הרכיבים: הממצא (שינה מסייעת לאחסון), התוצאה (זוכרים יותר) וההסתייגות (tend to – נוטים). תשובה (1) מחליפה helps ב-assists, store ב-retaining ו-tend to ב-generally, ושומרת על הקשר הסיבתי ועל ההסתייגות. (2) הופכת סיבה ותוצאה – הזכירה היא שגורמת לשינה טובה; (3) הופכת נטייה לוודאות מוחלטת (always … everything); (4) שוללת את הממצא המרכזי.",
+    "traps": [
+      "—",
+      "היפוך סיבה ותוצאה",
+      "שינוי תנאי או ודאות",
+      "היפוך שלילה"
+    ],
+    "terms": [
+      "tend to",
+      "store = retain",
+      "so"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b017",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Although whales live in the ocean and look somewhat like fish, they are mammals that breathe air and feed their young on milk.",
+    "options": [
+      "Whales live in the ocean and look somewhat like fish, but unlike other sea creatures they need to breathe air.",
+      "Although whales live in the ocean and look exactly like fish, they are mammals that breathe air and feed their young on milk.",
+      "Despite their marine habitat and their partial resemblance to fish, whales are air-breathing mammals that nurse their offspring.",
+      "Because whales live in the ocean and look somewhat like fish, they are not mammals, even though they breathe air and feed their young on milk."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שאף שלווייתנים חיים באוקיינוס ודומים במידה מסוימת לדגים, הם יונקים הנושמים אוויר ומניקים את צאצאיהם. הרכיבים: הוויתור (Although), מידת הדמיון (somewhat), והטענה המרכזית – הם יונקים, נושמים אוויר ומניקים. תשובה (3) הופכת את פסוקית הוויתור לצירוף שמני (Despite their marine habitat… partial resemblance) ושומרת על כל הרכיבים. (1) משמיטה את הטענה המרכזית שהלווייתנים הם יונקים המניקים את צאצאיהם; (2) משנה את המידה מ'במידה מסוימת' ל'בדיוק'; (4) שוללת את היותם יונקים.",
+    "traps": [
+      "השמטת מידע מרכזי",
+      "שינוי מידה או כמות",
+      "—",
+      "היפוך שלילה"
+    ],
+    "terms": [
+      "although → despite",
+      "somewhat = partial",
+      "nominalisation"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b018",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Smoking greatly increases the risk of lung cancer, and it also damages the heart and blood vessels, contributing to heart attacks and strokes.",
+    "options": [
+      "Smoking slightly increases the risk of lung cancer, and it also damages the heart and blood vessels, contributing to heart attacks and strokes.",
+      "Smoking greatly increases the risk of lung cancer and damages the heart, contributing to heart attacks and strokes, which are the leading cause of death among smokers.",
+      "Heart attacks and strokes damage the heart and blood vessels of smokers, which greatly increases their risk of lung cancer.",
+      "Not only does smoking make lung cancer far more likely, but the harm it does to the heart and blood vessels also plays a part in causing heart attacks and strokes."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שעישון מגדיל מאוד את הסיכון לסרטן ריאה, וגם פוגע בלב ובכלי הדם ובכך תורם להתקפי לב ולשבץ. הרכיבים: מידת הסיכון (greatly), שני נזקים נפרדים, והתרומה (contributing – גורם תורם, לא יחיד). תשובה (4) משתמשת במבנה Not only … but also עם היפוך, ומחליפה contributing ב-plays a part, ושומרת על כל הרכיבים. (1) משנה את המידה – 'מעט' במקום 'מאוד'; (2) מוסיפה טענה שאינה במקור – שאלה סיבות המוות העיקריות של מעשנים; (3) הופכת את שרשרת הסיבה והתוצאה ויוצרת קשר שאינו קיים.",
+    "traps": [
+      "שינוי מידה או כמות",
+      "הוספת מידע",
+      "היפוך סיבה ותוצאה",
+      "—"
+    ],
+    "terms": [
+      "not only … but also",
+      "greatly",
+      "contribute to = play a part in"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b019",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "At high altitudes, water boils at a lower temperature than at sea level, because the air pressure there is lower.",
+    "options": [
+      "At high altitudes, water boils at a higher temperature than at sea level, because the air pressure there is lower.",
+      "The reduced air pressure found high above sea level means that water reaches its boiling point at a lower temperature there.",
+      "At high altitudes, the air pressure is lower than at sea level because water boils at a lower temperature there.",
+      "At high latitudes, water boils at a lower temperature than at sea level, because the air pressure there is lower."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר שבגובה רב מים רותחים בטמפרטורה נמוכה יותר מאשר בגובה פני הים, משום שלחץ האוויר שם נמוך יותר. הרכיבים: המקום (גובה רב), ההשוואה (טמפרטורה נמוכה יותר) והסיבה (לחץ אוויר נמוך). תשובה (2) הופכת את הסיבה לנושא המשפט (The reduced air pressure … means that) ושומרת על כיוון ההשוואה. (1) הופכת את כיוון ההשוואה – טמפרטורה גבוהה יותר; (3) הופכת סיבה ותוצאה; (4) מחליפה את altitudes (גבהים) במילה הדומה latitudes (קווי רוחב), ומשנה את המשמעות.",
+    "traps": [
+      "שינוי מידה או כמות",
+      "—",
+      "היפוך סיבה ותוצאה",
+      "מלכודת מילה דומה"
+    ],
+    "terms": [
+      "altitude vs. latitude",
+      "boil",
+      "because → means that"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b020",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "The ozone layer high in the atmosphere protects living things by absorbing most of the harmful ultraviolet radiation coming from the Sun.",
+    "options": [
+      "The ozone layer high in the atmosphere protects living things by absorbing all of the harmful ultraviolet radiation coming from the Sun.",
+      "Life on Earth is shielded by the ozone layer in the upper atmosphere, which takes in the greater part of the Sun's damaging ultraviolet rays.",
+      "The ozone layer protects living things by absorbing most of the Sun's ultraviolet radiation, which would otherwise raise the temperature of the oceans.",
+      "Living things protect the ozone layer high in the atmosphere by absorbing most of the harmful ultraviolet radiation coming from the Sun."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר ששכבת האוזון שבגובה האטמוספרה מגינה על היצורים החיים בכך שהיא בולעת את רוב קרינת האולטרה-סגול המזיקה מהשמש. הרכיבים: המגן (שכבת האוזון), המוגנים (היצורים החיים), הדרך (בליעה) והכמות (most). תשובה (2) עוברת לסביל (Life … is shielded) ומחליפה absorbing ב-takes in ו-most ב-the greater part. (1) משנה את הכמות – כל הקרינה; (3) מוסיפה טענה על חימום האוקיינוסים שאינה במקור; (4) מחליפה תפקידים – היצורים החיים מגינים על שכבת האוזון.",
+    "traps": [
+      "שינוי מידה או כמות",
+      "—",
+      "הוספת מידע",
+      "החלפת נושא או תפקידים"
+    ],
+    "terms": [
+      "absorb = take in",
+      "most = the greater part",
+      "passive voice"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b021",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "The cheetah is the fastest land animal, but it can keep up its top speed for only a short distance before it must rest.",
+    "options": [
+      "The cheetah is the fastest land animal, and it can keep up its top speed over long distances without needing to rest.",
+      "The cheetah is the fastest land animal, but it can keep up with its prey for only a short distance before it must rest.",
+      "Although no other animal on land can run as fast as the cheetah, it is able to maintain its maximum speed over just a brief stretch before needing a break.",
+      "The cheetah is one of the fastest land animals, but it can keep up its top speed for only a short distance before it must rest."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שהברדלס הוא בעל החיים היבשתי המהיר ביותר, אך הוא מסוגל לשמור על מהירותו המרבית רק למרחק קצר לפני שעליו לנוח. הרכיבים: העליונות (the fastest), המגבלה (only a short distance) והצורך במנוחה. תשובה (3) מבטאת את the fastest במבנה שלילי-השוואתי (no other animal … as fast as) ואת keep up ב-maintain, והמשמעות נשמרת. (1) שוללת את המגבלה; (2) משתמשת ב-keep up with במשמעות אחרת – 'לעמוד בקצב של' הטרף – ובכך משנה את הנאמר; (4) משנה את המידה – אחד המהירים במקום המהיר ביותר.",
+    "traps": [
+      "היפוך שלילה",
+      "משמעות אחרת למילה",
+      "—",
+      "שינוי מידה או כמות"
+    ],
+    "terms": [
+      "keep up = maintain",
+      "only a short distance",
+      "superlative → no other … as"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b022",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Tropical rainforests cover only a small part of the Earth's land surface, yet they are home to a large proportion of the world's species.",
+    "options": [
+      "Despite occupying just a limited area of the planet's land, tropical rainforests contain a considerable share of all living species.",
+      "Tropical rainforests cover only a small part of the Earth's land surface, and they contain a small proportion of the world's species.",
+      "Tropical rainforests cover only a small part of the Earth's land surface because so many of the world's species live in them.",
+      "Tropical rainforests used to be home to a large proportion of the world's species, although they covered only a small part of the land."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שיערות הגשם הטרופיים מכסים רק חלק קטן משטח היבשה, ובכל זאת חיים בהם חלק גדול ממיני העולם. הרכיבים: הניגוד (yet), השטח הקטן והשיעור הגדול של המינים, בזמן הווה. תשובה (1) הופכת את הניגוד למבנה Despite + V-ing ומחליפה מילים (limited area, considerable share), ושומרת על הניגוד ועל הזמן. (2) משנה את הכמות – שיעור קטן של מינים, ומבטלת את הניגוד; (3) יוצרת קשר סיבתי שאינו קיים במקור; (4) מעבירה את הטענה לעבר (used to), כאילו המצב השתנה.",
+    "traps": [
+      "—",
+      "שינוי מידה או כמות",
+      "היפוך סיבה ותוצאה",
+      "שינוי זמן"
+    ],
+    "terms": [
+      "yet → despite",
+      "proportion = share",
+      "be home to"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b023",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Washing hands with soap is one of the simplest and cheapest ways to prevent the spread of many infectious diseases.",
+    "options": [
+      "Washing hands with soap is the only simple and cheap way to prevent the spread of many infectious diseases.",
+      "Among the easiest and least expensive means of stopping numerous contagious illnesses from spreading is cleaning one's hands with soap.",
+      "Washing hands with soup is one of the simplest and cheapest ways to prevent the spread of many infectious diseases.",
+      "Washing hands with soap prevents the spread of many infectious diseases, but only if it is done in hot water."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר ששטיפת ידיים בסבון היא אחת הדרכים הפשוטות והזולות ביותר למנוע התפשטות של מחלות זיהומיות רבות. הרכיבים: one of (אחת מכמה דרכים), התכונות (פשוטה וזולה) והמטרה (מניעת התפשטות). תשובה (2) הופכת את סדר המשפט (Among … is) ומחליפה cheapest ב-least expensive ו-infectious ב-contagious. (1) הופכת 'אחת הדרכים' ל'הדרך היחידה'; (3) מחליפה את soap במילה הדומה soup (מרק); (4) מוסיפה תנאי (only if … hot water) שאינו במקור.",
+    "traps": [
+      "שינוי מידה או כמות",
+      "—",
+      "מלכודת מילה דומה",
+      "שינוי תנאי או ודאות"
+    ],
+    "terms": [
+      "one of the …",
+      "soap vs. soup",
+      "inversion"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b024",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "The stars we see at night appear tiny only because they are extremely far away; many of them are actually larger than the Sun.",
+    "options": [
+      "The stars we see at night appear tiny only because they are extremely far away; many of them are actually smaller than the Sun.",
+      "The stars we see at night are extremely far away only because they appear tiny; many of them are actually larger than the Sun.",
+      "It is their enormous distance from us that makes the stars visible at night look so small, even though a large number of them exceed the Sun in size.",
+      "The stars we see at night appear tiny because they are far away; many are actually larger and hotter than the Sun and will soon explode."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שהכוכבים שאנו רואים בלילה נראים זעירים רק משום שהם רחוקים מאוד, ורבים מהם גדולים למעשה מהשמש. הרכיבים: המראה (tiny), הסיבה היחידה (only because – המרחק) והעובדה (רבים גדולים מהשמש). תשובה (3) משתמשת במשפט מודגש (It is … that) ומבטאת larger than ב-exceed … in size. (1) הופכת את כיוון ההשוואה – קטנים מהשמש; (2) הופכת סיבה ותוצאה – המרחק נובע מהמראה הזעיר; (4) מוסיפה מידע שאינו במקור (חמים יותר, יתפוצצו בקרוב).",
+    "traps": [
+      "שינוי מידה או כמות",
+      "היפוך סיבה ותוצאה",
+      "—",
+      "הוספת מידע"
+    ],
+    "terms": [
+      "appear",
+      "only because",
+      "cleft sentence"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b025",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Burning fossil fuels such as coal and oil releases carbon dioxide, a gas that traps heat in the atmosphere and warms the planet.",
+    "options": [
+      "Burning fossil fuels such as coal and oil releases carbon monoxide, a gas that traps heat in the atmosphere and warms the planet.",
+      "When coal, oil and other fossil fuels are burned, carbon dioxide is given off, and this gas contributes to global warming by holding heat in the air.",
+      "Burning fossil fuels such as coal and oil releases carbon dioxide, a gas that lets heat escape from the atmosphere and cools the planet.",
+      "Burning fossil fuels such as coal and oil releases a gas into the atmosphere."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר ששריפת דלקים מחצביים כמו פחם ונפט משחררת פחמן דו-חמצני, גז הלוכד חום באטמוספרה ומחמם את כדור הארץ. הרכיבים: הפעולה (שריפה), התוצר (פחמן דו-חמצני) ותכונת הגז (לוכד חום ומחמם). תשובה (2) עוברת לסביל (are burned, is given off) ומחליפה traps ב-holding, ושומרת על כל המידע. (1) מחליפה את dioxide במילה הדומה monoxide, שהיא גז אחר; (3) הופכת את המשמעות – הגז משחרר חום ומקרר; (4) משמיטה את זהות הגז ואת השפעתו על החום.",
+    "traps": [
+      "מלכודת מילה דומה",
+      "—",
+      "היפוך שלילה",
+      "השמטת מידע מרכזי"
+    ],
+    "terms": [
+      "release = give off",
+      "trap heat",
+      "carbon dioxide vs. monoxide"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b026",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Unlike most fish, which lay large numbers of eggs and then abandon them, male seahorses carry the fertilized eggs in a pouch until the young are ready to emerge.",
+    "options": [
+      "Whereas the majority of fish species leave their numerous eggs unattended after laying them, in seahorses it is the father that keeps the fertilized eggs in a pouch until the offspring are able to come out.",
+      "Unlike most fish, which lay large numbers of eggs and then abandon them, female seahorses carry the fertilized eggs in a pouch until the young are ready to emerge.",
+      "Like most fish, which lay large numbers of eggs and then abandon them, male seahorses leave their fertilized eggs once they have been laid.",
+      "Unlike most fish, male seahorses carry the fertilized eggs in a pouch for a short time and release them long before the young are ready to emerge."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שבניגוד לרוב הדגים, המטילים ביצים רבות ונוטשים אותן, אצל סוסוני הים הזכר נושא את הביצים המופרות בכיס עד שהצאצאים מוכנים לצאת. הרכיבים: הניגוד (Unlike), התנהגות רוב הדגים, זהות הנושא (הזכר) ומשך הנשיאה (until). תשובה (1) ממירה את Unlike ב-Whereas, מדגישה את הזכר במשפט מודגש (it is the father that) ומחליפה abandon ב-leave unattended. (2) מחליפה את התפקיד – הנקבה נושאת את הביצים; (3) הופכת את הניגוד לדמיון ושוללת את הנשיאה בכיס; (4) משנה את משך הזמן – הביצים משוחררות זמן רב לפני הבקיעה.",
+    "traps": [
+      "—",
+      "החלפת נושא או תפקידים",
+      "היפוך שלילה",
+      "שינוי זמן"
+    ],
+    "terms": [
+      "unlike → whereas",
+      "abandon",
+      "until"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b027",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Because antibiotics have been overused in both medicine and farming, many bacteria have developed resistance to them, making some once easily treatable infections difficult to cure.",
+    "options": [
+      "Because many bacteria have developed resistance to antibiotics, the drugs have been overused in both medicine and farming, making some infections difficult to cure.",
+      "The excessive use of antibiotics in agriculture as well as in healthcare has led numerous bacteria to become resistant, so that certain infections which used to be simple to treat are now hard to cure.",
+      "Because antibiotics have been overused in medicine and farming, many bacteria have developed resistance, so infections that are difficult to cure today will become easily treatable in the future.",
+      "Because antibiotics have been overused in both medicine and farming, all bacteria have developed resistance to them, making every infection difficult to cure."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר שבגלל שימוש-יתר באנטיביוטיקה ברפואה ובחקלאות, חיידקים רבים פיתחו עמידות, וכך חלק מהזיהומים שבעבר היה קל לטפל בהם קשים כיום לריפוי. הרכיבים: הסיבה (שימוש-יתר בשני תחומים), התוצאה (עמידות), הכמות (many, some) והשינוי בזמן (once easily treatable). תשובה (2) הופכת את הסיבה לשם עצם (The excessive use) ומבטאת once ב-used to, ושומרת על כל הרכיבים. (1) הופכת סיבה ותוצאה; (3) משנה את כיוון הזמן – זיהומים קשים יהפכו בעתיד לקלים; (4) מחליפה 'רבים' ו'חלק' ב'כל'.",
+    "traps": [
+      "היפוך סיבה ותוצאה",
+      "—",
+      "שינוי זמן",
+      "שינוי מידה או כמות"
+    ],
+    "terms": [
+      "overuse → excessive use",
+      "once easily treatable",
+      "both … and"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b028",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Stretching for more than 2,000 kilometres along the coast of Australia, the Great Barrier Reef is the largest coral reef system on Earth and can even be seen from space.",
+    "options": [
+      "Stretching for more than 2,000 kilometres along the coast of Australia, the Great Barrier Reef is one of the largest coral reef systems on Earth and can even be seen from space.",
+      "No coral reef system on the planet is bigger than Australia's Great Barrier Reef, which extends over 2,000 kilometres along the shore and is visible even from space.",
+      "Stretching for more than 2,000 kilometres along the coast of Australia, the Great Barrier Reef is the largest coral reef system on Earth and could perhaps be seen from space if the water were clearer.",
+      "The Great Barrier Reef, the largest coral reef system on Earth, stretches along the coast of Australia and is home to more species than any other place on the planet."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר שהשונית המחסומית הגדולה, המשתרעת לאורך יותר מ-2,000 ק\"מ לחופי אוסטרליה, היא מערכת שוניות האלמוגים הגדולה בעולם וניתן אף לראותה מהחלל. הרכיבים: האורך, ההגדרה כגדולה ביותר והעובדה שהיא נראית מהחלל. תשובה (2) מבטאת את דרגת ההפלגה במבנה שלילי (No … is bigger than) ומחליפה stretching ב-extends ו-can be seen ב-is visible. (1) משנה את המידה – אחת הגדולות ולא הגדולה ביותר; (3) הופכת עובדה לאפשרות מותנית (could perhaps … if); (4) משמיטה את הנראות מהחלל ומוסיפה טענה על מספר המינים שאינה במקור.",
+    "traps": [
+      "שינוי מידה או כמות",
+      "—",
+      "שינוי תנאי או ודאות",
+      "הוספת מידע"
+    ],
+    "terms": [
+      "stretch = extend",
+      "superlative → no … bigger than",
+      "can be seen = visible"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b029",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Although the human appendix was long regarded as useless, some researchers now suggest that it may serve as a safe storehouse for beneficial gut bacteria.",
+    "options": [
+      "Although the human appendix was long regarded as useless, researchers have now proved that it serves as a safe storehouse for beneficial gut bacteria.",
+      "Although the human appendix is now regarded as useless, some researchers once suggested that it might serve as a safe storehouse for beneficial gut bacteria.",
+      "Although the human appendix was long regarded as useless, most researchers now suggest that it may serve as a safe storehouse for beneficial gut bacteria.",
+      "For a long time the appendix in humans was thought to have no function, but according to certain scientists today, it might act as a secure reserve of helpful intestinal bacteria."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שאף שהתוספתן נחשב זמן רב לחסר תועלת, כמה חוקרים מציעים כיום שהוא עשוי לשמש מאגר בטוח לחיידקי מעיים מועילים. הרכיבים: התפיסה הישנה, הזמן (long – now), מי טוען (some researchers), ומעמד הטענה (suggest, may – השערה). תשובה (4) מחליפה regarded as useless ב-thought to have no function ו-may serve ב-might act, ושומרת על ההסתייגות ועל הזמנים. (1) הופכת השערה להוכחה (have proved); (2) מחליפה בין העבר להווה; (3) משנה את הכמות מ'כמה' ל'רוב' החוקרים.",
+    "traps": [
+      "שינוי תנאי או ודאות",
+      "שינוי זמן",
+      "שינוי מידה או כמות",
+      "—"
+    ],
+    "terms": [
+      "long regarded as",
+      "suggest … may",
+      "storehouse = reserve"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b030",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Migratory birds are thought to navigate over thousands of kilometres using several cues, including the position of the Sun, the patterns of the stars and the Earth's magnetic field.",
+    "options": [
+      "It is believed that birds which migrate find their way across vast distances by relying on a number of signals, among them the Sun's location, star patterns and the planet's magnetism.",
+      "Migratory birds are thought to navigate over thousands of kilometres using a single cue, the Earth's magnetic field, rather than the Sun or the stars.",
+      "Migratory birds have been proven to navigate over thousands of kilometres using several cues, including the Sun, the stars and the Earth's magnetic field.",
+      "Migratory birds are taught to navigate over thousands of kilometres using several cues, including the position of the Sun, the stars and the Earth's magnetic field."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שעל פי ההשערה, ציפורים נודדות מנווטות למרחקים של אלפי קילומטרים בעזרת כמה סימנים, ובהם מיקום השמש, דפוסי הכוכבים והשדה המגנטי של כדור הארץ. הרכיבים: מעמד הטענה (are thought – סבורים), הכמות (several cues) ורשימת הסימנים. תשובה (1) ממירה את are thought ב-It is believed ואת cues ב-signals, ושומרת על כל הרשימה. (2) משנה את הכמות לסימן יחיד; (3) הופכת השערה לעובדה מוכחת; (4) מחליפה את thought במילה הדומה taught, כך שנטען שמלמדים את הציפורים לנווט.",
+    "traps": [
+      "—",
+      "שינוי מידה או כמות",
+      "שינוי תנאי או ודאות",
+      "מלכודת מילה דומה"
+    ],
+    "terms": [
+      "are thought to",
+      "thought vs. taught",
+      "cue = signal"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b031",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "The bright colours of many poisonous frogs serve as a warning to predators, which learn to associate these colours with an unpleasant taste and avoid attacking such frogs.",
+    "options": [
+      "The bright colours of many poisonous frogs serve as a warning to the frogs themselves, which learn to associate predators with danger and avoid them.",
+      "The bright colours of many poisonous frogs fail to warn predators, which do not associate these colours with an unpleasant taste and continue attacking such frogs.",
+      "Many frogs became poisonous because predators learned to associate their bright colours with an unpleasant taste.",
+      "Predators come to link the vivid colouring of numerous toxic frogs with a nasty taste and therefore stay away from them, so the colours act as an alarm signal."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שהצבעים העזים של צפרדעים ארסיות רבות משמשים אזהרה לטורפים, הלומדים לקשר את הצבעים לטעם רע ונמנעים מלתקוף את הצפרדעים. הרכיבים: התפקיד (אזהרה), מי מוזהר (הטורפים), תהליך הלמידה והתוצאה (הימנעות מתקיפה). תשובה (4) הופכת את הטורפים לנושא, מחליפה associate ב-link ו-avoid ב-stay away, ושומרת על כל השרשרת. (1) מחליפה את התפקידים – הצפרדעים הן המוזהרות; (2) שוללת את האזהרה ואת הלמידה; (3) הופכת סיבה ותוצאה – הלמידה של הטורפים היא שגרמה לצפרדעים להיות ארסיות.",
+    "traps": [
+      "החלפת נושא או תפקידים",
+      "היפוך שלילה",
+      "היפוך סיבה ותוצאה",
+      "—"
+    ],
+    "terms": [
+      "serve as",
+      "associate … with",
+      "avoid"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b032",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Although Mercury is the planet closest to the Sun, it is not the hottest; that distinction belongs to Venus, whose thick atmosphere traps an enormous amount of heat.",
+    "options": [
+      "Venus, rather than Mercury, is the hottest planet, even though Mercury orbits nearer to the Sun, because the dense atmosphere of Venus holds in a vast quantity of heat.",
+      "Because Mercury is the planet closest to the Sun, it is the hottest, although Venus's thick atmosphere also traps an enormous amount of heat.",
+      "Although Venus is the planet closest to the Sun, it is not the hottest; that distinction belongs to Mercury, whose thick atmosphere traps an enormous amount of heat.",
+      "Although Mercury is closest to the Sun, Venus is the hottest planet, and it is this extreme heat that makes the atmosphere of Venus so thick."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שאף שכוכב חמה הוא הקרוב ביותר לשמש, הוא אינו החם ביותר; התואר שייך לנוגה, שהאטמוספרה הסמיכה שלו לוכדת כמות עצומה של חום. הרכיבים: הוויתור (Although), השלילה (not the hottest), זהות הכוכב החם ביותר והסיבה (אטמוספרה סמיכה). תשובה (1) מעמידה את נוגה בראש המשפט (rather than Mercury), ממירה Although ב-even though ומציגה את הסיבה ב-because. (2) מבטלת את השלילה וקובעת שכוכב חמה הוא החם ביותר; (3) מחליפה בין תפקידי שני הכוכבים; (4) הופכת סיבה ותוצאה – החום הוא שגורם לאטמוספרה להיות סמיכה.",
+    "traps": [
+      "—",
+      "היפוך שלילה",
+      "החלפת נושא או תפקידים",
+      "היפוך סיבה ותוצאה"
+    ],
+    "terms": [
+      "distinction",
+      "although → even though",
+      "trap heat"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b033",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Public health experts note that in many developing countries, providing clean drinking water has done more to reduce child mortality than almost any single medical treatment.",
+    "options": [
+      "Public health experts note that in many developing countries, single medical treatments have done more to reduce child mortality than providing clean drinking water.",
+      "Public health experts note that in many developing countries, providing clean drinking water will do more to reduce child mortality than almost any medical treatment.",
+      "Public health experts note that in many developing countries, providing clean drinking water has done more to improve children's morality than almost any single medical treatment.",
+      "According to specialists in public health, few individual medical treatments have lowered death rates among children in numerous developing nations as much as the supply of safe drinking water has."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שלפי מומחי בריאות הציבור, במדינות מתפתחות רבות אספקת מי שתייה נקיים הפחיתה את תמותת הילדים יותר כמעט מכל טיפול רפואי בודד. הרכיבים: המקור (מומחים), ההשוואה (more … than almost any), התחום (תמותת ילדים) והזמן (has done – מה שכבר קרה). תשובה (4) הופכת את ההשוואה למבנה שלילי (few … as much as) ומחליפה mortality ב-death rates. (1) הופכת את צדי ההשוואה – הטיפולים הרפואיים הם שהועילו יותר; (2) מעבירה את הטענה לעתיד; (3) מחליפה את mortality (תמותה) במילה הדומה morality (מוסר).",
+    "traps": [
+      "החלפת נושא או תפקידים",
+      "שינוי זמן",
+      "מלכודת מילה דומה",
+      "—"
+    ],
+    "terms": [
+      "mortality vs. morality",
+      "do more … than",
+      "almost any"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b034",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Scientists warn that if global temperatures continue to rise at the current rate, rising sea levels could flood many low-lying coastal cities by the end of the century.",
+    "options": [
+      "Scientists warn that rising sea levels will certainly flood many low-lying coastal cities by the end of the century, however quickly global temperatures rise.",
+      "According to warnings from scientists, should the world keep warming at today's pace, numerous coastal cities situated at low elevations may be submerged by higher seas before the century is over.",
+      "Scientists warn that because global temperatures have risen at the current rate, rising sea levels have already flooded many low-lying coastal cities.",
+      "Scientists warn that if ocean currents continue to raise global temperatures, sea levels could flood many low-lying coastal cities by the end of the century."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר שמדענים מזהירים שאם הטמפרטורות העולמיות ימשיכו לעלות בקצב הנוכחי, עליית פני הים עלולה להציף ערי חוף נמוכות רבות עד סוף המאה. הרכיבים: התנאי (if … continue), האפשרות (could) והזמן (עד סוף המאה). תשובה (2) ממירה את if בהיפוך should, את current ב-today's ואת could flood ב-may be submerged, ושומרת על התנאי ועל אי-הוודאות. (1) מבטלת את התנאי והופכת אפשרות לוודאות (will certainly); (3) משנה את הזמן – ההצפה כבר התרחשה; (4) מפרשת את current כ'זרם' (ocean currents) במקום 'נוכחי', ובכך משנה את המשמעות.",
+    "traps": [
+      "שינוי תנאי או ודאות",
+      "—",
+      "שינוי זמן",
+      "משמעות אחרת למילה"
+    ],
+    "terms": [
+      "current (adj.) = present",
+      "should (inverted conditional)",
+      "could"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b035",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Unlike animals, plants cannot move away from danger, so many of them have evolved chemical defences, such as bitter or toxic compounds, to discourage plant-eating insects.",
+    "options": [
+      "Since they are unable to escape threats as animals do, numerous plants have developed bitter or poisonous substances and other chemical means of deterring insects that feed on them.",
+      "Because many plants have evolved chemical defences against insects, they no longer need to move away from danger as animals do.",
+      "Unlike animals, plants cannot move away from danger, so many plant-eating insects have evolved chemical defences to protect themselves from plants.",
+      "Unlike animals, plants cannot move away from danger, so all of them have evolved chemical defences, such as bitter or toxic compounds, to discourage insects."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שבניגוד לבעלי חיים, צמחים אינם יכולים להתרחק מסכנה, ולכן רבים מהם פיתחו אמצעי הגנה כימיים, כמו חומרים מרים או רעילים, כדי להרתיע חרקים אוכלי צמחים. הרכיבים: הסיבה (חוסר יכולת לברוח), התוצאה (הגנה כימית), הכמות (many) והמטרה (הרתעת חרקים). תשובה (1) מקדימה את הסיבה ב-Since ומחליפה evolved ב-developed ו-discourage ב-deterring. (2) הופכת סיבה ותוצאה – ההגנה הכימית היא שמייתרת את התנועה; (3) מחליפה תפקידים – החרקים פיתחו הגנה מפני הצמחים; (4) משנה את הכמות מ'רבים' ל'כולם'.",
+    "traps": [
+      "—",
+      "היפוך סיבה ותוצאה",
+      "החלפת נושא או תפקידים",
+      "שינוי מידה או כמות"
+    ],
+    "terms": [
+      "unlike",
+      "discourage = deter",
+      "so"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b036",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "The discovery of X-rays in 1895 transformed medicine almost overnight, allowing doctors for the first time to see inside the body without cutting it open.",
+    "options": [
+      "The discovery of X-rays in 1895 transformed medicine gradually over many decades, allowing doctors to see inside the body without cutting it open.",
+      "The discovery of X-rays in 1895 transformed medicine, although doctors had already been able to see inside the body without cutting it open.",
+      "When X-rays were discovered in 1895, medicine changed very rapidly, since physicians were suddenly able, as never before, to view the body's interior without performing surgery.",
+      "The discovery of X-rays in 1895 let doctors see inside the body without surgery, although the first machines exposed patients to dangerous doses of radiation."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שגילוי קרני הרנטגן ב-1895 שינה את הרפואה כמעט בן לילה, משום שאפשר לרופאים לראשונה לראות את פנים הגוף בלי לנתח אותו. הרכיבים: השנה, מהירות השינוי (almost overnight), החידוש (for the first time) והדרך (ללא ניתוח). תשובה (3) עוברת לסביל (were discovered), מבטאת overnight ב-very rapidly ו-for the first time ב-as never before. (1) משנה את קצב השינוי להדרגתי לאורך עשורים; (2) שוללת את החידוש וטוענת שהרופאים כבר יכלו לעשות זאת קודם; (4) מוסיפה מידע על מינוני קרינה מסוכנים שאינו במקור.",
+    "traps": [
+      "שינוי זמן",
+      "היפוך שלילה",
+      "—",
+      "הוספת מידע"
+    ],
+    "terms": [
+      "almost overnight",
+      "for the first time",
+      "nominalisation → clause"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b037",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Penguins cannot fly, but their wings have become flippers that make them excellent swimmers, able to dive deep beneath the surface in search of fish.",
+    "options": [
+      "Penguins can fly short distances, and their wings have also become flippers that make them excellent swimmers, able to dive deep in search of fish.",
+      "Penguins cannot fly, but their wings have become flippers that make them good swimmers, able to dive just below the surface in search of fish.",
+      "Although they are flightless, penguins are highly skilled in the water, since their wings have evolved into flippers that let them plunge to great depths when hunting fish.",
+      "Penguins cannot fly, but their flippers make them excellent swimmers, able to dive deep in search of fish, which they share with the rest of the colony."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שפינגווינים אינם יכולים לעוף, אך כנפיהם הפכו לסנפירים ההופכים אותם לשחיינים מצוינים, המסוגלים לצלול עמוק בחיפוש אחר דגים. הרכיבים: השלילה (cannot fly), השינוי בכנפיים, איכות השחייה ועומק הצלילה. תשובה (3) ממירה cannot fly ב-flightless, את but ב-Although, ואת dive deep ב-plunge to great depths. (1) שוללת את השלילה וטוענת שהם עפים למרחקים קצרים; (2) משנה את המידה – צלילה ממש מתחת לפני המים; (4) מוסיפה מידע על חלוקת המזון במושבה שאינו במקור.",
+    "traps": [
+      "היפוך שלילה",
+      "שינוי מידה או כמות",
+      "—",
+      "הוספת מידע"
+    ],
+    "terms": [
+      "cannot fly → flightless",
+      "dive deep",
+      "in search of"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b038",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Earth's magnetic field, generated by the movement of molten iron in the outer core, shields the planet from many of the charged particles streaming from the Sun.",
+    "options": [
+      "Earth's magnetic field, generated by charged particles streaming from the Sun, shields the outer core from the movement of molten iron.",
+      "Earth's magnetic field, generated by the movement of molten iron in the outer core, shields the planet from all of the charged particles streaming from the Sun.",
+      "Earth's magnetic field, which was once generated by molten iron in the outer core, used to shield the planet from many of the Sun's charged particles.",
+      "The planet is protected from a large proportion of the Sun's flow of charged particles by its magnetic field, which is produced by liquid iron moving in the outer core."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שהשדה המגנטי של כדור הארץ, הנוצר מתנועת ברזל מותך בליבה החיצונית, מגן על כדור הארץ מפני רבים מהחלקיקים הטעונים הזורמים מהשמש. הרכיבים: מקור השדה (ברזל מותך בליבה), תפקידו (הגנה), הכמות (many) וזמן הווה. תשובה (4) עוברת לסביל (is protected … by), ממירה את הפסוקית המקוצרת לפסוקית זיקה (which is produced) ואת molten ל-liquid. (1) מחליפה את התפקידים – החלקיקים יוצרים את השדה, והליבה היא המוגנת; (2) משנה את הכמות ל'כל' החלקיקים; (3) מעבירה את התופעה לעבר, כאילו השדה כבר אינו פועל.",
+    "traps": [
+      "החלפת נושא או תפקידים",
+      "שינוי מידה או כמות",
+      "שינוי זמן",
+      "—"
+    ],
+    "terms": [
+      "reduced relative clause",
+      "shield = protect",
+      "molten = liquid"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b039",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Some species of microbes are able to survive in extremely hot environments, such as deep-sea vents, where the water can be hotter than 100 degrees Celsius.",
+    "options": [
+      "Certain kinds of microorganisms can live in intensely hot places like vents on the deep ocean floor, in which water temperatures may rise above 100 degrees Celsius.",
+      "All species of microbes are able to survive in extremely hot environments, such as deep-sea vents, where the water can be hotter than 100 degrees Celsius.",
+      "Some species of microbes are unable to survive in extremely hot environments, such as deep-sea vents, where the water can be hotter than 100 degrees Celsius.",
+      "Some species of microbes are able to survive at deep-sea vents, where the water is always hotter than 100 degrees Celsius."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שמינים מסוימים של חיידקים מסוגלים לשרוד בסביבות חמות מאוד, כמו פתחים הידרותרמיים במעמקי הים, שבהם המים יכולים להיות חמים מ-100 מעלות. הרכיבים: הכמות (some), היכולת (able to survive), הדוגמה והאפשרות (can be – לא תמיד). תשובה (1) מחליפה some ב-certain, microbes ב-microorganisms ו-can be hotter ב-may rise above. (2) הופכת 'כמה מינים' ל'כל המינים'; (3) שוללת את יכולת ההישרדות; (4) הופכת אפשרות (can be) לוודאות קבועה (always).",
+    "traps": [
+      "—",
+      "שינוי מידה או כמות",
+      "היפוך שלילה",
+      "שינוי תנאי או ודאות"
+    ],
+    "terms": [
+      "some = certain",
+      "survive",
+      "can be"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b040",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Doctors recommend that adults engage in regular physical activity, as even moderate exercise, such as brisk walking, can significantly lower the risk of heart disease.",
+    "options": [
+      "Doctors recommend that adults engage in regular physical activity, as only intense exercise, rather than brisk walking, can significantly lower the risk of heart disease.",
+      "Doctors recommend that adults engage in regular physical activity, as moderate exercise, such as brisk walking, always prevents heart disease.",
+      "Physicians advise adults to be physically active on a regular basis, since the danger of developing heart disease can be considerably reduced by exercise that is no more than moderate, like walking quickly.",
+      "Doctors recommend regular physical activity because adults who have a lower risk of heart disease tend to enjoy brisk walking."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שרופאים ממליצים למבוגרים לעסוק בפעילות גופנית סדירה, כי אפילו פעילות מתונה, כמו הליכה מהירה, יכולה להפחית במידה ניכרת את הסיכון למחלות לב. הרכיבים: ההמלצה, ההדגשה (even moderate), האפשרות (can) וההשפעה (הפחתת סיכון ולא מניעה מוחלטת). תשובה (3) עוברת לסביל (can be considerably reduced) ומבטאת even moderate ב-no more than moderate. (1) משנה את המידה – רק פעילות עצימה מועילה; (2) הופכת הפחתת סיכון אפשרית למניעה ודאית (always prevents); (4) הופכת את הקשר הסיבתי – הסיכון הנמוך הוא שגורם להנאה מהליכה.",
+    "traps": [
+      "שינוי מידה או כמות",
+      "שינוי תנאי או ודאות",
+      "—",
+      "היפוך סיבה ותוצאה"
+    ],
+    "terms": [
+      "even moderate",
+      "lower the risk",
+      "recommend = advise"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b041",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Rather than having a solid surface, Jupiter consists mostly of hydrogen and helium, so a spacecraft attempting to land on it would simply sink into ever denser layers of gas.",
+    "options": [
+      "Jupiter has a solid surface beneath its hydrogen and helium, so a spacecraft could land on it after passing through layers of gas.",
+      "Because Jupiter is composed largely of hydrogen and helium and lacks firm ground, any spacecraft trying to touch down there would just descend through increasingly thick gas.",
+      "Rather than having a solid surface, Jupiter consists mostly of hydrogen and helium, so a spacecraft that attempted to land on it sank into ever denser layers of gas.",
+      "Rather than having a solid surface, Jupiter consists mostly of gas, so a spacecraft attempting to land on it would sink and be crushed within seconds."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר שליופיטר אין פני שטח מוצקים, והוא עשוי בעיקר ממימן והליום, ולכן חללית שתנסה לנחות עליו פשוט תשקע בשכבות גז הולכות ומתעבות. הרכיבים: היעדר פני שטח מוצקים, ההרכב (mostly), והתוצאה ההיפותטית (would sink). תשובה (2) ממירה Rather than having a solid surface ב-lacks firm ground, את mostly ב-largely ואת ever denser ב-increasingly thick. (1) שוללת את היעדר פני השטח וטוענת שאפשר לנחות; (3) הופכת תרחיש היפותטי לאירוע שקרה בעבר; (4) מוסיפה פרט שאינו במקור – שהחללית תימחץ תוך שניות.",
+    "traps": [
+      "היפוך שלילה",
+      "—",
+      "שינוי זמן",
+      "הוספת מידע"
+    ],
+    "terms": [
+      "rather than",
+      "would (hypothetical)",
+      "ever denser"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b042",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Although they are often confused, weather refers to short-term atmospheric conditions, whereas climate describes the average pattern of such conditions in a region over many years.",
+    "options": [
+      "Although they are often confused, climate refers to short-term atmospheric conditions, whereas weather describes the average pattern of such conditions in a region over many years.",
+      "Weather and climate are seldom confused, since weather refers to short-term conditions, whereas climate describes their average pattern over many years.",
+      "Although they are often confused, weather refers to short-term atmospheric conditions, whereas climate describes the average pattern of such conditions in a region over a few days.",
+      "Weather and climate are frequently mixed up, but the former denotes the state of the atmosphere over brief periods, while the latter is the typical long-term pattern of that state in a given area."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שאף שמרבים לבלבל ביניהם, מזג אוויר מתייחס לתנאים אטמוספריים קצרי טווח, ואילו אקלים מתאר את הדפוס הממוצע של תנאים אלה באזור לאורך שנים רבות. הרכיבים: הבלבול הנפוץ, ההגדרות וההבדל במשך הזמן. תשובה (4) משתמשת ב-the former / the latter ומחליפה often confused ב-frequently mixed up ו-average ב-typical. (1) מחליפה בין הגדרות מזג האוויר והאקלים; (2) שוללת את הבלבול הנפוץ (seldom); (3) משנה את טווח הזמן של האקלים לימים ספורים.",
+    "traps": [
+      "החלפת נושא או תפקידים",
+      "היפוך שלילה",
+      "שינוי זמן",
+      "—"
+    ],
+    "terms": [
+      "whereas",
+      "the former / the latter",
+      "often confused"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b043",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "The polio vaccine, introduced in the 1950s, has been so successful that the disease, which once paralysed hundreds of thousands of children each year, has been nearly eliminated.",
+    "options": [
+      "Thanks to the remarkable effectiveness of the polio vaccine, first used in the 1950s, a disease that formerly left vast numbers of children paralysed annually has almost disappeared.",
+      "The polio vaccine, introduced in the 1950s, has been so successful that the disease, which once paralysed hundreds of thousands of children each year, has been completely eliminated.",
+      "The polio vaccine, introduced in the 1950s, has been so successful that the disease, which now paralyses hundreds of thousands of children each year, is less deadly than before.",
+      "The polio vaccine was introduced in the 1950s because the disease, which once paralysed many children, had already been nearly eliminated."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שחיסון הפוליו, שהוכנס בשנות ה-50, הצליח כל כך עד שהמחלה, שבעבר שיתקה מאות אלפי ילדים בשנה, כמעט חוסלה. הרכיבים: מבנה התוצאה so … that, הזמן (once – בעבר), והמידה (nearly – כמעט, לא לגמרי). תשובה (1) הופכת את so successful לשם עצם (the remarkable effectiveness) ומחליפה nearly eliminated ב-almost disappeared. (2) הופכת 'כמעט' ל'לגמרי'; (3) מעבירה את השיתוק ההמוני להווה; (4) הופכת סיבה ותוצאה – חיסול המחלה קדם לחיסון וגרם להכנסתו.",
+    "traps": [
+      "—",
+      "שינוי מידה או כמות",
+      "שינוי זמן",
+      "היפוך סיבה ותוצאה"
+    ],
+    "terms": [
+      "so … that",
+      "once",
+      "nearly = almost"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b044",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Many desert plants, such as cacti, store water in their thick, fleshy stems or leaves, an adaptation that enables them to survive long periods without any rainfall.",
+    "options": [
+      "Many desert plants, such as cacti, survive long periods without any rainfall, which causes their stems and leaves to become thick and fleshy.",
+      "Only a few desert plants, such as cacti, store water in their thick, fleshy stems or leaves, an adaptation that enables them to survive long periods without rain.",
+      "Numerous plants of dry regions, cacti among them, are able to endure extended rainless spells because they keep water in their thick, fleshy leaves or stems.",
+      "Many desert plants, such as cacti, have thick, fleshy stems or leaves, an adaptation that enables them to grow quickly."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שצמחי מדבר רבים, כמו קקטוסים, אוגרים מים בגבעולים או בעלים עבים ובשרניים, הסתגלות המאפשרת להם לשרוד תקופות ארוכות ללא גשם. הרכיבים: הכמות (many), הדרך (אגירת מים), המקום (גבעולים/עלים) והתוצאה (הישרדות ללא גשם). תשובה (3) הופכת את הסדר – התוצאה ואחריה הסיבה ב-because – ומחליפה survive ב-endure ו-long periods ב-extended spells. (1) הופכת סיבה ותוצאה – חוסר הגשם גורם לגבעולים להתעבות; (2) משנה את הכמות ל'מעטים'; (4) משמיטה את אגירת המים ואת ההישרדות ללא גשם, שהם עיקר המשפט.",
+    "traps": [
+      "היפוך סיבה ותוצאה",
+      "שינוי מידה או כמות",
+      "—",
+      "השמטת מידע מרכזי"
+    ],
+    "terms": [
+      "adaptation",
+      "store = keep",
+      "enable"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b045",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Researchers studying elephants have observed that these animals appear to recognise themselves in a mirror, an ability once thought to be limited to humans and great apes.",
+    "options": [
+      "Researchers studying elephants have proved that these animals recognise themselves in a mirror, an ability once thought to be limited to humans and great apes.",
+      "Researchers studying elephants have observed that these animals appear to recognise themselves in a mirror, an ability that is now thought to be limited to humans and great apes.",
+      "Researchers studying great apes have observed that they appear to recognise themselves in a mirror, an ability once thought to be limited to humans and elephants.",
+      "Scientists who study elephants have noticed that these animals seem able to identify their own reflection, a skill that was previously believed to exist only in humans and great apes."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שחוקרים הבחינו שפילים נראים כמי שמזהים את עצמם במראה, יכולת שבעבר סברו שקיימת רק אצל בני אדם וקופי אדם. הרכיבים: התצפית, ההסתייגות (appear to), ההשוואה וזמן התפיסה (once – בעבר). תשובה (4) מחליפה appear ב-seem, recognise themselves ב-identify their own reflection ו-once thought ב-previously believed. (1) הופכת תצפית מסויגת להוכחה; (2) משנה את הזמן – התפיסה תקפה כיום, ובכך יוצרת סתירה; (3) מחליפה בין תפקידי הפילים וקופי האדם.",
+    "traps": [
+      "שינוי תנאי או ודאות",
+      "שינוי זמן",
+      "החלפת נושא או תפקידים",
+      "—"
+    ],
+    "terms": [
+      "appear to = seem",
+      "once thought",
+      "limited to = only"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b046",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Light from the Sun takes about eight minutes to reach the Earth, so when we look at the Sun, we see it as it was slightly in the past.",
+    "options": [
+      "Since sunlight needs roughly eight minutes to travel to our planet, the image of the Sun that we observe shows it as it appeared a short time earlier.",
+      "Light from the Sun takes about eight seconds to reach the Earth, so when we look at the Sun, we see it almost exactly as it is at that moment.",
+      "Light from the Sun takes about eight minutes to reach the Earth, so when we look at the Sun, we see it as it will be slightly in the future.",
+      "Because we see the Sun as it was slightly in the past, its light takes about eight minutes to reach the Earth."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שאור השמש זקוק לכשמונה דקות כדי להגיע לכדור הארץ, ולכן כשאנו מביטים בשמש אנו רואים אותה כפי שהייתה זמן קצר קודם לכן. הרכיבים: משך הזמן (כשמונה דקות), הקשר הסיבתי (so) והמסקנה (רואים את העבר הקרוב). תשובה (1) מקדימה את הסיבה ב-Since, מחליפה takes ב-needs ו-slightly in the past ב-a short time earlier. (2) משנה את הכמות – שניות במקום דקות; (3) משנה את הזמן – אנו רואים את העתיד; (4) הופכת סיבה ותוצאה – הראייה בעבר היא שגורמת לזמן ההגעה של האור.",
+    "traps": [
+      "—",
+      "שינוי מידה או כמות",
+      "שינוי זמן",
+      "היפוך סיבה ותוצאה"
+    ],
+    "terms": [
+      "take … to",
+      "slightly in the past",
+      "so"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b047",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Researchers have reported that after wolves were reintroduced to Yellowstone National Park in the 1990s, elk numbers declined, which in turn allowed some overgrazed trees along rivers to recover.",
+    "options": [
+      "According to researchers, the return of wolves to Yellowstone National Park in the 1990s was followed by a drop in the elk population, which consequently let certain riverside trees that had been heavily grazed grow back.",
+      "Researchers have reported that after elk were reintroduced to Yellowstone National Park in the 1990s, wolf numbers declined, which allowed some trees along rivers to recover.",
+      "Researchers have reported that after wolves were reintroduced to Yellowstone in the 1990s, elk numbers declined because some overgrazed trees along rivers had recovered.",
+      "Researchers have reported that after wolves were reintroduced to Yellowstone National Park in the 1990s, elk numbers declined, which allowed all the trees in the park to recover."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שלפי דיווחי חוקרים, אחרי שזאבים הוחזרו לפארק ילוסטון בשנות ה-90, מספר האיילים ירד, ובעקבות זאת חלק מהעצים לאורך הנהרות, שנאכלו יתר על המידה, התאוששו. הרכיבים: שרשרת אירועים (זאבים ← פחות איילים ← התאוששות עצים), הזמן והכמות (some). תשובה (1) הופכת את החזרת הזאבים לשם עצם (the return of wolves), מחליפה declined ב-a drop ו-in turn ב-consequently. (2) מחליפה בין תפקידי הזאבים והאיילים; (3) הופכת את הסיבה והתוצאה – התאוששות העצים גרמה לירידה באיילים; (4) משנה את הכמות – כל העצים בפארק.",
+    "traps": [
+      "—",
+      "החלפת נושא או תפקידים",
+      "היפוך סיבה ותוצאה",
+      "שינוי מידה או כמות"
+    ],
+    "terms": [
+      "in turn",
+      "reintroduce → return",
+      "decline = drop"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b048",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "The human body contains trillions of bacteria, most of which are harmless and many of which actually help us digest food and fight off disease.",
+    "options": [
+      "The human body contains trillions of bacteria, a few of which are harmless and some of which help us digest food and fight off disease.",
+      "The human body contains trillions of bacteria, most of which are harmful, although many of them help us digest food and fight off disease.",
+      "Of the trillions of bacteria living in our bodies, the majority do no harm, and a large number in fact assist us in breaking down food and resisting illness.",
+      "Because we digest food and fight off disease, the human body contains trillions of bacteria, most of which are harmless."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שגוף האדם מכיל טריליוני חיידקים, שרובם אינם מזיקים ורבים מהם אף עוזרים לנו לעכל מזון ולהדוף מחלות. הרכיבים: הכמות הכוללת, רוב החיידקים אינם מזיקים (most), ורבים מועילים (many … actually). תשובה (3) פותחת ב-Of the trillions, ממירה harmless ב-do no harm ו-actually ב-in fact, ושומרת על היחסים הכמותיים. (1) משנה את הכמויות – מעטים במקום רוב; (2) הופכת את 'לא מזיקים' ל'מזיקים'; (4) הופכת סיבה ותוצאה – העיכול והמאבק במחלות הם שגורמים לנוכחות החיידקים.",
+    "traps": [
+      "שינוי מידה או כמות",
+      "היפוך שלילה",
+      "—",
+      "היפוך סיבה ותוצאה"
+    ],
+    "terms": [
+      "most of which",
+      "harmless = do no harm",
+      "fight off = resist"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b049",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Although nuclear power plants produce almost no greenhouse gases while operating, they generate highly radioactive waste that must be stored safely for thousands of years.",
+    "options": [
+      "Although nuclear power plants produce almost no greenhouse gases while operating, they generate radioactive waste that must be stored safely for several years.",
+      "Although nuclear power plants produce almost no greenhouse gases, their radioactive waste must be stored for thousands of years, which makes them more expensive than any other power source.",
+      "Nuclear power stations release scarcely any greenhouse gases when running, but the strongly radioactive waste they create has to be kept securely for millennia.",
+      "Because nuclear power plants produce almost no greenhouse gases while operating, the waste they generate does not need to be stored for long."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שאף שתחנות כוח גרעיניות כמעט אינן פולטות גזי חממה בזמן פעולתן, הן מייצרות פסולת רדיואקטיבית במיוחד שיש לאחסן בבטחה במשך אלפי שנים. הרכיבים: הוויתור (Although), הכמות (almost no), החיסרון והמשך (אלפי שנים). תשובה (3) ממירה Although ב-but, almost no ב-scarcely any ו-thousands of years ב-millennia. (1) משנה את משך האחסון לשנים ספורות; (2) מוסיפה השוואת עלויות שאינה במקור; (4) שוללת את הצורך באחסון ממושך ויוצרת קשר סיבתי שאינו קיים.",
+    "traps": [
+      "שינוי זמן",
+      "הוספת מידע",
+      "—",
+      "היפוך שלילה"
+    ],
+    "terms": [
+      "almost no = scarcely any",
+      "although",
+      "thousands of years = millennia"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b050",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Coffee and tea contain caffeine, a stimulant that can improve alertness in small doses but may cause anxiety and sleeplessness when consumed in large amounts.",
+    "options": [
+      "Coffee and tea contain caffeine, a stimulant that can improve alertness in large doses but may cause anxiety and sleeplessness when consumed in small amounts.",
+      "The caffeine found in coffee and tea is a stimulant which, taken in moderation, may make people more alert, though heavy consumption of it can lead to nervousness and insomnia.",
+      "Coffee and tea contain caffeine, a stimulant that can improve alertness in small doses but always causes anxiety and sleeplessness when consumed regularly.",
+      "Coffee and tea contain caffeine, a stimulant that can improve alertness in small doses but may cause anxiety and sleepiness when consumed in large amounts."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר שקפה ותה מכילים קפאין, חומר מעורר שבמנות קטנות יכול לשפר ערנות, אך בכמויות גדולות עלול לגרום לחרדה ולנדודי שינה. הרכיבים: ההשפעה החיובית במנה קטנה, ההשפעה השלילית בכמות גדולה, ומידת הוודאות (can, may). תשובה (2) ממירה small doses ב-in moderation, large amounts ב-heavy consumption ו-sleeplessness ב-insomnia. (1) מחליפה בין הכמויות – מנות גדולות מועילות וקטנות מזיקות; (3) הופכת אפשרות לוודאות (always) ומשנה את התנאי; (4) מחליפה את sleeplessness (נדודי שינה) במילה הדומה sleepiness (ישנוניות), שמשמעותה הפוכה.",
+    "traps": [
+      "שינוי מידה או כמות",
+      "—",
+      "שינוי תנאי או ודאות",
+      "מלכודת מילה דומה"
+    ],
+    "terms": [
+      "sleeplessness vs. sleepiness",
+      "in small doses",
+      "may"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b051",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "The seeds of some plants can remain dormant in the soil for decades, germinating only when conditions such as moisture and temperature become suitable for growth.",
+    "options": [
+      "The seeds of some plants can remain dormant in the soil for decades, germinating regardless of whether conditions such as moisture and temperature are suitable.",
+      "The seeds of some plants can remain dormant in the soil for a few days, germinating only when moisture and temperature become suitable for growth.",
+      "The seeds of some plants can remain dominant in the soil for decades, germinating only when conditions such as moisture and temperature become suitable.",
+      "Certain plants produce seeds that may lie inactive underground for many years and do not sprout until factors like temperature and moisture allow growth."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שזרעים של צמחים מסוימים יכולים להישאר רדומים באדמה עשרות שנים, ולנבוט רק כאשר תנאים כמו לחות וטמפרטורה מתאימים לצמיחה. הרכיבים: הכמות (some), משך הזמן (decades), המצב (dormant) והתנאי (only when). תשובה (4) מחליפה dormant ב-inactive, germinate ב-sprout ומבטאת only when במבנה do not … until. (1) מבטלת את התנאי – הנביטה מתרחשת בכל מקרה; (2) משנה את משך הזמן לימים ספורים; (3) מחליפה את dormant (רדום) במילה הדומה dominant (שולט), ומשנה את המשמעות.",
+    "traps": [
+      "שינוי תנאי או ודאות",
+      "שינוי זמן",
+      "מלכודת מילה דומה",
+      "—"
+    ],
+    "terms": [
+      "dormant vs. dominant",
+      "only when → not … until",
+      "germinate = sprout"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b052",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Smallpox, which killed hundreds of millions of people over the centuries, is so far the only human disease to have been eradicated worldwide through vaccination.",
+    "options": [
+      "Smallpox, which killed hundreds of millions of people over the centuries, is one of several human diseases to have been eradicated worldwide through vaccination.",
+      "Smallpox, which killed hundreds of millions of people over the centuries, will soon become the only human disease to be eradicated worldwide through vaccination.",
+      "Vaccination has to date wiped out just one disease affecting humans across the globe, namely smallpox, which had caused hundreds of millions of deaths throughout history.",
+      "Smallpox, which killed hundreds of millions of people over the centuries, is so far the only human disease to have been eradicated worldwide."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שאבעבועות שחורות, שהרגו מאות מיליוני אנשים במהלך הדורות, הן עד כה המחלה האנושית היחידה שהוכחדה בכל העולם באמצעות חיסונים. הרכיבים: ההיסטוריה הקטלנית, הייחודיות (the only), הזמן (so far – עד כה) והאמצעי (חיסונים). תשובה (3) הופכת את החיסונים לנושא (Vaccination has … wiped out), ממירה so far ב-to date ו-the only ב-just one. (1) משנה את הכמות – אחת מכמה מחלות; (2) משנה את הזמן – ההכחדה טרם התרחשה; (4) משמיטה את האמצעי – החיסונים – שהם מידע מרכזי במשפט.",
+    "traps": [
+      "שינוי מידה או כמות",
+      "שינוי זמן",
+      "—",
+      "השמטת מידע מרכזי"
+    ],
+    "terms": [
+      "so far = to date",
+      "eradicate = wipe out",
+      "the only"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b053",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "The Amazon rainforest produces much of its own rainfall, since moisture released by its trees forms clouds that later fall as rain over the forest.",
+    "options": [
+      "The Amazon rainforest produces much of its own rainfall, since rain falling over the forest causes its trees to release moisture.",
+      "The Amazon rainforest produces all of its own rainfall, since moisture released by its trees forms clouds that later fall as rain over the forest.",
+      "Although moisture released by its trees forms clouds, the Amazon rainforest does not produce any of its own rainfall.",
+      "A large part of the rain in the Amazon rainforest is generated by the forest itself, because water vapour given off by the trees creates clouds that eventually return to it as rain."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שיער הגשם של האמזונס מייצר חלק ניכר מהגשם היורד בו, משום שהלחות שמשחררים העצים יוצרת עננים שבהמשך יורדים כגשם מעל היער. הרכיבים: הכמות (much – חלק ניכר ולא הכול), הטענה והמנגנון (לחות ← עננים ← גשם). תשובה (4) עוברת לסביל (is generated by the forest itself) ומחליפה moisture ב-water vapour ו-later ב-eventually. (1) הופכת סיבה ותוצאה – הגשם גורם לעצים לשחרר לחות; (2) משנה את הכמות ל'כל' הגשם; (3) שוללת את הטענה המרכזית.",
+    "traps": [
+      "היפוך סיבה ותוצאה",
+      "שינוי מידה או כמות",
+      "היפוך שלילה",
+      "—"
+    ],
+    "terms": [
+      "much of",
+      "release = give off",
+      "since"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b054",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Tsunamis are usually triggered by undersea earthquakes that suddenly displace large volumes of water, sending powerful waves racing across the ocean at speeds comparable to that of a jet plane.",
+    "options": [
+      "Tsunamis are always triggered by undersea earthquakes that suddenly displace large volumes of water, sending powerful waves racing across the ocean as fast as a jet plane.",
+      "Undersea earthquakes are usually triggered by tsunamis that suddenly displace large volumes of water, sending powerful waves racing across the ocean.",
+      "In most cases, a tsunami is set off when an earthquake beneath the sea abruptly shifts a huge mass of water, causing strong waves to speed through the ocean about as fast as a jet aircraft.",
+      "Tsunamis are usually triggered by undersea earthquakes that displace large volumes of water, sending waves that take several weeks to cross the ocean."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שצונאמי נגרם בדרך כלל על ידי רעידת אדמה תת-ימית המזיזה לפתע כמויות מים עצומות, ושולחת גלים עוצמתיים הדוהרים באוקיינוס במהירות של מטוס סילון. הרכיבים: ההסתייגות (usually), הגורם, המנגנון (הזזת מים) ומהירות הגלים. תשובה (3) ממירה usually ב-In most cases, את triggered ב-set off ואת displace ב-shifts, ושומרת על כל הרכיבים. (1) הופכת 'בדרך כלל' ל'תמיד'; (2) הופכת סיבה ותוצאה – הצונאמי גורם לרעידת האדמה; (4) משנה את משך התנועה – שבועות במקום מהירות של מטוס.",
+    "traps": [
+      "שינוי תנאי או ודאות",
+      "היפוך סיבה ותוצאה",
+      "—",
+      "שינוי זמן"
+    ],
+    "terms": [
+      "usually = in most cases",
+      "trigger = set off",
+      "displace = shift"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b055",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Many medicines in use today were originally derived from plants; aspirin, for example, is related to a compound first found in the bark of willow trees.",
+    "options": [
+      "Many medicines in use today were originally produced in chemical plants; aspirin, for example, was first manufactured in a factory that processed willow bark.",
+      "All medicines in use today were originally derived from plants; aspirin, for example, is related to a compound first found in the bark of willow trees.",
+      "A large number of present-day drugs have their origins in plants, as can be seen in the case of aspirin, which is linked to a substance originally discovered in willow bark.",
+      "Many medicines in use today were originally derived from plants; willow trees, for example, are related to a compound first found in aspirin."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שתרופות רבות שבשימוש כיום הופקו במקור מצמחים, ולמשל האספירין קשור לתרכובת שנמצאה לראשונה בקליפת עצי ערבה. הרכיבים: הכמות (many), המקור (צמחים), והדוגמה (אספירין ← ערבה). תשובה (3) ממירה derived from ב-have their origins in, related ב-linked ו-found ב-discovered. (1) מפרשת את plants במשמעות אחרת – מפעלים (chemical plants); (2) משנה את הכמות ל'כל' התרופות; (4) מחליפה את תפקידי האספירין ועץ הערבה.",
+    "traps": [
+      "משמעות אחרת למילה",
+      "שינוי מידה או כמות",
+      "—",
+      "החלפת נושא או תפקידים"
+    ],
+    "terms": [
+      "plant (two meanings)",
+      "derive from",
+      "for example"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b056",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Contrary to popular belief, lightning can strike the same place more than once; tall structures such as the Empire State Building are hit many times each year.",
+    "options": [
+      "As is popularly believed, lightning never strikes the same place more than once, although tall structures such as the Empire State Building are often hit.",
+      "Contrary to popular belief, lightning can strike the same place more than once; tall structures such as the Empire State Building are hit once or twice every decade.",
+      "Contrary to popular belief, lightning can strike the same place more than once; tall structures such as the Empire State Building are hit many times a year, each time suffering serious damage.",
+      "Although many people assume otherwise, a single location may be struck by lightning repeatedly, as shown by the frequent strikes that tall structures like the Empire State Building receive annually."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שבניגוד לאמונה הרווחת, ברק יכול לפגוע באותו מקום יותר מפעם אחת, ומבנים גבוהים כמו האמפייר סטייט בילדינג נפגעים פעמים רבות בכל שנה. הרכיבים: הניגוד לאמונה הרווחת, הטענה (can strike … more than once) והדוגמה עם התדירות. תשובה (4) ממירה Contrary to popular belief ב-Although many people assume otherwise ועוברת לסביל (may be struck). (1) מאמצת את האמונה הרווחת ושוללת את הטענה; (2) משנה את התדירות לפעם-פעמיים בעשור; (3) מוסיפה מידע על נזק כבד שאינו במקור.",
+    "traps": [
+      "היפוך שלילה",
+      "שינוי מידה או כמות",
+      "הוספת מידע",
+      "—"
+    ],
+    "terms": [
+      "contrary to popular belief",
+      "strike (lightning)",
+      "many times each year"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b057",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Volcanic soils are often extremely fertile, which explains why farmers continue to live and grow crops on the slopes of active volcanoes despite the obvious danger.",
+    "options": [
+      "Volcanic soils are often extremely fertile because farmers continue to grow crops on the slopes of active volcanoes despite the obvious danger.",
+      "Volcanic soils are often extremely fertile; nevertheless, farmers refuse to live and grow crops on the slopes of active volcanoes because of the obvious danger.",
+      "The fact that soils of volcanic origin are frequently very rich accounts for farmers' willingness to remain on the sides of active volcanoes and cultivate them, in spite of the clear risks.",
+      "Volcanic soils are often extremely fertile, which explains why farmers have recently begun to live and grow crops on the slopes of active volcanoes."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שאדמות געשיות הן לעתים קרובות פוריות מאוד, וזה מסביר מדוע חקלאים ממשיכים לגור ולגדל יבולים על מדרונות הרי געש פעילים למרות הסכנה הברורה. הרכיבים: הסיבה (פוריות), התוצאה (המשך המגורים והחקלאות), הוויתור (despite) והזמן (continue – מצב מתמשך). תשובה (3) הופכת את הסיבה לשם עצם (The fact that …), ממירה explains ב-accounts for ו-despite ב-in spite of. (1) הופכת סיבה ותוצאה – החקלאות היא שיוצרת את הפוריות; (2) שוללת את התוצאה – החקלאים מסרבים לגור שם; (4) משנה את הזמן – תופעה חדשה במקום מתמשכת.",
+    "traps": [
+      "היפוך סיבה ותוצאה",
+      "היפוך שלילה",
+      "—",
+      "שינוי זמן"
+    ],
+    "terms": [
+      "which explains why",
+      "fertile = rich",
+      "despite"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b058",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Measles is one of the most contagious diseases known; a single infected person can spread it to as many as nine out of ten unvaccinated people nearby.",
+    "options": [
+      "Measles is one of the most contagious diseases known; a single infected person can spread it to as many as one out of ten unvaccinated people nearby.",
+      "Measles is one of the most contagious diseases known; a single unvaccinated person can spread it to as many as nine out of ten infected people nearby.",
+      "Measles is one of the most contagious diseases known; a single infected person always spreads it to every unvaccinated person nearby.",
+      "Few diseases are as easily transmitted as measles: up to 90 percent of people without vaccination who are close to one infected individual may catch it."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שחצבת היא מן המחלות המדבקות ביותר המוכרות, ואדם נגוע אחד עלול להדביק עד תשעה מכל עשרה אנשים לא מחוסנים הנמצאים בקרבתו. הרכיבים: מידת ההידבקות, המדביק (אדם נגוע), הנדבקים (לא מחוסנים), השיעור (up to 9/10) והאפשרות (can). תשובה (4) מבטאת את דרגת ההפלגה במבנה Few … as easily … as ואת nine out of ten ב-up to 90 percent. (1) משנה את השיעור לאחד מעשרה; (2) מחליפה בין התפקידים – הלא-מחוסן מדביק את הנגועים; (3) הופכת אפשרות ושיעור מרבי לוודאות מוחלטת (always … every).",
+    "traps": [
+      "שינוי מידה או כמות",
+      "החלפת נושא או תפקידים",
+      "שינוי תנאי או ודאות",
+      "—"
+    ],
+    "terms": [
+      "contagious",
+      "as many as",
+      "one of the most"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b059",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Although Pluto was classified as a planet for over seventy years, astronomers reclassified it as a dwarf planet in 2006 after similar objects were discovered beyond Neptune.",
+    "options": [
+      "Although Pluto was classified as a planet for over seventy years, astronomers reclassified it in 2006, long before similar objects were discovered beyond Neptune.",
+      "Pluto had been regarded as a planet for more than seven decades when, in 2006, the discovery of comparable bodies past Neptune led astronomers to designate it a dwarf planet instead.",
+      "Although Pluto was classified as a planet for about seven years, astronomers reclassified it as a dwarf planet in 2006 after similar objects were discovered beyond Neptune.",
+      "Although Neptune was classified as a planet for over seventy years, astronomers reclassified it as a dwarf planet in 2006 after objects similar to Pluto were discovered."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר שאף שפלוטו סווג ככוכב לכת במשך יותר משבעים שנה, אסטרונומים סיווגו אותו מחדש ככוכב לכת ננסי ב-2006, לאחר שהתגלו גופים דומים מעבר לנפטון. הרכיבים: משך הסיווג הקודם, השנה, הסיווג החדש וסדר האירועים (התגליות קדמו לשינוי). תשובה (2) ממירה seventy years ב-seven decades והופכת את התגלית לשם עצם שהוביל לשינוי (the discovery … led astronomers). (1) הופכת את סדר האירועים – הסיווג מחדש קדם לתגליות; (3) משנה את משך הזמן לשבע שנים; (4) מחליפה בין תפקידי פלוטו ונפטון.",
+    "traps": [
+      "שינוי זמן",
+      "—",
+      "שינוי מידה או כמות",
+      "החלפת נושא או תפקידים"
+    ],
+    "terms": [
+      "reclassify",
+      "after",
+      "seventy years = seven decades"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b060",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Iron deficiency, the most common nutritional disorder in the world, can cause fatigue and weakness because the body cannot produce enough haemoglobin to carry oxygen.",
+    "options": [
+      "Fatigue and weakness, the most common nutritional disorders in the world, can cause iron deficiency because the body cannot produce enough haemoglobin.",
+      "Lacking sufficient iron, which is the most widespread nutritional problem globally, may leave people tired and weak, since without it the body fails to make the haemoglobin it needs to transport oxygen.",
+      "Iron deficiency, one of the rarest nutritional disorders in the world, can cause fatigue and weakness because the body cannot produce enough haemoglobin to carry oxygen.",
+      "Iron deficiency, the most common nutritional disorder in the world, does not cause fatigue or weakness, even though the body cannot produce enough haemoglobin."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר שמחסור בברזל, ההפרעה התזונתית הנפוצה ביותר בעולם, עלול לגרום לעייפות ולחולשה, משום שהגוף אינו יכול לייצר די המוגלובין לנשיאת חמצן. הרכיבים: מעמד ההפרעה (הנפוצה ביותר), האפשרות (can), התוצאה והמנגנון. תשובה (2) ממירה deficiency ב-Lacking sufficient iron, common ב-widespread ו-cannot produce ב-fails to make. (1) הופכת סיבה ותוצאה – העייפות גורמת למחסור בברזל; (3) משנה את המידה – מן הנדירות ביותר; (4) שוללת את התוצאה – המחסור אינו גורם לעייפות.",
+    "traps": [
+      "היפוך סיבה ותוצאה",
+      "—",
+      "שינוי מידה או כמות",
+      "היפוך שלילה"
+    ],
+    "terms": [
+      "deficiency",
+      "most common = most widespread",
+      "because → since"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b061",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "The faster a star burns its nuclear fuel, the shorter its life; consequently, massive stars, which burn fuel rapidly, live for far less time than smaller stars like the Sun.",
+    "options": [
+      "Since a star's lifespan shortens as the rate at which it consumes its fuel increases, large stars, whose fuel is used up quickly, survive much more briefly than lesser stars such as the Sun.",
+      "The faster a star burns its nuclear fuel, the shorter its life; consequently, smaller stars like the Sun, which burn fuel rapidly, live for far less time than massive stars.",
+      "The shorter a star's life, the faster it burns its nuclear fuel; consequently, massive stars live for far less time than smaller stars like the Sun.",
+      "The faster a star burns its fuel, the shorter its life, so massive stars live for less time than smaller stars like the Sun and end their lives as black holes."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שככל שכוכב שורף את דלקו הגרעיני מהר יותר, חייו קצרים יותר; לכן כוכבים מסיביים, השורפים דלק במהירות, חיים זמן קצר בהרבה מכוכבים קטנים כמו השמש. הרכיבים: היחס (the … the), המסקנה (consequently) וההשוואה בין כוכבים מסיביים לקטנים. תשובה (1) ממירה את מבנה the … the במבנה as … increases, ואת live for far less time ב-survive much more briefly. (2) מחליפה את התפקידים – הכוכבים הקטנים הם השורפים מהר וחיים פחות; (3) הופכת סיבה ותוצאה ביחס בין קצב השריפה לאורך החיים; (4) מוסיפה מידע על חורים שחורים שאינו במקור.",
+    "traps": [
+      "—",
+      "החלפת נושא או תפקידים",
+      "היפוך סיבה ותוצאה",
+      "הוספת מידע"
+    ],
+    "terms": [
+      "the … the (comparative)",
+      "consequently",
+      "massive"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b062",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Wetlands act as natural sponges, absorbing excess rainwater during storms and releasing it slowly afterwards, a process that helps to reduce the risk of flooding in nearby areas.",
+    "options": [
+      "Wetlands act as natural sponges, absorbing excess rainwater during storms and releasing it all at once while the storm is still raging, a process that helps to reduce flooding nearby.",
+      "Wetlands absorb excess rainwater during storms because nearby areas are often flooded, and they release it slowly afterwards.",
+      "By soaking up surplus rain in stormy weather and letting it out gradually later, wetlands function like natural sponges and thus lower the likelihood of floods in surrounding regions.",
+      "Wetlands are home to natural sponges, which absorb excess rainwater during storms and release it slowly, helping to reduce the risk of flooding in nearby areas."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שאזורי ביצות פועלים כספוגים טבעיים: הם סופגים עודפי מי גשם בזמן סערות ומשחררים אותם לאט אחר כך, תהליך המסייע להפחית את סכנת ההצפות באזורים הסמוכים. הרכיבים: ההשוואה לספוג, הסדר בזמן (ספיגה בסערה, שחרור איטי אחר כך) והתוצאה (הפחתת סיכון). תשובה (3) ממירה absorbing ב-soaking up, slowly ב-gradually ו-reduce the risk ב-lower the likelihood. (1) משנה את התזמון – השחרור מתרחש בבת אחת בזמן הסערה; (2) הופכת סיבה ותוצאה – ההצפות הן שגורמות לספיגה; (4) מפרשת את sponges כבעלי החיים הימיים (ספוגים) במקום דימוי, ומשנה את המשמעות.",
+    "traps": [
+      "שינוי זמן",
+      "היפוך סיבה ותוצאה",
+      "—",
+      "משמעות אחרת למילה"
+    ],
+    "terms": [
+      "act as",
+      "absorb = soak up",
+      "sponge (literal vs. figurative)"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b063",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Even though the Earth is closest to the Sun in early January, the Northern Hemisphere experiences winter at that time, because the seasons are caused by the tilt of the planet's axis.",
+    "options": [
+      "Even though the Earth is closest to the Sun in early January, the Southern Hemisphere experiences winter at that time, because the seasons are caused by the tilt of the planet's axis.",
+      "Even though the Earth is closest to the Sun in early July, the Northern Hemisphere experiences winter at that time, because the seasons are caused by the tilt of the planet's axis.",
+      "It is the tilt of the Earth's axis that produces the seasons, which is why winter occurs in the Northern Hemisphere in early January despite the fact that the planet is then at its nearest point to the Sun.",
+      "The Northern Hemisphere experiences winter in early January, when the Earth is closest to the Sun."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שאף שכדור הארץ קרוב ביותר לשמש בתחילת ינואר, בחצי הכדור הצפוני שורר אז חורף, משום שהעונות נגרמות בשל נטיית ציר כדור הארץ. הרכיבים: הוויתור (Even though), הזמן (תחילת ינואר), המקום (חצי הכדור הצפוני) וההסבר (נטיית הציר). תשובה (3) משתמשת במשפט מודגש (It is … that) ובמבנה despite the fact that, ושומרת על כל הרכיבים. (1) מחליפה את חצי הכדור הצפוני בדרומי; (2) משנה את הזמן ליולי; (4) משמיטה את ההסבר – נטיית הציר – ואת הניגוד שבמשפט.",
+    "traps": [
+      "החלפת נושא או תפקידים",
+      "שינוי זמן",
+      "—",
+      "השמטת מידע מרכזי"
+    ],
+    "terms": [
+      "even though",
+      "tilt of the axis",
+      "cleft sentence"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b064",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Some scientists argue that the decline of honeybee populations is due not to a single cause but to a combination of pesticides, parasites, disease and loss of habitat.",
+    "options": [
+      "According to certain researchers, the shrinking number of honeybees results from several factors acting together, namely pesticides, parasites, illness and disappearing habitats, rather than from any one of them.",
+      "Some scientists argue that the decline of honeybee populations is due mainly to pesticides, rather than to parasites, disease or loss of habitat.",
+      "Scientists have shown conclusively that the decline of honeybee populations is due not to a single cause but to a combination of pesticides, parasites, disease and loss of habitat.",
+      "Some scientists argue that honeybees decline to visit flowers because of a combination of pesticides, parasites, disease and loss of habitat."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שכמה מדענים טוענים שהירידה באוכלוסיות דבורי הדבש נובעת לא מסיבה אחת אלא משילוב של חומרי הדברה, טפילים, מחלות ואובדן בתי גידול. הרכיבים: מי טוען ומעמד הטענה (some … argue), המבנה not … but והרשימה. תשובה (1) ממירה decline ב-shrinking number, combination ב-several factors acting together ו-not to a single cause ב-rather than … any one of them. (2) משנה את הכמות – גורם עיקרי אחד במקום שילוב; (3) הופכת טענה של חלק מהמדענים להוכחה חד-משמעית; (4) מפרשת את decline במשמעות 'לסרב', ובכך משנה את המשמעות.",
+    "traps": [
+      "—",
+      "שינוי מידה או כמות",
+      "שינוי תנאי או ודאות",
+      "משמעות אחרת למילה"
+    ],
+    "terms": [
+      "decline (noun vs. verb)",
+      "not … but",
+      "argue"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b065",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Outbreaks of cholera frequently follow natural disasters such as floods and earthquakes, because damaged sewage systems allow the bacteria to contaminate the water that people drink.",
+    "options": [
+      "Outbreaks of cholera frequently precede natural disasters such as floods and earthquakes, because damaged sewage systems allow bacteria to contaminate drinking water.",
+      "Outbreaks of cholera rarely follow natural disasters such as floods and earthquakes, since sewage systems prevent the bacteria from contaminating drinking water.",
+      "Outbreaks of cholera always follow natural disasters such as floods and earthquakes, because damaged sewage systems allow the bacteria to contaminate drinking water.",
+      "When disasters like earthquakes or floods damage sewage networks, bacteria can get into drinking water, and so cholera epidemics commonly break out in their wake."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שהתפרצויות כולרה מתרחשות לעתים קרובות אחרי אסונות טבע כמו שיטפונות ורעידות אדמה, משום שמערכות ביוב פגועות מאפשרות לחיידקים לזהם את מי השתייה. הרכיבים: התדירות (frequently), סדר הזמנים (follow – אחרי), והמנגנון (ביוב פגוע ← זיהום מים). תשובה (4) מציגה את שרשרת האירועים לפי סדרה, ומבטאת follow ב-in their wake ו-frequently ב-commonly. (1) הופכת את סדר הזמנים – ההתפרצויות קודמות לאסונות; (2) שוללת את הקשר ואת הזיהום; (3) הופכת 'לעתים קרובות' ל'תמיד'.",
+    "traps": [
+      "שינוי זמן",
+      "היפוך שלילה",
+      "שינוי תנאי או ודאות",
+      "—"
+    ],
+    "terms": [
+      "follow = in the wake of",
+      "frequently",
+      "contaminate"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b066",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Although diamond and graphite are composed of identical carbon atoms, it is the manner in which those atoms are bonded together, rather than any difference in their chemical makeup, that accounts for the striking contrast in their hardness.",
+    "options": [
+      "Although diamond and graphite are composed of identical carbon atoms, it is the striking contrast in their hardness that determines the manner in which those atoms are bonded together.",
+      "The marked difference in hardness between diamond and graphite stems from how their atoms are linked to one another, not from their chemical composition, since both consist of the very same carbon atoms.",
+      "Although diamond and graphite are composed of carbon atoms, it is a difference in their chemical makeup, rather than the manner in which their atoms are bonded, that accounts for the contrast in their hardness.",
+      "Although diamond and graphite are composed of identical carbon atoms, the manner in which those atoms are bonded together accounts for only a slight difference in their hardness."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר שאף שיהלום וגרפיט בנויים מאותם אטומי פחמן, דווקא אופן הקישור בין האטומים, ולא הבדל כלשהו בהרכב הכימי, הוא שמסביר את ההבדל הבולט בקשיותם. הרכיבים: הוויתור (Although), המשפט המודגש (it is … that), הניגוד rather than והמידה (striking contrast). תשובה (2) מתחילה בתוצאה (The marked difference … stems from), מציגה את הניגוד במבנה not … , not from ואת הוויתור כנימוק (since both consist), בלי לשנות דבר. (1) הופכת סיבה ותוצאה – הקשיות קובעת את אופן הקישור; (3) מחליפה את תפקידי שני הגורמים – ההרכב הכימי הוא המסביר; (4) משנה את המידה – הבדל קל במקום בולט.",
+    "traps": [
+      "היפוך סיבה ותוצאה",
+      "—",
+      "החלפת נושא או תפקידים",
+      "שינוי מידה או כמות"
+    ],
+    "terms": [
+      "cleft sentence",
+      "rather than",
+      "account for = stem from"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b067",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Not until scientists began systematically measuring seawater chemistry did it become clear that the oceans, by absorbing roughly a quarter of the carbon dioxide emitted by human activity, were gradually becoming more acidic.",
+    "options": [
+      "It was only once seawater chemistry was being measured in a systematic way that researchers realised the oceans were slowly growing more acidic as a result of taking up about one fourth of humanity's carbon dioxide emissions.",
+      "Long before scientists began systematically measuring seawater chemistry, it was clear that the oceans, by absorbing a quarter of human carbon dioxide emissions, were becoming more acidic.",
+      "Not until scientists began systematically measuring seawater chemistry did it become clear that the oceans, by absorbing nearly all of the carbon dioxide emitted by human activity, were becoming more acidic.",
+      "Not until scientists began systematically measuring seawater chemistry did it become clear that the oceans, by gradually becoming more acidic, were absorbing roughly a quarter of human carbon dioxide emissions."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שרק כשמדענים החלו למדוד באופן שיטתי את כימיית מי הים התברר שהאוקיינוסים, הסופגים כרבע מהפחמן הדו-חמצני שבני האדם פולטים, הולכים ונעשים חומציים יותר. הרכיבים: ההיפוך Not until (ההבנה הגיעה רק אחרי המדידות), הכמות (roughly a quarter), המנגנון (ספיגה ← חומציות) וההדרגתיות. תשובה (1) ממירה את ההיפוך במשפט מודגש (It was only once … that) ומחליפה a quarter ב-one fourth ו-absorbing ב-taking up. (2) הופכת את סדר הזמנים – הדבר היה ידוע עוד לפני המדידות; (3) משנה את הכמות – כמעט כל הפחמן הדו-חמצני; (4) הופכת סיבה ותוצאה – החומציות היא שגורמת לספיגה.",
+    "traps": [
+      "—",
+      "שינוי זמן",
+      "שינוי מידה או כמות",
+      "היפוך סיבה ותוצאה"
+    ],
+    "terms": [
+      "Not until … did",
+      "roughly a quarter",
+      "absorb = take up"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b068",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "While the so-called hygiene hypothesis is by no means universally accepted, it has prompted researchers to consider whether reduced exposure to microbes in early childhood might at least partly account for the rise in allergic diseases in wealthy countries.",
+    "options": [
+      "Although not all scientists agree with the hygiene hypothesis, it has led them to ask whether encountering fewer microbes as young children could be one of the reasons that allergies have become more common in affluent nations.",
+      "While the so-called hygiene hypothesis is not universally accepted, it has enabled researchers to prove that reduced exposure to microbes in early childhood is the cause of the rise in allergic diseases.",
+      "Since the so-called hygiene hypothesis is universally accepted, researchers no longer need to consider whether reduced exposure to microbes in early childhood accounts for the rise in allergies.",
+      "While the hygiene hypothesis is by no means universally accepted, it has prompted researchers to consider whether the rise in allergic diseases in wealthy countries might partly account for children's reduced exposure to microbes."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שאף שהשערת ההיגיינה רחוקה מלהיות מקובלת על כולם, היא הניעה חוקרים לבדוק אם חשיפה מועטה לחיידקים בגיל הרך עשויה להסביר, לפחות בחלקה, את העלייה במחלות האלרגיות במדינות עשירות. הרכיבים: הוויתור (by no means universally accepted), מעמד השאלה (consider whether, might – בדיקה ולא הוכחה), ההסתייגות (at least partly) והכיוון הסיבתי. תשובה (1) ממירה by no means universally accepted ב-not all scientists agree, ואת at least partly ב-one of the reasons. (2) הופכת בדיקה של אפשרות להוכחה של סיבה בלעדית; (3) שוללת את ההסתייגות וטוענת שההשערה מקובלת על הכול; (4) הופכת את כיוון הקשר הסיבתי בין החשיפה לחיידקים לבין האלרגיות.",
+    "traps": [
+      "—",
+      "שינוי תנאי או ודאות",
+      "היפוך שלילה",
+      "היפוך סיבה ותוצאה"
+    ],
+    "terms": [
+      "by no means",
+      "at least partly",
+      "account for"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b069",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "It was the Dutch draper Antonie van Leeuwenhoek, rather than a trained scientist, who in the 1670s first described bacteria and other single-celled organisms, which he observed through lenses of his own making.",
+    "options": [
+      "It was a trained scientist, rather than the Dutch draper Antonie van Leeuwenhoek, who in the 1670s first described bacteria, which he observed through lenses of Leeuwenhoek's making.",
+      "The first descriptions of bacteria and other microorganisms consisting of one cell were produced in the 1670s not by a professional scientist but by Antonie van Leeuwenhoek, a cloth merchant from Holland who viewed them through lenses he had made himself.",
+      "It was the Dutch draper Antonie van Leeuwenhoek, rather than a trained scientist, who in the 1770s first described bacteria and other single-celled organisms, which he observed through his own lenses.",
+      "It was the Dutch draper Antonie van Leeuwenhoek who in the 1670s first described single-celled organisms through lenses of his own making, which he later sold to universities across Europe."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר שדווקא סוחר הבדים ההולנדי אנטוני ואן לוונהוק, ולא מדען מוסמך, הוא שתיאר לראשונה בשנות ה-70 של המאה ה-17 חיידקים ויצורים חד-תאיים אחרים, שבהם צפה דרך עדשות שהכין בעצמו. הרכיבים: מי (סוחר בדים ולא מדען), מה (התיאור הראשון), מתי (שנות ה-1670) ואיך (עדשות מתוצרתו). תשובה (2) עוברת לסביל (were produced … by), ממירה rather than במבנה not by … but by, ו-draper ב-cloth merchant. (1) מחליפה את התפקידים – המדען המוסמך הוא שתיאר את החיידקים; (3) משנה את הזמן למאה שלאחר מכן; (4) מוסיפה מידע על מכירת עדשות לאוניברסיטאות שאינו במקור.",
+    "traps": [
+      "החלפת נושא או תפקידים",
+      "—",
+      "שינוי זמן",
+      "הוספת מידע"
+    ],
+    "terms": [
+      "cleft sentence",
+      "rather than",
+      "of his own making"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b070",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "In the year or so following the 1991 eruption of Mount Pinatubo, which sent millions of tonnes of sulphur dioxide into the stratosphere, global average temperatures fell by roughly half a degree Celsius, a cooling attributed largely to the resulting haze of sulphate particles.",
+    "options": [
+      "In the year or so before the 1991 eruption of Mount Pinatubo, which sent millions of tonnes of sulphur dioxide into the stratosphere, global average temperatures had already fallen by roughly half a degree Celsius.",
+      "In the year or so following the 1991 eruption of Mount Pinatubo, global average temperatures fell by roughly five degrees Celsius, a cooling attributed largely to the resulting haze of sulphate particles.",
+      "In the year or so following the 1991 eruption of Mount Pinatubo, global average temperatures fell by roughly half a degree Celsius, although the eruption itself played no part in this cooling.",
+      "After Mount Pinatubo erupted in 1991 and released millions of tonnes of sulphur dioxide high into the atmosphere, the world's average temperature dropped by about 0.5°C for around a year, mainly because of the sulphate haze that the eruption produced."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שבשנה בערך שאחרי התפרצות הר פינטובו ב-1991, שפלטה מיליוני טונות של גופרית דו-חמצנית לסטרטוספרה, ירדה הטמפרטורה העולמית הממוצעת בכחצי מעלה, והקירור יוחס בעיקר לאובך חלקיקי הסולפט שנוצר. הרכיבים: הזמן (בשנה שאחרי), הכמות (כחצי מעלה), והייחוס הסיבתי (largely). תשובה (4) הופכת את ההתפרצות לפסוקית זמן, ממירה roughly half a degree ב-about 0.5°C ו-attributed largely to ב-mainly because of. (1) משנה את הזמן – הירידה קדמה להתפרצות; (2) משנה את הכמות לחמש מעלות; (3) שוללת את הקשר בין ההתפרצות לבין הקירור.",
+    "traps": [
+      "שינוי זמן",
+      "שינוי מידה או כמות",
+      "היפוך שלילה",
+      "—"
+    ],
+    "terms": [
+      "in the year or so following",
+      "attributed largely to",
+      "roughly"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b071",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Rarely do predators kill healthy adult animals in their prime; far more often, they target the young, the old and the sick, which, paradoxically, can help maintain the overall health of prey populations.",
+    "options": [
+      "Predators often kill healthy adult animals in their prime rather than the young, the old and the sick, which, paradoxically, can help maintain the health of prey populations.",
+      "Since predators tend to hunt young, elderly or diseased animals much more frequently than strong adults at their peak, they may, surprisingly, contribute to keeping populations of their prey in good condition.",
+      "Rarely do predators kill healthy adult animals; because prey populations are generally healthy, predators are forced to target the young, the old and the sick.",
+      "Rarely do predators kill healthy adult animals in their prime; they target the young, the old and the sick, which, as has been conclusively proven, always ensures the health of prey populations."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר שטורפים ממעטים להרוג בעלי חיים בוגרים ובריאים בשיא כוחם; לעתים קרובות הרבה יותר הם תוקפים את הצעירים, הזקנים והחולים, ובאופן פרדוקסלי הדבר עשוי לסייע בשמירה על בריאות אוכלוסיות הטרף. הרכיבים: ההיפוך Rarely, ההשוואה (far more often), התוצאה המפתיעה (paradoxically) ומידת הוודאות (can help). תשובה (2) ממירה את ההיפוך בהשוואה (much more frequently than), את paradoxically ב-surprisingly ואת can help ב-may contribute. (1) שוללת את Rarely וטוענת שהטורפים הורגים לעתים קרובות בוגרים בריאים; (3) הופכת סיבה ותוצאה – בריאות האוכלוסייה היא שגורמת לבחירת הטרף; (4) הופכת אפשרות (can) לוודאות מוכחת (always).",
+    "traps": [
+      "היפוך שלילה",
+      "—",
+      "היפוך סיבה ותוצאה",
+      "שינוי תנאי או ודאות"
+    ],
+    "terms": [
+      "Rarely do …",
+      "paradoxically",
+      "in their prime = at their peak"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b072",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Although the human genome contains roughly 20,000 protein-coding genes, scarcely more than some far simpler organisms, it is the complex regulation of these genes, rather than their sheer number, that underlies much of our biological complexity.",
+    "options": [
+      "Although the human genome contains roughly 20,000 protein-coding genes, it is the sheer number of these genes, rather than their regulation, that underlies much of our biological complexity.",
+      "Although the human genome contains roughly 20,000 protein-coding genes, far more than some simpler organisms, it is the complex regulation of these genes that underlies much of our complexity.",
+      "Although the human genome contains roughly 20,000 genes, it is the complex government regulation of genetic research, rather than the number of genes, that underlies much of our biological knowledge.",
+      "Much of the biological sophistication of humans derives not from how many genes we have but from the intricate control of those genes, given that our approximately 20,000 protein-coding genes barely outnumber those of certain much less complex organisms."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שאף שבגנום האדם יש כ-20,000 גנים המקודדים לחלבונים – בקושי יותר מאשר אצל יצורים פשוטים בהרבה – דווקא הבקרה המורכבת של הגנים, ולא מספרם, היא שעומדת בבסיס חלק ניכר מהמורכבות הביולוגית שלנו. הרכיבים: המספר וההשוואה (scarcely more than), המשפט המודגש (it is … that), הניגוד rather than וההסתייגות (much of). תשובה (4) מקדימה את המסקנה, ממירה scarcely more ב-barely outnumber ו-regulation ב-control. (1) מחליפה את תפקידי שני הגורמים – המספר הוא המכריע; (2) משנה את ההשוואה ל'הרבה יותר' מאשר יצורים פשוטים; (3) מפרשת את regulation כ'רגולציה ממשלתית' – משמעות אחרת של המילה.",
+    "traps": [
+      "החלפת נושא או תפקידים",
+      "שינוי מידה או כמות",
+      "משמעות אחרת למילה",
+      "—"
+    ],
+    "terms": [
+      "scarcely more than",
+      "rather than their sheer number",
+      "regulation (two meanings)"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b073",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "No sooner had the first antibiotics come into widespread use in the 1940s than bacteria resistant to them began to appear, a pattern that has since been repeated with virtually every new class of drug.",
+    "options": [
+      "Resistant bacteria emerged almost as soon as the earliest antibiotics became widely used in the 1940s, and nearly each new type of antibiotic introduced since then has followed the same course.",
+      "Long after the first antibiotics had come into widespread use in the 1940s, bacteria resistant to them began to appear, a pattern that has since been repeated with virtually every new class of drug.",
+      "No sooner had the first antibiotics come into widespread use in the 1940s than resistant bacteria began to appear, a pattern that has since been repeated with only a few new classes of drug.",
+      "No sooner had the first antibiotics come into widespread use in the 1940s than resistant bacteria began to appear, a pattern that has not been repeated with any new class of drug since."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שמיד לאחר שהאנטיביוטיקות הראשונות נכנסו לשימוש נרחב בשנות ה-40 החלו להופיע חיידקים עמידים להן, ודפוס זה חזר מאז כמעט עם כל סוג חדש של תרופה. הרכיבים: ההיפוך No sooner … than (מיד לאחר), הזמן, והכמות (virtually every – כמעט כל). תשובה (1) ממירה את ההיפוך ב-almost as soon as, את virtually ב-nearly ואת a pattern … repeated ב-followed the same course. (2) משנה את הזמן – העמידות הופיעה זמן רב אחר כך; (3) משנה את הכמות לסוגים מעטים; (4) שוללת את חזרת הדפוס.",
+    "traps": [
+      "—",
+      "שינוי זמן",
+      "שינוי מידה או כמות",
+      "היפוך שלילה"
+    ],
+    "terms": [
+      "No sooner … than",
+      "virtually every",
+      "pattern"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b074",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Not uncommonly, patients who feel better after a few days stop taking their prescribed antibiotics, a practice that, by allowing the hardiest bacteria to survive, may contribute to the spread of resistance.",
+    "options": [
+      "It frequently happens that patients discontinue the antibiotics they were prescribed once they start to feel better after several days, and this habit might help resistance spread, since the toughest bacteria are left alive.",
+      "Patients who feel better after a few days rarely stop taking their prescribed antibiotics, a practice that, by allowing the hardiest bacteria to survive, may contribute to resistance.",
+      "Not uncommonly, patients who feel better stop taking their antibiotics, a practice that, by allowing the hardiest bacteria to survive, is certain to cause the spread of resistance.",
+      "Not uncommonly, because the hardiest bacteria survive, patients feel better after a few days and stop taking their prescribed antibiotics."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שלא פעם מטופלים שמרגישים טוב יותר אחרי כמה ימים מפסיקים ליטול את האנטיביוטיקה שנרשמה להם, והרגל זה, המאפשר לחיידקים העמידים ביותר לשרוד, עלול לתרום להתפשטות העמידות. הרכיבים: השלילה הכפולה Not uncommonly (= לעתים קרובות), ההרגל, המנגנון וההסתייגות (may contribute). תשובה (1) ממירה Not uncommonly ב-It frequently happens, את stop ב-discontinue ואת may contribute ב-might help. (2) הופכת את השלילה הכפולה ל'לעתים רחוקות'; (3) הופכת אפשרות לוודאות (is certain to cause); (4) הופכת את הקשר הסיבתי – הישרדות החיידקים היא שגורמת לשיפור ולהפסקת הטיפול.",
+    "traps": [
+      "—",
+      "היפוך שלילה",
+      "שינוי תנאי או ודאות",
+      "היפוך סיבה ותוצאה"
+    ],
+    "terms": [
+      "not uncommonly",
+      "may contribute to",
+      "hardiest = toughest"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b075",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Despite covering less than one percent of the ocean floor, coral reefs are thought to support roughly a quarter of all marine species, which is why biologists regard their decline as so alarming.",
+    "options": [
+      "Despite covering roughly a quarter of the ocean floor, coral reefs are thought to support less than one percent of all marine species, which is why biologists regard their decline as alarming.",
+      "Biologists find the deterioration of coral reefs particularly worrying because, although these reefs occupy under one percent of the seabed, they are believed to sustain about 25 percent of the species living in the sea.",
+      "Despite covering less than one percent of the ocean floor, coral reefs are thought to support a quarter of all marine species, which is why biologists, who expect them to vanish within a decade, regard their decline as alarming.",
+      "Despite covering less than one percent of the ocean floor, coral reefs are thought to support roughly a quarter of all marine species, yet biologists do not regard their decline as particularly alarming."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר שאף ששוניות האלמוגים מכסות פחות מאחוז אחד מקרקעית האוקיינוס, מעריכים שהן מקיימות כרבע מכל המינים הימיים, ולכן הביולוגים רואים בהידרדרותן דבר מדאיג כל כך. הרכיבים: הוויתור (Despite), שני הנתונים הכמותיים, מעמד הטענה (are thought) והמסקנה (which is why). תשובה (2) מקדימה את המסקנה ואת הסיבה (because), ממירה Despite ב-although ו-a quarter ב-25 percent. (1) מחליפה בין הנתונים הכמותיים; (3) מוסיפה תחזית להיעלמות השוניות בתוך עשור שאינה במקור; (4) שוללת את המסקנה – הביולוגים אינם מודאגים.",
+    "traps": [
+      "שינוי מידה או כמות",
+      "—",
+      "הוספת מידע",
+      "היפוך שלילה"
+    ],
+    "terms": [
+      "despite",
+      "roughly a quarter",
+      "which is why"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b076",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "So effective was the 1987 Montreal Protocol in phasing out ozone-depleting chemicals that the ozone layer, though still damaged, is now expected to return to its 1980 condition within the next few decades.",
+    "options": [
+      "Because the 1987 Montreal Protocol succeeded so well in eliminating chemicals that destroy ozone, the ozone layer, which has not yet fully healed, is predicted to regain its 1980 state in the coming decades.",
+      "So effective was the 1987 Montreal Protocol in phasing out ozone-depleting chemicals that the ozone layer has already returned to its 1980 condition.",
+      "So rapidly did the ozone layer recover after 1980 that the Montreal Protocol was signed in 1987 to phase out ozone-depleting chemicals.",
+      "So effective was the 1987 Montreal Protocol in phasing in ozone-depleting chemicals that the ozone layer, though still damaged, is expected to return to its 1980 condition within decades."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שפרוטוקול מונטריאול מ-1987 היה יעיל כל כך בהוצאה הדרגתית משימוש של כימיקלים הפוגעים באוזון, עד ששכבת האוזון, אף שהיא עדיין פגועה, צפויה לחזור למצבה של 1980 בעשורים הקרובים. הרכיבים: מבנה ההיפוך So … that, הוויתור (though still damaged), הציפייה (expected – תחזית) והזמן (בעשורים הקרובים). תשובה (1) ממירה את ההיפוך ב-Because … so well, את phasing out ב-eliminating ואת though still damaged ב-which has not yet fully healed. (2) משנה את הזמן – השכבה כבר החלימה; (3) הופכת סיבה ותוצאה – החלמת השכבה היא שהביאה לחתימת הפרוטוקול; (4) מחליפה את phasing out (הוצאה משימוש) בצירוף הדומה phasing in (הכנסה לשימוש), שמשמעותו הפוכה.",
+    "traps": [
+      "—",
+      "שינוי זמן",
+      "היפוך סיבה ותוצאה",
+      "מלכודת מילה דומה"
+    ],
+    "terms": [
+      "So … that (inversion)",
+      "phase out vs. phase in",
+      "though still"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b077",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Contrary to what is widely assumed, roughly half of the oxygen generated by photosynthesis on Earth is thought to come not from forests but from phytoplankton, microscopic organisms that drift near the ocean surface.",
+    "options": [
+      "Contrary to what is widely assumed, nearly all of the oxygen generated by photosynthesis on Earth is thought to come not from forests but from phytoplankton near the ocean surface.",
+      "Although many people believe otherwise, scientists estimate that about 50 percent of the oxygen photosynthesis produces worldwide is released by tiny organisms floating close to the surface of the sea, called phytoplankton, rather than by forests.",
+      "Contrary to what is widely assumed, roughly half of the oxygen generated by photosynthesis on Earth is thought to come not from phytoplankton but from forests, which grow near the ocean.",
+      "Contrary to what is widely assumed, it has been proven that exactly half of the oxygen generated by photosynthesis on Earth comes from phytoplankton rather than from forests."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר שבניגוד למקובל, מעריכים שכמחצית מהחמצן הנוצר בפוטוסינתזה על פני כדור הארץ מקורו לא ביערות אלא בפיטופלנקטון – יצורים מיקרוסקופיים הנסחפים סמוך לפני האוקיינוס. הרכיבים: הניגוד לדעה הרווחת, הכמות (roughly half), מעמד הטענה (is thought) והמבנה not … but. תשובה (2) ממירה Contrary to what is widely assumed ב-Although many people believe otherwise, את is thought ב-scientists estimate ואת not … but ב-rather than. (1) משנה את הכמות לכמעט כל החמצן; (3) מחליפה את תפקידי היערות והפיטופלנקטון; (4) הופכת הערכה מקורבת לעובדה מוכחת ומדויקת.",
+    "traps": [
+      "שינוי מידה או כמות",
+      "—",
+      "החלפת נושא או תפקידים",
+      "שינוי תנאי או ודאות"
+    ],
+    "terms": [
+      "contrary to what is widely assumed",
+      "not … but",
+      "is thought to"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b078",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Although the link between smoking and lung cancer is now regarded as beyond dispute, it was not until the 1950s that large-scale studies provided convincing evidence of the connection, and even then many doctors were slow to accept it.",
+    "options": [
+      "Today no one seriously questions that smoking is linked to lung cancer, yet persuasive proof of this connection came only from large studies in the 1950s, and numerous physicians took a long time to be convinced even after that.",
+      "Although the link between smoking and lung cancer is now regarded as beyond dispute, large-scale studies had already provided convincing evidence of it long before the 1950s.",
+      "Although it was not until the 1950s that large-scale studies provided convincing evidence of the link between smoking and lung cancer, most doctors accepted it immediately.",
+      "Although large-scale studies in the 1950s provided evidence of a link between smoking and lung cancer, the connection is still widely disputed today."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שאף שהקשר בין עישון לסרטן ריאה נחשב כיום מעבר לכל ויכוח, רק בשנות ה-50 סיפקו מחקרים רחבי היקף ראיות משכנעות לקשר, וגם אז רופאים רבים היו איטיים לקבל אותו. הרכיבים: מעמד הקשר כיום (beyond dispute), הזמן (not until the 1950s), והקבלה האיטית של הרופאים. תשובה (1) ממירה beyond dispute ב-no one seriously questions, את not until ב-only ואת slow to accept ב-took a long time to be convinced. (2) משנה את הזמן – הראיות קדמו לשנות ה-50; (3) שוללת את האיטיות – רוב הרופאים קיבלו את הקשר מיד; (4) משנה את מידת הוודאות – הקשר עדיין שנוי במחלוקת.",
+    "traps": [
+      "—",
+      "שינוי זמן",
+      "היפוך שלילה",
+      "שינוי תנאי או ודאות"
+    ],
+    "terms": [
+      "beyond dispute",
+      "it was not until … that",
+      "slow to accept"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b079",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Scarcely any part of the Earth's surface remains untouched by human activity, and even remote polar regions now contain traces of pollutants carried there by winds and ocean currents from distant industrial areas.",
+    "options": [
+      "Human influence has reached almost every corner of the planet; pollutants originating in far-off industrial regions have been transported by air and sea currents to isolated places such as the poles, where small amounts of them can now be found.",
+      "Much of the Earth's surface remains untouched by human activity, although even remote polar regions now contain traces of pollutants carried there from distant industrial areas.",
+      "Scarcely any part of the Earth's surface remains untouched by human activity, and even remote polar regions now contain large quantities of pollutants from distant industrial areas.",
+      "Scarcely any part of the Earth's surface remains untouched by human activity, and pollutants from remote polar regions are now carried by winds and ocean currents to distant industrial areas."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שכמעט אין חלק בפני כדור הארץ שלא הושפע מפעילות אנושית, ואפילו באזורי הקטבים המרוחקים יש כיום שרידים של מזהמים שהגיעו ברוחות ובזרמי ים מאזורי תעשייה רחוקים. הרכיבים: Scarcely any (כמעט אף חלק), הכמות (traces – כמויות זעירות), המקור (אזורי תעשייה) והיעד (הקטבים). תשובה (1) ממירה Scarcely any … remains untouched ב-has reached almost every corner, ואת traces ב-small amounts. (2) הופכת את המשמעות – חלק גדול מכדור הארץ לא נפגע; (3) משנה את הכמות לכמויות גדולות; (4) מחליפה בין המקור ליעד – המזהמים עוברים מהקטבים לאזורי התעשייה.",
+    "traps": [
+      "—",
+      "היפוך שלילה",
+      "שינוי מידה או כמות",
+      "החלפת נושא או תפקידים"
+    ],
+    "terms": [
+      "scarcely any",
+      "traces",
+      "untouched"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b080",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Far from being a modern discovery, the idea that diseases can be spread by invisible agents was proposed as early as the sixteenth century, though it was not until the work of Pasteur and Koch in the nineteenth century that germ theory gained wide acceptance.",
+    "options": [
+      "The idea that diseases can be spread by invisible agents was proposed as early as the sixteenth century, and germ theory gained wide acceptance long before the work of Pasteur and Koch in the nineteenth century.",
+      "The idea that diseases can be spread by invisible agents was a modern discovery, first proposed by Pasteur and Koch in the nineteenth century, when germ theory gained wide acceptance.",
+      "The idea that diseases are spread by invisible agents was proposed in the sixteenth century, but germ theory gained acceptance only in the nineteenth century, largely because Pasteur invented the first microscope.",
+      "Germ theory became broadly accepted only after Pasteur and Koch carried out their research in the 1800s, even though the notion that unseen agents could transmit illness had already been put forward some three hundred years before."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שהרעיון שמחלות מתפשטות באמצעות גורמים בלתי נראים אינו תגלית מודרנית – הוא הוצע כבר במאה ה-16 – אך רק בעקבות עבודתם של פסטר וקוך במאה ה-19 זכתה תורת החיידקים להכרה רחבה. הרכיבים: Far from being (שלילה – אינו חדש), שני הזמנים (המאה ה-16 לעומת ה-19) ו-not until (ההכרה הגיעה רק אחר כך). תשובה (4) מקדימה את ההכרה (only after) ומציגה את ההצעה המוקדמת במבנה even though … had already, תוך המרת invisible ב-unseen. (1) משנה את סדר הזמנים – ההכרה קדמה לעבודתם של פסטר וקוך; (2) שוללת את Far from being וטוענת שהרעיון חדש; (3) מוסיפה הסבר שאינו במקור (ואף שגוי) – שפסטר המציא את המיקרוסקופ.",
+    "traps": [
+      "שינוי זמן",
+      "היפוך שלילה",
+      "הוספת מידע",
+      "—"
+    ],
+    "terms": [
+      "far from being",
+      "as early as",
+      "it was not until … that"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b081",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Not only do trees absorb carbon dioxide, but forests also influence local climate by releasing water vapour and providing shade, so their removal can make the surrounding areas both hotter and drier.",
+    "options": [
+      "In addition to taking up carbon dioxide, forests affect the climate around them through the shade they cast and the water vapour they give off, which means that cutting them down may leave nearby regions warmer as well as drier.",
+      "Trees absorb carbon dioxide, so the removal of forests can make the surrounding areas both hotter and drier.",
+      "Not only do trees absorb carbon dioxide, but forests also release water vapour and provide shade, so hotter and drier conditions in the surrounding areas can lead to their removal.",
+      "Not only do trees absorb carbon dioxide, but forests also influence local climate by releasing water vapour and providing shade, so their removal will inevitably turn surrounding areas into deserts."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שעצים לא רק סופגים פחמן דו-חמצני, אלא שיערות גם משפיעים על האקלים המקומי בכך שהם משחררים אדי מים ומספקים צל, ולכן כריתתם עלולה להפוך את הסביבה לחמה ויבשה יותר. הרכיבים: המבנה Not only … but also, שתי דרכי ההשפעה (אדי מים, צל), התוצאה והאפשרות (can). תשובה (1) ממירה Not only ב-In addition to, removal ב-cutting them down ו-both … and ב-as well as. (2) משמיטה את המנגנון המרכזי – אדי המים והצל – ומייחסת את התוצאה לספיגת הפחמן הדו-חמצני בלבד; (3) הופכת סיבה ותוצאה – החום והיובש הם שגורמים לכריתה; (4) הופכת אפשרות לוודאות קיצונית (will inevitably).",
+    "traps": [
+      "—",
+      "השמטת מידע מרכזי",
+      "היפוך סיבה ותוצאה",
+      "שינוי תנאי או ודאות"
+    ],
+    "terms": [
+      "not only … but also",
+      "removal",
+      "can"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b082",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Although Einstein's theory of general relativity was published in 1915, it was only in 2015 that detectors finally confirmed one of its boldest predictions: the existence of gravitational waves, ripples in the fabric of space-time.",
+    "options": [
+      "Although Einstein's theory of general relativity was published in 1915, it took detectors only a few years to confirm one of its boldest predictions: the existence of gravitational waves.",
+      "Although Einstein's theory of general relativity was published in 1915, detectors have still not been able to confirm one of its boldest predictions: the existence of gravitational waves.",
+      "A full century passed between the publication of Einstein's general theory of relativity in 1915 and the moment in 2015 when instruments at last verified one of its most daring forecasts, namely that gravitational waves, or ripples in space-time, exist.",
+      "Although Einstein's theory of general relativity was published in 1915, it was only in 2015 that detectors confirmed one of its boldest predictions: that gravity can produce huge waves in the oceans."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שאף שתורת היחסות הכללית של איינשטיין פורסמה ב-1915, רק ב-2015 אישרו גלאים אחת מתחזיותיה הנועזות ביותר – קיומם של גלי כבידה, אדוות במרקם המרחב-זמן. הרכיבים: הוויתור, שני התאריכים (פער של מאה שנה), only … finally והתחזית עצמה. תשובה (3) מבטאת את הפער במפורש (A full century passed), ממירה boldest predictions ב-most daring forecasts ו-confirmed ב-verified. (1) משנה את משך הזמן לשנים ספורות; (2) שוללת את האישור – התחזית טרם אושרה; (4) מפרשת את waves כגלי ים, משמעות אחרת לגמרי מאדוות במרחב-זמן.",
+    "traps": [
+      "שינוי זמן",
+      "היפוך שלילה",
+      "—",
+      "משמעות אחרת למילה"
+    ],
+    "terms": [
+      "it was only in … that",
+      "prediction = forecast",
+      "waves (two senses)"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b083",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "It is not so much the total amount of rain that determines whether crops thrive as its timing; a season with average rainfall can still lead to poor harvests if the rain falls at the wrong stage of growth.",
+    "options": [
+      "It is not so much the timing of rain that determines whether crops thrive as its total amount; a season with average rainfall can still lead to poor harvests if the rain falls at the wrong stage of growth.",
+      "When rain falls matters more to the success of crops than how much falls altogether, so that even a normal quantity of rainfall may result in a bad harvest if it comes at an unsuitable point in the plants' development.",
+      "It is not so much the total amount of rain that determines whether crops thrive as its timing; a season with average rainfall will inevitably lead to poor harvests.",
+      "It is not so much the total amount of rain that matters to crops as its timing; average rainfall can lead to poor harvests if it falls at the wrong stage of growth, which happens in most years."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר שלא הכמות הכוללת של הגשם היא שקובעת אם היבולים ישגשגו, אלא בעיקר עיתויו; עונה עם כמות גשם ממוצעת עלולה עדיין להניב יבול דל אם הגשם יורד בשלב הלא נכון של הצמיחה. הרכיבים: המבנה not so much X as Y (Y חשוב יותר), האפשרות (can) והתנאי (if … wrong stage). תשובה (2) הופכת את המבנה להשוואה ישירה (matters more … than) וממירה can still lead ב-may result in. (1) מחליפה את תפקידי הכמות והעיתוי; (3) מבטלת את התנאי והופכת אפשרות לוודאות (will inevitably); (4) מוסיפה טענה שאינה במקור – שהדבר קורה ברוב השנים.",
+    "traps": [
+      "החלפת נושא או תפקידים",
+      "—",
+      "שינוי תנאי או ודאות",
+      "הוספת מידע"
+    ],
+    "terms": [
+      "not so much … as",
+      "timing",
+      "if"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b084",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Vaccination campaigns protect not only those who receive the vaccine but also people who cannot be vaccinated, such as newborns, since a disease has difficulty spreading when most of a community is immune.",
+    "options": [
+      "Because illnesses find it hard to spread in a population where the majority are immune, vaccination programmes shield even those unable to receive vaccines, like very young babies, in addition to the people who are vaccinated.",
+      "Vaccination campaigns protect only those who receive the vaccine, not people who cannot be vaccinated, such as newborns, even when most of a community is immune.",
+      "Vaccination campaigns protect not only those who receive the vaccine but also newborns, since a disease has difficulty spreading when a few members of a community are immune.",
+      "Vaccination campaigns rely on people who cannot be vaccinated, such as newborns, to protect those who receive the vaccine, since a disease spreads poorly when most people are immune."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שמבצעי חיסונים מגינים לא רק על המתחסנים אלא גם על מי שאינם יכולים להתחסן, כמו תינוקות, משום שמחלה מתקשה להתפשט כשרוב הקהילה מחוסנת. הרכיבים: המבנה not only … but also, הדוגמה (תינוקות), הסיבה והכמות (most). תשובה (1) מקדימה את הסיבה, ממירה protect ב-shield ו-most ב-the majority, ושומרת על שתי הקבוצות המוגנות. (2) שוללת את ההגנה על מי שאינם מתחסנים; (3) משנה את הכמות מ'רוב' ל'מעטים'; (4) מחליפה את התפקידים – הלא-מחוסנים מגינים על המחוסנים.",
+    "traps": [
+      "—",
+      "היפוך שלילה",
+      "שינוי מידה או כמות",
+      "החלפת נושא או תפקידים"
+    ],
+    "terms": [
+      "not only … but also",
+      "immune",
+      "most of"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b085",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Although Mars is now cold and dry, features such as dried-up river channels and minerals that form only in water suggest that liquid water once flowed across its surface, perhaps for millions of years.",
+    "options": [
+      "Despite the cold, arid conditions on Mars today, evidence such as ancient riverbeds and minerals that can be created only in the presence of water indicates that the planet's surface may have had flowing water in the past, possibly over a period of millions of years.",
+      "Although Mars is now cold and dry, features such as dried-up river channels and minerals that form only in water prove that liquid water definitely flowed across its surface for millions of years.",
+      "Although Mars is cold and dry on its surface, features such as river channels and minerals suggest that liquid water still flows beneath its surface today.",
+      "Although Mars is now cold and dry, minerals that form only in water have been found on its surface."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שאף שמאדים קר ויבש כיום, תוואים כמו ערוצי נהרות יבשים ומינרלים הנוצרים רק במים מרמזים שבעבר זרמו על פניו מים נוזליים, אולי במשך מיליוני שנים. הרכיבים: הוויתור, הראיות, מעמד המסקנה (suggest, perhaps – השערה), והזמן (once – בעבר). תשובה (1) ממירה Although ב-Despite, suggest ב-indicates … may have ו-perhaps ב-possibly. (2) הופכת השערה להוכחה ודאית; (3) משנה את הזמן – המים זורמים גם היום; (4) משמיטה את המסקנה המרכזית – שמים זרמו על פני מאדים בעבר.",
+    "traps": [
+      "—",
+      "שינוי תנאי או ודאות",
+      "שינוי זמן",
+      "השמטת מידע מרכזי"
+    ],
+    "terms": [
+      "suggest",
+      "once",
+      "perhaps = possibly"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b086",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Much as a thermostat switches a heater on and off to keep a room at a steady temperature, the body relies on feedback mechanisms to maintain a stable internal environment despite changes in external conditions.",
+    "options": [
+      "Unlike a thermostat, which switches a heater on and off to keep a room at a steady temperature, the body does not rely on feedback mechanisms to maintain a stable internal environment.",
+      "Much as a thermostat switches a heater on and off, the body relies on a stable internal environment to maintain its feedback mechanisms despite changes in external conditions.",
+      "The body keeps its internal conditions constant even when its surroundings change by using feedback systems, in a way similar to how a thermostat turns heating on and off so that a room's temperature stays the same.",
+      "Much as a thermostat keeps a room at a steady temperature, the body relies on feedback from doctors to maintain a stable internal environment despite changes in external conditions."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שבדומה לתרמוסטט, המדליק ומכבה תנור כדי לשמור על טמפרטורה קבועה בחדר, הגוף נעזר במנגנוני משוב כדי לשמור על סביבה פנימית יציבה למרות שינויים בתנאים החיצוניים. הרכיבים: ההשוואה (Much as), המנגנון (משוב), המטרה (יציבות) והוויתור (despite). תשובה (3) מקדימה את הגוף ומבטאת את ההשוואה ב-in a way similar to how, ואת despite ב-even when. (1) הופכת את ההשוואה לניגוד ושוללת את השימוש במנגנוני משוב; (2) מחליפה את התפקידים – הסביבה היציבה היא שמקיימת את מנגנוני המשוב; (4) מפרשת את feedback כ'משוב' של רופאים, משמעות אחרת של המילה.",
+    "traps": [
+      "היפוך שלילה",
+      "החלפת נושא או תפקידים",
+      "—",
+      "משמעות אחרת למילה"
+    ],
+    "terms": [
+      "much as",
+      "feedback (two senses)",
+      "despite"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b087",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Few discoveries in geology have proved as consequential as the recognition, in the 1960s, that the ocean floor is continually being created at mid-ocean ridges and destroyed where plates sink back into the mantle.",
+    "options": [
+      "Few discoveries in geology have proved as consequential as the recognition, in the 1960s, that the ocean floor is continually being created where plates sink into the mantle and destroyed at mid-ocean ridges.",
+      "The realisation in the 1960s that new seafloor is constantly formed along mid-ocean ridges and consumed where plates descend into the mantle ranks among the most important findings in the history of geology.",
+      "Few discoveries in geology have proved as consequential as the recognition, in the 1860s, that the ocean floor is continually being created at mid-ocean ridges and destroyed in the mantle.",
+      "Few discoveries in geology have proved as consequential as the suggestion, in the 1960s, that the ocean floor might possibly be created at mid-ocean ridges and destroyed in the mantle."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר שמעטות התגליות בגיאולוגיה שהתבררו כרבות השלכות כמו ההכרה, בשנות ה-60, שקרקעית האוקיינוס נוצרת ללא הרף ברכסים המרכז-אוקייניים ונהרסת במקום שבו לוחות שוקעים בחזרה אל המעטפת. הרכיבים: ההשוואה Few … as consequential as (מן החשובות ביותר), הזמן, מקום היצירה ומקום ההרס, ומעמד הממצא (recognition – הכרה בעובדה). תשובה (2) ממירה את המבנה השלילי ב-ranks among the most important, ואת continually ב-constantly. (1) מחליפה בין מקום היצירה למקום ההרס; (3) משנה את הזמן למאה ה-19; (4) הופכת הכרה בעובדה להצעה ספקולטיבית (might possibly).",
+    "traps": [
+      "החלפת נושא או תפקידים",
+      "—",
+      "שינוי זמן",
+      "שינוי תנאי או ודאות"
+    ],
+    "terms": [
+      "few … as … as",
+      "consequential = important",
+      "continually"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b088",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Although they are often lumped together, venomous and poisonous animals differ: the former inject toxins through bites or stings, whereas the latter release their toxins only when they are touched or eaten.",
+    "options": [
+      "Although they are often lumped together, venomous and poisonous animals differ: the former release their toxins only when they are touched or eaten, whereas the latter inject toxins through bites or stings.",
+      "Although they are often lumped together, venomous and poisonous animals differ: the former infect their victims through bites or stings, whereas the latter release toxins only when touched or eaten.",
+      "Although they are often lumped together, venomous and poisonous animals differ: the former inject toxins through bites, whereas the latter, which are usually more dangerous, release toxins when touched or eaten.",
+      "Poisonous animals, whose toxins take effect only if the animal is eaten or touched, should be distinguished from venomous ones, which deliver toxins by biting or stinging, although the two groups are frequently confused."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שאף שנוטים לכרוך אותם יחד, בעלי חיים ונומיים (venomous) ובעלי חיים רעילים (poisonous) שונים זה מזה: הראשונים מחדירים רעלן בנשיכה או בעקיצה, ואילו האחרונים משחררים את הרעלן רק כשנוגעים בהם או אוכלים אותם. הרכיבים: הוויתור, ההבחנה בין שתי הקבוצות (the former / the latter) ודרך פעולת הרעלן בכל קבוצה. תשובה (4) מקדימה את הרעילים, ממירה only when ב-only if ו-inject ב-deliver, ושומרת על ההתאמה בין הקבוצות לדרכי הפעולה. (1) מחליפה בין תפקידי שתי הקבוצות; (2) מחליפה את inject (להחדיר) במילה הדומה infect (להדביק במחלה), ומשנה את המשמעות; (3) מוסיפה טענה שאינה במקור – שהרעילים מסוכנים יותר.",
+    "traps": [
+      "החלפת נושא או תפקידים",
+      "מלכודת מילה דומה",
+      "הוספת מידע",
+      "—"
+    ],
+    "terms": [
+      "the former / the latter",
+      "lumped together",
+      "inject vs. infect"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b089",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Nowhere is the impact of climate change more visible than in the Arctic, where temperatures have been rising considerably faster than the global average and summer sea ice has shrunk dramatically in recent decades.",
+    "options": [
+      "Nowhere is the impact of climate change more visible than in the Arctic, where temperatures have been rising slightly more slowly than the global average, although summer sea ice has shrunk.",
+      "The impact of climate change is less visible in the Arctic than anywhere else, even though temperatures there have been rising faster than the global average.",
+      "The effects of climate change are more apparent in the Arctic than anywhere else: there, temperatures have been climbing much more quickly than those of the world as a whole and its summer sea ice has diminished sharply over the past few decades.",
+      "Nowhere is the impact of climate change more visible than in the Antarctic, where temperatures have been rising considerably faster than the global average and summer sea ice has shrunk dramatically."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שבשום מקום אין השפעת שינוי האקלים ניכרת יותר מאשר באזור הארקטי, שבו הטמפרטורות עולות מהר בהרבה מהממוצע העולמי וקרח הים בקיץ הצטמק באופן דרמטי בעשורים האחרונים. הרכיבים: ההיפוך Nowhere … more (יותר מכל מקום אחר), המקום (הארקטי), מידת העלייה (considerably faster) והזמן. תשובה (3) ממירה את ההיפוך במבנה השוואתי ישיר (more apparent … than anywhere else) ואת shrunk dramatically ב-diminished sharply. (1) משנה את המידה – עלייה איטית מעט מהממוצע; (2) הופכת את ההשוואה – ההשפעה פחות ניכרת שם מבכל מקום; (4) מחליפה את Arctic (הקוטב הצפוני) במילה הדומה Antarctic (אנטארקטיקה), ומשנה את המקום.",
+    "traps": [
+      "שינוי מידה או כמות",
+      "היפוך שלילה",
+      "—",
+      "מלכודת מילה דומה"
+    ],
+    "terms": [
+      "Nowhere is … more",
+      "Arctic vs. Antarctic",
+      "considerably"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b090",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Not without reason do researchers include a placebo group in clinical trials: patients who unknowingly receive an inactive substance frequently report real improvements, which must be distinguished from the genuine effects of the drug being tested.",
+    "options": [
+      "Researchers include a placebo group in clinical trials for no good reason, since patients who receive an inactive substance rarely report any real improvement.",
+      "Not without reason do researchers include a placebo group in clinical trials: patients who unknowingly receive the drug being tested report improvements, which must be distinguished from the effects of the inactive substance.",
+      "Researchers have good grounds for including a placebo group in clinical trials, since people given an inactive substance without realising it often say they feel genuinely better, and such improvements have to be separated from the true effects of the drug under examination.",
+      "Not without reason do researchers include a placebo group in clinical trials: patients who unknowingly receive an inactive substance are always cured, just as if they had received the drug."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שלא בכדי חוקרים כוללים קבוצת פלצבו בניסויים קליניים: מטופלים המקבלים, בלי לדעת, חומר לא פעיל מדווחים לעתים קרובות על שיפור ממשי, ויש להבחין בינו לבין ההשפעה האמיתית של התרופה הנבדקת. הרכיבים: השלילה הכפולה Not without reason (= יש סיבה טובה), התופעה (שיפור בקבוצת הפלצבו), התדירות (frequently) והצורך בהבחנה. תשובה (3) ממירה Not without reason ב-have good grounds, את unknowingly ב-without realising it ואת distinguished ב-separated. (1) שוללת את ההצדקה ואת התופעה; (2) מחליפה את התפקידים בין התרופה הנבדקת לחומר הלא פעיל; (4) הופכת 'לעתים קרובות מדווחים על שיפור' לוודאות של ריפוי מלא (always cured).",
+    "traps": [
+      "היפוך שלילה",
+      "החלפת נושא או תפקידים",
+      "—",
+      "שינוי תנאי או ודאות"
+    ],
+    "terms": [
+      "not without reason",
+      "unknowingly",
+      "distinguish from"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b091",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Although extinction is a natural process, biologists estimate that species are currently disappearing at a rate far higher than the background rate seen in the fossil record, largely as a result of habitat destruction.",
+    "options": [
+      "Although extinction is a natural process, biologists estimate that species are currently disappearing at a rate only slightly higher than the background rate seen in the fossil record.",
+      "Extinction occurs naturally, yet according to biologists' estimates, the present loss of species is proceeding much faster than the normal rate indicated by fossils, mainly because habitats are being destroyed.",
+      "Although extinction is a natural process, biologists estimate that species are currently disappearing at a very high rate, and that this loss of species is largely responsible for the destruction of habitats.",
+      "Although extinction is a natural process, biologists estimate, on the basis of the fossil record, that species disappeared far faster in the distant past than they do today."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר שאף שהכחדה היא תהליך טבעי, ביולוגים מעריכים שמינים נעלמים כיום בקצב גבוה בהרבה מקצב הרקע המשתקף בתיעוד המאובנים, בעיקר בגלל הרס בתי גידול. הרכיבים: הוויתור, מעמד הטענה (estimate), ההשוואה (far higher), הזמן (currently) והסיבה העיקרית (largely). תשובה (2) ממירה Although ב-yet, את far higher ב-much faster ואת largely as a result of ב-mainly because. (1) משנה את מידת ההבדל – רק מעט גבוה יותר; (3) הופכת סיבה ותוצאה – ההכחדה היא שגורמת להרס בתי הגידול; (4) משנה את הזמן – הקצב היה גבוה יותר בעבר הרחוק מאשר היום.",
+    "traps": [
+      "שינוי מידה או כמות",
+      "—",
+      "היפוך סיבה ותוצאה",
+      "שינוי זמן"
+    ],
+    "terms": [
+      "background rate",
+      "far higher",
+      "largely as a result of"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b092",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "When Alfred Wegener proposed in 1912 that the continents had once formed a single landmass, his idea was largely dismissed, and it was not until the 1960s that evidence from the ocean floor won it general acceptance.",
+    "options": [
+      "When Alfred Wegener proposed in 1912 that the continents had once formed a single landmass, his idea was immediately accepted, though evidence from the ocean floor in the 1960s later cast doubt on it.",
+      "When Alfred Wegener proposed in 1912 that the continents had once formed a single landmass, his idea was largely dismissed, but evidence from the ocean floor won it general acceptance within a few years.",
+      "Wegener's 1912 suggestion that all the continents had originally been joined together was mostly rejected at first, gaining broad acceptance only in the 1960s, when findings from the seabed supported it.",
+      "When Alfred Wegener proposed in 1912 that the continents had once formed a single landmass, his idea was dismissed by a few scientists, and evidence from the ocean floor later won it general acceptance."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שכאשר אלפרד וגנר הציע ב-1912 שהיבשות היוו פעם גוש יבשה אחד, רעיונו נדחה ברובו, ורק בשנות ה-60 זכה להכרה כללית בזכות ראיות מקרקעית האוקיינוס. הרכיבים: ההצעה ומועדה, התגובה (largely dismissed – נדחה ברובו), הזמן (not until the 1960s) ומקור הראיות. תשובה (3) הופכת את ההצעה לשם עצם (Wegener's 1912 suggestion), ממירה largely dismissed ב-mostly rejected ואת not until ב-only. (1) שוללת את הדחייה וטוענת שהרעיון התקבל מיד; (2) משנה את הזמן – ההכרה הגיעה בתוך שנים ספורות; (4) משנה את המידה – רק מדענים מעטים דחו את הרעיון.",
+    "traps": [
+      "היפוך שלילה",
+      "שינוי זמן",
+      "—",
+      "שינוי מידה או כמות"
+    ],
+    "terms": [
+      "largely dismissed",
+      "it was not until … that",
+      "proposal → suggestion"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b093",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Type 2 diabetes, once regarded as a disease of older adults, is now being diagnosed increasingly often in children and adolescents, a trend that doctors attribute at least partly to rising rates of obesity.",
+    "options": [
+      "Type 2 diabetes, once regarded as a disease of older adults, is now being diagnosed increasingly often in children and adolescents, a trend that doctors attribute entirely to rising rates of obesity.",
+      "Type 2 diabetes, once regarded as a disease of older adults, is now being diagnosed more often in children and adolescents, a trend that doctors believe is partly responsible for rising rates of obesity.",
+      "Type 2 diabetes, now regarded as a disease of older adults, was once diagnosed increasingly often in children and adolescents, a trend that doctors attribute partly to obesity.",
+      "Doctors believe that the growing incidence of obesity is one of the reasons why young people are being found to have type 2 diabetes more and more frequently, although the illness used to be considered one that affected older adults."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שסוכרת מסוג 2, שבעבר נחשבה למחלה של מבוגרים, מאובחנת כיום בתדירות הולכת וגוברת אצל ילדים ובני נוער, ומגמה זו מיוחסת על ידי הרופאים, לפחות בחלקה, לעלייה בשיעורי ההשמנה. הרכיבים: הזמנים (once – now), המגמה (increasingly often), ההסתייגות (at least partly) וכיוון הקשר הסיבתי. תשובה (4) מקדימה את הסיבה, ממירה at least partly ב-one of the reasons ו-once regarded ב-used to be considered. (1) משנה את המידה – הסיבה היחידה (entirely); (2) הופכת סיבה ותוצאה – הסוכרת גורמת להשמנה; (3) מחליפה בין העבר להווה.",
+    "traps": [
+      "שינוי מידה או כמות",
+      "היפוך סיבה ותוצאה",
+      "שינוי זמן",
+      "—"
+    ],
+    "terms": [
+      "once regarded as",
+      "at least partly",
+      "attribute … to"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b094",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Virtually every cell in the human body contains an internal clock, and it is the coordination of these clocks by a small region of the brain that keeps processes such as sleep and digestion running on a roughly 24-hour cycle.",
+    "options": [
+      "Only a few cells in the human body contain an internal clock, and it is the coordination of these clocks by a small region of the brain that keeps sleep and digestion on a 24-hour cycle.",
+      "Virtually every cell in the human body contains an internal clock, and it is the coordination of a small region of the brain by these clocks that keeps sleep and digestion on a roughly 24-hour cycle.",
+      "Nearly all the body's cells have their own internal timekeepers, and processes like digestion and sleep follow an approximately daily rhythm because a small part of the brain synchronises these timekeepers.",
+      "Virtually every cell in the human body contains an internal clock, and a small region of the brain coordinates these clocks so that processes such as sleep and digestion run on a roughly weekly cycle."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שכמעט בכל תא בגוף האדם יש שעון פנימי, ודווקא תיאום השעונים האלה על ידי אזור קטן במוח הוא ששומר על תהליכים כמו שינה ועיכול במחזור של כ-24 שעות. הרכיבים: הכמות (virtually every), המשפט המודגש (it is … that), מי מתאם את מי (המוח את השעונים) ואורך המחזור. תשובה (3) ממירה Virtually every ב-Nearly all, את coordination בפועל synchronises ואת roughly 24-hour ב-approximately daily. (1) משנה את הכמות לתאים מעטים; (2) מחליפה את התפקידים – השעונים מתאמים את המוח; (4) משנה את משך המחזור לשבועי.",
+    "traps": [
+      "שינוי מידה או כמות",
+      "החלפת נושא או תפקידים",
+      "—",
+      "שינוי זמן"
+    ],
+    "terms": [
+      "virtually every",
+      "cleft sentence",
+      "coordination → synchronise"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b095",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "As the Arctic warms, thawing permafrost may release vast quantities of methane and carbon dioxide that have been locked in frozen soil for thousands of years, potentially accelerating the very warming that caused the thaw.",
+    "options": [
+      "As the Arctic warms, thawing permafrost will certainly release vast quantities of methane and carbon dioxide, and this will definitely accelerate the warming that caused the thaw.",
+      "As the Arctic warms, thawing permafrost may release vast quantities of methane and carbon dioxide locked in frozen soil for thousands of years, potentially slowing the warming that caused the thaw.",
+      "Rising Arctic temperatures could cause the thawing of permafrost to free huge amounts of carbon dioxide and methane trapped in the frozen ground for millennia, which might in turn speed up the warming responsible for the thaw in the first place.",
+      "As the Arctic warms, thawing permafrost may release vast quantities of methane and carbon dioxide that have been locked in frozen soil for a few decades, potentially accelerating the warming."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שעם התחממות הארקטי, הפשרת הקרקע הקפואה-תמיד (פרמפרוסט) עלולה לשחרר כמויות עצומות של מתאן ופחמן דו-חמצני הכלואות בקרקע אלפי שנים, ואולי להאיץ את אותה התחממות שגרמה להפשרה. הרכיבים: מידת הוודאות (may, potentially), משך הכליאה (אלפי שנים) ומעגל המשוב (ההתחממות גורמת להפשרה, וההפשרה מאיצה את ההתחממות). תשובה (3) ממירה may ב-could, locked ב-trapped, thousands of years ב-millennia ו-accelerating ב-speed up. (1) הופכת אפשרות לוודאות (certainly, definitely); (2) הופכת את ההשפעה – האטה במקום האצה; (4) משנה את משך הכליאה לעשורים ספורים.",
+    "traps": [
+      "שינוי תנאי או ודאות",
+      "היפוך שלילה",
+      "—",
+      "שינוי זמן"
+    ],
+    "terms": [
+      "may / potentially",
+      "the very warming",
+      "locked = trapped"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b096",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "It was largely by observing differences among closely related animals on the Galápagos Islands that Darwin came to suspect that species were not fixed but might change gradually over the course of many generations.",
+    "options": [
+      "It was largely by observing differences among closely related animals on the Galápagos Islands that Darwin proved conclusively that species change gradually over many generations.",
+      "Darwin's suspicion that species, rather than being unchangeable, could slowly develop across numerous generations arose mainly from the differences he noticed between similar animals on the Galápagos Islands.",
+      "It was largely by observing differences among closely related animals on the Galápagos Islands that Darwin came to suspect that species might change suddenly within a single generation.",
+      "It was largely by observing differences among closely related animals on the Galápagos Islands that Darwin came to believe that species were fixed and could not change over time."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר שבעיקר בזכות התבוננות בהבדלים בין בעלי חיים קרובים באיי גלפגוס החל דרווין לחשוד שמינים אינם קבועים אלא עשויים להשתנות בהדרגה במהלך דורות רבים. הרכיבים: המשפט המודגש (It was … that), ההסתייגות (largely), מעמד הטענה (suspect, might – חשד ולא הוכחה) וקצב השינוי (gradually, many generations). תשובה (2) הופכת את החשד לשם עצם (Darwin's suspicion), ממירה not fixed ב-rather than being unchangeable ו-gradually ב-slowly. (1) הופכת חשד להוכחה חד-משמעית; (3) משנה את קצב השינוי – פתאומי ובתוך דור אחד; (4) שוללת את המסקנה – המינים קבועים.",
+    "traps": [
+      "שינוי תנאי או ודאות",
+      "—",
+      "שינוי זמן",
+      "היפוך שלילה"
+    ],
+    "terms": [
+      "cleft sentence",
+      "suspect … might",
+      "not fixed but"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b097",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "By analysing air bubbles trapped in ancient Antarctic ice, scientists have been able to reconstruct atmospheric carbon dioxide levels stretching back some 800,000 years, a record that reveals how closely these levels have tracked temperature.",
+    "options": [
+      "Analysis of air bubbles preserved in old Antarctic ice has allowed researchers to work out the concentrations of carbon dioxide in the atmosphere over roughly the last 800,000 years, and this record shows a close correspondence between those concentrations and temperature.",
+      "By analysing air bubbles trapped in ancient Antarctic ice, scientists have been able to reconstruct atmospheric carbon dioxide levels stretching back some 800 years, a record that shows how closely they have tracked temperature.",
+      "By analysing air bubbles trapped in ancient Antarctic ice, scientists have reconstructed carbon dioxide levels over some 800,000 years, a record that reveals that these levels have had little connection with temperature.",
+      "By analysing air bubbles trapped in ancient Antarctic ice, scientists have drilled back some 800,000 years, setting a world record for the deepest ice drilling ever carried out."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שבאמצעות ניתוח בועות אוויר הכלואות בקרח אנטארקטי עתיק הצליחו מדענים לשחזר את רמות הפחמן הדו-חמצני באטמוספרה לאורך כ-800,000 שנה, ותיעוד זה מגלה עד כמה הרמות הללו היו קשורות לטמפרטורה. הרכיבים: השיטה (ניתוח בועות), התוצר (שחזור רמות CO2), טווח הזמן (כ-800,000 שנה) והממצא (מתאם הדוק לטמפרטורה). תשובה (1) הופכת את הניתוח לשם עצם (Analysis … has allowed), ממירה reconstruct ב-work out ואת tracked closely ב-close correspondence. (2) משנה את הכמות ל-800 שנה בלבד; (3) שוללת את הממצא – אין כמעט קשר לטמפרטורה; (4) מפרשת את record כ'שיא' (world record) במקום 'תיעוד', ובכך משמיטה את עיקר הממצא.",
+    "traps": [
+      "—",
+      "שינוי מידה או כמות",
+      "היפוך שלילה",
+      "משמעות אחרת למילה"
+    ],
+    "terms": [
+      "record (two senses)",
+      "reconstruct",
+      "track"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b098",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "So confident was Mendeleev in the logic of his periodic table that he left gaps for elements not yet discovered, and several of these were later found with properties remarkably close to those he had predicted.",
+    "options": [
+      "So confident was Mendeleev in the logic of his periodic table that he left gaps for elements that had already been discovered long before, and several of these matched his predictions.",
+      "Mendeleev trusted the reasoning behind his periodic table so fully that he kept spaces in it for undiscovered elements, a number of which were subsequently identified and turned out to have very nearly the properties he had foreseen.",
+      "So confident was Mendeleev in the logic of his periodic table that he left gaps for undiscovered elements, and all of these were later found with exactly the properties he had predicted.",
+      "So confident was Mendeleev in his textbook that he left gaps in its table of contents for chapters on elements not yet discovered, several of which he later wrote as he had planned."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר שמנדלייב היה בטוח כל כך בהיגיון של הטבלה המחזורית שלו, עד שהשאיר בה מקומות ריקים ליסודות שטרם התגלו, וכמה מהם נמצאו מאוחר יותר עם תכונות קרובות להפליא לאלה שחזה. הרכיבים: מבנה ההיפוך So … that, הזמן (not yet discovered, later), הכמות (several) ומידת הדיוק (remarkably close). תשובה (2) ממירה את ההיפוך ב-so fully that, gaps ב-spaces, several ב-a number of ו-predicted ב-foreseen. (1) משנה את הזמן – היסודות כבר היו ידועים; (3) משנה את הכמות ואת הדיוק – כולם, ובדיוק מוחלט; (4) מפרשת את table כ'תוכן עניינים' של ספר, משמעות אחרת של המילה.",
+    "traps": [
+      "שינוי זמן",
+      "—",
+      "שינוי מידה או כמות",
+      "משמעות אחרת למילה"
+    ],
+    "terms": [
+      "So … that (inversion)",
+      "not yet discovered",
+      "table (two senses)"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b099",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Far from having vanished entirely, dinosaurs are, in the view of most palaeontologists, still with us today in the form of birds, which evolved from a group of small, feathered, meat-eating dinosaurs.",
+    "options": [
+      "Far from having vanished entirely, dinosaurs are, in the view of most palaeontologists, still with us today in the form of birds, from which a group of small, feathered, meat-eating dinosaurs evolved.",
+      "Dinosaurs, in the view of most palaeontologists, vanished entirely, although birds evolved from a group of small, feathered, meat-eating dinosaurs.",
+      "Far from having vanished entirely, dinosaurs are, in the view of most palaeontologists, still with us today.",
+      "Most palaeontologists consider that dinosaurs did not completely die out, since birds, which descended from certain small carnivorous dinosaurs that had feathers, are in effect living dinosaurs."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שלדעת רוב הפלאונטולוגים הדינוזאורים כלל לא נעלמו לגמרי, אלא הם עדיין איתנו בדמות העופות, שהתפתחו מקבוצה של דינוזאורים קטנים, טורפים ומכוסי נוצות. הרכיבים: Far from (שלילה – לא נעלמו), מעמד הטענה (בעיני רוב הפלאונטולוגים), הצורה שבה הם קיימים (עופות) וכיוון ההתפתחות. תשובה (4) ממירה Far from having vanished ב-did not completely die out, evolved from ב-descended from ו-meat-eating ב-carnivorous. (1) הופכת את כיוון ההתפתחות – הדינוזאורים התפתחו מהעופות; (2) שוללת את הטענה המרכזית – הדינוזאורים נעלמו לגמרי; (3) משמיטה את המידע המרכזי – שהדינוזאורים שרדו בדמות העופות.",
+    "traps": [
+      "החלפת נושא או תפקידים",
+      "היפוך שלילה",
+      "השמטת מידע מרכזי",
+      "—"
+    ],
+    "terms": [
+      "far from",
+      "in the form of",
+      "evolve from = descend from"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2b100",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Although it has never been directly observed, dark matter is widely believed to exist, since the visible matter in galaxies is by no means sufficient to account for the gravitational forces that hold them together.",
+    "options": [
+      "Most scientists accept that dark matter exists even though no one has detected it directly, because the gravity that keeps galaxies intact is far greater than their visible matter alone could explain.",
+      "Although it has never been directly observed, dark matter is widely believed to exist, even though the visible matter in galaxies is quite sufficient to account for the gravity that holds them together.",
+      "Dark matter has been directly observed and proven to exist, since the visible matter in galaxies is by no means sufficient to account for the gravitational forces that hold them together.",
+      "Although it has never been directly observed, dark matter is believed to exist because visible matter cannot explain the gravity of galaxies, and it is thought to consist of tiny black holes."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שאף שהחומר האפל מעולם לא נצפה ישירות, רבים סבורים שהוא קיים, משום שהחומר הנראה בגלקסיות כלל אינו מספיק כדי להסביר את כוחות הכבידה המחזיקים אותן יחד. הרכיבים: הוויתור (לא נצפה ישירות), מעמד הטענה (widely believed), השלילה החזקה (by no means sufficient) והנימוק. תשובה (1) ממירה widely believed ב-Most scientists accept, observed ב-detected ואת by no means sufficient בהשוואה (far greater than … could explain). (2) שוללת את by no means וטוענת שהחומר הנראה מספיק; (3) הופכת אמונה רווחת לעובדה שנצפתה והוכחה; (4) מוסיפה טענה על הרכב החומר האפל שאינה במקור.",
+    "traps": [
+      "—",
+      "היפוך שלילה",
+      "שינוי תנאי או ודאות",
+      "הוספת מידע"
+    ],
+    "terms": [
+      "by no means",
+      "account for",
+      "widely believed"
+    ],
+    "source": "URI Learning original practice content"
+  }
+]

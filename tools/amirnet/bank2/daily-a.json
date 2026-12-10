@@ -1,0 +1,4287 @@
+[
+ {
+  "id": "da01",
+  "title": "מילות ויתור לעומק",
+  "subtitle": "albeit, notwithstanding, granted – ההודאה שלפני ה״אבל״",
+  "minutes": 10,
+  "group": "שיעור יומי",
+  "skill": "sentence",
+  "drill": {
+   "label": "לתרגל השלמת משפטים",
+   "practiceType": "sentence"
+  },
+  "sections": [
+   {
+    "t": "p",
+    "text": "מילות ויתור (concession) הן מילים שבהן הכותב **מודה בנקודה מסוימת** ומיד אחר כך מציג טענה חזקה יותר שהולכת בכיוון אחר. בשאלות ההשלמה הברמה הגבוהה הן מופיעות כמעט בכל פרק, ולעיתים קרובות המשמעות של כל המשפט תלויה בהבנה **איזה חלק הוא ההודאה ואיזה חלק הוא הטענה המרכזית**."
+   },
+   {
+    "t": "h",
+    "text": "שש מילות ויתור והתחביר שלהן"
+   },
+   {
+    "t": "table",
+    "head": [
+     "ביטוי",
+     "משמעות",
+     "איך משתמשים",
+     "משפט דוגמה"
+    ],
+    "ltr": [
+     0,
+     3
+    ],
+    "rows": [
+     [
+      "albeit",
+      "אם כי, אף ש־",
+      "לפני שם תואר, תואר פועל או צירוף קצר – לא לפני משפט מלא",
+      "The reform proved effective, albeit costly."
+     ],
+     [
+      "notwithstanding",
+      "למרות",
+      "לפני שם עצם, או אחריו בסגנון רשמי",
+      "These objections notwithstanding, the bill passed."
+     ],
+     [
+      "even so",
+      "אף על פי כן",
+      "פותח את המשפט השני, אחרי עובדה שהייתה אמורה למנוע את התוצאה",
+      "The data were incomplete. Even so, the trend was clear."
+     ],
+     [
+      "granted",
+      "נכון ש־, אני מודה ש־",
+      "מודה בנקודה, ואחריה בא כמעט תמיד but או yet",
+      "Granted, the method is slow, but it is remarkably accurate."
+     ],
+     [
+      "admittedly",
+      "יש להודות ש־",
+      "כמו granted, אבל יכול להופיע גם באמצע המשפט",
+      "The sample was, admittedly, small."
+     ],
+     [
+      "be that as it may",
+      "יהא אשר יהא, ובכל זאת",
+      "מתייחס למשפט שלם שנאמר קודם ודוחה את חשיבותו",
+      "Be that as it may, the policy remains popular."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "text": "**ההיגיון הדו־שלבי:** בכל משפט ויתור יש שלב A – ההודאה (נקודה שפועלת **נגד** עמדת הכותב), ושלב B – הטענה המרכזית. אם החסר נמצא בחלק ההודאה, המטען שלו (חיובי או שלילי) יהיה **הפוך** למטען של הטענה המרכזית."
+   },
+   {
+    "t": "example",
+    "en": "Granted, the new vaccine must be kept frozen, which makes distribution in remote areas ____; even so, health officials regard it as a major breakthrough.",
+    "steps": [
+     "מזהים שתי מילות ויתור: `Granted` פותח את ההודאה ו־`even so` מציג את הטענה המרכזית.",
+     "הטענה המרכזית חיובית (`major breakthrough`), ולכן החסר בחלק ההודאה צריך להיות **שלילי**.",
+     "הסיבה לקושי מופיעה במשפט עצמו: החיסון צריך להישמר קפוא.",
+     "מילה מתאימה: `cumbersome` (מסורבל). מילים כמו `feasible` או `straightforward` חיוביות ולכן נפסלות."
+    ]
+   },
+   {
+    "t": "warn",
+    "text": "`albeit` לא בא לפני נושא ונשוא. `albeit slowly` תקין, אבל `albeit it was slow` אינו תקין. במבחן, `albeit` מכניס בדרך כלל **הסתייגות קטנה** מתיאור חיובי, או להפך."
+   },
+   {
+    "t": "tip",
+    "text": "`notwithstanding` יכול להופיע **אחרי** שם העצם: `its flaws notwithstanding` = למרות פגמיו. אל תתבלבלו בגלל הצורה – זו אותה מילה ואותה משמעות."
+   },
+   {
+    "t": "check",
+    "en": "The novel was widely praised, albeit for reasons its author found somewhat ____.",
+    "q": "איזו מילה משלימה את המשפט בצורה הטובה ביותר?",
+    "options": [
+     "flattering",
+     "profound",
+     "superficial",
+     "compelling"
+    ],
+    "answer": 2,
+    "why": "`albeit` מכניס הסתייגות מהשבחים: הרומן זכה לשבחים, אבל מסיבות שהסופר עצמו ראה כ**שטחיות** (`superficial`). (1), (2) ו־(4) חיוביות ולא יוצרות את ההסתייגות הנדרשת."
+   },
+   {
+    "t": "check",
+    "en": "Admittedly, the committee's report contains a number of minor errors; its central conclusions, ____, remain sound.",
+    "q": "איזה מחבר מתאים לחסר?",
+    "options": [
+     "however",
+     "consequently",
+     "likewise",
+     "therefore"
+    ],
+    "answer": 0,
+    "why": "`Admittedly` מודה בטעויות, ואז מגיעה הטענה המנוגדת: המסקנות בכל זאת תקפות. נדרש מחבר ניגוד – `however`. (2) ו־(4) מציגים תוצאה, ו־(3) מציג דמיון."
+   },
+   {
+    "t": "check",
+    "q": "איזה מהמשפטים הבאים **אינו** תקין דקדוקית?",
+    "options": [
+     "The plan worked, albeit slowly.",
+     "Notwithstanding the delays, the bridge opened on time.",
+     "The objections notwithstanding, the bill passed.",
+     "The plan worked, albeit it was slow."
+    ],
+    "answer": 3,
+    "why": "אחרי `albeit` לא בא משפט מלא עם נושא ונשוא. במשפט (4) מופיע `it was slow`, ולכן הוא שגוי. משפטים (1)-(3) תקינים, וב־(3) המילה `notwithstanding` מופיעה אחרי שם העצם."
+   },
+   {
+    "t": "note",
+    "text": "`be that as it may` נפוץ במיוחד בהרצאות ובשיחות בפרקי ההאזנה: הדובר מכיר בטענה של מישהו אחר, ומיד עובר לנקודה שלו."
+   }
+  ]
+ },
+ {
+  "id": "da02",
+  "title": "מחברי סיבה ותוצאה מתקדמים",
+  "subtitle": "hence, thereby, whereby – מי גורם למה, ובאיזה מבנה",
+  "minutes": 10,
+  "group": "שיעור יומי",
+  "skill": "sentence",
+  "drill": {
+   "label": "לתרגל השלמת משפטים",
+   "practiceType": "sentence"
+  },
+  "sections": [
+   {
+    "t": "p",
+    "text": "מחברי סיבה ותוצאה בסיסיים כמו `because` ו־`therefore` מוכרים לכולם. בשאלות הקשות מופיעים מחברים **רשמיים** שההבדל ביניהם הוא גם תחבירי: חלקם באים לפני שם עצם, חלקם לפני `-ing` וחלקם פותחים פסוקית שלמה. הבחירה הנכונה תלויה גם במשמעות וגם במבנה."
+   },
+   {
+    "t": "h",
+    "text": "שבעה מחברים ומה בא אחריהם"
+   },
+   {
+    "t": "table",
+    "head": [
+     "מחבר",
+     "משמעות",
+     "מה בא אחריו",
+     "משפט דוגמה"
+    ],
+    "ltr": [
+     0,
+     3
+    ],
+    "rows": [
+     [
+      "hence",
+      "לכן, מכאן ש־",
+      "משפט, או שם עצם בלבד (בלי פועל)",
+      "The plant grows only in caves; hence its name."
+     ],
+     [
+      "thereby",
+      "ובכך",
+      "פועל ב־-ing; התוצאה נובעת מפעולה של אותו נושא",
+      "The city raised fares, thereby reducing ridership."
+     ],
+     [
+      "whereby",
+      "שבאמצעותו, שלפיו",
+      "פסוקית זיקה מלאה; מתאר שיטה או הסדר",
+      "a system whereby workers share profits"
+     ],
+     [
+      "owing to",
+      "בגלל, עקב",
+      "שם עצם או צירוף שמני",
+      "Owing to heavy rain, the match was postponed."
+     ],
+     [
+      "inasmuch as",
+      "מכיוון ש־, במידה ש־",
+      "משפט מלא; רשמי מאוד",
+      "The results matter inasmuch as they challenge the model."
+     ],
+     [
+      "in view of",
+      "לאור, בהתחשב ב־",
+      "שם עצם",
+      "In view of the risks, the trial was halted."
+     ],
+     [
+      "accordingly",
+      "בהתאם לכך; לכן",
+      "פותח משפט או בא אחרי פועל (בהתאם)",
+      "The rules changed, and we acted accordingly."
+     ]
+    ]
+   },
+   {
+    "t": "example",
+    "en": "Over several centuries the river gradually shifted its course, ____ leaving the ancient harbor stranded miles inland.",
+    "steps": [
+     "אחרי החסר בא פועל בצורת `-ing` (`leaving`) – רמז תחבירי חזק ל־`thereby`.",
+     "בודקים היגיון: שינוי מסלול הנהר (הפעולה) גרם לנמל להישאר רחוק מהמים (התוצאה). הנושא של שתי הפעולות הוא אותו נהר.",
+     "`hence` יכול לבוא לפני שם עצם אבל לא לפני `-ing` בהקשר כזה, ו־`whereby` דורש פסוקית מלאה.",
+     "התשובה: `thereby`."
+    ]
+   },
+   {
+    "t": "warn",
+    "text": "`owing to` ו־`in view of` באים **רק לפני שם עצם**. אם אחרי החסר מופיעים נושא ונשוא (`the river shifted`), הם לא מתאימים תחבירית – גם אם המשמעות נראית נכונה."
+   },
+   {
+    "t": "tip",
+    "text": "ל־`accordingly` שתי משמעויות: בתחילת משפט = **לכן**; אחרי פועל (`act accordingly`) = **בהתאם**. בשאלות ניסוח מחדש חשוב לזהות באיזו מהן מדובר."
+   },
+   {
+    "t": "check",
+    "en": "The new law introduced a system ____ citizens can report environmental violations anonymously.",
+    "q": "איזו מילה מתאימה לחסר?",
+    "options": [
+     "hence",
+     "whereby",
+     "owing to",
+     "accordingly"
+    ],
+    "answer": 1,
+    "why": "אחרי החסר בא משפט מלא שמתאר **שיטה** – `a system whereby...` = שיטה שבאמצעותה. (1) ו־(4) מציגים תוצאה ולא מתארים שיטה, ו־(3) דורש שם עצם."
+   },
+   {
+    "t": "check",
+    "en": "____ the mounting evidence of serious side effects, regulators suspended the drug's approval.",
+    "q": "איזה ביטוי משלים את המשפט?",
+    "options": [
+     "Hence",
+     "Thereby",
+     "Inasmuch",
+     "In view of"
+    ],
+    "answer": 3,
+    "why": "אחרי החסר בא צירוף שמני (`the mounting evidence`), והוא הסיבה להשעיה. `In view of` = לאור, ובא לפני שם עצם. (1) ו־(2) מציגים תוצאה, ו־(3) אינו שלם בלי `as`."
+   },
+   {
+    "t": "check",
+    "en": "The species is found on only one small island; ____ its extreme vulnerability to even minor habitat loss.",
+    "q": "מה משלים את המשפט?",
+    "options": [
+     "hence",
+     "whereby",
+     "owing to",
+     "albeit"
+    ],
+    "answer": 0,
+    "why": "אחרי החסר יש צירוף שמני בלי פועל, והוא **תוצאה** של העובדה הקודמת. `hence` הוא המחבר היחיד שיכול לבוא כך לפני שם עצם במשמעות תוצאה. `owing to` (3) מציג סיבה, לא תוצאה."
+   }
+  ]
+ },
+ {
+  "id": "da03",
+  "title": "מילות תנאי: unless, lest ושות׳",
+  "subtitle": "מתי התוצאה מתקיימת – ומתי לא",
+  "minutes": 10,
+  "group": "שיעור יומי",
+  "skill": "sentence",
+  "drill": {
+   "label": "לתרגל השלמת משפטים",
+   "practiceType": "sentence"
+  },
+  "sections": [
+   {
+    "t": "p",
+    "text": "מילות תנאי קובעות **באילו נסיבות** משהו יקרה. טעות קטנה בהבנתן הופכת את המשמעות לגמרי, ולכן הן מופיעות הרבה גם בהשלמת משפטים וגם בניסוח מחדש, שם שינוי של תנאי הוא אחת המלכודות הנפוצות."
+   },
+   {
+    "t": "h",
+    "text": "מילות התנאי החשובות"
+   },
+   {
+    "t": "table",
+    "head": [
+     "ביטוי",
+     "משמעות",
+     "משפט דוגמה"
+    ],
+    "ltr": [
+     0,
+     2
+    ],
+    "rows": [
+     [
+      "unless",
+      "אלא אם כן (= if not)",
+      "The plan will fail unless funding is secured."
+     ],
+     [
+      "provided (that) / providing",
+      "בתנאי ש־",
+      "You may borrow the files provided that you return them."
+     ],
+     [
+      "on condition that",
+      "בתנאי ש־ (רשמי ומחייב)",
+      "The grant was approved on condition that results be published."
+     ],
+     [
+      "as long as",
+      "כל עוד, בתנאי ש־",
+      "Tenants may stay as long as they pay rent on time."
+     ],
+     [
+      "in the event that / in the event of",
+      "במקרה ש־ / במקרה של",
+      "In the event of a power failure, a generator starts."
+     ],
+     [
+      "lest",
+      "פן, כדי שלא",
+      "He spoke softly lest he wake the baby."
+     ],
+     [
+      "otherwise",
+      "אחרת; מלבד זאת; באופן שונה",
+      "Follow the protocol; otherwise, the data are invalid."
+     ]
+    ]
+   },
+   {
+    "t": "warn",
+    "text": "`unless` כבר כולל שלילה. `unless funding is not secured` הוא שלילה כפולה ומשנה את המשמעות. כשממירים `unless` ל־`if`, צריך להוסיף `not`: `unless it rains` = `if it does not rain`."
+   },
+   {
+    "t": "note",
+    "text": "ל־`otherwise` יש שימוש נוסף שמופיע בטקסטים אקדמיים: `an otherwise excellent paper` = מאמר שמצוין **מכל הבחינות האחרות** (חוץ מהפגם שהוזכר). ו־`unless otherwise stated` = אלא אם צוין אחרת."
+   },
+   {
+    "t": "example",
+    "en": "The archive will remain open to visiting researchers ____ the fragile documents are handled in strict accordance with conservation guidelines.",
+    "steps": [
+     "השאלה: הארכיון יישאר פתוח **בכפוף** לשמירה על הנחיות. זה תנאי חיובי.",
+     "`unless` היה הופך את ההיגיון (פתוח אם **לא** שומרים על ההנחיות) – נפסל.",
+     "`lest` אומר שהארכיון פתוח כדי **שלא** ישמרו על ההנחיות – אבסורדי.",
+     "התשובה: `provided that` (או `as long as`)."
+    ]
+   },
+   {
+    "t": "check",
+    "en": "The vaccine loses its effectiveness ____ it is stored below a certain temperature.",
+    "q": "מה משלים את המשפט?",
+    "options": [
+     "unless",
+     "provided that",
+     "lest",
+     "as long as"
+    ],
+    "answer": 0,
+    "why": "החיסון מאבד את יעילותו **אם לא** שומרים אותו בקור – `unless`. (2) ו־(4) היו אומרים שהקירור **גורם** לאובדן היעילות, ו־(3) אינו הגיוני."
+   },
+   {
+    "t": "check",
+    "en": "Ancient manuscripts are often kept in dimly lit rooms ____ prolonged exposure to light accelerate their decay.",
+    "q": "איזו מילה מתאימה לחסר?",
+    "options": [
+     "provided that",
+     "unless",
+     "lest",
+     "as long as"
+    ],
+    "answer": 2,
+    "why": "`lest` = כדי שלא, ואחריו בא הפועל בצורת הבסיס (`accelerate`, בלי s). זה מסביר את **מטרת** החושך: למנוע נזק. שאר האפשרויות לא מתאימות להיגיון וגם לא לצורת הפועל."
+   },
+   {
+    "t": "check",
+    "en": "Unless funding is renewed, the project will be terminated.",
+    "q": "איזה משפט שומר על המשמעות?",
+    "options": [
+     "If funding is renewed, the project will be terminated.",
+     "The project will continue only if funding is renewed.",
+     "Funding will be renewed unless the project is terminated.",
+     "The project was terminated because funding was not renewed."
+    ],
+    "answer": 1,
+    "why": "המשמעות: אם המימון לא יחודש, הפרויקט יופסק. כלומר הפרויקט ימשיך **רק אם** המימון יחודש – (2). (1) הופך את התנאי, (3) מחליף בין התנאי לתוצאה, ו־(4) הופך תנאי עתידי לעובדה בעבר."
+   }
+  ]
+ },
+ {
+  "id": "da04",
+  "title": "תוספת והדגשה: let alone ומשפחתו",
+  "subtitle": "איך להוסיף נקודה חזקה עוד יותר",
+  "minutes": 9,
+  "group": "שיעור יומי",
+  "skill": "sentence",
+  "drill": {
+   "label": "לתרגל השלמת משפטים",
+   "practiceType": "sentence"
+  },
+  "sections": [
+   {
+    "t": "p",
+    "text": "מחברי תוספת מצביעים על כך שהחלק השני ממשיך **באותו כיוון** של החלק הראשון. בשאלות הקשות לא מספיק לדעת שמדובר בתוספת: צריך לדעת אם המילה דורשת הקשר **שלילי**, אם היא מוסיפה פריט **קיצוני יותר**, ואם היא מחזקת את מה שנאמר."
+   },
+   {
+    "t": "table",
+    "head": [
+     "ביטוי",
+     "משמעות",
+     "שימוש מיוחד",
+     "משפט דוגמה"
+    ],
+    "ltr": [
+     0,
+     3
+    ],
+    "rows": [
+     [
+      "moreover",
+      "יתר על כן",
+      "מוסיף טענה חדשה באותו כיוון",
+      "The plan is costly; moreover, it is untested."
+     ],
+     [
+      "not to mention",
+      "שלא לדבר על",
+      "מוסיף פריט חשוב או בולט במיוחד",
+      "The hike is long, not to mention steep."
+     ],
+     [
+      "to say nothing of",
+      "שלא לדבר על",
+      "כמו not to mention, רשמי יותר",
+      "The cost of repairs, to say nothing of the delays, was enormous."
+     ],
+     [
+      "let alone",
+      "ועל אחת כמה וכמה לא; שלא לדבר על",
+      "בא **אחרי משפט שלילי**; הפריט השני קיצוני יותר",
+      "He can barely afford rent, let alone a house."
+     ],
+     [
+      "indeed",
+      "אכן; ולמעשה אף",
+      "מאשר ומחזק, לעיתים מוסיף ניסוח חזק יותר",
+      "The results were good – indeed, excellent."
+     ],
+     [
+      "all the more",
+      "על אחת כמה וכמה, אף יותר",
+      "בא לפני תואר ומציין שהסיבה הנוספת מגבירה את התכונה",
+      "Her success is all the more striking given her late start."
+     ]
+    ]
+   },
+   {
+    "t": "warn",
+    "text": "`let alone` מופיע כמעט תמיד אחרי שלילה (`barely`, `hardly`, `not`, `few`). אם החלק הראשון חיובי, `let alone` כנראה אינו התשובה."
+   },
+   {
+    "t": "example",
+    "en": "Few historians have even read the treatise in its original Latin, let alone ____ its intricate arguments.",
+    "steps": [
+     "`Few ... have even read` – משפט שלילי במהותו: כמעט אף אחד לא קרא.",
+     "`let alone` דורש פעולה **קשה יותר** מקריאה, שכמעט ודאי לא נעשתה.",
+     "מתאים: `mastered` או `fully grasped` (הבינו לעומק).",
+     "`skimmed` (רפרפו) נפסל – זו פעולה **קלה** מקריאה, וההיגיון של `let alone` מתהפך."
+    ]
+   },
+   {
+    "t": "check",
+    "en": "The expedition lacked even basic supplies such as fuel and food, ____ the specialized equipment needed to survey the glacier.",
+    "q": "מה מתאים לחסר?",
+    "options": [
+     "moreover",
+     "indeed",
+     "hence",
+     "let alone"
+    ],
+    "answer": 3,
+    "why": "החלק הראשון שלילי (`lacked even basic supplies`), והפריט השני – ציוד מיוחד – קשה עוד יותר להשגה. זה המבנה הקלאסי של `let alone`. (1) ו־(2) לא יכולים לבוא כך לפני צירוף שמני, ו־(3) מציג תוצאה."
+   },
+   {
+    "t": "check",
+    "en": "Her discovery was impressive in itself; it was ____ remarkable given that she had no formal laboratory training.",
+    "q": "מה משלים את המשפט?",
+    "options": [
+     "moreover",
+     "all the more",
+     "let alone",
+     "not to mention"
+    ],
+    "answer": 1,
+    "why": "`all the more remarkable given that` = מרשים **עוד יותר** בהתחשב בכך ש־. החסר בא לפני שם תואר, ורק `all the more` מתאים למבנה הזה."
+   },
+   {
+    "t": "check",
+    "en": "The proposed bridge would be extremely costly to build; ____, engineers doubt it could withstand the region's frequent storms.",
+    "q": "איזה מחבר מתאים?",
+    "options": [
+     "albeit",
+     "let alone",
+     "moreover",
+     "otherwise"
+    ],
+    "answer": 2,
+    "why": "שני חלקי המשפט הם טענות נגד הגשר, באותו כיוון. `moreover` מוסיף טענה נוספת. (1) מציג ויתור, (4) מציג תנאי, ו־(2) לא בא לפני משפט שלם."
+   }
+  ]
+ },
+ {
+  "id": "da05",
+  "title": "רמזי הגדרה וצירוף מתמיד",
+  "subtitle": "כשהמשפט מגדיר בעצמו את המילה החסרה",
+  "minutes": 9,
+  "group": "שיעור יומי",
+  "skill": "sentence",
+  "drill": {
+   "label": "לתרגל השלמת משפטים",
+   "practiceType": "sentence"
+  },
+  "sections": [
+   {
+    "t": "p",
+    "text": "במשפטים אקדמיים הכותב מגדיר לעיתים קרובות מונח קשה מיד אחרי שהוא מופיע. בשאלות ההשלמה זה הרמז הנדיב ביותר: אם המשפט כולל הגדרה, **החסר והגדרה הם אותו הדבר**. צריך רק לזהות את הסימן שמכניס את ההגדרה."
+   },
+   {
+    "t": "h",
+    "text": "סימנים שמכניסים הגדרה"
+   },
+   {
+    "t": "table",
+    "head": [
+     "סימן",
+     "משפט דוגמה",
+     "מה הוא עושה"
+    ],
+    "ltr": [
+     0,
+     1
+    ],
+    "rows": [
+     [
+      "— (מקף)",
+      "She was known for her frugality – a refusal to spend money unnecessarily.",
+      "מה שאחרי המקף מסביר את מה שלפניו"
+     ],
+     [
+      "that is / i.e.",
+      "The drug is synthetic, that is, produced in a laboratory.",
+      "ניסוח אחר לאותה משמעות"
+     ],
+     [
+      "namely",
+      "Two factors, namely cost and safety, delayed the project.",
+      "מפרט בדיוק למה הכוונה"
+     ],
+     [
+      "known as / referred to as",
+      "the process known as photosynthesis",
+      "נותן שם למשהו שתואר"
+     ],
+     [
+      "or (בין פסיקים)",
+      "the cerebellum, or 'little brain'",
+      "מציע שם או פירוש חלופי – לא אפשרות אחרת!"
+     ],
+     [
+      "someone who / which",
+      "a misanthrope, someone who distrusts people",
+      "פסוקית זיקה שמגדירה"
+     ],
+     [
+      "in other words",
+      "The policy is regressive; in other words, it burdens the poor most.",
+      "חזרה על אותו רעיון במילים פשוטות"
+     ]
+    ]
+   },
+   {
+    "t": "warn",
+    "text": "`or` בין פסיקים אחרי מונח (`insomnia, or sleeplessness`) **אינו** מציג בחירה בין שני דברים. זו הגדרה. מי שקורא אותו כ״או״ רגיל עלול לחפש תשובה הפוכה."
+   },
+   {
+    "t": "example",
+    "en": "Many desert plants are remarkably ____ – that is, they can withstand long periods with almost no water.",
+    "steps": [
+     "מזהים את סימן ההגדרה: מקף ו־`that is`.",
+     "ההגדרה: מסוגלים לשרוד תקופות ארוכות כמעט בלי מים. זה מה שהמילה החסרה צריכה לומר.",
+     "מתאים: `hardy` (עמיד) או `drought-resistant`.",
+     "מילה כמו `fragile` נפסלת – היא הפוכה להגדרה, למרות שהיא מתארת צמחים."
+    ]
+   },
+   {
+    "t": "check",
+    "en": "The professor was notorious for her ____, a tendency to use far more words than necessary.",
+    "q": "איזו מילה מוגדרת במשפט?",
+    "options": [
+     "brevity",
+     "candor",
+     "verbosity",
+     "diligence"
+    ],
+    "answer": 2,
+    "why": "ההגדרה אחרי הפסיק: נטייה להשתמש ביותר מילים מהנדרש = `verbosity` (מלל רב). (1) `brevity` הוא בדיוק ההפך, ו־(2) ו־(4) לא קשורים להגדרה."
+   },
+   {
+    "t": "check",
+    "en": "After months of insomnia, or ____, the patient could barely concentrate at work.",
+    "q": "מה משלים את ההגדרה?",
+    "options": [
+     "chronic pain",
+     "excessive appetite",
+     "memory loss",
+     "the inability to sleep"
+    ],
+    "answer": 3,
+    "why": "`or` בין פסיקים מכניס הגדרה של `insomnia`. נדודי שינה = חוסר יכולת לישון, (4). שאר האפשרויות הן תופעות אחרות ולא הגדרה של המונח."
+   },
+   {
+    "t": "check",
+    "en": "The treaty contained one ____ clause, namely a provision whose wording permitted two contradictory interpretations.",
+    "q": "איזו מילה מתאימה?",
+    "options": [
+     "ambiguous",
+     "binding",
+     "generous",
+     "obsolete"
+    ],
+    "answer": 0,
+    "why": "`namely` מפרט: סעיף שניסוחו מאפשר שתי פרשנויות סותרות – זו ההגדרה של `ambiguous` (דו־משמעי). (2), (3) ו־(4) לא מתארים בעיה של פרשנות."
+   }
+  ]
+ },
+ {
+  "id": "da06",
+  "title": "נקודה־פסיק ונקודתיים",
+  "subtitle": "מה החצי השני של המשפט עושה לחצי הראשון",
+  "minutes": 9,
+  "group": "שיעור יומי",
+  "skill": "sentence",
+  "drill": {
+   "label": "לתרגל השלמת משפטים",
+   "practiceType": "sentence"
+  },
+  "sections": [
+   {
+    "t": "p",
+    "text": "משפטים רבים בבחינה בנויים משני חצאים שמחוברים ב־`;` או ב־`:` בלי שום מילת קישור. סימני הפיסוק האלה **הם** הרמז: הם אומרים לנו מה היחס בין שני החצאים, וכך אפשר לנחש את החסר עוד לפני שקוראים את האפשרויות."
+   },
+   {
+    "t": "table",
+    "head": [
+     "סימן",
+     "מה החצי השני עושה",
+     "משפט דוגמה"
+    ],
+    "ltr": [
+     2
+    ],
+    "rows": [
+     [
+      "נקודתיים (:)",
+      "מסביר, מוכיח או מפרט את החצי הראשון. שני החצאים כמעט שווים במשמעות.",
+      "The results were striking: survival rates doubled."
+     ],
+     [
+      "נקודה־פסיק בלי מחבר (;)",
+      "בדרך כלל ממשיך באותו כיוון – מרחיב, נותן דוגמה או תוצאה.",
+      "The town is isolated; the nearest hospital is 90 km away."
+     ],
+     [
+      "נקודה־פסיק במבנה מקביל (;)",
+      "כשיש שני נושאים שונים במבנה זהה, החצאים בדרך כלל **מנוגדים**.",
+      "The first edition sold poorly; the second became a bestseller."
+     ],
+     [
+      "נקודה־פסיק + מחבר (; however,)",
+      "המחבר קובע את היחס, לא סימן הפיסוק.",
+      "The idea is old; however, it was never tested."
+     ]
+    ]
+   },
+   {
+    "t": "tip",
+    "text": "כשהחסר נמצא לפני נקודתיים, חפשו את התשובה **אחרי** הנקודתיים. המילה החסרה היא בדרך כלל תקציר של כל מה שבא אחריהן."
+   },
+   {
+    "t": "example",
+    "en": "The committee's decision was ____: it reversed a policy that had been in place for over half a century.",
+    "steps": [
+     "החסר לפני נקודתיים, ולכן החצי השני מסביר אותו.",
+     "החצי השני: ההחלטה ביטלה מדיניות שהחזיקה מעמד יותר מ־50 שנה. כלומר שינוי דרמטי ויוצא דופן.",
+     "מתאים: `unprecedented` או `radical`.",
+     "`routine` או `predictable` נפסלות – הן הפוכות למה שהחצי השני מתאר."
+    ]
+   },
+   {
+    "t": "check",
+    "en": "The researcher's notes were ____; every measurement was recorded with its time, location and margin of error.",
+    "q": "מה מתאים לחסר?",
+    "options": [
+     "haphazard",
+     "meticulous",
+     "sparse",
+     "cryptic"
+    ],
+    "answer": 1,
+    "why": "נקודה־פסיק בלי מחבר – החצי השני מדגים את הראשון. רישום של כל מדידה עם כל הפרטים = `meticulous` (קפדני). (1) `haphazard` ו־(3) `sparse` הפוכים, ו־(4) לא נתמך בחצי השני."
+   },
+   {
+    "t": "check",
+    "en": "Early critics dismissed the painter's work as crude; later generations, ____, hailed it as visionary.",
+    "q": "איזה ביטוי משלים את המשפט?",
+    "options": [
+     "by contrast",
+     "similarly",
+     "therefore",
+     "namely"
+    ],
+    "answer": 0,
+    "why": "מבנה מקביל עם שני נושאים שונים (`early critics` / `later generations`) ושתי הערכות הפוכות (`crude` / `visionary`) – יחס של ניגוד. (2) מציג דמיון, (3) תוצאה, ו־(4) פירוט."
+   },
+   {
+    "t": "check",
+    "en": "The theory has one major ____: it cannot account for the behavior of particles at extremely low temperatures.",
+    "q": "איזו מילה מתאימה?",
+    "options": [
+     "advantage",
+     "implication",
+     "proponent",
+     "limitation"
+    ],
+    "answer": 3,
+    "why": "אחרי הנקודתיים בא הסבר: התיאוריה **לא יכולה** להסביר תופעה מסוימת. זו מגבלה – `limitation`. (1) הפוך, (2) ו־(3) אינם מתאימים להסבר."
+   },
+   {
+    "t": "note",
+    "text": "גם בקטעי הקריאה נקודתיים מסמנים לעיתים קרובות את המקום שבו הכותב **מוכיח** את הטענה שלו. שאלות כמו ״What evidence does the author give...״ מפנות פעמים רבות בדיוק לשם."
+   }
+  ]
+ },
+ {
+  "id": "da07",
+  "title": "20 שמות תואר שליליים ברמה גבוהה",
+  "subtitle": "detrimental, futile, dubious – מילים עם מטען שלילי",
+  "minutes": 12,
+  "group": "שיעור יומי",
+  "skill": "vocabulary",
+  "drill": {
+   "label": "לתרגל אוצר מילים",
+   "practiceType": "vocabulary"
+  },
+  "sections": [
+   {
+    "t": "p",
+    "text": "ברוב שאלות ההשלמה מספיק לדעת אם המילה החסרה **חיובית או שלילית** כדי לפסול שתיים או שלוש אפשרויות. לכן כדאי להכיר היטב את המטען של שמות תואר אקדמיים. הנה 20 שמות תואר שליליים שמופיעים הרבה בטקסטים ברמה הגבוהה."
+   },
+   {
+    "t": "table",
+    "head": [
+     "מילה",
+     "פירוש",
+     "צירוף נפוץ"
+    ],
+    "ltr": [
+     0,
+     2
+    ],
+    "rows": [
+     [
+      "detrimental",
+      "מזיק",
+      "detrimental to health"
+     ],
+     [
+      "futile",
+      "חסר תוחלת, עקר",
+      "a futile attempt"
+     ],
+     [
+      "hostile",
+      "עוין",
+      "a hostile environment"
+     ],
+     [
+      "dubious",
+      "מפוקפק",
+      "dubious claims"
+     ],
+     [
+      "obsolete",
+      "מיושן, שיצא משימוש",
+      "obsolete technology"
+     ],
+     [
+      "precarious",
+      "רעוע, לא יציב ומסוכן",
+      "a precarious position"
+     ],
+     [
+      "pernicious",
+      "מזיק בהדרגה ובאופן נסתר",
+      "a pernicious influence"
+     ],
+     [
+      "arbitrary",
+      "שרירותי",
+      "an arbitrary decision"
+     ],
+     [
+      "superfluous",
+      "מיותר",
+      "superfluous details"
+     ],
+     [
+      "erratic",
+      "הפכפך, לא סדיר",
+      "erratic behavior"
+     ],
+     [
+      "complacent",
+      "שאנן, שבע רצון מעצמו",
+      "grow complacent"
+     ],
+     [
+      "negligent",
+      "רשלן",
+      "negligent supervision"
+     ],
+     [
+      "deceptive",
+      "מטעה",
+      "deceptively simple"
+     ],
+     [
+      "tedious",
+      "מייגע, משעמם",
+      "a tedious task"
+     ],
+     [
+      "hazardous",
+      "מסוכן",
+      "hazardous waste"
+     ],
+     [
+      "inept",
+      "חסר כישרון, מגושם",
+      "an inept response"
+     ],
+     [
+      "lethargic",
+      "רדום, חסר אנרגיה",
+      "feel lethargic"
+     ],
+     [
+      "volatile",
+      "הפכפך, לא יציב; נדיף",
+      "a volatile market"
+     ],
+     [
+      "fallacious",
+      "מבוסס על כשל לוגי, שגוי",
+      "a fallacious argument"
+     ],
+     [
+      "contentious",
+      "שנוי במחלוקת",
+      "a contentious issue"
+     ]
+    ]
+   },
+   {
+    "t": "tip",
+    "text": "קבצו את המילים לפי **סוג השליליות**: נזק (`detrimental`, `pernicious`, `hazardous`), חוסר תועלת (`futile`, `superfluous`), חוסר אמינות (`dubious`, `deceptive`, `fallacious`), חוסר יציבות (`erratic`, `volatile`, `precarious`). כשמבינים מה הבעיה במשפט, קל לבחור בין שתי מילים שליליות."
+   },
+   {
+    "t": "warn",
+    "text": "`volatile` בכימיה הוא מונח ניטרלי (חומר נדיף), ו־`contentious` אינו בהכרח ״רע״ – הוא אומר שיש מחלוקת. ההקשר קובע את מידת השליליות."
+   },
+   {
+    "t": "example",
+    "en": "Repeated efforts to revive the endangered dialect proved ____; within a generation it had no native speakers left.",
+    "steps": [
+     "נקודה־פסיק בלי מחבר: החצי השני מתאר תוצאה – לא נשארו דוברים.",
+     "כלומר המאמצים **נכשלו**. המילה החסרה שלילית ומתארת חוסר תועלת.",
+     "מתאים: `futile`.",
+     "`hazardous` שלילית אבל מתארת סכנה, לא כישלון – לכן היא נפסלת. שימו לב: לא מספיק לזהות שהמילה שלילית."
+    ]
+   },
+   {
+    "t": "check",
+    "en": "Despite repeated warnings, the inspectors remained ____, assuming that a system which had never failed never would.",
+    "q": "איזו מילה מתאימה?",
+    "options": [
+     "vigilant",
+     "complacent",
+     "hostile",
+     "meticulous"
+    ],
+    "answer": 1,
+    "why": "המפקחים התעלמו מאזהרות והניחו שהכול יהיה בסדר – זו `complacent` (שאננות). (1) ו־(4) חיוביות והפוכות להקשר, ו־(3) שלילית אבל לא מתארת את סוג הבעיה."
+   },
+   {
+    "t": "check",
+    "en": "Investors grew wary of the currency, whose value had become so ____ that it could swing by ten percent in a single day.",
+    "q": "מה משלים את המשפט?",
+    "options": [
+     "obsolete",
+     "superfluous",
+     "volatile",
+     "tedious"
+    ],
+    "answer": 2,
+    "why": "תנודות של עשרה אחוזים ביום = ערך לא יציב – `volatile`. שאר המילים שליליות אבל לא מתארות חוסר יציבות."
+   },
+   {
+    "t": "check",
+    "en": "Critics argued that the selection criteria were ____, since no consistent principle explained why some applicants were accepted and others rejected.",
+    "q": "איזו מילה מתאימה?",
+    "options": [
+     "arbitrary",
+     "hazardous",
+     "lethargic",
+     "futile"
+    ],
+    "answer": 0,
+    "why": "החצי השני מסביר: אין עיקרון עקבי מאחורי ההחלטות – כלומר הן `arbitrary` (שרירותיות). (2), (3) ו־(4) שליליות אבל מתארות בעיות אחרות."
+   }
+  ]
+ },
+ {
+  "id": "da08",
+  "title": "20 שמות תואר חיוביים ברמה גבוהה",
+  "subtitle": "meticulous, resilient, lucid – מילים שמשבחות",
+  "minutes": 12,
+  "group": "שיעור יומי",
+  "skill": "vocabulary",
+  "drill": {
+   "label": "לתרגל אוצר מילים",
+   "practiceType": "vocabulary"
+  },
+  "sections": [
+   {
+    "t": "p",
+    "text": "כמו המילים השליליות, גם שמות התואר החיוביים הם כלי לפסילה מהירה. כשהמשפט משבח אדם, רעיון או חומר, החסר יהיה חיובי – והשאלה היא **באיזה אופן** הוא חיובי. הנה 20 מילים שכדאי להכיר."
+   },
+   {
+    "t": "table",
+    "head": [
+     "מילה",
+     "פירוש",
+     "צירוף נפוץ"
+    ],
+    "ltr": [
+     0,
+     2
+    ],
+    "rows": [
+     [
+      "meticulous",
+      "קפדני, מדוקדק",
+      "meticulous research"
+     ],
+     [
+      "resilient",
+      "עמיד, מתאושש מהר",
+      "a resilient economy"
+     ],
+     [
+      "prolific",
+      "פורה, יוצר הרבה",
+      "a prolific author"
+     ],
+     [
+      "lucid",
+      "בהיר, צלול",
+      "a lucid explanation"
+     ],
+     [
+      "benevolent",
+      "נדיב, טוב לב",
+      "a benevolent ruler"
+     ],
+     [
+      "astute",
+      "חד, נבון ובעל תובנה",
+      "an astute observer"
+     ],
+     [
+      "eloquent",
+      "רהוט, מתבטא היטב",
+      "an eloquent speech"
+     ],
+     [
+      "versatile",
+      "רב־גוני, רב־שימושי",
+      "a versatile material"
+     ],
+     [
+      "judicious",
+      "שקול, נבון בשיקול דעת",
+      "judicious use of resources"
+     ],
+     [
+      "tenacious",
+      "עקשן במובן החיובי, נחוש",
+      "a tenacious researcher"
+     ],
+     [
+      "scrupulous",
+      "ישר ומקפיד על כל פרט",
+      "scrupulous honesty"
+     ],
+     [
+      "exemplary",
+      "מופתי, ראוי לחיקוי",
+      "exemplary conduct"
+     ],
+     [
+      "robust",
+      "חזק, יציב",
+      "robust evidence"
+     ],
+     [
+      "ingenious",
+      "מחוכם, גאוני",
+      "an ingenious solution"
+     ],
+     [
+      "magnanimous",
+      "נדיב ורחב לב (גם כלפי יריב)",
+      "magnanimous in victory"
+     ],
+     [
+      "cogent",
+      "משכנע ומבוסס היטב",
+      "a cogent argument"
+     ],
+     [
+      "pragmatic",
+      "מעשי, מציאותי",
+      "a pragmatic approach"
+     ],
+     [
+      "auspicious",
+      "מבשר טובות",
+      "an auspicious start"
+     ],
+     [
+      "venerable",
+      "נערץ, מכובד בזכות גיל או מסורת",
+      "a venerable institution"
+     ],
+     [
+      "commendable",
+      "ראוי לשבח",
+      "commendable efforts"
+     ]
+    ]
+   },
+   {
+    "t": "tip",
+    "text": "שימו לב לזוגות שבהם מילה חיובית עומדת מול מילה שלילית קרובה: `tenacious` מול `obstinate` (נחוש מול עקשן), `pragmatic` מול `opportunistic`, `frugal` מול `stingy`. המבחן אוהב לשים את שתיהן באותה שאלה."
+   },
+   {
+    "t": "example",
+    "en": "Rather than proposing an idealistic overhaul of the system, the new director adopted a ____ approach, introducing small changes that could be implemented immediately.",
+    "steps": [
+     "`Rather than` מנגיד בין הגישה החדשה לבין `idealistic overhaul` (שינוי אידיאליסטי מקיף).",
+     "ההמשך מתאר שינויים קטנים שאפשר לבצע מיד – גישה מעשית.",
+     "מתאים: `pragmatic`.",
+     "`venerable` או `magnanimous` חיוביות, אבל לא מתארות גישה מעשית – הן נפסלות."
+    ]
+   },
+   {
+    "t": "check",
+    "en": "The author was remarkably ____, publishing more than forty books over a career spanning five decades.",
+    "q": "איזו מילה מתאימה?",
+    "options": [
+     "lucid",
+     "astute",
+     "judicious",
+     "prolific"
+    ],
+    "answer": 3,
+    "why": "ארבעים ספרים בחמישה עשורים = יצירה רבה מאוד – `prolific`. שאר המילים חיוביות, אבל אינן קשורות לכמות היצירה."
+   },
+   {
+    "t": "check",
+    "en": "The lecturer's explanation was so ____ that even students with no background in physics could follow it.",
+    "q": "מה משלים את המשפט?",
+    "options": [
+     "lucid",
+     "tenacious",
+     "venerable",
+     "auspicious"
+    ],
+    "answer": 0,
+    "why": "גם סטודנטים בלי רקע הבינו – ההסבר היה בהיר מאוד, `lucid`. (2) מתאר נחישות, (3) כבוד בזכות ותק, ו־(4) מבשר טובות."
+   },
+   {
+    "t": "check",
+    "en": "Researchers have found that some coral reefs are surprisingly ____, showing substantial recovery within a decade or so after severe damage.",
+    "q": "איזו מילה מתאימה?",
+    "options": [
+     "magnanimous",
+     "eloquent",
+     "resilient",
+     "pragmatic"
+    ],
+    "answer": 2,
+    "why": "התאוששות אחרי נזק חמור = `resilient` (עמיד, בעל כושר התאוששות). שאר המילים מתארות תכונות של בני אדם ולא מתאימות לשונית אלמוגים."
+   }
+  ]
+ },
+ {
+  "id": "da09",
+  "title": "פעלים של עלייה וירידה",
+  "subtitle": "augment, dwindle, plummet – כמה, כמה מהר, ולמי",
+  "minutes": 10,
+  "group": "שיעור יומי",
+  "skill": "vocabulary",
+  "drill": {
+   "label": "לתרגל אוצר מילים",
+   "practiceType": "vocabulary"
+  },
+  "sections": [
+   {
+    "t": "p",
+    "text": "טקסטים אקדמיים מלאים בנתונים שעולים ויורדים. פעלים כמו `plummet` ו־`dwindle` שניהם ״לרדת״, אבל אחד מתאר נפילה חדה והשני דעיכה איטית. בנוסף, חלק מהפעלים **דורשים מושא** וחלק לא יכולים לקבל מושא – וזה מכריע שאלות רבות."
+   },
+   {
+    "t": "table",
+    "head": [
+     "פועל",
+     "כיוון",
+     "ניואנס",
+     "מושא?",
+     "משפט דוגמה"
+    ],
+    "ltr": [
+     0,
+     4
+    ],
+    "rows": [
+     [
+      "augment",
+      "עלייה",
+      "להגדיל, להוסיף על",
+      "כן",
+      "She augmented her income by tutoring."
+     ],
+     [
+      "bolster",
+      "עלייה",
+      "לחזק, לתמוך",
+      "כן",
+      "New data bolstered the theory."
+     ],
+     [
+      "escalate",
+      "עלייה",
+      "להסלים, להחריף בהדרגה",
+      "בדרך כלל לא",
+      "Costs escalated rapidly."
+     ],
+     [
+      "surge",
+      "עלייה",
+      "לזנק בפתאומיות",
+      "לא",
+      "Demand surged after the report."
+     ],
+     [
+      "soar",
+      "עלייה",
+      "להרקיע, לעלות לגובה רב",
+      "לא",
+      "Prices soared."
+     ],
+     [
+      "proliferate",
+      "עלייה",
+      "להתרבות במהירות",
+      "לא",
+      "Start-ups proliferated in the 2010s."
+     ],
+     [
+      "curtail",
+      "ירידה",
+      "לצמצם, לקצץ (בכוונה)",
+      "כן",
+      "The ban curtailed imports."
+     ],
+     [
+      "deplete",
+      "ירידה",
+      "לרוקן, לדלדל משאב",
+      "כן",
+      "Overuse depleted the aquifer."
+     ],
+     [
+      "dwindle",
+      "ירידה",
+      "להצטמצם בהדרגה",
+      "לא",
+      "Their savings dwindled."
+     ],
+     [
+      "plummet",
+      "ירידה",
+      "לצנוח בחדות",
+      "לא",
+      "Sales plummeted overnight."
+     ],
+     [
+      "wane",
+      "ירידה",
+      "לדעוך (עוצמה, השפעה)",
+      "לא",
+      "Interest in the topic waned."
+     ],
+     [
+      "mitigate",
+      "ירידה",
+      "למתן, להפחית חומרה",
+      "כן",
+      "measures to mitigate flooding"
+     ]
+    ]
+   },
+   {
+    "t": "warn",
+    "text": "**בדיקת מושא:** אם אחרי החסר יש שם עצם שהוא מושא (`____ the reserves`), פעלים כמו `dwindle`, `plummet`, `soar` ו־`wane` נפסלים מיד – אי אפשר ״to dwindle something״. בדיקה זו פוסלת לעיתים שתי אפשרויות בלי לחשוב על המשמעות."
+   },
+   {
+    "t": "example",
+    "en": "As the drought continued into its fourth year, the region's water reserves steadily ____.",
+    "steps": [
+     "אחרי החסר אין מושא – הפועל צריך להיות כזה שלא דורש מושא.",
+     "`steadily` (בהתמדה) רומז על תהליך **הדרגתי**, וההקשר הוא ירידה.",
+     "מתאים: `dwindled`.",
+     "`depleted` דורש מושא (הבצורת רוקנה **את** המאגרים) ולכן לא מתאים כאן; `plummeted` מתאר ירידה פתאומית, שלא מתיישבת עם `steadily`."
+    ]
+   },
+   {
+    "t": "check",
+    "en": "Decades of overfishing have severely ____ the cod stocks of the North Atlantic.",
+    "q": "איזה פועל מתאים?",
+    "options": [
+     "depleted",
+     "dwindled",
+     "plummeted",
+     "surged"
+    ],
+    "answer": 0,
+    "why": "יש מושא (`the cod stocks`), והמשמעות היא דלדול משאב – `depleted`. (2) ו־(3) לא מקבלים מושא, ו־(4) מציין עלייה."
+   },
+   {
+    "t": "check",
+    "en": "The government hoped that the new tax incentives would ____ the struggling manufacturing sector.",
+    "q": "מה משלים את המשפט?",
+    "options": [
+     "curtail",
+     "plummet",
+     "deplete",
+     "bolster"
+    ],
+    "answer": 3,
+    "why": "תמריצים נועדו **לחזק** ענף שנמצא בקשיים – `bolster`. (1) ו־(3) הם פעלי צמצום, ו־(2) גם מציין ירידה וגם לא מקבל מושא."
+   },
+   {
+    "t": "check",
+    "en": "What began as a minor disagreement over import quotas gradually ____ into a prolonged trade dispute.",
+    "q": "איזה פועל מתאים?",
+    "options": [
+     "dwindled",
+     "escalated",
+     "depleted",
+     "curtailed"
+    ],
+    "answer": 1,
+    "why": "מחלוקת קטנה שהפכה בהדרגה לסכסוך ממושך – זו הסלמה, `escalated`. (1) הפוך במשמעותו, ו־(3) ו־(4) דורשים מושא."
+   }
+  ]
+ },
+ {
+  "id": "da10",
+  "title": "פעלי תמיכה והתנגדות",
+  "subtitle": "refute מול dispute, uphold מול undermine",
+  "minutes": 10,
+  "group": "שיעור יומי",
+  "skill": "vocabulary",
+  "drill": {
+   "label": "לתרגל אוצר מילים",
+   "practiceType": "vocabulary"
+  },
+  "sections": [
+   {
+    "t": "p",
+    "text": "קטעי קריאה ומשפטים אקדמיים מתארים כל הזמן מי **תומך** ברעיון ומי **מתנגד** לו. כדי לענות נכון לא מספיק לדעת את הכיוון; צריך לדעת גם את **העוצמה**: האם הטענה הופרכה לגמרי, או רק הוטל בה ספק?"
+   },
+   {
+    "t": "h",
+    "text": "תמיכה"
+   },
+   {
+    "t": "table",
+    "head": [
+     "פועל",
+     "פירוש",
+     "משפט דוגמה"
+    ],
+    "ltr": [
+     0,
+     2
+    ],
+    "rows": [
+     [
+      "advocate",
+      "לצדד, לקדם בפומבי (גם שם עצם: תומך)",
+      "She advocates stricter safety rules."
+     ],
+     [
+      "endorse",
+      "לתת גיבוי רשמי, לאשר",
+      "The association endorsed the new guidelines."
+     ],
+     [
+      "champion",
+      "להילחם למען רעיון",
+      "He championed the rights of patients."
+     ],
+     [
+      "uphold",
+      "לקיים, לשמר; (בית משפט) לאשרר",
+      "The court upheld the ruling."
+     ],
+     [
+      "espouse",
+      "לאמץ השקפה או עיקרון",
+      "thinkers who espoused rationalism"
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "text": "התנגדות"
+   },
+   {
+    "t": "table",
+    "head": [
+     "פועל",
+     "פירוש",
+     "עוצמה"
+    ],
+    "ltr": [
+     0
+    ],
+    "rows": [
+     [
+      "oppose",
+      "להתנגד",
+      "כללי"
+     ],
+     [
+      "contest / dispute",
+      "לערער על, לחלוק על",
+      "טוען שזה לא נכון – אבל לא הוכיח"
+     ],
+     [
+      "refute / rebut",
+      "להפריך / להשיב על טענה",
+      "refute = **הוכיח** שזה שגוי; rebut = הציג טיעון נגדי"
+     ],
+     [
+      "undermine",
+      "לערער, להחליש בהדרגה",
+      "פוגע מבפנים, לרוב בעקיפין"
+     ]
+    ]
+   },
+   {
+    "t": "warn",
+    "text": "ההבדל בין `refute` ל־`dispute` הוא מלכודת קלאסית בניסוח מחדש: `The study disputed the claim` לא אומר שהטענה הופרכה. מי שבוחר תשובה שאומרת ״proved the claim wrong״ נופל ב**שינוי מידה או כמות**."
+   },
+   {
+    "t": "example",
+    "en": "Although several scholars have ____ the authenticity of the letters, none has yet offered conclusive evidence that they are forgeries.",
+    "steps": [
+     "`Although` – ניגוד בין מה שהחוקרים עשו לבין העובדה שאין הוכחה חותכת.",
+     "כלומר הם **ערערו** על האותנטיות, אבל לא הוכיחו זיוף.",
+     "מתאים: `disputed` או `contested`.",
+     "`refuted` נפסל – הוא אומר שכבר הוכח שהמכתבים מזויפים, וזה סותר את החצי השני."
+    ]
+   },
+   {
+    "t": "check",
+    "en": "The new findings did not merely question the old theory; they ____ it, demonstrating conclusively that its central assumption was false.",
+    "q": "איזה פועל מתאים?",
+    "options": [
+     "endorsed",
+     "upheld",
+     "refuted",
+     "advocated"
+    ],
+    "answer": 2,
+    "why": "`did not merely question` – הממצאים עשו יותר מלהטיל ספק: הם **הוכיחו** שהתיאוריה שגויה. זה `refuted`. שאר האפשרויות הן פעלי תמיכה."
+   },
+   {
+    "t": "check",
+    "en": "The appeals court ____ the lower court's ruling, leaving the original verdict intact.",
+    "q": "מה משלים את המשפט?",
+    "options": [
+     "upheld",
+     "contested",
+     "undermined",
+     "refuted"
+    ],
+    "answer": 0,
+    "why": "`leaving the original verdict intact` – פסק הדין נשאר בתוקף. בית המשפט לערעורים **אישרר** אותו: `upheld`. שאר האפשרויות מציינות התנגדות."
+   },
+   {
+    "t": "check",
+    "en": "Repeated delays and unexplained cost overruns gradually ____ public confidence in the project.",
+    "q": "איזה פועל מתאים?",
+    "options": [
+     "championed",
+     "endorsed",
+     "espoused",
+     "undermined"
+    ],
+    "answer": 3,
+    "why": "עיכובים וחריגות תקציב פוגעים באמון **בהדרגה** – `undermined`. שאר הפעלים חיוביים ולא מתאימים למשפט שלילי."
+   }
+  ]
+ },
+ {
+  "id": "da11",
+  "title": "ודאות וספק",
+  "subtitle": "tentative, conclusive, presumably – כמה הכותב בטוח?",
+  "minutes": 10,
+  "group": "שיעור יומי",
+  "skill": "vocabulary",
+  "drill": {
+   "label": "לתרגל אוצר מילים",
+   "practiceType": "vocabulary"
+  },
+  "sections": [
+   {
+    "t": "p",
+    "text": "כותבים אקדמיים מקפידים מאוד על **רמת הוודאות** של מה שהם טוענים. מילים כמו `presumably` או `conclusive` הן שמבדילות בין השערה לבין עובדה מוכחת. בניסוח מחדש, שינוי של רמת הוודאות הוא מלכודת קבועה (**שינוי תנאי או ודאות**), ובקטעי הקריאה הוא קובע מה הכותב באמת טוען."
+   },
+   {
+    "t": "h",
+    "text": "סולם הוודאות"
+   },
+   {
+    "t": "table",
+    "head": [
+     "מילה",
+     "פירוש",
+     "רמת ודאות"
+    ],
+    "ltr": [
+     0
+    ],
+    "rows": [
+     [
+      "indisputable / unequivocal",
+      "שאין עליו עוררין / חד־משמעי",
+      "ודאי לגמרי"
+     ],
+     [
+      "conclusive",
+      "חותך, מכריע",
+      "הוכח"
+     ],
+     [
+      "plausible",
+      "סביר, מתקבל על הדעת",
+      "סביר אך לא מוכח"
+     ],
+     [
+      "presumably",
+      "ככל הנראה, יש להניח",
+      "הנחה סבירה"
+     ],
+     [
+      "arguably",
+      "אפשר לטעון ש־",
+      "טענה שאפשר להגן עליה, אבל יש חולקים"
+     ],
+     [
+      "tentative",
+      "זמני, היסוסי, לא סופי",
+      "ראשוני"
+     ],
+     [
+      "speculative",
+      "מבוסס על השערות",
+      "בלי ראיות של ממש"
+     ],
+     [
+      "allegedly / purportedly",
+      "לכאורה, לפי הטענה",
+      "מישהו טוען – הכותב לא מאשר"
+     ],
+     [
+      "dubious",
+      "מפוקפק",
+      "ספק רציני"
+     ],
+     [
+      "ambiguous",
+      "דו־משמעי",
+      "לא ברור למה הכוונה (לא בהכרח ספק לגבי האמת)"
+     ]
+    ]
+   },
+   {
+    "t": "warn",
+    "text": "`ambiguous` אינו ״לא בטוח״ אלא ״**ניתן להבנה ביותר מדרך אחת**״. ו־`allegedly` לא אומר שהטענה שקרית – רק שהכותב לא לוקח עליה אחריות."
+   },
+   {
+    "t": "example",
+    "en": "The findings, though intriguing, remain ____: the sample was small and the effect has not yet been observed in other laboratories.",
+    "steps": [
+     "`though intriguing` – הכותב מודה שהממצאים מעניינים, ואז מסתייג.",
+     "אחרי הנקודתיים: מדגם קטן ואין שחזור. כלומר הממצאים **לא סופיים**.",
+     "מתאים: `tentative` או `inconclusive`.",
+     "`indisputable` ו־`conclusive` נפסלות – הן הפוכות לחלוטין להסבר שאחרי הנקודתיים."
+    ]
+   },
+   {
+    "t": "check",
+    "en": "Because the study involved only twelve participants, its authors described their findings as ____ and called for larger trials.",
+    "q": "איזו מילה מתאימה?",
+    "options": [
+     "indisputable",
+     "tentative",
+     "conclusive",
+     "unequivocal"
+    ],
+    "answer": 1,
+    "why": "מדגם קטן והחוקרים מבקשים מחקרים גדולים יותר – הממצאים ראשוניים, `tentative`. שאר המילים מבטאות ודאות מלאה, וזה סותר את ההקשר."
+   },
+   {
+    "t": "check",
+    "en": "The manuscript is presumably the work of a single scribe.",
+    "q": "איזה משפט שומר על המשמעות?",
+    "options": [
+     "The manuscript was definitely written by one scribe.",
+     "It has been proven that several scribes wrote the manuscript.",
+     "No one has any idea who wrote the manuscript.",
+     "It is assumed that the manuscript was written by one scribe."
+    ],
+    "answer": 3,
+    "why": "`presumably` = יש להניח. (4) שומר על ההנחה. (1) הופך הנחה לוודאות (**שינוי תנאי או ודאות**), (2) הופך את התוכן, ו־(3) מגזים בחוסר הידיעה."
+   },
+   {
+    "t": "check",
+    "en": "The instructions were so ____ that the two teams interpreted them in completely different ways.",
+    "q": "מה משלים את המשפט?",
+    "options": [
+     "conclusive",
+     "ambiguous",
+     "plausible",
+     "indisputable"
+    ],
+    "answer": 1,
+    "why": "שני צוותים הבינו את ההוראות בדרכים שונות לגמרי – ההוראות היו דו־משמעיות, `ambiguous`. שאר המילים לא מסבירות פרשנויות שונות."
+   }
+  ]
+ },
+ {
+  "id": "da12",
+  "title": "כמות ומחסור",
+  "subtitle": "paucity, plethora, negligible – הרבה, מעט וכמעט כלום",
+  "minutes": 10,
+  "group": "שיעור יומי",
+  "skill": "vocabulary",
+  "drill": {
+   "label": "לתרגל אוצר מילים",
+   "practiceType": "vocabulary"
+  },
+  "sections": [
+   {
+    "t": "p",
+    "text": "מילים של כמות מכריעות שאלות רבות, כי הן קובעות אם המשפט מדבר על **שפע** או על **מחסור**. חלק מהמילים האלה הן שמות עצם (`paucity`, `plethora`) שבאות במבנה `a ___ of`, וחלקן שמות תואר – וגם זה רמז תחבירי."
+   },
+   {
+    "t": "table",
+    "head": [
+     "מילה",
+     "חלק דיבר",
+     "פירוש",
+     "צירוף נפוץ"
+    ],
+    "ltr": [
+     0,
+     3
+    ],
+    "rows": [
+     [
+      "abundant",
+      "תואר",
+      "שופע, מצוי בשפע",
+      "abundant resources"
+     ],
+     [
+      "ample",
+      "תואר",
+      "מספיק ואף יותר",
+      "ample evidence"
+     ],
+     [
+      "copious",
+      "תואר",
+      "בכמות גדולה מאוד",
+      "copious notes"
+     ],
+     [
+      "plethora",
+      "שם עצם",
+      "שפע (לעיתים: יותר מדי)",
+      "a plethora of options"
+     ],
+     [
+      "myriad",
+      "תואר / שם",
+      "אינספור",
+      "myriad species"
+     ],
+     [
+      "profusion",
+      "שם עצם",
+      "שפע רב",
+      "a profusion of flowers"
+     ],
+     [
+      "scarce",
+      "תואר",
+      "נדיר, במחסור",
+      "scarce water"
+     ],
+     [
+      "meager",
+      "תואר",
+      "דל, זעום",
+      "a meager salary"
+     ],
+     [
+      "scant",
+      "תואר",
+      "מועט, לא מספיק",
+      "scant attention"
+     ],
+     [
+      "sparse",
+      "תואר",
+      "דליל, מפוזר",
+      "sparse vegetation"
+     ],
+     [
+      "paucity",
+      "שם עצם",
+      "מיעוט, מחסור",
+      "a paucity of data"
+     ],
+     [
+      "dearth",
+      "שם עצם",
+      "מחסור",
+      "a dearth of qualified teachers"
+     ],
+     [
+      "negligible",
+      "תואר",
+      "זניח",
+      "a negligible effect"
+     ],
+     [
+      "finite",
+      "תואר",
+      "סופי, מוגבל",
+      "finite resources"
+     ]
+    ]
+   },
+   {
+    "t": "tip",
+    "text": "`paucity` ו־`dearth` (מחסור) מול `plethora` ו־`profusion` (שפע) – כולם באים במבנה `a ___ of`. כשרואים את המבנה הזה, רק צריך להחליט: שפע או מחסור?"
+   },
+   {
+    "t": "example",
+    "en": "Despite the ____ of reliable records from the period, historians have managed to reconstruct the city's economy in remarkable detail.",
+    "steps": [
+     "`Despite` – ניגוד: למרות משהו, ההיסטוריונים הצליחו בפירוט רב.",
+     "כלומר החסר מתאר **קושי** – מעט רשומות אמינות.",
+     "המבנה `the ___ of` דורש שם עצם: `paucity` או `dearth`.",
+     "`abundance` נפסל – שפע של רשומות לא היה יוצר ניגוד עם ההצלחה."
+    ]
+   },
+   {
+    "t": "check",
+    "en": "Historians know little about the poet's early life because of the ____ of surviving documents from that period.",
+    "q": "איזו מילה מתאימה?",
+    "options": [
+     "plethora",
+     "abundance",
+     "paucity",
+     "profusion"
+    ],
+    "answer": 2,
+    "why": "יודעים מעט **בגלל** מחסור במסמכים – `paucity`. (1), (2) ו־(4) מציינים שפע, וזה היה סותר את `know little`."
+   },
+   {
+    "t": "check",
+    "en": "The difference between the two measurements was ____, well within the instrument's margin of error.",
+    "q": "מה משלים את המשפט?",
+    "options": [
+     "ample",
+     "negligible",
+     "copious",
+     "abundant"
+    ],
+    "answer": 1,
+    "why": "הבדל שנמצא בתוך טווח הטעות של המכשיר הוא זניח – `negligible`. שאר המילים מציינות כמות גדולה."
+   },
+   {
+    "t": "check",
+    "en": "Vegetation on the high plateau is ____, consisting mostly of scattered shrubs separated by stretches of bare rock.",
+    "q": "איזו מילה מתאימה?",
+    "options": [
+     "sparse",
+     "lush",
+     "abundant",
+     "copious"
+    ],
+    "answer": 0,
+    "why": "שיחים מפוזרים וביניהם סלע חשוף = צמחייה דלילה, `sparse`. (2), (3) ו־(4) מתארות שפע."
+   }
+  ]
+ },
+ {
+  "id": "da13",
+  "title": "זמן ושינוי",
+  "subtitle": "ephemeral, perennial, unprecedented – כמה זמן זה נמשך?",
+  "minutes": 10,
+  "group": "שיעור יומי",
+  "skill": "vocabulary",
+  "drill": {
+   "label": "לתרגל אוצר מילים",
+   "practiceType": "vocabulary"
+  },
+  "sections": [
+   {
+    "t": "p",
+    "text": "טקסטים על היסטוריה, טבע וחברה מתארים כל הזמן תופעות שנמשכות זמן קצר או ארוך, שינויים איטיים או פתאומיים, ודברים חדשים או מיושנים. המילים האלה מופיעות לעיתים קרובות בזוגות של ניגודים, ובחירה בין שתיים מהן מכריעה את השאלה."
+   },
+   {
+    "t": "table",
+    "head": [
+     "מילה",
+     "פירוש",
+     "ניגוד טבעי"
+    ],
+    "ltr": [
+     0,
+     2
+    ],
+    "rows": [
+     [
+      "ephemeral",
+      "חולף, קצר מועד",
+      "enduring"
+     ],
+     [
+      "transient",
+      "זמני, חולף",
+      "permanent"
+     ],
+     [
+      "enduring",
+      "מתמשך, עמיד לאורך זמן",
+      "fleeting"
+     ],
+     [
+      "perennial",
+      "חוזר שנה אחר שנה, נצחי",
+      "occasional"
+     ],
+     [
+      "sporadic",
+      "ספורדי, מזדמן ולא סדיר",
+      "constant"
+     ],
+     [
+      "protracted",
+      "ממושך (מעבר לרצוי)",
+      "brief"
+     ],
+     [
+      "gradual",
+      "הדרגתי",
+      "abrupt"
+     ],
+     [
+      "abrupt",
+      "פתאומי",
+      "gradual"
+     ],
+     [
+      "nascent / incipient",
+      "בראשית דרכו, מתהווה",
+      "mature"
+     ],
+     [
+      "obsolete / archaic",
+      "מיושן / ארכאי",
+      "contemporary"
+     ],
+     [
+      "unprecedented",
+      "חסר תקדים",
+      "commonplace"
+     ]
+    ]
+   },
+   {
+    "t": "warn",
+    "text": "ל־`contemporary` שתי משמעויות: **עכשווי, מודרני** (`contemporary art`), וגם **בן אותה תקופה** (`a contemporary account of the war` = תיאור שנכתב בזמן המלחמה). בטקסט היסטורי המשמעות השנייה נפוצה מאוד."
+   },
+   {
+    "t": "example",
+    "en": "Unlike the ____ protests of previous decades, which dissolved within weeks, the current movement has sustained public pressure for several years.",
+    "steps": [
+     "`Unlike` – ניגוד בין המחאות הקודמות לתנועה הנוכחית.",
+     "המחאות הקודמות התפרקו תוך שבועות; התנועה הנוכחית מחזיקה שנים.",
+     "החסר מתאר משהו קצר מועד: `ephemeral` או `short-lived`.",
+     "`enduring` נפסל – הוא מתאר דווקא את התנועה הנוכחית."
+    ]
+   },
+   {
+    "t": "check",
+    "en": "Fame in the age of social media is often ____: a video watched by millions today may be forgotten within a week.",
+    "q": "איזו מילה מתאימה?",
+    "options": [
+     "enduring",
+     "perennial",
+     "unprecedented",
+     "ephemeral"
+    ],
+    "answer": 3,
+    "why": "אחרי הנקודתיים: סרטון נשכח תוך שבוע – תהילה קצרת מועד, `ephemeral`. (1) ו־(2) מתארות משך ארוך, ו־(3) לא קשורה למשך."
+   },
+   {
+    "t": "check",
+    "en": "The diary offers a ____ account of the epidemic, since its author lived through the events she describes.",
+    "q": "מה משלים את המשפט?",
+    "options": [
+     "obsolete",
+     "perennial",
+     "contemporary",
+     "gradual"
+    ],
+    "answer": 2,
+    "why": "הכותבת חוותה את האירועים בזמן אמת – תיאור **בן התקופה**, `contemporary` במשמעותו השנייה. שאר המילים לא מסבירות את `since`."
+   },
+   {
+    "t": "check",
+    "en": "Water shortage is a ____ problem in the region, recurring year after year despite numerous attempts to solve it.",
+    "q": "איזו מילה מתאימה?",
+    "options": [
+     "transient",
+     "perennial",
+     "nascent",
+     "abrupt"
+    ],
+    "answer": 1,
+    "why": "בעיה שחוזרת שנה אחרי שנה היא `perennial`. (1) הפוך במשמעותו, (3) מתאר משהו בתחילת דרכו, ו־(4) מתאר שינוי פתאומי."
+   }
+  ]
+ },
+ {
+  "id": "da14",
+  "title": "מילים שמתארות אופי",
+  "subtitle": "diligent, candid, gullible – מי האדם שבמשפט?",
+  "minutes": 10,
+  "group": "שיעור יומי",
+  "skill": "vocabulary",
+  "drill": {
+   "label": "לתרגל אוצר מילים",
+   "practiceType": "vocabulary"
+  },
+  "sections": [
+   {
+    "t": "p",
+    "text": "משפטים רבים בבחינה מתארים אדם באמצעות **התנהגות**, והמילה החסרה היא התכונה שמסכמת את ההתנהגות. השיטה: מזהים את ההתנהגות שבמשפט, מנסחים אותה במילה עברית, ורק אז בודקים את האפשרויות."
+   },
+   {
+    "t": "table",
+    "head": [
+     "מילה",
+     "פירוש",
+     "ההפך"
+    ],
+    "ltr": [
+     0,
+     2
+    ],
+    "rows": [
+     [
+      "diligent",
+      "חרוץ, שקדן",
+      "lazy, negligent"
+     ],
+     [
+      "conscientious",
+      "מצפוני, אחראי ויסודי",
+      "careless"
+     ],
+     [
+      "meticulous",
+      "קפדני, מדוקדק",
+      "sloppy"
+     ],
+     [
+      "candid",
+      "גלוי לב, כן",
+      "evasive"
+     ],
+     [
+      "arrogant",
+      "יהיר",
+      "humble"
+     ],
+     [
+      "humble / modest",
+      "צנוע",
+      "arrogant, boastful"
+     ],
+     [
+      "frugal",
+      "חסכן (חיובי)",
+      "extravagant"
+     ],
+     [
+      "gullible",
+      "פתי, מאמין לכל דבר",
+      "skeptical"
+     ],
+     [
+      "obstinate",
+      "עקשן (שלילי)",
+      "flexible"
+     ],
+     [
+      "aloof",
+      "מרוחק, מתנשא",
+      "approachable"
+     ],
+     [
+      "prudent",
+      "זהיר ונבון",
+      "reckless, impetuous"
+     ],
+     [
+      "impetuous",
+      "פזיז, נמהר",
+      "prudent"
+     ],
+     [
+      "callous",
+      "קשוח, חסר רגישות",
+      "compassionate"
+     ],
+     [
+      "cynical",
+      "ציני, חושד במניעים של אחרים",
+      "idealistic"
+     ]
+    ]
+   },
+   {
+    "t": "tip",
+    "text": "שימו לב למטען של מילים קרובות: `frugal` (חסכן – חיובי) מול `stingy` (קמצן – שלילי); `confident` (בטוח בעצמו) מול `arrogant` (יהיר); `cautious` מול `timid`. אם המשפט משבח את האדם, הבחירה ברורה."
+   },
+   {
+    "t": "example",
+    "en": "Although she was widely admired for her achievements, the scientist remained remarkably ____, always crediting her assistants for the team's discoveries.",
+    "steps": [
+     "`Although` – ניגוד בין ההצלחה הגדולה לבין ההתנהגות שלה.",
+     "ההתנהגות: היא תמיד נתנה את הקרדיט לעוזרים. זו **צניעות**.",
+     "מתאים: `humble` או `modest`.",
+     "`arrogant` הוא בדיוק ההפך, ו־`candid` חיובי אבל לא מתאר את מתן הקרדיט."
+    ]
+   },
+   {
+    "t": "check",
+    "en": "Unlike his ____ brother, who saved nearly every coin he earned, Daniel spent money as soon as he received it.",
+    "q": "איזו מילה מתאימה?",
+    "options": [
+     "frugal",
+     "candid",
+     "arrogant",
+     "gullible"
+    ],
+    "answer": 0,
+    "why": "האח חוסך כמעט כל מטבע – `frugal`. `Unlike` מנגיד אותו לדניאל הבזבזן. שאר המילים לא קשורות לכסף."
+   },
+   {
+    "t": "check",
+    "en": "The swindler deliberately targeted ____ investors, people who readily believed his promises of extraordinary returns.",
+    "q": "מה משלים את המשפט?",
+    "options": [
+     "conscientious",
+     "frugal",
+     "gullible",
+     "cynical"
+    ],
+    "answer": 2,
+    "why": "ההגדרה אחרי הפסיק: אנשים שמאמינים בקלות להבטחות – `gullible`. (4) `cynical` הוא ההפך, ו־(1) ו־(2) לא מתארים אמונה קלה."
+   },
+   {
+    "t": "check",
+    "en": "In a remarkably ____ interview, the CEO admitted that the company had made serious mistakes and apologized to its customers.",
+    "q": "איזו מילה מתאימה?",
+    "options": [
+     "arrogant",
+     "evasive",
+     "aloof",
+     "candid"
+    ],
+    "answer": 3,
+    "why": "המנכ״ל הודה בטעויות והתנצל – ריאיון גלוי לב, `candid`. (2) `evasive` (מתחמק) הוא ההפך, ו־(1) ו־(3) שליליות ולא מתאימות להודאה ולהתנצלות."
+   }
+  ]
+ },
+ {
+  "id": "da15",
+  "title": "אוצר מילים של מדע ומחקר",
+  "subtitle": "hypothesis, replicate, corroborate – לקרוא מאמר כמו חוקר",
+  "minutes": 11,
+  "group": "שיעור יומי",
+  "skill": "reading",
+  "drill": {
+   "label": "לתרגל הבנת הנקרא",
+   "practiceType": "reading"
+  },
+  "sections": [
+   {
+    "t": "p",
+    "text": "חלק גדול מקטעי הקריאה באמירנט עוסק במחקר מדעי. הקטעים האלה בנויים כמעט תמיד באותו אופן: השערה, ניסוי, ממצאים, ואז ספק או אישוש. מי שמכיר את המילים שמסמנות כל שלב יודע איפה לחפש את התשובה ומה עמדת הכותב."
+   },
+   {
+    "t": "table",
+    "head": [
+     "מונח",
+     "פירוש",
+     "משפט דוגמה"
+    ],
+    "ltr": [
+     0,
+     2
+    ],
+    "rows": [
+     [
+      "hypothesis",
+      "השערה",
+      "The hypothesis predicted a rise in temperature."
+     ],
+     [
+      "empirical",
+      "מבוסס על תצפית או ניסוי",
+      "empirical evidence"
+     ],
+     [
+      "variable",
+      "משתנה",
+      "The researchers controlled for age and income."
+     ],
+     [
+      "control group",
+      "קבוצת ביקורת",
+      "The control group received a placebo."
+     ],
+     [
+      "replicate",
+      "לשחזר ניסוי ולקבל אותה תוצאה",
+      "The results have been replicated twice."
+     ],
+     [
+      "anomaly",
+      "חריגה, תוצאה יוצאת דופן",
+      "an anomaly in the data"
+     ],
+     [
+      "corroborate",
+      "לאשש, לחזק בראיות נוספות",
+      "Later studies corroborated the finding."
+     ],
+     [
+      "inconclusive",
+      "לא חד־משמעי, לא מכריע",
+      "The tests were inconclusive."
+     ],
+     [
+      "correlation",
+      "מתאם, קשר סטטיסטי",
+      "a correlation between sleep and memory"
+     ],
+     [
+      "confounding factor",
+      "גורם מבלבל (משתנה נסתר)",
+      "Diet may be a confounding factor."
+     ],
+     [
+      "peer review",
+      "ביקורת עמיתים",
+      "published after peer review"
+     ]
+    ]
+   },
+   {
+    "t": "warn",
+    "text": "**מתאם אינו סיבתיות.** כשהקטע אומר `is associated with` או `is correlated with`, תשובה שאומרת `causes` היא כמעט תמיד מלכודת. כותבים זהירים מבדילים בין השניים, והשאלות בודקות אם שמתם לב."
+   },
+   {
+    "t": "example",
+    "en": "A small laboratory once reported that a common soil bacterium could break down a widely used plastic. The finding attracted considerable attention, yet two independent teams that tried to replicate the experiment obtained inconclusive results. Some scientists now suspect that an uncontrolled variable – possibly the temperature of the samples – produced the original anomaly.",
+    "steps": [
+     "(קטע לדוגמה, בדיוני.) שלב 1 – הממצא המקורי: חיידק מפרק פלסטיק.",
+     "שלב 2 – ניסיון שחזור: `tried to replicate` והתוצאות `inconclusive` – כלומר לא אישרו בבירור.",
+     "שלב 3 – הסבר אפשרי: משתנה שלא נשלט (`uncontrolled variable`) גרם לתוצאה החריגה (`anomaly`).",
+     "שאלה אפשרית: מה הכותב רומז על הממצא המקורי? תשובה: ייתכן שאינו אמין. שימו לב ל־`possibly` ול־`suspect` – הכותב לא קובע שהממצא שגוי."
+    ]
+   },
+   {
+    "t": "check",
+    "en": "The hypothesis was later corroborated by independent field observations.",
+    "q": "מה קרה להשערה?",
+    "options": [
+     "היא הופרכה",
+     "היא אוששה",
+     "היא נוסחה מחדש",
+     "היא נדחתה לבדיקה נוספת"
+    ],
+    "answer": 1,
+    "why": "`corroborated` = אוששה, חוזקה בראיות נוספות. (1) הוא ההפך, ו־(3) ו־(4) לא נאמרו."
+   },
+   {
+    "t": "check",
+    "en": "Although the two variables are strongly correlated, the authors caution against inferring that one causes the other.",
+    "q": "מה עמדת הכותבים?",
+    "options": [
+     "הקשר בין המשתנים מקרי לחלוטין",
+     "אחד המשתנים גורם בוודאות לשני",
+     "אין קשר סטטיסטי בין המשתנים",
+     "מתאם חזק אינו מוכיח שאחד גורם לשני"
+    ],
+    "answer": 3,
+    "why": "הכותבים מזהירים מלהסיק סיבתיות מתוך מתאם – (4). (2) הוא בדיוק מה שהם מזהירים מפניו, (3) סותר את `strongly correlated`, ו־(1) מגזים: הם לא טוענים שהקשר מקרי."
+   },
+   {
+    "t": "check",
+    "en": "Because the results could not be replicated, the original claim is now widely regarded as dubious.",
+    "q": "לפי המשפט, מדוע הטענה נחשבת מפוקפקת?",
+    "options": [
+     "כי החוקרים המקוריים הודו בטעות",
+     "כי היא סותרת תיאוריה מקובלת",
+     "כי ניסיונות לחזור על הניסוי לא הניבו אותה תוצאה",
+     "כי המדגם המקורי היה קטן מדי"
+    ],
+    "answer": 2,
+    "why": "`could not be replicated` = לא הצליחו לשחזר את התוצאה. זו הסיבה היחידה שנאמרת במשפט – (3). שאר האפשרויות מוסיפות מידע שלא מופיע."
+   }
+  ]
+ },
+ {
+  "id": "da16",
+  "title": "חברה, חוק ומדיניות",
+  "subtitle": "legislation, comply, sanction – ושתי המשמעויות ההפוכות",
+  "minutes": 11,
+  "group": "שיעור יומי",
+  "skill": "reading",
+  "drill": {
+   "label": "לתרגל הבנת הנקרא",
+   "practiceType": "reading"
+  },
+  "sections": [
+   {
+    "t": "p",
+    "text": "קטעי קריאה על חברה, משפט ומדיניות ציבורית משתמשים באוצר מילים רשמי וקבוע. הבנה מדויקת של המילים האלה – כולל מי **מחויב**, מי **פטור** ומי **אוכף** – היא לעיתים כל ההבדל בין תשובה נכונה לתשובה שגויה."
+   },
+   {
+    "t": "table",
+    "head": [
+     "מילה",
+     "פירוש",
+     "משפט דוגמה"
+    ],
+    "ltr": [
+     0,
+     2
+    ],
+    "rows": [
+     [
+      "legislation",
+      "חקיקה",
+      "new legislation on data privacy"
+     ],
+     [
+      "statute",
+      "חוק כתוב",
+      "under the statute"
+     ],
+     [
+      "enforce",
+      "לאכוף",
+      "The city enforces noise limits strictly."
+     ],
+     [
+      "comply (with)",
+      "לציית, לעמוד בדרישות",
+      "firms that fail to comply with the rules"
+     ],
+     [
+      "infringe (on)",
+      "להפר, לפגוע בזכות",
+      "The policy infringes on personal privacy."
+     ],
+     [
+      "mandate",
+      "(שם עצם) סמכות, הוראה; (פועל) לחייב",
+      "The law mandates annual inspections."
+     ],
+     [
+      "mandatory",
+      "חובה",
+      "Attendance is mandatory."
+     ],
+     [
+      "impose (on)",
+      "להטיל (מס, הגבלה)",
+      "impose a fine on violators"
+     ],
+     [
+      "exempt (from)",
+      "פטור",
+      "Small businesses are exempt from the fee."
+     ],
+     [
+      "ratify",
+      "לאשרר (הסכם)",
+      "The treaty was ratified by all members."
+     ],
+     [
+      "abolish",
+      "לבטל לגמרי (חוק, מוסד)",
+      "The tax was abolished in 1990."
+     ],
+     [
+      "loophole",
+      "פרצה בחוק",
+      "a legal loophole"
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "text": "sanction – מילה עם שתי משמעויות הפוכות"
+   },
+   {
+    "t": "list",
+    "ordered": false,
+    "items": [
+     "**לאשר, לתת היתר רשמי:** `The board sanctioned the new procedure.` = הדירקטוריון אישר את הנוהל.",
+     "**עונש, אמצעי ענישה** (לרוב ברבים): `sanctions against companies that pollute` = סנקציות נגד חברות מזהמות.",
+     "איך מבחינים? בדרך כלל כ**פועל** עם מושא – אישור; כ**שם עצם ברבים** – עונש. ההקשר תמיד מכריע."
+    ]
+   },
+   {
+    "t": "example",
+    "en": "The regulation requires all food producers to label allergens clearly. Small family farms, however, are exempt, provided that they sell directly to consumers.",
+    "steps": [
+     "מי מחויב? כל יצרני המזון (`requires`).",
+     "מי פטור? חוות משפחתיות קטנות (`exempt`) – אבל רק **בתנאי** שהן מוכרות ישירות לצרכן (`provided that`).",
+     "שאלה אפשרית: האם חווה קטנה שמוכרת לרשת סופרמרקטים פטורה? לא – התנאי לא מתקיים.",
+     "זו בדיוק המלכודת: תשובה שאומרת ״כל החוות הקטנות פטורות״ משמיטה את התנאי."
+    ]
+   },
+   {
+    "t": "check",
+    "en": "The board refused to sanction the merger until an independent audit had been completed.",
+    "q": "מה פירוש `sanction` במשפט?",
+    "options": [
+     "לאשר",
+     "להעניש",
+     "לממן",
+     "לפרסם"
+    ],
+    "answer": 0,
+    "why": "פועל עם מושא (`the merger`), והדירקטוריון **סירב** לעשות זאת עד לביקורת – כלומר סירב לאשר. זו המשמעות הראשונה של `sanction`."
+   },
+   {
+    "t": "check",
+    "en": "Companies that fail to ____ with the new safety regulations will face substantial fines.",
+    "q": "איזו מילה מתאימה?",
+    "options": [
+     "enforce",
+     "comply",
+     "impose",
+     "mandate"
+    ],
+    "answer": 1,
+    "why": "`comply with` = לציית ל־. חברות שלא יצייתו ייקנסו. (1), (3) ו־(4) הם פעולות של הרשויות ולא של החברות, וגם לא באות עם `with`."
+   },
+   {
+    "t": "check",
+    "en": "The law mandates that all new public buildings provide wheelchair access; buildings constructed before 1995, however, are exempt.",
+    "q": "מה נכון לפי המשפט?",
+    "options": [
+     "כל הבניינים הציבוריים חייבים בנגישות",
+     "החוק חל רק על בניינים ישנים",
+     "בניינים חדשים חייבים בנגישות, ובניינים שנבנו לפני 1995 אינם חייבים",
+     "החוק אוסר להוסיף נגישות לבניינים ישנים"
+    ],
+    "answer": 2,
+    "why": "`mandates` = מחייב (בניינים חדשים), `exempt` = פטורים (בניינים ישנים). (3) מדויק. (1) משמיט את הפטור, (2) הופך את המצב, ו־(4) מבלבל בין ״פטור״ ל״אסור״."
+   }
+  ]
+ },
+ {
+  "id": "da17",
+  "title": "אוצר מילים של כלכלה",
+  "subtitle": "inflation, subsidy, austerity – לקרוא קטע כלכלי בביטחון",
+  "minutes": 10,
+  "group": "שיעור יומי",
+  "skill": "reading",
+  "drill": {
+   "label": "לתרגל הבנת הנקרא",
+   "practiceType": "reading"
+  },
+  "sections": [
+   {
+    "t": "p",
+    "text": "קטעים על כלכלה מופיעים באמירנט בהקשרים של היסטוריה, מדיניות וחברה. הם נראים טכניים, אבל השאלות עליהם נשענות בעיקר על כמה מילים מרכזיות ועל הבנה של **סיבה ותוצאה**: מה גרם למה, ומי הרוויח או הפסיד."
+   },
+   {
+    "t": "table",
+    "head": [
+     "מילה",
+     "פירוש",
+     "משפט דוגמה"
+    ],
+    "ltr": [
+     0,
+     2
+    ],
+    "rows": [
+     [
+      "inflation",
+      "אינפלציה, עליית מחירים כללית",
+      "Inflation eroded the value of savings."
+     ],
+     [
+      "recession",
+      "מיתון",
+      "The country entered a recession."
+     ],
+     [
+      "revenue",
+      "הכנסות (של מדינה או חברה)",
+      "tax revenue"
+     ],
+     [
+      "deficit",
+      "גירעון",
+      "a budget deficit"
+     ],
+     [
+      "surplus",
+      "עודף",
+      "a trade surplus"
+     ],
+     [
+      "subsidy / subsidize",
+      "סובסידיה / לסבסד",
+      "subsidies for public transport"
+     ],
+     [
+      "incentive",
+      "תמריץ",
+      "tax incentives for research"
+     ],
+     [
+      "austerity",
+      "צנע, קיצוצים",
+      "austerity measures"
+     ],
+     [
+      "lucrative",
+      "רווחי מאוד",
+      "a lucrative contract"
+     ],
+     [
+      "fluctuate",
+      "להשתנות, לנוע מעלה ומטה",
+      "Prices fluctuate seasonally."
+     ],
+     [
+      "stagnant",
+      "קופא על שמריו, ללא צמיחה",
+      "stagnant wages"
+     ],
+     [
+      "fiscal",
+      "תקציבי, הקשור לכספי הממשלה",
+      "fiscal policy"
+     ],
+     [
+      "commodity",
+      "סחורה, מצרך בסיסי",
+      "commodity prices"
+     ]
+    ]
+   },
+   {
+    "t": "tip",
+    "text": "`deficit` ו־`surplus` הם הפכים; `inflation` אינה ״כסף רב״ אלא **ירידה בערך הכסף**. משפט כמו `inflation eroded savings` אומר שהחסכונות **שווים פחות**, גם אם הסכום לא השתנה."
+   },
+   {
+    "t": "example",
+    "en": "To attract investment in renewable energy, the government offered generous subsidies to producers. Within a decade, solar power had become so lucrative that the subsidies were gradually phased out.",
+    "steps": [
+     "מטרה: למשוך השקעות. אמצעי: סובסידיות נדיבות.",
+     "תוצאה: אנרגיה סולארית הפכה לרווחית מאוד (`lucrative`).",
+     "תוצאה שנייה: הסובסידיות בוטלו בהדרגה – כי כבר לא היה בהן צורך.",
+     "שאלה אפשרית: למה בוטלו הסובסידיות? כי התחום הפך לרווחי בלעדיהן. תשובה שאומרת ״בגלל גירעון״ מוסיפה מידע שלא נאמר."
+    ]
+   },
+   {
+    "t": "check",
+    "en": "Prices of agricultural commodities tend to ____ sharply, rising after a poor harvest and falling after a good one.",
+    "q": "איזו מילה מתאימה?",
+    "options": [
+     "stagnate",
+     "subsidize",
+     "deplete",
+     "fluctuate"
+    ],
+    "answer": 3,
+    "why": "עולים אחרי יבול גרוע ויורדים אחרי יבול טוב – תנודות, `fluctuate`. (1) הוא ההפך (ללא תנועה), ו־(2) ו־(3) דורשים מושא ולא מתאימים."
+   },
+   {
+    "t": "check",
+    "en": "Faced with a growing budget ____, the government announced sweeping cuts to public spending.",
+    "q": "מה משלים את המשפט?",
+    "options": [
+     "deficit",
+     "surplus",
+     "revenue",
+     "incentive"
+    ],
+    "answer": 0,
+    "why": "קיצוצים בהוצאות הם תגובה ל**גירעון** – `deficit`. עודף (2) או הכנסות (3) לא היו מובילים לקיצוצים."
+   },
+   {
+    "t": "check",
+    "en": "Although the subsidy was intended to make solar panels affordable for low-income households, most of its benefits went to wealthier homeowners.",
+    "q": "מה עולה מהמשפט?",
+    "options": [
+     "הסובסידיה הוזילה פאנלים לכל האוכלוסייה באותה מידה",
+     "הסובסידיה לא השיגה במלואה את מטרתה המקורית",
+     "משקי בית עניים סירבו להשתמש בסובסידיה",
+     "בעלי בתים עשירים התנגדו לסובסידיה"
+    ],
+    "answer": 1,
+    "why": "המטרה: לעזור למשקי בית עניים. בפועל: רוב התועלת הגיעה לעשירים. כלומר המטרה לא הושגה במלואה – (2). (3) ו־(4) מוסיפים מידע שלא נאמר, ו־(1) סותר את המשפט."
+   }
+  ]
+ },
+ {
+  "id": "da18",
+  "title": "בריאות וגוף",
+  "subtitle": "chronic, acute, benign, prognosis – שפה רפואית בקטעי קריאה",
+  "minutes": 10,
+  "group": "שיעור יומי",
+  "skill": "reading",
+  "drill": {
+   "label": "לתרגל הבנת הנקרא",
+   "practiceType": "reading"
+  },
+  "sections": [
+   {
+    "t": "p",
+    "text": "קטעים על רפואה ובריאות נפוצים מאוד במבחני אנגלית אקדמית. כמה מילים רפואיות שגרתיות הן בעלות **משמעות כפולה** (`acute`, `benign`), ואחרות נשמעות דומות אבל מתארות שלבים שונים (`diagnosis` מול `prognosis`)."
+   },
+   {
+    "t": "table",
+    "head": [
+     "מילה",
+     "פירוש",
+     "משפט דוגמה"
+    ],
+    "ltr": [
+     0,
+     2
+    ],
+    "rows": [
+     [
+      "chronic",
+      "כרוני, מתמשך",
+      "chronic back pain"
+     ],
+     [
+      "acute",
+      "חריף, פתאומי וקצר; (כללי) חד, עז",
+      "acute infection; an acute shortage"
+     ],
+     [
+      "symptom",
+      "תסמין",
+      "Fever is a common symptom."
+     ],
+     [
+      "diagnosis",
+      "אבחנה (מה יש לחולה)",
+      "an accurate diagnosis"
+     ],
+     [
+      "prognosis",
+      "פרוגנוזה, תחזית למהלך המחלה",
+      "The prognosis is good."
+     ],
+     [
+      "contagious",
+      "מדבק",
+      "a highly contagious virus"
+     ],
+     [
+      "immune (to)",
+      "חסין (בפני)",
+      "immune to measles"
+     ],
+     [
+      "susceptible (to)",
+      "רגיש, פגיע ל־",
+      "susceptible to infection"
+     ],
+     [
+      "dosage",
+      "מינון",
+      "the recommended dosage"
+     ],
+     [
+      "benign",
+      "שפיר, לא ממאיר; (כללי) נעים, טוב לב",
+      "a benign tumor; a benign climate"
+     ],
+     [
+      "malignant",
+      "ממאיר",
+      "a malignant growth"
+     ],
+     [
+      "sedentary",
+      "יושבני, ללא פעילות גופנית",
+      "a sedentary lifestyle"
+     ]
+    ]
+   },
+   {
+    "t": "warn",
+    "text": "`acute` אינו רק רפואי: `an acute shortage of nurses` = מחסור **חריף**, ו־`acute hearing` = שמיעה **חדה**. ו־`immune` בא עם `to`, בעוד `susceptible` – ההפך שלו – בא גם הוא עם `to`."
+   },
+   {
+    "t": "example",
+    "en": "Researchers have found that people who lead sedentary lives are more susceptible to a range of chronic conditions. Regular physical activity, by contrast, appears to lower this risk considerably.",
+    "steps": [
+     "`sedentary` = יושבני; `susceptible to` = פגיעים ל־; `chronic` = מתמשך.",
+     "המשפט הראשון: אורח חיים יושבני קשור לסיכון גבוה יותר למחלות כרוניות.",
+     "`by contrast` – פעילות גופנית מראה את הכיוון ההפוך.",
+     "שימו לב ל־`appears to` – הכותב זהיר. תשובה שאומרת ש״פעילות גופנית מונעת מחלות כרוניות בוודאות״ היא שינוי של רמת הוודאות."
+    ]
+   },
+   {
+    "t": "check",
+    "en": "Unlike ____ conditions such as diabetes, which can persist for many years, acute infections usually resolve within days or weeks.",
+    "q": "איזו מילה מתאימה?",
+    "options": [
+     "contagious",
+     "benign",
+     "chronic",
+     "immune"
+    ],
+    "answer": 2,
+    "why": "`Unlike` מנגיד בין מחלות שנמשכות שנים לבין זיהומים חריפים קצרים. מחלה שנמשכת שנים היא `chronic`. שאר המילים לא קשורות למשך הזמן."
+   },
+   {
+    "t": "check",
+    "en": "The doctor's ____ was optimistic: she expected the patient to make a full recovery within a few months.",
+    "q": "מה משלים את המשפט?",
+    "options": [
+     "symptom",
+     "dosage",
+     "diagnosis",
+     "prognosis"
+    ],
+    "answer": 3,
+    "why": "אחרי הנקודתיים יש **תחזית** להחלמה – `prognosis`. `diagnosis` (3) מתאר מה יש לחולה, לא מה יקרה בעתיד."
+   },
+   {
+    "t": "check",
+    "en": "The tumor was found to be benign, so no further treatment was considered necessary.",
+    "q": "מדוע לא נדרש טיפול נוסף?",
+    "options": [
+     "כי הגידול אינו ממאיר",
+     "כי הגידול היה מדבק",
+     "כי המטופל סירב לטיפול",
+     "כי המינון היה גבוה מדי"
+    ],
+    "answer": 0,
+    "why": "`benign` בהקשר רפואי = שפיר, לא ממאיר – ולכן לא היה צורך בטיפול. (2), (3) ו־(4) אינם נאמרים במשפט."
+   }
+  ]
+ },
+ {
+  "id": "da19",
+  "title": "פעלים מורכבים I",
+  "subtitle": "account for, bring about, do away with – והמקבילות הרשמיות שלהם",
+  "minutes": 10,
+  "group": "שיעור יומי",
+  "skill": "sentence",
+  "drill": {
+   "label": "לתרגל השלמת משפטים",
+   "practiceType": "sentence"
+  },
+  "sections": [
+   {
+    "t": "p",
+    "text": "פעלים מורכבים (phrasal verbs) הם פועל + מילת יחס שיוצרים משמעות חדשה. באמירנט הם מופיעים כאפשרויות בהשלמת משפטים, ובעיקר בניסוח מחדש: המשפט המקורי משתמש בפועל רשמי (`abolish`), והתשובה הנכונה – בפועל המורכב המקביל (`do away with`). מי שמכיר את הזוגות מזהה את התשובה מיד."
+   },
+   {
+    "t": "table",
+    "head": [
+     "פועל מורכב",
+     "מקבילה רשמית",
+     "פירוש",
+     "משפט דוגמה"
+    ],
+    "ltr": [
+     0,
+     1,
+     3
+    ],
+    "rows": [
+     [
+      "account for",
+      "explain; constitute",
+      "להסביר; להוות (חלק)",
+      "Exports account for 40% of output."
+     ],
+     [
+      "bring about",
+      "cause, effect",
+      "לגרום, לחולל",
+      "The reform brought about major changes."
+     ],
+     [
+      "carry out",
+      "conduct, perform",
+      "לבצע",
+      "The team carried out a survey."
+     ],
+     [
+      "come up with",
+      "devise, conceive",
+      "להמציא, להגות",
+      "She came up with an ingenious solution."
+     ],
+     [
+      "do away with",
+      "abolish, eliminate",
+      "לבטל",
+      "The school did away with uniforms."
+     ],
+     [
+      "make up for",
+      "compensate for",
+      "לפצות על",
+      "Hard work made up for his lack of experience."
+     ],
+     [
+      "put forward",
+      "propose",
+      "להציע (רעיון, תיאוריה)",
+      "He put forward a new hypothesis."
+     ]
+    ]
+   },
+   {
+    "t": "warn",
+    "text": "ל־`account for` שתי משמעויות: **להסביר** (`How do you account for the error?`) ו**להוות** חלק מסך הכול (`Women account for half the staff`). כשיש אחוז או חלק אחרי הפועל – זו כמעט תמיד המשמעות השנייה."
+   },
+   {
+    "t": "example",
+    "en": "The new governor promised to ____ the outdated licensing system, which critics had long described as slow and needlessly complex.",
+    "steps": [
+     "המערכת מתוארת כמיושנת, איטית ומסובכת – משהו שרוצים **לבטל**.",
+     "מקבילה רשמית: `abolish`. הפועל המורכב: `do away with`.",
+     "`bring about` נפסל – הוא דורש מושא שהוא תוצאה חדשה (שינוי), לא מערכת קיימת.",
+     "`make up for` נפסל – אין כאן פיצוי על משהו."
+    ]
+   },
+   {
+    "t": "check",
+    "en": "Women now ____ nearly half of the university's engineering students, a sharp rise from a decade ago.",
+    "q": "איזה פועל מורכב מתאים?",
+    "options": [
+     "bring about",
+     "account for",
+     "make up for",
+     "carry out"
+    ],
+    "answer": 1,
+    "why": "נשים **מהוות** כמעט מחצית מהסטודנטים – `account for` במשמעות ״להוות חלק״. שאר הפעלים לא מתארים חלק מסך הכול."
+   },
+   {
+    "t": "check",
+    "en": "The new technology may eventually ____ the need for manual safety inspections altogether.",
+    "q": "מה משלים את המשפט?",
+    "options": [
+     "do away with",
+     "put forward",
+     "come up with",
+     "account for"
+    ],
+    "answer": 0,
+    "why": "טכנולוגיה חדשה עשויה **לבטל** לחלוטין (`altogether`) את הצורך בבדיקות ידניות – `do away with`. (2) ו־(3) מתארים הצעה או המצאה, לא ביטול."
+   },
+   {
+    "t": "check",
+    "en": "No amount of apology could ____ the damage the scandal had done to the firm's reputation.",
+    "q": "איזה פועל מורכב מתאים?",
+    "options": [
+     "carry out",
+     "bring about",
+     "make up for",
+     "put forward"
+    ],
+    "answer": 2,
+    "why": "התנצלות לא יכולה **לפצות** על הנזק – `make up for`. (2) היה אומר שההתנצלות **גרמה** לנזק, וזה לא הגיוני."
+   }
+  ]
+ },
+ {
+  "id": "da20",
+  "title": "פעלים מורכבים II",
+  "subtitle": "give rise to, stem from, rule out – כיוון הסיבה והתוצאה",
+  "minutes": 10,
+  "group": "שיעור יומי",
+  "skill": "sentence",
+  "drill": {
+   "label": "לתרגל השלמת משפטים",
+   "practiceType": "sentence"
+  },
+  "sections": [
+   {
+    "t": "p",
+    "text": "חלק מהפעלים המורכבים הנפוצים ביותר בטקסטים אקדמיים מבטאים **סיבה ותוצאה**. הכיוון שלהם קריטי: `X gives rise to Y` ו־`X stems from Y` אומרים דברים הפוכים. בניסוח מחדש, החלפה בין שני הפעלים האלה יוצרת את המלכודת **היפוך סיבה ותוצאה**."
+   },
+   {
+    "t": "table",
+    "head": [
+     "פועל מורכב",
+     "מקבילה רשמית",
+     "פירוש",
+     "כיוון / הערה"
+    ],
+    "ltr": [
+     0,
+     1
+    ],
+    "rows": [
+     [
+      "give rise to",
+      "cause, generate",
+      "לגרום, להוליד",
+      "סיבה → תוצאה"
+     ],
+     [
+      "stem from",
+      "originate in, result from",
+      "לנבוע מ־",
+      "תוצאה ← סיבה"
+     ],
+     [
+      "set off",
+      "trigger; depart",
+      "להצית, לעורר; לצאת לדרך",
+      "פתאומי"
+     ],
+     [
+      "look into",
+      "investigate",
+      "לחקור, לבדוק",
+      "—"
+     ],
+     [
+      "rule out",
+      "exclude, eliminate",
+      "לשלול אפשרות",
+      "ההפך: consider"
+     ],
+     [
+      "phase out",
+      "gradually eliminate",
+      "להוציא משימוש בהדרגה",
+      "ההפך: phase in"
+     ],
+     [
+      "turn down",
+      "reject, decline",
+      "לדחות (הצעה); להנמיך",
+      "—"
+     ],
+     [
+      "cope with",
+      "deal with, manage",
+      "להתמודד עם",
+      "—"
+     ]
+    ]
+   },
+   {
+    "t": "tip",
+    "text": "בדקו כיוון בעזרת שאלה פשוטה: **מה קרה קודם?** אם הדבר שבנושא המשפט קרה קודם – `give rise to`. אם הדבר שאחרי הפועל קרה קודם – `stem from`."
+   },
+   {
+    "t": "example",
+    "en": "The rapid growth of cities in the nineteenth century ____ a host of new public health problems, from overcrowding to contaminated water.",
+    "steps": [
+     "מה קרה קודם? הגידול המהיר של הערים.",
+     "הוא **יצר** בעיות בריאות חדשות – כיוון סיבה → תוצאה.",
+     "מתאים: `gave rise to`.",
+     "`stemmed from` היה הופך את הכיוון: כאילו הגידול של הערים נבע מבעיות הבריאות."
+    ]
+   },
+   {
+    "t": "check",
+    "en": "Investigators have not yet ____ the possibility that the fire was started deliberately.",
+    "q": "מה משלים את המשפט?",
+    "options": [
+     "set off",
+     "phased out",
+     "coped with",
+     "ruled out"
+    ],
+    "answer": 3,
+    "why": "`have not yet ruled out the possibility` = עדיין לא שללו את האפשרות. `rule out a possibility` הוא צירוף קבוע. (1) פירושו לעורר או להצית, (2) להוציא משימוש בהדרגה ו־(3) להתמודד – אף אחד מהם לא מתאים ל־`possibility`."
+   },
+   {
+    "t": "check",
+    "en": "Many of the city's traffic problems ____ decades of underinvestment in public transport.",
+    "q": "איזה פועל מורכב מתאים?",
+    "options": [
+     "give rise to",
+     "set off",
+     "stem from",
+     "turn down"
+    ],
+    "answer": 2,
+    "why": "מה קרה קודם? שנים של השקעה חסרה. בעיות התנועה **נובעות** ממנה – `stem from`. (1) הופך את הכיוון."
+   },
+   {
+    "t": "check",
+    "en": "The decision to raise tuition fees set off a wave of protests on campus.",
+    "q": "איזה משפט שומר על המשמעות?",
+    "options": [
+     "Protests on campus led to the decision to raise tuition fees.",
+     "The decision to raise tuition fees triggered protests on campus.",
+     "The protests on campus were set aside after fees were raised.",
+     "The decision to raise fees was turned down because of the protests."
+    ],
+    "answer": 1,
+    "why": "`set off` = עורר, הצית. ההחלטה גרמה למחאות – (2). (1) **היפוך סיבה ותוצאה**, (3) **מלכודת מילה דומה** (`set aside`), ו־(4) מוסיף מידע שלא נאמר."
+   }
+  ]
+ },
+ {
+  "id": "da21",
+  "title": "ביטויים קבועים",
+  "subtitle": "in light of, at the expense of, in lieu of – ביטויים שאי אפשר לנחש",
+  "minutes": 10,
+  "group": "שיעור יומי",
+  "skill": "sentence",
+  "drill": {
+   "label": "לתרגל השלמת משפטים",
+   "practiceType": "sentence"
+  },
+  "sections": [
+   {
+    "t": "p",
+    "text": "ביטויים קבועים הם צירופים שהמשמעות שלהם אינה סכום המילים. `by and large` לא קשור לגודל, ו־`in lieu of` לא נשמע כמו שום מילה מוכרת. בהשלמת משפטים הם מופיעים כאפשרויות שלמות, ובניסוח מחדש הם מוחלפים במילה פשוטה. מי שמכיר אותם חוסך זמן רב."
+   },
+   {
+    "t": "table",
+    "head": [
+     "ביטוי",
+     "פירוש",
+     "מקבילה פשוטה",
+     "משפט דוגמה"
+    ],
+    "ltr": [
+     0,
+     2,
+     3
+    ],
+    "rows": [
+     [
+      "in light of",
+      "לאור, בהתחשב ב־",
+      "considering",
+      "In light of the new evidence, the case was reopened."
+     ],
+     [
+      "at the expense of",
+      "על חשבון",
+      "sacrificing",
+      "Speed was achieved at the expense of accuracy."
+     ],
+     [
+      "on the verge of",
+      "על סף",
+      "about to",
+      "The species is on the verge of extinction."
+     ],
+     [
+      "by virtue of",
+      "מכוח, בזכות",
+      "because of",
+      "She qualified by virtue of her experience."
+     ],
+     [
+      "with regard to",
+      "בנוגע ל־",
+      "concerning",
+      "With regard to costs, no decision has been made."
+     ],
+     [
+      "in lieu of",
+      "במקום",
+      "instead of",
+      "He received shares in lieu of a salary."
+     ],
+     [
+      "by and large",
+      "בדרך כלל, באופן כללי",
+      "generally",
+      "By and large, the reforms succeeded."
+     ],
+     [
+      "in the wake of",
+      "בעקבות (אירוע, לרוב שלילי)",
+      "following",
+      "In the wake of the flood, new levees were built."
+     ],
+     [
+      "at odds with",
+      "בסתירה ל־, במחלוקת עם",
+      "contradicting",
+      "The data are at odds with the theory."
+     ],
+     [
+      "in keeping with",
+      "בהתאם ל־",
+      "consistent with",
+      "In keeping with tradition, the ceremony was brief."
+     ]
+    ]
+   },
+   {
+    "t": "warn",
+    "text": "`at the expense of` מציין **מחיר** או **נזק** לדבר אחר, ולא רק ״על חשבון מישהו״ במובן כספי. `growth at the expense of the environment` = צמיחה שפגעה בסביבה."
+   },
+   {
+    "t": "example",
+    "en": "The city's rapid expansion came largely ____ its historic neighborhoods, many of which were demolished to make way for highways.",
+    "steps": [
+     "מה קרה לשכונות ההיסטוריות? רבות מהן נהרסו.",
+     "כלומר ההתרחבות **פגעה** בהן – היה לה מחיר.",
+     "מתאים: `at the expense of`.",
+     "`in keeping with` נפסל – הוא אומר שההתרחבות **תאמה** את השכונות, וזה סותר את ההריסה."
+    ]
+   },
+   {
+    "t": "check",
+    "en": "Employees may choose to receive additional vacation days ____ overtime pay.",
+    "q": "מה מתאים לחסר?",
+    "options": [
+     "in lieu of",
+     "by virtue of",
+     "on the verge of",
+     "by and large"
+    ],
+    "answer": 0,
+    "why": "ימי חופש **במקום** תשלום שעות נוספות – `in lieu of`. (2) מציין סיבה, (3) מצב של ״כמעט״, ו־(4) הכללה."
+   },
+   {
+    "t": "check",
+    "en": "The company boosted short-term profits ____ long-term innovation, cutting its research budget by half.",
+    "q": "איזה ביטוי משלים את המשפט?",
+    "options": [
+     "in lieu of",
+     "with regard to",
+     "by virtue of",
+     "at the expense of"
+    ],
+    "answer": 3,
+    "why": "הרווחים עלו, אבל תקציב המחקר קוצץ בחצי – החדשנות **שילמה את המחיר**. `at the expense of`. שאר הביטויים לא מבטאים מחיר או פגיעה."
+   },
+   {
+    "t": "check",
+    "en": "____ her pioneering work on protein structure, she was elected to the national academy at an unusually young age.",
+    "q": "מה מתאים לחסר?",
+    "options": [
+     "In lieu of",
+     "At the expense of",
+     "By virtue of",
+     "On the verge of"
+    ],
+    "answer": 2,
+    "why": "היא נבחרה **בזכות** עבודתה החלוצית – `By virtue of`. (1) היה אומר שנבחרה במקום העבודה, ו־(2) שהבחירה פגעה בעבודה."
+   }
+  ]
+ },
+ {
+  "id": "da22",
+  "title": "צירופי מילים שמכריעים שאלות",
+  "subtitle": "pose a threat, conduct research, bear fruit",
+  "minutes": 10,
+  "group": "שיעור יומי",
+  "skill": "sentence",
+  "drill": {
+   "label": "לתרגל השלמת משפטים",
+   "practiceType": "sentence"
+  },
+  "sections": [
+   {
+    "t": "p",
+    "text": "בשאלות ההשלמה הקשות כל ארבע האפשרויות מתאימות לפעמים **במשמעות**. מה שמכריע הוא הצירוף (collocation) – אילו מילים באות יחד באנגלית באופן טבעי. אומרים `pose a threat` ולא `make a threat` במובן של ״להוות איום״, ו־`conduct research` ולא `do a research`."
+   },
+   {
+    "t": "table",
+    "head": [
+     "פועל",
+     "מילים שהוא בא איתן",
+     "פירוש"
+    ],
+    "ltr": [
+     0,
+     1
+    ],
+    "rows": [
+     [
+      "pose",
+      "a threat, a risk, a challenge, a question",
+      "להוות; להציג"
+     ],
+     [
+      "conduct",
+      "research, a survey, an experiment, an investigation",
+      "לערוך, לבצע"
+     ],
+     [
+      "draw",
+      "a conclusion, a distinction, a comparison, attention to",
+      "להסיק; להבחין; להפנות"
+     ],
+     [
+      "play",
+      "a role, a part",
+      "למלא תפקיד"
+     ],
+     [
+      "meet",
+      "demand, needs, criteria, a deadline, expectations",
+      "לעמוד ב־, לספק"
+     ],
+     [
+      "raise",
+      "concerns, questions, awareness, funds",
+      "לעורר; לגייס"
+     ],
+     [
+      "bear",
+      "fruit, responsibility, a resemblance to",
+      "להניב; לשאת; להיות דומה"
+     ],
+     [
+      "exert",
+      "influence, pressure",
+      "להפעיל"
+     ],
+     [
+      "shed",
+      "light on",
+      "לשפוך אור על"
+     ],
+     [
+      "reach / strike",
+      "a consensus / a balance",
+      "להגיע להסכמה / למצוא איזון"
+     ]
+    ]
+   },
+   {
+    "t": "tip",
+    "text": "בכל שאלה שבה האפשרויות הן פעלים בלבד, הסתכלו קודם על **שם העצם** שאחרי החסר. לעיתים קרובות רק פועל אחד יוצר איתו צירוף טבעי, ושאר הפעלים הם תרגום מילולי מעברית."
+   },
+   {
+    "t": "example",
+    "en": "The study's authors were careful not to ____ firm conclusions from such a small sample.",
+    "steps": [
+     "שם העצם אחרי החסר: `conclusions`.",
+     "הצירוף הטבעי: `draw a conclusion` (להסיק מסקנה).",
+     "`make conclusions` או `take conclusions` הם תרגום מילולי מעברית – שגויים.",
+     "התשובה: `draw`."
+    ]
+   },
+   {
+    "t": "check",
+    "en": "Rising sea levels ____ a serious threat to many low-lying coastal cities.",
+    "q": "איזה פועל יוצר את הצירוף הנכון?",
+    "options": [
+     "make",
+     "pose",
+     "conduct",
+     "bear"
+    ],
+    "answer": 1,
+    "why": "`pose a threat` = להוות איום. (1) `make a threat` פירושו לאיים (פעולה מכוונת), ו־(3) ו־(4) לא באים עם `threat`."
+   },
+   {
+    "t": "check",
+    "en": "Years of patient negotiation finally ____ fruit when both sides signed the agreement.",
+    "q": "מה משלים את המשפט?",
+    "options": [
+     "drew",
+     "met",
+     "raised",
+     "bore"
+    ],
+    "answer": 3,
+    "why": "`bear fruit` = לשאת פרי, להניב תוצאות. צורת העבר היא `bore`. שאר הפעלים לא באים עם `fruit` במשמעות זו."
+   },
+   {
+    "t": "check",
+    "en": "Local farms have struggled to ____ the growing demand for organic produce.",
+    "q": "איזה פועל מתאים?",
+    "options": [
+     "meet",
+     "pose",
+     "conduct",
+     "draw"
+    ],
+    "answer": 0,
+    "why": "`meet demand` = לספק את הביקוש. (2), (3) ו־(4) אינם יוצרים צירוף עם `demand`."
+   }
+  ]
+ },
+ {
+  "id": "da23",
+  "title": "זוגות מבלבלים II",
+  "subtitle": "adverse/averse, discreet/discrete, flout/flaunt ועוד",
+  "minutes": 11,
+  "group": "שיעור יומי",
+  "skill": "vocabulary",
+  "drill": {
+   "label": "לתרגל אוצר מילים",
+   "practiceType": "vocabulary"
+  },
+  "sections": [
+   {
+    "t": "p",
+    "text": "במבחן אוהבים לשים באותה שאלה שתי מילים שנראות כמעט זהות. הזוגות הבאים מבלבלים גם דוברי אנגלית ילידים, ולכן הם מופיעים בשאלות ברמה הגבוהה. העיקר הוא לזכור **טריק אחד** לכל זוג."
+   },
+   {
+    "t": "table",
+    "head": [
+     "מילה",
+     "פירוש",
+     "מילה",
+     "פירוש",
+     "טריק לזיכרון"
+    ],
+    "ltr": [
+     0,
+     2
+    ],
+    "rows": [
+     [
+      "adverse",
+      "שלילי, מזיק (לתנאים, תופעות)",
+      "averse (to)",
+      "מסתייג, לא אוהב (לאנשים)",
+      "averse to risk = risk-averse; אדם הוא averse, תופעה היא adverse"
+     ],
+     [
+      "discreet",
+      "דיסקרטי, זהיר בדיבור",
+      "discrete",
+      "נפרד, מובחן",
+      "ב־discrete שתי ה־e מופרדות על ידי t – הן ״נפרדות״"
+     ],
+     [
+      "continual",
+      "חוזר שוב ושוב (עם הפסקות)",
+      "continuous",
+      "רציף, בלי הפסקה",
+      "continuous = רצף אחד ארוך"
+     ],
+     [
+      "disinterested",
+      "ניטרלי, ללא אינטרס אישי",
+      "uninterested",
+      "לא מתעניין, משועמם",
+      "שופט צריך להיות disinterested, תלמיד משועמם הוא uninterested"
+     ],
+     [
+      "flout",
+      "להפר בגלוי (חוק, כלל)",
+      "flaunt",
+      "להתהדר, להשוויץ",
+      "flout the rules / flaunt one's wealth"
+     ],
+     [
+      "assure",
+      "להבטיח לאדם, להרגיע",
+      "ensure",
+      "לוודא שמשהו יקרה",
+      "assure someone / ensure something"
+     ]
+    ]
+   },
+   {
+    "t": "note",
+    "text": "על `eminent` מול `imminent` ועל `ensure` מול `insure` כבר למדתם. שימו לב לשלישייה הנוספת: `immanent` (טבוע, קיים בתוך דבר) – מילה פילוסופית נדירה שמופיעה לעיתים כמסיח. וגם `assure`: מבטיחים **לאדם** (`She assured the investors that...`)."
+   },
+   {
+    "t": "example",
+    "en": "The negotiations were conducted ____, away from the press, so that neither side would feel pressured by public opinion.",
+    "steps": [
+     "`away from the press` – הרחק מהתקשורת. כלומר בחשאי ובזהירות.",
+     "המילה המתאימה: `discreetly` (מ־`discreet`).",
+     "`discretely` פירושו ״באופן נפרד״ – נראה כמעט זהה, אבל המשמעות שונה לגמרי.",
+     "בניסוח מחדש, החלפה כזו היא **מלכודת מילה דומה**."
+    ]
+   },
+   {
+    "t": "check",
+    "en": "A judge must remain ____, having no personal stake in the outcome of the case.",
+    "q": "איזו מילה מתאימה?",
+    "options": [
+     "uninterested",
+     "discreet",
+     "disinterested",
+     "averse"
+    ],
+    "answer": 2,
+    "why": "ללא אינטרס אישי בתוצאה = ניטרלי, `disinterested`. (1) `uninterested` פירושו לא מתעניין – שופט משועמם אינו המטרה."
+   },
+   {
+    "t": "check",
+    "en": "Few investors are willing to fund the venture because most of them are ____ to risk.",
+    "q": "מה משלים את המשפט?",
+    "options": [
+     "averse",
+     "adverse",
+     "discrete",
+     "eminent"
+    ],
+    "answer": 0,
+    "why": "משקיעים (אנשים) שלא אוהבים סיכון = `averse to risk`. (2) `adverse` מתאר תופעות ותנאים, לא אנשים."
+   },
+   {
+    "t": "check",
+    "en": "The drug was withdrawn from the market after several patients suffered ____ reactions.",
+    "q": "איזו מילה מתאימה?",
+    "options": [
+     "averse",
+     "imminent",
+     "continual",
+     "adverse"
+    ],
+    "answer": 3,
+    "why": "תגובות מזיקות לתרופה = `adverse reactions`. (1) `averse` מתאר אדם שמסתייג ממשהו, לא תגובה גופנית."
+   },
+   {
+    "t": "check",
+    "en": "Several drivers openly ____ the new speed limit, racing past the clearly posted signs.",
+    "q": "איזה פועל מתאים?",
+    "options": [
+     "flaunted",
+     "flouted",
+     "insured",
+     "assured"
+    ],
+    "answer": 1,
+    "why": "הפרה גלויה של כלל = `flouted`. (1) `flaunted` פירושו התהדרו – מילה דומה במבנה אבל לא במשמעות."
+   }
+  ]
+ },
+ {
+  "id": "da24",
+  "title": "תחיליות שלילה לעומק",
+  "subtitle": "un, in, im, il, ir, non, dis, mis – והחריגים",
+  "minutes": 10,
+  "group": "שיעור יומי",
+  "skill": "wordFormation",
+  "drill": {
+   "label": "לתרגל יצירת מילה",
+   "practiceType": "wordFormation"
+  },
+  "sections": [
+   {
+    "t": "p",
+    "text": "בפרק יצירת המילה צריך **להקליד** את הצורה הנכונה, ולכן לא מספיק לזהות שמילה שלילית – צריך לדעת בדיוק איזו תחילית היא מקבלת. בנוסף, יש מילים שנראות שליליות אבל אינן כאלה, והן מלכודת בכל הפרקים."
+   },
+   {
+    "t": "h",
+    "text": "כללי בחירה בין in, im, il, ir"
+   },
+   {
+    "t": "table",
+    "head": [
+     "תחילית",
+     "מתי",
+     "דוגמאות"
+    ],
+    "ltr": [
+     0,
+     2
+    ],
+    "rows": [
+     [
+      "im-",
+      "לפני b, m, p",
+      "imbalance, immeasurable, impractical"
+     ],
+     [
+      "il-",
+      "לפני l",
+      "illegible, illogical, illiterate"
+     ],
+     [
+      "ir-",
+      "לפני r",
+      "irreversible, irrelevant, irresponsible"
+     ],
+     [
+      "in-",
+      "ברוב שאר המקרים (מילים ממקור לטיני)",
+      "inaccessible, inadequate, incoherent"
+     ],
+     [
+      "un-",
+      "לרוב עם מילים ממקור גרמני ועם -able, -ed, -ful",
+      "unprecedented, unfounded, unlawful"
+     ],
+     [
+      "non-",
+      "שלילה ניטרלית, לרוב עם מקף או במונחים טכניים",
+      "nonexistent, non-invasive"
+     ],
+     [
+      "dis-",
+      "היפוך או הסרה (גם בפעלים)",
+      "disprove, dissatisfaction, discredit"
+     ],
+     [
+      "mis-",
+      "**בצורה שגויה** – לא סתם שלילה",
+      "misinterpret, misconception, mislead"
+     ]
+    ]
+   },
+   {
+    "t": "warn",
+    "text": "**מילים שנראות שליליות אבל אינן:** `invaluable` = יקר מפז (ההפך מ״חסר ערך״); `inflammable` = דליק, בדיוק כמו `flammable`; `infamous` = ידוע לשמצה (לא ״לא מפורסם״); `unravel` = לפרום, להתיר – כמעט אותה משמעות כמו `ravel`. וגם `in-` יכול לסמן **פנימה**: `inflow`, `ingest`, `insight`."
+   },
+   {
+    "t": "tip",
+    "text": "`mis-` ו־`dis-` אינם שלילה פשוטה: `misinform` = למסור מידע **שגוי**, לא ״לא למסור מידע״; `disinterested` = ניטרלי, לא ״לא מתעניין״. כשאתם מקלידים, בדקו שהמשמעות של המילה שיצרתם מתאימה למשפט."
+   },
+   {
+    "t": "example",
+    "en": "Many voters were angered by what they saw as a deliberate attempt to ____ (INFORM) the public about the true cost of the project.",
+    "steps": [
+     "`deliberate attempt` – ניסיון מכוון. כלומר לא חוסר מידע, אלא מידע **מטעה**.",
+     "התחילית המתאימה: `mis-` (בצורה שגויה).",
+     "הצורה: אחרי `to` בא פועל בסיסי – `misinform`.",
+     "`uninform` אינה מילה קיימת, ו־`disinform` נדירה מאוד – שמות העצם `disinformation` ו־`misinformation` נפוצים, אבל הפועל הרגיל הוא `misinform`."
+    ]
+   },
+   {
+    "t": "check",
+    "en": "The handwriting on the old letter had faded so badly that it was almost ____.",
+    "q": "איזו צורה נכונה?",
+    "options": [
+     "unlegible",
+     "illegible",
+     "inlegible",
+     "dislegible"
+    ],
+    "answer": 1,
+    "why": "`legible` מתחילה ב־l, ולכן תחילית השלילה היא `il-`: `illegible`. שאר הצורות אינן קיימות באנגלית."
+   },
+   {
+    "t": "check",
+    "en": "The volunteers' local knowledge proved invaluable to the success of the search.",
+    "q": "מה פירוש `invaluable`?",
+    "options": [
+     "חסר ערך",
+     "בעל ערך מועט",
+     "יקר ערך מאוד",
+     "שלא ניתן לדעת אם הועיל"
+    ],
+    "answer": 2,
+    "why": "`invaluable` הוא חריג: ערכו כה גדול שאי אפשר להעריך אותו – כלומר **יקר מפז**. המשפט גם מדבר על הצלחה, מה שתומך במשמעות חיובית."
+   },
+   {
+    "t": "check",
+    "en": "Scientists warn that the damage to the reef may be ____; once the coral dies, the ecosystem may never fully recover.",
+    "q": "איזו צורה מתאימה?",
+    "options": [
+     "irreversible",
+     "unreversible",
+     "inreversible",
+     "nonreversible"
+    ],
+    "answer": 0,
+    "why": "`reversible` מתחילה ב־r, ולכן תחילית השלילה היא `ir-`: `irreversible`. שאר הצורות אינן תקניות."
+   }
+  ]
+ },
+ {
+  "id": "da25",
+  "title": "שורשים לטיניים I",
+  "subtitle": "spect, dict, port, scrib, tract, vert, mit, duc",
+  "minutes": 12,
+  "group": "שיעור יומי",
+  "skill": "vocabulary",
+  "drill": {
+   "label": "לתרגל אוצר מילים",
+   "practiceType": "vocabulary"
+  },
+  "sections": [
+   {
+    "t": "p",
+    "text": "כשמופיעה מילה לא מוכרת בשאלה, השורש הלטיני שלה הוא לעיתים קרובות הדרך היחידה לנחש את משמעותה. שמונה שורשים אלה הם מהנפוצים ביותר בשפה האקדמית. כאן לא נתמקד במילים הקלות (`inspect`, `export`), אלא בשלוש מילים **ברמה גבוהה** לכל שורש."
+   },
+   {
+    "t": "table",
+    "head": [
+     "שורש",
+     "משמעות",
+     "מילים ברמה גבוהה",
+     "פירוש"
+    ],
+    "ltr": [
+     0,
+     2
+    ],
+    "rows": [
+     [
+      "spect",
+      "להסתכל",
+      "circumspect / retrospect / introspection",
+      "זהיר (מסתכל סביב) / במבט לאחור / התבוננות פנימית"
+     ],
+     [
+      "dict",
+      "לומר",
+      "edict / contradict / verdict",
+      "צו רשמי / לסתור / פסק דין"
+     ],
+     [
+      "port",
+      "לשאת",
+      "purport / comportment / rapport",
+      "להתיימר / התנהגות, הליכות / קשר טוב בין אנשים"
+     ],
+     [
+      "scrib / script",
+      "לכתוב",
+      "proscribe / circumscribe / transcript",
+      "לאסור / להגביל / תמליל"
+     ],
+     [
+      "tract",
+      "למשוך",
+      "protracted / intractable / detract",
+      "ממושך / בלתי פתיר, עיקש / לגרוע מ־"
+     ],
+     [
+      "vert / vers",
+      "לסובב",
+      "inadvertent / subvert / averse",
+      "לא מכוון / לחתור תחת / מסתייג"
+     ],
+     [
+      "mit / miss",
+      "לשלוח",
+      "intermittent / remit / emissary",
+      "לסירוגין / תחום אחריות; להעביר / שליח"
+     ],
+     [
+      "duc / duct",
+      "להוביל",
+      "conducive / deduce / induce",
+      "תורם, מסייע ל־ / להסיק / לגרום, לעורר"
+     ]
+    ]
+   },
+   {
+    "t": "tip",
+    "text": "פרקו מילה לתחילית + שורש: `in-ad-vert-ent` = לא + אל + פנה – משהו שלא ״פנינו אליו״ בכוונה, כלומר **לא מכוון**. `intractable` = לא + ניתן למשיכה – בעיה ש״אי אפשר להזיז״, כלומר **קשה לפתרון**."
+   },
+   {
+    "t": "example",
+    "en": "The negotiators made little progress on the border question, which proved ____, resisting every compromise that was proposed.",
+    "steps": [
+     "`resisting every compromise` – הבעיה התנגדה לכל פשרה.",
+     "אם לא מכירים את `intractable`: in = לא, tract = למשוך, able = ניתן. ״לא ניתן להזזה״.",
+     "זה תואם בדיוק את ההקשר: בעיה עיקשת שאי אפשר לפתור.",
+     "התשובה: `intractable`."
+    ]
+   },
+   {
+    "t": "check",
+    "en": "Negotiations were ____, dragging on for nearly three years before an agreement was finally reached.",
+    "q": "איזו מילה מתאימה?",
+    "options": [
+     "inadvertent",
+     "conducive",
+     "circumspect",
+     "protracted"
+    ],
+    "answer": 3,
+    "why": "`dragging on for nearly three years` = נמשכו זמן רב מאוד – `protracted` (pro = קדימה, tract = למשוך: ״נמשך הלאה״). שאר המילים לא קשורות למשך."
+   },
+   {
+    "t": "check",
+    "en": "A quiet, well-lit room is ____ to concentration.",
+    "q": "מה משלים את המשפט?",
+    "options": [
+     "intermittent",
+     "conducive",
+     "intractable",
+     "retrospective"
+    ],
+    "answer": 1,
+    "why": "`conducive to` = תורם ל־, מסייע ל־ (duc = להוביל: ״מוביל אל״). חדר שקט ומואר **מסייע** לריכוז."
+   },
+   {
+    "t": "check",
+    "en": "The error was entirely ____: the clerk had never intended to delete the file.",
+    "q": "איזו מילה מתאימה?",
+    "options": [
+     "circumspect",
+     "protracted",
+     "inadvertent",
+     "conducive"
+    ],
+    "answer": 2,
+    "why": "אחרי הנקודתיים: הפקיד לא התכוון למחוק – הטעות **לא הייתה מכוונת**, `inadvertent`."
+   }
+  ]
+ },
+ {
+  "id": "da26",
+  "title": "שורשים לטיניים ויווניים II",
+  "subtitle": "cred, fid, ben, mal, chron, morph, path, phil, loqu, voc",
+  "minutes": 12,
+  "group": "שיעור יומי",
+  "skill": "vocabulary",
+  "drill": {
+   "label": "לתרגל אוצר מילים",
+   "practiceType": "vocabulary"
+  },
+  "sections": [
+   {
+    "t": "p",
+    "text": "עשרת השורשים הבאים מועילים במיוחד כי רבים מהם נושאים **מטען** ברור: `ben` טוב, `mal` רע, `phil` אהבה. גם כשלא מכירים את המילה כולה, השורש מספיק לעיתים כדי לדעת אם היא חיובית או שלילית – ולפסול אפשרויות."
+   },
+   {
+    "t": "table",
+    "head": [
+     "שורש",
+     "משמעות",
+     "מילים",
+     "פירוש"
+    ],
+    "ltr": [
+     0,
+     2
+    ],
+    "rows": [
+     [
+      "cred",
+      "להאמין",
+      "credible / credulous / incredulous",
+      "אמין / פתי / ספקן, לא מאמין"
+     ],
+     [
+      "fid",
+      "אמון, נאמנות",
+      "fidelity / diffident / bona fide",
+      "נאמנות, דיוק / חסר ביטחון / אמיתי, כן"
+     ],
+     [
+      "ben / bene",
+      "טוב",
+      "benevolent / beneficiary / benign",
+      "נדיב / נהנה, מוטב / שפיר"
+     ],
+     [
+      "mal",
+      "רע",
+      "malevolent / malign / malfunction",
+      "זדוני / להשמיץ / תקלה"
+     ],
+     [
+      "chron",
+      "זמן",
+      "anachronism / synchronize / chronic",
+      "דבר שאינו בזמנו / לתאם בזמן / כרוני"
+     ],
+     [
+      "morph",
+      "צורה",
+      "amorphous / metamorphosis / polymorphic",
+      "חסר צורה / שינוי צורה / רב־צורני"
+     ],
+     [
+      "path",
+      "רגש; מחלה",
+      "apathy / antipathy / pathology",
+      "אדישות / סלידה / חקר מחלות"
+     ],
+     [
+      "phil",
+      "אהבה",
+      "philanthropy / bibliophile / philology",
+      "נדבנות / אוהב ספרים / חקר שפות וטקסטים"
+     ],
+     [
+      "loqu / locu",
+      "לדבר",
+      "eloquent / loquacious / colloquial",
+      "רהוט / פטפטן / דיבורי, יומיומי"
+     ],
+     [
+      "voc / vok",
+      "קול, לקרוא",
+      "equivocal / evoke / vocation",
+      "דו־משמעי / לעורר / ייעוד, משלח יד"
+     ]
+    ]
+   },
+   {
+    "t": "warn",
+    "text": "`credible` (אמין – מתאר מידע או אדם שאפשר להאמין לו) ו־`credulous` (פתי – מתאר אדם שמאמין מהר מדי) הם מלכודת קלאסית. וגם `incredulous` מתאר **אדם** שלא מאמין, בעוד `incredible` מתאר **דבר** שקשה להאמין לו."
+   },
+   {
+    "t": "example",
+    "en": "Rather than giving a clear answer, the spokesperson offered an ____ statement that could be interpreted as either support or opposition.",
+    "steps": [
+     "`Rather than giving a clear answer` – התשובה **לא** הייתה ברורה.",
+     "ההסבר: ניתן לפרש אותה כתמיכה או כהתנגדות.",
+     "`equi` = שווה, `voc` = קול: ״שני קולות שווים״ – דו־משמעי.",
+     "התשובה: `equivocal`."
+    ]
+   },
+   {
+    "t": "check",
+    "en": "A character using a smartphone in a film set in the 1800s would be an obvious ____.",
+    "q": "איזו מילה מתאימה?",
+    "options": [
+     "anachronism",
+     "antipathy",
+     "metamorphosis",
+     "soliloquy"
+    ],
+    "answer": 0,
+    "why": "טלפון חכם במאה ה־19 = דבר שאינו שייך לזמנו – `anachronism` (ana = נגד, chron = זמן)."
+   },
+   {
+    "t": "check",
+    "en": "The spokesperson's ____ reply, which could be read as either a yes or a no, satisfied no one.",
+    "q": "מה משלים את המשפט?",
+    "options": [
+     "loquacious",
+     "benevolent",
+     "equivocal",
+     "credulous"
+    ],
+    "answer": 2,
+    "why": "תשובה שאפשר לקרוא ככן או כלא = דו־משמעית, `equivocal`. (1) מתאר פטפטן, ולא תשובה דו־משמעית."
+   },
+   {
+    "t": "check",
+    "en": "She is so ____ that she will happily chat for hours with anyone who sits next to her.",
+    "q": "איזו מילה מתאימה?",
+    "options": [
+     "amorphous",
+     "apathetic",
+     "diffident",
+     "loquacious"
+    ],
+    "answer": 3,
+    "why": "מדברת שעות עם כל אחד – פטפטנית, `loquacious` (loqu = לדבר). (3) `diffident` (חסר ביטחון) ו־(2) `apathetic` (אדיש) הם כמעט ההפך."
+   }
+  ]
+ },
+ {
+  "id": "da27",
+  "title": "סופיות של שמות תואר",
+  "subtitle": "-ous, -ive, -able, -ic, -al, -ful, -less – ומה הן מסמנות",
+  "minutes": 10,
+  "group": "שיעור יומי",
+  "skill": "wordFormation",
+  "drill": {
+   "label": "לתרגל יצירת מילה",
+   "practiceType": "wordFormation"
+  },
+  "sections": [
+   {
+    "t": "p",
+    "text": "בפרק יצירת המילה צריך לעיתים קרובות להפוך שם עצם או פועל לשם תואר. הסיומת שבוחרים קובעת לא רק את חלק הדיבר אלא גם את **המשמעות**: `respectful` ו־`respectable` שניהם שמות תואר מאותו שורש, אבל אומרים דברים שונים לגמרי."
+   },
+   {
+    "t": "table",
+    "head": [
+     "סיומת",
+     "מה היא מסמנת",
+     "דוגמאות"
+    ],
+    "ltr": [
+     0,
+     2
+    ],
+    "rows": [
+     [
+      "-ous",
+      "מלא ב־, בעל תכונה",
+      "hazardous, ambiguous, meticulous"
+     ],
+     [
+      "-ive",
+      "נוטה ל־, עושה (משמעות **פעילה**)",
+      "persuasive, disruptive, comprehensive"
+     ],
+     [
+      "-able / -ible",
+      "שניתן לעשות לו (משמעות **סבילה**)",
+      "feasible, tangible, comprehensible"
+     ],
+     [
+      "-ic",
+      "קשור ל־, בעל אופי של",
+      "economic, strategic, historic"
+     ],
+     [
+      "-al",
+      "קשור ל־ (לרוב תחום או קטגוריה)",
+      "historical, empirical, fiscal"
+     ],
+     [
+      "-ful",
+      "מלא ב־",
+      "deceitful, insightful, respectful"
+     ],
+     [
+      "-less",
+      "חסר, בלי",
+      "relentless, ruthless, countless"
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "text": "זוגות שבהם הסיומת משנה את המשמעות"
+   },
+   {
+    "t": "table",
+    "head": [
+     "מילה",
+     "פירוש",
+     "מילה",
+     "פירוש"
+    ],
+    "ltr": [
+     0,
+     2
+    ],
+    "rows": [
+     [
+      "economic",
+      "כלכלי (קשור לכלכלה)",
+      "economical",
+      "חסכוני"
+     ],
+     [
+      "historic",
+      "היסטורי, בעל חשיבות",
+      "historical",
+      "קשור להיסטוריה, מן העבר"
+     ],
+     [
+      "comprehensive",
+      "מקיף",
+      "comprehensible",
+      "מובן"
+     ],
+     [
+      "respectful",
+      "מכבד, מנומס",
+      "respectable",
+      "מכובד, ראוי לכבוד"
+     ],
+     [
+      "sensible",
+      "הגיוני, נבון",
+      "sensitive",
+      "רגיש"
+     ],
+     [
+      "imaginative",
+      "בעל דמיון, יצירתי",
+      "imaginary",
+      "דמיוני, לא קיים"
+     ]
+    ]
+   },
+   {
+    "t": "tip",
+    "text": "`-ive` מול `-able`: `-ive` מתאר מה הדבר **עושה** (`a persuasive argument` משכנע אחרים), ו־`-able` מתאר מה **אפשר לעשות לו** (`a comprehensible text` אפשר להבין אותו). בדקו אם הנושא במשפט פועל או שפועלים עליו."
+   },
+   {
+    "t": "example",
+    "en": "The committee produced a ____ (COMPREHEND) report that examined every aspect of the problem in detail.",
+    "steps": [
+     "המשמעות הנדרשת: דוח **שבחן כל היבט** – כלומר מקיף.",
+     "שתי צורות אפשריות: `comprehensible` (מובן) ו־`comprehensive` (מקיף).",
+     "ההקשר דורש היקף, לא בהירות: `comprehensive`.",
+     "שימו לב: בהקלדה, טעות סיומת הופכת תשובה נכונה במשמעות לשגויה."
+    ]
+   },
+   {
+    "t": "check",
+    "en": "The new car is remarkably ____: it uses far less fuel than older models.",
+    "q": "איזו צורה מתאימה?",
+    "options": [
+     "economic",
+     "economical",
+     "economics",
+     "economist"
+    ],
+    "answer": 1,
+    "why": "חוסך בדלק = חסכוני, `economical`. (1) `economic` פירושו ״קשור לכלכלה״ (`economic policy`), ו־(3) ו־(4) הם שמות עצם."
+   },
+   {
+    "t": "check",
+    "en": "The report offers a ____ overview of the field, covering every major study published in the past decade.",
+    "q": "מה משלים את המשפט?",
+    "options": [
+     "comprehensible",
+     "comprehending",
+     "comprehended",
+     "comprehensive"
+    ],
+    "answer": 3,
+    "why": "`covering every major study` – מכסה כל מחקר חשוב, כלומר מקיף: `comprehensive`. (1) `comprehensible` פירושו ״מובן״ – אותו שורש, משמעות אחרת."
+   },
+   {
+    "t": "check",
+    "en": "The winners were announced, and each received a prize in their ____ categories.",
+    "q": "איזו מילה מתאימה?",
+    "options": [
+     "respective",
+     "respectable",
+     "respectful",
+     "respecting"
+    ],
+    "answer": 0,
+    "why": "`respective` = המתאים לכל אחד בנפרד: כל זוכה קיבל פרס בקטגוריה **שלו**. (2) פירושו מכובד, ו־(3) מנומס."
+   }
+  ]
+ },
+ {
+  "id": "da28",
+  "title": "תארי פועל של מידה",
+  "subtitle": "barely, virtually, marginally – כמה בדיוק?",
+  "minutes": 10,
+  "group": "שיעור יומי",
+  "skill": "restatement",
+  "drill": {
+   "label": "לתרגל ניסוח מחדש",
+   "practiceType": "restatement"
+  },
+  "sections": [
+   {
+    "t": "p",
+    "text": "בשאלות ניסוח מחדש, הרבה מסיחים שומרים על כל המידע של המשפט המקורי – חוץ מ**מילה אחת של מידה**. `virtually identical` (כמעט זהה) הופך ל־`identical` (זהה לגמרי), ו־`barely` (כמעט לא) הופך ל־`not at all`. זו המלכודת **שינוי מידה או כמות**, והדרך להימנע ממנה היא לדעת בדיוק את העוצמה של כל מילה."
+   },
+   {
+    "t": "h",
+    "text": "סולם העוצמה"
+   },
+   {
+    "t": "table",
+    "head": [
+     "מילה",
+     "פירוש",
+     "עוצמה"
+    ],
+    "ltr": [
+     0
+    ],
+    "rows": [
+     [
+      "utterly / entirely",
+      "לחלוטין",
+      "100%"
+     ],
+     [
+      "virtually / practically",
+      "כמעט לגמרי",
+      "כמעט 100%"
+     ],
+     [
+      "predominantly / largely",
+      "בעיקר, ברובו",
+      "רוב גדול"
+     ],
+     [
+      "substantially / considerably",
+      "במידה ניכרת",
+      "הרבה"
+     ],
+     [
+      "somewhat / moderately",
+      "במידה מסוימת",
+      "בינוני"
+     ],
+     [
+      "marginally / slightly",
+      "במידה מועטה",
+      "מעט"
+     ],
+     [
+      "barely / scarcely / hardly",
+      "בקושי, כמעט לא",
+      "כמעט אפס – אבל לא אפס"
+     ]
+    ]
+   },
+   {
+    "t": "warn",
+    "text": "`barely`, `scarcely` ו־`hardly` נשמעים חיוביים, אבל המשמעות שלהם **שלילית**: `He barely passed` = הוא עבר, אבל בקושי. `There is scarcely any evidence` = כמעט אין ראיות. ו־`hardly` אינו קשור ל־`hard` (״קשה״)."
+   },
+   {
+    "t": "example",
+    "en": "Original: The two species are virtually indistinguishable in appearance.",
+    "steps": [
+     "`virtually` = כמעט לגמרי. `indistinguishable` = לא ניתן להבחין ביניהם.",
+     "משמעות: כמעט אי אפשר להבחין בין שני המינים לפי המראה.",
+     "מסיח צפוי: `The two species look exactly the same.` – מוחק את ה״כמעט״ (**שינוי מידה או כמות**).",
+     "מסיח נוסף: `The two species are indistinguishable.` – משמיט את `in appearance`, כאילו אין ביניהם שום הבדל (**השמטת מידע מרכזי**)."
+    ]
+   },
+   {
+    "t": "check",
+    "en": "The new policy has barely affected unemployment rates.",
+    "q": "איזה משפט שומר על המשמעות?",
+    "options": [
+     "The new policy has significantly reduced unemployment.",
+     "The new policy has had no effect at all on unemployment.",
+     "The new policy has had very little effect on unemployment.",
+     "The new policy was barely implemented, so unemployment remained high."
+    ],
+    "answer": 2,
+    "why": "`barely affected` = השפיע מעט מאוד. (3) מדויק. (2) הופך ״מעט מאוד״ ל״כלום״ (**שינוי מידה או כמות**), (1) הופך את המשמעות, ו־(4) מעביר את `barely` לפועל אחר ומוסיף מידע (**הוספת מידע**)."
+   },
+   {
+    "t": "check",
+    "en": "The region's population is ____ rural: about 85 percent live in small villages.",
+    "q": "איזו מילה מתאימה?",
+    "options": [
+     "predominantly",
+     "marginally",
+     "barely",
+     "utterly"
+    ],
+    "answer": 0,
+    "why": "85 אחוז = **רוב גדול**, אבל לא כולם. `predominantly` מתאים בדיוק. (4) `utterly` היה אומר 100 אחוז, ו־(2) ו־(3) אומרים ״מעט״."
+   },
+   {
+    "t": "check",
+    "en": "The two versions of the text are virtually identical.",
+    "q": "איזה משפט שומר על המשמעות?",
+    "options": [
+     "The two versions of the text are completely identical.",
+     "The two versions of the text differ considerably.",
+     "Neither version of the text is reliable.",
+     "The two versions of the text are almost the same."
+    ],
+    "answer": 3,
+    "why": "`virtually` = כמעט. (4) שומר בדיוק על המידה. (1) מוחק את ה״כמעט״ (**שינוי מידה או כמות**), (2) הופך את המשמעות, ו־(3) מדבר על נושא אחר לגמרי."
+   }
+  ]
+ },
+ {
+  "id": "da29",
+  "title": "מילים מוכרות במשמעות אקדמית II",
+  "subtitle": "bear, grave, novel, sound – כשהמילה הפשוטה מטעה",
+  "minutes": 11,
+  "group": "שיעור יומי",
+  "skill": "vocabulary",
+  "drill": {
+   "label": "לתרגל אוצר מילים",
+   "practiceType": "vocabulary"
+  },
+  "sections": [
+   {
+    "t": "p",
+    "text": "המילים המסוכנות ביותר בבחינה הן דווקא אלה שאתם **בטוחים** שאתם מכירים. `novel` אינו רק רומן, ו־`sound` אינו רק צליל. בטקסטים אקדמיים יש להן משמעות שונה, והמבחן בונה עליהן מסיחים במלכודת **משמעות אחרת למילה**."
+   },
+   {
+    "t": "table",
+    "head": [
+     "מילה",
+     "המשמעות המוכרת",
+     "המשמעות האקדמית",
+     "משפט דוגמה"
+    ],
+    "ltr": [
+     0,
+     3
+    ],
+    "rows": [
+     [
+      "bear",
+      "דוב; לשאת",
+      "לסבול; להניב; להיות בעל (דמיון)",
+      "The results bear little resemblance to the forecast."
+     ],
+     [
+      "grave",
+      "קבר",
+      "חמור, רציני",
+      "a grave error"
+     ],
+     [
+      "novel",
+      "רומן",
+      "חדשני, חדש",
+      "a novel approach"
+     ],
+     [
+      "sound",
+      "צליל",
+      "תקין, מבוסס, אמין",
+      "a sound argument; sound finances"
+     ],
+     [
+      "champion",
+      "אלוף",
+      "לצדד, לקדם",
+      "She championed reform."
+     ],
+     [
+      "check",
+      "לבדוק",
+      "לבלום, לרסן",
+      "to keep inflation in check"
+     ],
+     [
+      "fair",
+      "הוגן",
+      "גדול למדי; בהיר (עור, שיער)",
+      "a fair number of complaints"
+     ],
+     [
+      "mean",
+      "להתכוון; מרושע",
+      "ממוצע; קמצן; דל, עלוב",
+      "the mean temperature"
+     ],
+     [
+      "observe",
+      "לצפות",
+      "לציית (לחוק, למנהג); להעיר",
+      "observe the regulations"
+     ],
+     [
+      "compromise",
+      "פשרה",
+      "לסכן, לפגוע ב־",
+      "compromise the safety of the data"
+     ]
+    ]
+   },
+   {
+    "t": "tip",
+    "text": "כשמילה מוכרת נראית **לא הגיונית** במשפט (״גישה רומנית״, ״טיעון של צליל״), זה סימן כמעט ודאי שמדובר במשמעות האחרת. אל תוותרו על המשפט – חפשו את המשמעות השנייה."
+   },
+   {
+    "t": "example",
+    "en": "Although the theory is elegant, it rests on a grave misunderstanding of how the immune system works.",
+    "steps": [
+     "`grave` כ״קבר״ לא מתאים – אין קבר במשפט.",
+     "המשמעות האקדמית: **חמור**. `a grave misunderstanding` = אי־הבנה חמורה.",
+     "`Although` מנגיד בין התיאוריה האלגנטית לבין הבעיה החמורה שבבסיסה.",
+     "בניסוח מחדש, התשובה הנכונה תשתמש ב־`serious` או `fundamental`."
+    ]
+   },
+   {
+    "t": "check",
+    "en": "The study proposes a novel approach to water purification.",
+    "q": "מה פירוש `novel` במשפט?",
+    "options": [
+     "רומן",
+     "חדשני",
+     "מסורתי",
+     "ספרותי"
+    ],
+    "answer": 1,
+    "why": "`novel` כשם תואר = חדש, חדשני. ״גישה רומנית״ אינה הגיונית. (3) הוא כמעט ההפך."
+   },
+   {
+    "t": "check",
+    "en": "A single weak password can compromise the security of an entire network.",
+    "q": "מה פירוש `compromise` במשפט?",
+    "options": [
+     "לחזק",
+     "לשפר בהדרגה",
+     "לסכן, לפגוע ב־",
+     "להבטיח"
+    ],
+    "answer": 2,
+    "why": "סיסמה חלשה **מסכנת** את אבטחת הרשת. כאן `compromise` הוא פועל במשמעות ״לסכן״, ולא ״להתפשר״."
+   },
+   {
+    "t": "check",
+    "en": "Although the theory is widely discussed, critics doubt that it rests on sound evidence.",
+    "q": "מה פירוש `sound` במשפט?",
+    "options": [
+     "רועשות",
+     "מוצקות, מבוססות",
+     "קוליות",
+     "חדשות"
+    ],
+    "answer": 1,
+    "why": "`sound evidence` = ראיות **מוצקות ואמינות**. המבקרים מפקפקים בכך שהתיאוריה נשענת על ראיות כאלה. (1) ו־(3) מבוססות על המשמעות ״צליל״."
+   }
+  ]
+ },
+ {
+  "id": "da30",
+  "title": "אסטרטגיית האפשרות הלא מוכרת",
+  "subtitle": "מה עושים כששתיים מארבע המילים זרות לכם",
+  "minutes": 11,
+  "group": "שיעור יומי",
+  "skill": "sentence",
+  "drill": {
+   "label": "לתרגל השלמת משפטים",
+   "practiceType": "sentence"
+  },
+  "sections": [
+   {
+    "t": "p",
+    "text": "ברמה הגבוהה של המבחן המצב הזה קורה כמעט בכל פרק: אתם מבינים את המשפט, מכירים שתי אפשרויות – ושתיים אחרות זרות לכם לגמרי. אין צורך לנחש באקראי. שיטה מסודרת מאפשרת לענות נכון ברוב המקרים גם בלי להכיר את המילה הנכונה."
+   },
+   {
+    "t": "h",
+    "text": "השיטה בחמישה צעדים"
+   },
+   {
+    "t": "list",
+    "ordered": true,
+    "items": [
+     "**נסחו את החסר בעצמכם** לפני שאתם מסתכלים על האפשרויות: איזו משמעות ואיזה מטען (חיובי או שלילי) נדרשים?",
+     "**בדקו את האפשרויות המוכרות.** אם אחת מתאימה בדיוק – בחרו בה ועברו הלאה. אל תעדיפו מילה רק משום שאינה מוכרת.",
+     "**פסלו** כל מילה מוכרת שאינה מתאימה במשמעות, במטען או בצירוף.",
+     "**נתחו את המילים הלא מוכרות:** תחילית (`mal-`, `ben-`, `in-`), שורש (`tract`, `voc`) וסיומת (`-ous`, `-ive`) – מה המטען שלהן?",
+     "**בדקו התאמה תחבירית:** חלק דיבר, מילת יחס שאחרי החסר (`averse to`, `conducive to`), ואם נדרש מושא."
+    ]
+   },
+   {
+    "t": "warn",
+    "text": "שתי טעויות הפוכות: יש מי ש״מתאהבים״ במילה הקשה כי היא נראית ״כמו תשובה של מבחן״, ויש מי שנמנעים ממנה תמיד. שתי הגישות שגויות. מילה לא מוכרת נבחרת **רק אחרי** שכל המילים המוכרות נפסלו מסיבה ברורה."
+   },
+   {
+    "t": "example",
+    "en": "The documentary was criticized as ____, since it presented only the evidence that supported its producers' views. (1) comprehensive (2) impartial (3) lucid (4) tendentious",
+    "steps": [
+     "ניסוח עצמי: הסרט הציג רק ראיות שתומכות בעמדה אחת – כלומר **מוטה**. מטען שלילי.",
+     "מוכרות: `comprehensive` (מקיף), `impartial` (ניטרלי), `lucid` (בהיר) – שלושתן חיוביות ואינן מתארות הטיה. נפסלות.",
+     "לא מוכרת: `tendentious`. השורש `tend` (לנטות) מרמז על ״נטייה לכיוון מסוים״.",
+     "התשובה: (4). `tendentious` = מגמתי, מוטה."
+    ]
+   },
+   {
+    "t": "check",
+    "en": "The ancient city was ____ by a series of earthquakes and was eventually abandoned by its inhabitants.",
+    "q": "נניח שאינכם מכירים את כל המילים. איזו התשובה?",
+    "options": [
+     "ravaged",
+     "embellished",
+     "replenished",
+     "exonerated"
+    ],
+    "answer": 0,
+    "why": "נדרשת מילה שלילית: רעידות אדמה גרמו לנטישת העיר. `embellished` (קושטה) חיובית. `replenished` – re + plen (מלא) = ״מולאה מחדש״, חיובית. `exonerated` – ex + oner (נטל) = ״שוחררה מאשמה״, חיובית. נשארת (1): `ravaged` = נהרסה, נפגעה קשות."
+   },
+   {
+    "t": "check",
+    "en": "Far from being ____, the new manager listened carefully to every suggestion her staff made.",
+    "q": "איזו מילה מתאימה?",
+    "options": [
+     "attentive",
+     "receptive",
+     "peremptory",
+     "considerate"
+    ],
+    "answer": 2,
+    "why": "`Far from being X` = היא ממש לא הייתה X. היא הקשיבה – אז X הוא ההפך מהקשבה. (1), (2) ו־(4) כולן מתארות הקשבה ולכן נפסלות. נשארת (3): `peremptory` = שתלטני, שלא מקבל עוררין."
+   },
+   {
+    "t": "check",
+    "en": "Unlike his reclusive predecessor, the new director was ____, frequently inviting staff to share their ideas over lunch.",
+    "q": "איזו מילה מתאימה?",
+    "options": [
+     "aloof",
+     "diffident",
+     "sullen",
+     "gregarious"
+    ],
+    "answer": 3,
+    "why": "`Unlike` מנגיד אותו לקודמו המתבודד (`reclusive`), וההמשך מתאר אדם חברותי. `aloof` (מרוחק) ו־`diffident` (חסר ביטחון) לא מתאימים, ו־`sullen` (זעוף) שלילית. גם מי שלא מכיר את `gregarious` (חברותי) יכול לבחור בה אחרי שפסל את שלוש האחרות."
+   },
+   {
+    "t": "check",
+    "q": "בשאלה מסוימת אתם מכירים את (1) ואת (3), ושתיהן בבירור אינן מתאימות. (2) מתחילה ב־`mal-` ו־(4) מתחילה ב־`bene-`. המשפט דורש מילה חיובית. מה כדאי לעשות?",
+    "options": [
+     "לבחור ב־(1), כי היא המילה המוכרת הקרובה ביותר",
+     "לבחור ב־(4), בזכות השורש החיובי `bene-`",
+     "לדלג ולא לסמן תשובה",
+     "לבחור ב־(2), כי מילים לא מוכרות הן בדרך כלל התשובה"
+    ],
+    "answer": 1,
+    "why": "אחרי שפסלתם את המילים המוכרות, השורש מכריע: `bene-` = טוב, `mal-` = רע. המשפט דורש מילה חיובית – (4). באמירנט אין הורדת ניקוד על תשובה שגויה, ולכן תמיד כדאי לסמן תשובה ולא לדלג (3)."
+   }
+  ]
+ }
+]

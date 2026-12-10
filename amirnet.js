@@ -3,6 +3,11 @@
   var content = window.AMIRNET_CONTENT;
   var course = window.AMIRNET_COURSE;
   var courseLessons = course && Array.isArray(course.lessons) ? course.lessons : [];
+  var fixedSims = Array.isArray(window.AMIRNET_SIMS) ? window.AMIRNET_SIMS : [];
+  var simReserved = {};
+  fixedSims.forEach(function (sim) {
+    sim.sections.forEach(function (sec) { if (!sec.experimental) sec.questionIds.forEach(function (id) { simReserved[id] = 1; }); });
+  });
   var wiktionary = window.AMIRNET_WIKTIONARY;
   var wiktionaryEntries = wiktionary && Array.isArray(wiktionary.entries) ? wiktionary.entries : [];
   var storageKey = 'uri-learning:amirnet:v1';
@@ -61,6 +66,7 @@
   var activePractice = null;
   var practiceSeen = {};
   var activeLessonId = '';
+  var paceTimer = null;
   var audioToken = 0;
   var simTimer = null;
   var activeSimQuestion = 0;
@@ -74,6 +80,18 @@
   if (!wiktionaryEntries.length) {
     showNotice('מילון העזר לא נטען. אפשר להמשיך בתרגול המקורי, אך חיפוש Wiktionary לא יהיה זמין.');
   }
+  (function fillLandingFacts() {
+    var facts = {
+      lessons: courseLessons.length + (course && Array.isArray(course.daily) ? course.daily.length : 0),
+      sims: fixedSims.length,
+      words: content.words.length,
+      questions: content.questions.length
+    };
+    Array.prototype.forEach.call(document.querySelectorAll('[data-fact]'), function (el) {
+      var n = facts[el.dataset.fact];
+      if (n) el.textContent = n.toLocaleString('he-IL');
+    });
+  }());
 
   function readState() {
     try {
@@ -114,7 +132,9 @@
 
   function saveState() {
     try {
+      state.savedAt = Date.now();
       localStorage.setItem(storageKey, JSON.stringify(state));
+      try { window.dispatchEvent(new CustomEvent('uriq:save')); } catch (e) {}
       return true;
     } catch (error) {
       showNotice('שמירת ההתקדמות נכשלה. בדקו שמקום האחסון בדפדפן זמין ונסו שוב.');
@@ -131,6 +151,33 @@
     return String(value == null ? '' : value).replace(/[&<>"']/g, function (ch) {
       return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
     });
+  }
+
+  var PRACTICE_TYPES = [
+    {id:'sentence', en:'Sentence Completion', he:'השלמת משפטים', icon:'<svg viewBox="0 0 24 24"><path d="M3 7h6M15 7h6M3 12h18M3 17h9"/><path d="M10.5 4.5h3M12 4.5v5"/></svg>', color:'violet', skill:'sentence', ptype:'sentence', set:4, minutes:4, match:function (q) { return q.type === 'sentence'; }},
+    {id:'restatement', en:'Restatements', he:'ניסוח מחדש', icon:'<svg viewBox="0 0 24 24"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg>', color:'teal', skill:'restatement', ptype:'restatement', set:3, minutes:6, match:function (q) { return q.type === 'restatement'; }},
+    {id:'grammar', en:'Grammar in Context', he:'דקדוק בהקשר', icon:'<svg viewBox="0 0 24 24"><path d="M3 18 7.5 6 12 18M4.7 14h5.6M15 12.5a3 3 0 1 1 0 4.5V10"/></svg>', color:'green', skill:'grammar', ptype:'grammar', set:4, minutes:4, match:function (q) { return q.type === 'grammar'; }},
+    {id:'reading', en:'Text and Questions', he:'קטע ושאלות', icon:'<svg viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5zM12 6.5v13"/></svg>', color:'pink', skill:'reading', ptype:'reading', set:5, minutes:15, match:function (q) { return q.type === 'reading'; }},
+    {id:'lecture', en:'Listening Comprehension', he:'הרצאה ושיחה', icon:'<svg viewBox="0 0 24 24"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg>', color:'blue', skill:'listening', ptype:'listening', format:'lecture', set:5, minutes:7, match:function (q) { return q.type === 'listening' && q.format === 'lecture'; }},
+    {id:'wordFormation', en:'Word Formation', he:'יצירת מילה', icon:'<svg viewBox="0 0 24 24"><rect x="3" y="7" width="6" height="10" rx="1.5"/><rect x="11" y="7" width="4" height="10" rx="1.5"/><path d="M18 7v10M18 12h3"/></svg>', color:'orange', skill:'wordFormation', ptype:'wordFormation', set:4, minutes:3, match:function (q) { return q.type === 'wordFormation'; }},
+    {id:'essay', en:'Essay', he:'מטלת כתיבה', icon:'<svg viewBox="0 0 24 24"><path d="M14.5 4.5l5 5L9 20H4v-5z"/><path d="M12.5 6.5l5 5"/></svg>', color:'slate', skill:'writing', writing:true, set:1, minutes:12, match:function () { return false; }},
+    {id:'continuation', en:'Listening Text Continuation', he:'השלמת קטע שמע', icon:'<svg viewBox="0 0 24 24"><path d="M4 10v4h4l5 4V6L8 10z"/><path d="M16 9.5a3.5 3.5 0 0 1 0 5M18.5 7a7 7 0 0 1 0 10"/></svg>', color:'lime', skill:'listening', ptype:'listening', format:'continuation', set:4, minutes:4, match:function (q) { return q.type === 'listening' && q.format === 'continuation'; }}
+  ];
+  var practiceCfg = {type:'sentence', mode:'new', level:0, reveal:'each', timed:false};
+  var practiceLevel = 0;
+  var practiceFormat = '';
+  var practiceTimed = false;
+  var practiceMistakeType = '';
+
+  function practiceTypeById(id) {
+    return PRACTICE_TYPES.filter(function (t) { return t.id === id; })[0] || PRACTICE_TYPES[0];
+  }
+
+  // "Reset history" for one question type: older attempts of that type stop counting as seen or as mistakes.
+  function resetHides(q, at) {
+    var resets = state.practiceReset;
+    if (!resets || !q) return false;
+    return PRACTICE_TYPES.some(function (t) { return resets[t.id] && (at || 0) < resets[t.id] && t.match(q); });
   }
 
   function richText(value) {
@@ -250,6 +297,37 @@
     return lead + '<p class="question-prompt english-text">' + esc(q.prompt) + '</p>';
   }
 
+  // Reading questions show the passage beside the question (like the exam screen), paragraphs numbered.
+  function passageParagraphs(text) {
+    return String(text || '').split(/\n\s*\n/).map(function (part) { return part.trim(); }).filter(Boolean).map(function (part, i, all) {
+      return '<p>' + (all.length > 1 ? '<span class="pn" aria-label="פסקה ' + (i + 1) + '">' + (i + 1) + '</span>' : '') + esc(part) + '</p>';
+    }).join('');
+  }
+
+  function readingSplit(q, questionHtml) {
+    return '<div class="rc-split"><div class="rc-passage english-text" dir="ltr" lang="en" tabindex="0" aria-label="קטע הקריאה">' + passageParagraphs(q.passage) + '</div>' +
+      '<div class="rc-q">' + questionHtml + '</div></div>';
+  }
+
+  var HINTS = {
+    sentence: {
+      connector:'החסר הוא מילת קישור. סמנו + או − לכל חלק במשפט: כיוון זהה פירושו תוספת או סיבה, וכיוון הפוך פירושו ניגוד.',
+      phrase:'החסר הוא חלק מצירוף קבוע. בדקו איזו מילה מתחברת באנגלית למילים שלפני החלל ואחריו.',
+      vocabulary:'מצאו את הרמז במשפט: ניגוד, סיבה, דוגמה אחרי נקודה־פסיק או הגדרה אחרי מקף. נחשו מילה משלכם בעברית ואז השוו לאפשרויות.'
+    },
+    restatement:'פרקו את המשפט לשלד: מי עשה מה, למי, מתי ובאיזו מידה. אפשרות שמשנה אחד מהרכיבים נפסלת.',
+    reading:'השאלות מסודרות לפי סדר הקטע. חזרו לפסקה שהשאלה מפנה אליה וחפשו ניסוח מקביל, לא מילים זהות.',
+    grammar:'בדקו קודם את המבנה: זמן הפועל, סביל או פעיל, והתאמה בין הנושא לפועל.',
+    wordFormation:'קבעו איזה חלק דיבר חסר (שם עצם, תואר, פועל או תואר הפועל) ובאיזה זמן או מספר.',
+    vocabulary:'פרקו את המילה לתחילית, שורש וסיומת, ושאלו את עצמכם אם המשמעות חיובית או שלילית.',
+    listening:'הקשיבו למילת הקישור האחרונה לפני העצירה: היא קובעת את כיוון ההמשך.'
+  };
+
+  function hintText(q) {
+    var h = HINTS[q.type] || HINTS[q.skill] || '';
+    return typeof h === 'object' ? (h[q.category] || h.vocabulary) : h;
+  }
+
   function trapsMarkup(q) {
     if (!Array.isArray(q.traps) || q.traps.length !== q.options.length) return '';
     return '<ul class="trap-list">' + q.options.map(function (option,index) {
@@ -293,11 +371,13 @@
     return d;
   }
 
+  var questionIndex = null;
   function questionById(id) {
-    for (var i = 0; i < content.questions.length; i++) {
-      if (content.questions[i].id === id) return content.questions[i];
+    if (!questionIndex) {
+      questionIndex = {};
+      content.questions.forEach(function (q) { questionIndex[q.id] = q; });
     }
-    return null;
+    return questionIndex[id] || null;
   }
 
   function wordById(id) {
@@ -503,7 +583,6 @@
       var cls = 'pl-dot' + (i === session.q ? ' on' : '') + (session.answers.hasOwnProperty(qid) ? ' done' : '') + (session.flags[qid] ? ' flag' : '');
       return '<button type="button" class="' + cls + '" data-action="pl-go" data-q="' + i + '" aria-label="שאלה ' + (i + 1) + (session.answers.hasOwnProperty(qid) ? ', נענתה' : ', לא נענתה') + (session.flags[qid] ? ', מסומנת' : '') + '"' + (i === session.q ? ' aria-current="true"' : '') + '>' + (i + 1) + '</button>';
     }).join('');
-    var passage = q.passage ? '<blockquote class="question-passage english-text" dir="ltr">' + esc(q.passage) + '</blockquote>' : '';
     var options = q.options.map(function (option, index) {
       return '<li><button class="option-button" type="button" data-pl-answer="' + index + '" aria-pressed="' + (selected === index) + '"><span class="option-letter">' + (index + 1) + '</span><span class="option-text" dir="auto">' + esc(option) + '</span></button></li>';
     }).join('');
@@ -512,7 +591,10 @@
       '<span class="pl-clock' + (sec.deadline ? '' : ' up') + '" id="pl-clock" aria-label="' + (sec.deadline ? 'זמן שנותר לפרק' : 'זמן שעבר') + '"></span></div>' +
       '<div class="pl-sections" aria-hidden="true">' + PL_PLAN.map(function (p, i) { return '<span class="' + (i < session.sec ? 'past' : i === session.sec ? 'now' : '') + '"></span>'; }).join('') + '<span class="vocab"></span></div>' +
       '<nav class="pl-dots" aria-label="השאלות בפרק">' + dots + '</nav>' +
-      '<article class="question-card pl-card" dir="rtl">' + passage + '<p class="question-prompt english-text" dir="ltr">' + esc(q.prompt) + '</p><ol class="options">' + options + '</ol></article>' +
+      '<article class="question-card pl-card" dir="rtl">' + (function () {
+        var inner = '<p class="question-prompt english-text" dir="ltr">' + esc(q.prompt) + '</p><ol class="options">' + options + '</ol>';
+        return q.passage ? readingSplit(q, inner) : inner;
+      }()) + '</article>' +
       '<div class="pl-actions"><button class="button secondary" type="button" data-action="pl-flag" aria-pressed="' + !!session.flags[id] + '">' + (session.flags[id] ? '★ מסומנת' : '☆ סימון לחזרה') + '</button>' +
       '<span class="pl-move"><button class="button secondary" type="button" data-action="pl-prev"' + (session.q === 0 ? ' disabled' : '') + '>→ הקודמת</button>' +
       (last ? '<button class="button primary" type="button" data-action="pl-end">סיום הפרק</button>' : '<button class="button primary" type="button" data-action="pl-next">הבאה ←</button>') + '</span></div>' +
@@ -728,12 +810,14 @@
     return {answered:items.length,correct:correct,accuracy:items.length ? correct / items.length : 0,source:'practice'};
   }
 
+  // Weakest = lowest adaptive level among skills with any data; ties go to lower accuracy.
+  // (Placement sections ask different numbers of questions per skill, so counts must not decide.)
   function getWeakSkill() {
     return skills.slice().sort(function (a,b) {
       var ma = metricsFor(a);
       var mb = metricsFor(b);
-      if (ma.answered !== mb.answered && ma.source === mb.source) return mb.answered - ma.answered;
-      return ma.accuracy - mb.accuracy;
+      if (!ma.answered !== !mb.answered) return ma.answered ? -1 : 1;
+      return abilityFor(a) - abilityFor(b) || ma.accuracy - mb.accuracy;
     })[0];
   }
 
@@ -851,8 +935,116 @@
       (weakLesson && !state.course.completed[weakLesson.id] ? ' <button class="button secondary" type="button" data-action="open-course" data-lesson="' + esc(weakLesson.id) + '">לשיעור: ' + esc(weakLesson.title) + '</button>' : '') + '</article>' +
       planTodaySummary() + coursePanel +
       '<article class="panel wide"><h3>ביצועים לפי מיומנות</h3><div class="level-list">' + skillsHtml + '</div><p class="muted small">הרמה (1–5) מתעדכנת אחרי כל תשובה. תשובה נכונה לשאלה קשה מעלה אותה, וטעות בשאלה קלה מורידה. כך התרגול נשאר בדיוק ברמה שלך.</p></article>' +
-      '<article class="panel"><h3>הדמות והפרופיל שלי</h3><p>בחרו דמות ואביזרים משותפים לשני המסלולים.</p><a class="button secondary" href="dashboard.html#avatar">לעיצוב הדמות והפרופיל</a><p class="muted small">חלק מהאביזרים נפתחים לפי ההתקדמות הכמותית.</p></article>' +
       '<article class="panel"><h3>סימולציות אחרונות</h3><ul class="result-list">' + simRows + '</ul></article></div>';
+  }
+
+  // ---- Mistake review: every question whose latest attempt was wrong, the traps behind them,
+  // and the words and terms to go over again ----
+  var mistakeFilter = 'all';
+  var mistakeShown = 20;
+
+  function mistakeEntries() {
+    var last = {};
+    var pa = state.placement && state.placement.answers, at = state.placement && state.placement.completedAt || 0;
+    if (pa) Object.keys(pa).forEach(function (id) {
+      var q = questionById(id), saved = pa[id];
+      if (!q) return;
+      var idx = saved && typeof saved === 'object' ? saved.selected : saved;
+      var ok = saved && typeof saved === 'object' ? !!saved.correct : idx === q.answer;
+      last[id] = {id:id, correct:ok, selected:typeof idx === 'number' && q.options ? q.options[idx] : null, at:at, source:'placement'};
+    });
+    state.history.forEach(function (h) { if (h.id && !/^word-/.test(h.id) && questionById(h.id)) last[h.id] = h; });
+    return Object.keys(last).map(function (id) { return last[id]; }).filter(function (h) { return !h.correct && !resetHides(questionById(h.id), h.at); })
+      .sort(function (a, b) { return (b.at || 0) - (a.at || 0); });
+  }
+
+  function trapStats(entries) {
+    var traps = {}, cats = {}, qtypes = {};
+    entries.forEach(function (h) {
+      var q = questionById(h.id);
+      if (!q) return;
+      if (Array.isArray(q.traps) && q.options) {
+        var idx = q.options.indexOf(h.selected);
+        if (idx !== -1 && q.traps[idx] && q.traps[idx] !== '—') traps[q.traps[idx]] = (traps[q.traps[idx]] || 0) + 1;
+      }
+      if (q.type === 'sentence' && q.category) cats[q.category] = (cats[q.category] || 0) + 1;
+      if (q.type === 'reading' && q.qtype) qtypes[q.qtype] = (qtypes[q.qtype] || 0) + 1;
+    });
+    return {traps:traps, cats:cats, qtypes:qtypes};
+  }
+
+  function mistakeTerms(entries) {
+    var bankByWord = {};
+    content.words.forEach(function (w) { bankByWord[w.word.toLowerCase()] = w; });
+    var seen = {}, out = [];
+    entries.forEach(function (h) {
+      var q = questionById(h.id);
+      ((q && q.terms) || []).forEach(function (t) {
+        var key = String(t).toLowerCase().trim();
+        if (!key || seen[key]) return;
+        seen[key] = 1;
+        out.push({term:t, word:bankByWord[key] || null});
+      });
+    });
+    return out;
+  }
+
+  function renderMistakes() {
+    var all = mistakeEntries();
+    var types = [['all','הכול'],['sentence','השלמת משפטים'],['restatement','ניסוח מחדש'],['reading','הבנת הנקרא'],['grammar','דקדוק'],['wordFormation','יצירת מילה'],['listening','האזנה']];
+    var count = function (t) { return t === 'all' ? all.length : all.filter(function (h) { var q = questionById(h.id); return q && q.type === t; }).length; };
+    var savedIds = Object.keys(state.saved || {}).filter(function (id) { return questionById(id); }).sort(function (a, b) { return state.saved[b] - state.saved[a]; });
+    var list = mistakeFilter === 'saved' ? savedIds.map(function (id) { var h = all.filter(function (x) { return x.id === id; })[0]; return h || {id:id, saved:true, at:state.saved[id]}; }) :
+      mistakeFilter === 'all' ? all : all.filter(function (h) { var q = questionById(h.id); return q && q.type === mistakeFilter; });
+    var stats = trapStats(all);
+    var LESSON_FOR_TRAP = {'היפוך סיבה ותוצאה':'db02','שינוי זמן':'db01','שינוי מידה או כמות':'db03','היפוך שלילה':'db04','שינוי תנאי או ודאות':'db09','החלפת נושא או תפקידים':'db12'};
+    var trapRows = Object.keys(stats.traps).sort(function (a, b) { return stats.traps[b] - stats.traps[a]; }).slice(0, 6).map(function (t) {
+      var lesson = LESSON_FOR_TRAP[t] && lessonById(LESSON_FOR_TRAP[t]);
+      return '<li><b>' + esc(t) + '</b><span class="pill">×' + stats.traps[t] + '</span>' + (lesson ? '<button class="button secondary" type="button" data-action="open-course" data-lesson="' + esc(lesson.id) + '">לשיעור</button>' : '') + '</li>';
+    }).join('');
+    var CAT_HE = {vocabulary:'משמעות מילה',connector:'מילות קישור',phrase:'צירופים קבועים'};
+    var QT_HE = {'main-idea':'רעיון מרכזי',detail:'פרט',inference:'הסקה',vocabulary:'מילה בהקשר',reference:'הפניה',purpose:'מטרת המחבר',attitude:'עמדה וטון',title:'כותרת',except:'EXCEPT / NOT'};
+    var weakSpots = Object.keys(stats.cats).map(function (c) { return [CAT_HE[c] || c, stats.cats[c]]; })
+      .concat(Object.keys(stats.qtypes).map(function (c) { return ['קריאה · ' + (QT_HE[c] || c), stats.qtypes[c]]; }))
+      .sort(function (a, b) { return b[1] - a[1]; }).slice(0, 6).map(function (r) { return '<li>' + esc(r[0]) + '<span class="pill">×' + r[1] + '</span></li>'; }).join('');
+    var terms = mistakeTerms(all).slice(0, 40).map(function (t) {
+      return '<li class="term-chip"><b dir="ltr">' + esc(t.term) + '</b>' + (t.word ? '<span>' + esc(t.word.translation.split(';')[0]) + '</span>' : '') + '</li>';
+    }).join('');
+    var hardWords = content.words.filter(function (w) { return bookStatus(w) === 'hard'; });
+    var cards = list.slice(0, mistakeShown).map(function (h) {
+      var q = questionById(h.id);
+      var right = isTyped(q) ? q.accepted.join(' / ') : q.options[q.answer];
+      return '<article class="mistake-card' + (h.saved ? ' saved' : '') + '"><div class="question-meta"><span class="tag">' + esc(skillLabel(q.skill)) + '</span><span class="tag">רמה ' + q.difficulty + '</span>' +
+        (h.at ? '<span class="tag">' + formatDate(h.at) + (h.source === 'placement' ? ' · מבדק רמה' : '') + '</span>' : '') + '</div>' +
+        (q.passage && q.type !== 'listening' ? '<details class="mistake-passage"><summary>הקטע</summary><div class="english-text" dir="ltr">' + passageParagraphs(q.passage) + '</div></details>' : '') +
+        '<p class="question-prompt english-text" dir="ltr">' + esc(q.prompt) + '</p>' +
+        (h.saved ? '' : '<p class="mistake-answer wrong">התשובה שלך: <bdi dir="ltr">' + esc(h.selected == null || h.selected === '' ? 'לא נענתה' : h.selected) + '</bdi></p>') +
+        '<p class="mistake-answer right">התשובה הנכונה: <bdi dir="ltr">' + esc(right) + '</bdi></p>' +
+        '<details><summary>הסבר</summary><p>' + esc(q.explanation || '') + '</p>' + trapsMarkup(q) + '</details>' +
+        '<button class="button secondary" type="button" data-action="retry-question" data-qid="' + esc(q.id) + '">לנסות שוב</button></article>';
+    }).join('');
+    root.innerHTML = '<div class="view-title"><div><h2>תחקור וחזרה על טעויות</h2><p>כל שאלה שהתשובה האחרונה שלך עליה הייתה שגויה, המלכודות שתפסו אותך, והמילים והמושגים שכדאי לחזור עליהם. תשובה נכונה בניסיון חוזר מוציאה את השאלה מהרשימה.</p></div></div>' +
+      '<div class="grid"><article class="panel"><div class="metric">' + all.length + '</div><div class="metric-label">שאלות לתיקון</div></article>' +
+      '<article class="panel"><div class="metric">' + hardWords.length + '</div><div class="metric-label">מילים שסימנת "עוד לא"</div></article>' +
+      '<article class="panel"><div class="metric">' + mistakeTerms(all).length + '</div><div class="metric-label">מילים ומושגים מהטעויות</div></article></div>' +
+      (all.length ? '<section class="panel mistakes-actions"><button class="button primary" type="button" data-action="practice-mistakes">לתרגל את הטעויות ←</button>' +
+        '<button class="button secondary" type="button" data-action="review-hard-words"' + (hardWords.length ? '' : ' disabled') + '>לחזור על המילים הקשות במילון</button></section>' : '') +
+      '<div class="grid two">' +
+      '<section class="panel"><h3>המלכודות שתפסו אותך</h3>' + (trapRows ? '<ul class="trap-stats">' + trapRows + '</ul>' : '<p class="muted">עוד אין מספיק טעויות בניסוח מחדש כדי לזהות דפוס.</p>') + '</section>' +
+      '<section class="panel"><h3>איפה הכי קשה לך</h3>' + (weakSpots ? '<ul class="trap-stats">' + weakSpots + '</ul>' : '<p class="muted">יופיע אחרי כמה טעויות בהשלמת משפטים ובהבנת הנקרא.</p>') + '</section></div>' +
+      '<section class="panel"><h3>מילים ומושגים מהטעויות</h3>' + (terms ? '<ul class="term-chips">' + terms + '</ul>' : '<p class="muted">המילים והמבנים שהופיעו בשאלות שטעית בהן יופיעו כאן.</p>') + '</section>' +
+      '<section class="panel"><div class="mistake-filters">' + types.map(function (t) {
+        var n = count(t[0]);
+        return n || t[0] === 'all' ? '<button type="button" data-action="mistake-filter" data-filter="' + t[0] + '" aria-pressed="' + (mistakeFilter === t[0]) + '">' + t[1] + ' · ' + n + '</button>' : '';
+      }).join('') + (savedIds.length ? '<button type="button" data-action="mistake-filter" data-filter="saved" aria-pressed="' + (mistakeFilter === 'saved') + '">★ שמורות · ' + savedIds.length + '</button>' : '') + '</div>' +
+      (cards ? '<div class="mistake-list">' + cards + '</div>' : '<div class="empty-state">אין כרגע טעויות פתוחות. כל הכבוד! המשיכו לתרגל, וכל טעות חדשה תופיע כאן לתחקור.</div>') +
+      (list.length > mistakeShown ? '<button class="button secondary" type="button" data-action="mistakes-more">להציג עוד ' + Math.min(20, list.length - mistakeShown) + '</button>' : '') + '</section>';
+  }
+
+  function backupMarkup() {
+    return '<section class="panel backup-panel"><h3>גיבוי והעברה בין מכשירים</h3><p>ההתקדמות נשמרת בדפדפן הזה. אפשר להוריד קובץ גיבוי ולטעון אותו במחשב או בטלפון אחר.</p>' +
+      '<div class="practice-tools"><button class="button secondary" type="button" data-action="export-progress">הורדת גיבוי</button>' +
+      '<button class="button secondary" type="button" data-action="import-progress">טעינת גיבוי</button><input id="import-file" type="file" accept="application/json,.json" hidden></div></section>';
   }
 
   function renderAnalytics() {
@@ -883,7 +1075,7 @@
       '<article class="panel wide"><h3>דיוק בשבעת הימים האחרונים</h3><div class="level-list">' + days.join('') + '</div><p class="muted small">לכל יום מוצגים אחוז התשובות הנכונות ומספר התשובות שנענו.</p></article>' +
       '<article class="panel"><h3>אוצר מילים</h3><p>' + masteredCount() + ' מילים משולטות מתוך ' + content.words.length + ' במאגר המקורי.</p><p>' + dueWords().length + ' מילים ממתינות לתרגול חוזר.</p><p>' + content.words.filter(function (word) { return !!state.wordProgress[word.id]; }).length + ' מילים קיבלו סטטוס למידה.</p></article>' +
       '<article class="panel"><h3>תשובות אחרונות</h3><ul class="result-list">' + recent + '</ul></article>' +
-      '<article class="panel"><h3>היסטוריית סימולציות</h3><ul class="result-list">' + sims + '</ul></article></div>';
+      '<article class="panel"><h3>היסטוריית סימולציות</h3><ul class="result-list">' + sims + '</ul></article></div>' + backupMarkup();
   }
 
   function getWordProgress(wordId) {
@@ -978,6 +1170,7 @@
   }
 
   function renderVocabulary() {
+    if (vocabTab === 'book') return renderBook();
     var units = Array.from(new Set(content.words.map(function (word) { return word.unit; }))).sort();
     var parts = Array.from(new Set(content.words.map(function (word) { return word.partOfSpeech; }))).sort();
     var difficulties = ['beginner','intermediate','advanced'];
@@ -1018,7 +1211,7 @@
     cardIndex = cardQueue.length ? cardIndex % cardQueue.length : 0;
     var currentWord = wordById(cardQueue[cardIndex]);
     var flash = currentWord ? flashcardMarkup(currentWord) : '<div class="empty-state">אין כרגע מילים להצגה.</div>';
-    root.innerHTML = '<div class="view-title"><div><h2>מרכז אוצר המילים</h2><p>' + content.words.length.toLocaleString('he-IL') + ' מילים עם פירוש ומשפט לדוגמה. הכרטיסיות מתחילות במילים שמחכות לחזרה, ואחריהן מילים חדשות ברמה שלך (כרגע ' + vocabTarget().toFixed(1) + ' מתוך 5). המאגר אינו רשימה רשמית.</p></div></div>' +
+    root.innerHTML = vocabTabs() + '<div class="view-title"><div><h2>מרכז אוצר המילים</h2><p>' + content.words.length.toLocaleString('he-IL') + ' מילים עם פירוש ומשפט לדוגמה. הכרטיסיות מתחילות במילים שמחכות לחזרה, ואחריהן מילים חדשות ברמה שלך (כרגע ' + vocabTarget().toFixed(1) + ' מתוך 5). המאגר אינו רשימה רשמית.</p></div></div>' +
       '<div class="grid"><article class="panel"><div class="metric">' + masteredCount() + '/' + content.words.length + '</div><div class="metric-label">מילים משולטות</div></article>' +
       '<article class="panel"><div class="metric">' + dueWords().length + '</div><div class="metric-label">מילים שמועד החזרה שלהן הגיע</div></article>' +
       '<article class="panel"><div class="metric">' + streakCount() + '</div><div class="metric-label">ימי פעילות ברצף</div></article></div>' +
@@ -1049,6 +1242,82 @@
     document.getElementById('vocab-mode').value = vocabMode;
     renderDictionaryCard();
     renderWiktionaryResults('');
+  }
+
+  var BOOK_PAGE = 50;
+  var vocabTab = 'cards';
+  var book = {letter:'', level:'', status:'', page:0, query:''};
+  var bookSorted = null;
+
+  function vocabTabs() {
+    return '<div class="vocab-tabs" role="tablist"><button type="button" role="tab" data-action="vocab-tab" data-tab="cards" aria-selected="' + (vocabTab === 'cards') + '">כרטיסיות ותרגול</button>' +
+      '<button type="button" role="tab" data-action="vocab-tab" data-tab="book" aria-selected="' + (vocabTab === 'book') + '">המילון המלא · ' + content.words.length.toLocaleString('he-IL') + ' מילים</button></div>';
+  }
+
+  function bookStatus(word) {
+    var p = state.wordProgress[word.id];
+    if (!p || !p.lastReviewedAt) return 'unseen';
+    return p.reps > 0 ? 'known' : 'hard';
+  }
+
+  function bookFiltered() {
+    if (!bookSorted) bookSorted = content.words.slice().sort(function (a, b) { return a.word.toLowerCase().localeCompare(b.word.toLowerCase()); });
+    var q = book.query.trim().toLowerCase();
+    return bookSorted.filter(function (w) {
+      if (book.letter && w.word.charAt(0).toLowerCase() !== book.letter) return false;
+      if (book.level && String(Math.round(plWordLevel(w))) !== book.level) return false;
+      if (book.status && bookStatus(w) !== book.status) return false;
+      if (q && (w.word + ' ' + w.translation).toLowerCase().indexOf(q) === -1) return false;
+      return true;
+    });
+  }
+
+  function renderBook() {
+    var all = content.words, seen = all.filter(function (w) { return bookStatus(w) !== 'unseen'; }).length;
+    var known = all.filter(function (w) { return bookStatus(w) === 'known'; }).length;
+    var list = bookFiltered(), pages = Math.max(1, Math.ceil(list.length / BOOK_PAGE));
+    book.page = Math.min(book.page, pages - 1);
+    var letters = 'abcdefghijklmnopqrstuvwxyz'.split('').map(function (l) {
+      return '<button type="button" data-action="book-letter" data-letter="' + l + '" aria-pressed="' + (book.letter === l) + '">' + l.toUpperCase() + '</button>';
+    }).join('');
+    var rows = list.slice(book.page * BOOK_PAGE, (book.page + 1) * BOOK_PAGE).map(function (w) {
+      var st = bookStatus(w);
+      return '<article class="book-row ' + st + '"><div class="book-main"><div class="book-head"><b class="book-word" dir="ltr" lang="en">' + esc(w.word) + '</b>' +
+        '<span class="tag">' + esc(wordLevelTag(w)) + '</span></div><p class="book-he">' + esc(w.translation) + '</p>' +
+        (w.exampleSentence ? '<p class="book-ex" dir="ltr" lang="en">' + esc(w.exampleSentence) + '</p>' : '') +
+        (w.synonyms && w.synonyms.length ? '<p class="muted small">קרובות: <bdi dir="ltr">' + esc(w.synonyms.join(', ')) + '</bdi></p>' : '') + '</div>' +
+        '<div class="book-actions"><button type="button" class="book-known" data-action="dict-rate" data-rating="known" data-word="' + esc(w.id) + '" aria-pressed="' + (st === 'known') + '">✓ יודע/ת</button>' +
+        '<button type="button" class="book-hard" data-action="dict-rate" data-rating="difficult" data-word="' + esc(w.id) + '" aria-pressed="' + (st === 'hard') + '">✗ עוד לא</button>' +
+        '<button type="button" data-action="speak-word" data-word="' + esc(w.id) + '" aria-label="השמעת ' + esc(w.word) + '">🔊</button></div></article>';
+    }).join('');
+    var pager = '<div class="book-pager"><button class="button secondary" type="button" data-action="book-page" data-dir="-1"' + (book.page === 0 ? ' disabled' : '') + '>→ הקודם</button>' +
+      '<span>עמוד ' + (book.page + 1) + ' מתוך ' + pages + '</span><button class="button secondary" type="button" data-action="book-page" data-dir="1"' + (book.page >= pages - 1 ? ' disabled' : '') + '>הבא ←</button></div>';
+    root.innerHTML = vocabTabs() + '<div class="view-title"><div><h2>המילון המלא</h2><p>כל המילים במאגר, לפי סדר האלף־בית. עברו עליהן וסמנו "יודע/ת" או "עוד לא". מילים שסימנתם "עוד לא" חוזרות בכרטיסיות ובשיעור היומי לפי שיטת החזרה המרווחת.</p></div></div>' +
+      '<section class="panel book-progress"><div class="book-stats"><span><b>' + seen.toLocaleString('he-IL') + '</b> / ' + all.length.toLocaleString('he-IL') + ' מילים שעברת עליהן</span><span><b>' + known.toLocaleString('he-IL') + '</b> יודע/ת</span><span><b>' + (seen - known).toLocaleString('he-IL') + '</b> לחזרה</span></div>' +
+      '<div class="progress-track"><span style="width:' + Math.round(seen / Math.max(1, all.length) * 100) + '%"></span></div></section>' +
+      '<section class="panel book-tools"><div class="book-letters" dir="ltr"><button type="button" data-action="book-letter" data-letter="" aria-pressed="' + (!book.letter) + '">All</button>' + letters + '</div>' +
+      '<div class="vocab-tools"><input id="book-search" type="search" placeholder="חיפוש באנגלית או בעברית" value="' + esc(book.query) + '" aria-label="חיפוש במילון">' +
+      '<select id="book-level" aria-label="רמה"><option value="">כל הרמות</option><option value="1">רמה 1</option><option value="2">רמה 2</option><option value="3">רמה 3</option><option value="4">רמה 4</option><option value="5">רמה 5</option></select>' +
+      '<select id="book-status" aria-label="מצב"><option value="">כל המילים</option><option value="unseen">עוד לא עברתי</option><option value="hard">סימנתי "עוד לא"</option><option value="known">יודע/ת</option></select>' +
+      '<button class="button secondary" type="button" data-action="book-export">הורדה כקובץ CSV</button></div>' +
+      '<p class="muted small">נמצאו ' + list.length.toLocaleString('he-IL') + ' מילים.</p></section>' +
+      '<section class="book-list">' + (rows || '<div class="empty-state">לא נמצאו מילים לפי הסינון.</div>') + '</section>' + pager;
+    document.getElementById('book-level').value = book.level;
+    document.getElementById('book-status').value = book.status;
+  }
+
+  function exportBook() {
+    var cell = function (v) { return '"' + String(v || '').replace(/"/g, '""') + '"'; };
+    var lines = [['word','level','part of speech','hebrew','synonyms','example'].join(',')].concat(bookFiltered().map(function (w) {
+      return [w.word, Math.round(plWordLevel(w)), w.partOfSpeech, w.translation, (w.synonyms || []).join('; '), w.exampleSentence].map(cell).join(',');
+    }));
+    var blob = new Blob(['\ufeff' + lines.join('\r\n')], {type:'text/csv;charset=utf-8'});
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'amirnet-dictionary.csv';
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 0);
   }
 
   function wordLevelTag(word) {
@@ -1110,11 +1379,17 @@
   }
 
   function createWordQuiz(word, mode) {
+    var headword = new RegExp('\\b' + word.word.replace(/[.*+?^${}()|[\]\\]/g,'\\$&') + '\\b','i');
+    var inSentence = headword.test(word.exampleSentence || '');
     if (mode === 'mixed') {
-      var modes = ['en-he','he-en','fill','context'];
+      var modes = ['en-he','he-en'];
+      if (inSentence) modes.push('fill','context');
       if (word.synonyms.length) modes.push('synonym');
       mode = modes[Math.floor(Math.random() * modes.length)];
     }
+    // The example uses an inflected form (e.g. "abstained"), so there is nothing to blank out or mark.
+    if ((mode === 'fill' || mode === 'context') && !inSentence) mode = mode === 'fill' ? 'he-en' : 'en-he';
+    if (mode === 'synonym' && !word.synonyms.length) mode = 'en-he';
     var wl = plWordLevel(word);
     var candidates = content.words.filter(function (entry) {
       return entry.id !== word.id && (mode !== 'synonym' || entry.synonyms.length) &&
@@ -1139,11 +1414,11 @@
       options = shuffle([answerValue].concat(syns));
     } else if (mode === 'fill') {
       answerValue = word.word;
-      prompt = 'השלימו את המילה החסרה: ' + word.exampleSentence.replace(new RegExp('\\b' + word.word + '\\b','i'),'_____');
+      prompt = 'השלימו את המילה החסרה: ' + word.exampleSentence.replace(headword,'_____');
       options = shuffle([word].concat(shuffle(candidates).slice(0,3))).map(function (entry) { return entry.word; });
     } else if (mode === 'context') {
       answerValue = word.translation;
-      prompt = 'מה פירוש המילה המסומנת במשפט? ' + word.exampleSentence.replace(new RegExp('\\b' + word.word + '\\b','i'),'[' + word.word + ']');
+      prompt = 'מה פירוש המילה המסומנת במשפט? ' + word.exampleSentence.replace(headword,'[' + word.word + ']');
       options = shuffle([word].concat(shuffle(candidates).slice(0,3))).map(function (entry) { return entry.translation; });
     } else {
       answerValue = word.translation;
@@ -1210,10 +1485,19 @@
   // What the learner has already seen: practice and simulations (history) and every placement test.
   function questionMemory() {
     var m = {};
-    var note = function (id, correct, at) { if (!m[id] || (m[id].at || 0) <= at) m[id] = {correct:correct, at:at}; };
+    var anyReset = state.practiceReset && Object.keys(state.practiceReset).length;
+    var note = function (id, correct, at) {
+      if (anyReset && resetHides(questionById(id), at)) return;
+      if (!m[id] || (m[id].at || 0) <= at) m[id] = {correct:correct, at:at};
+    };
     (state.placementAttempts || []).forEach(function (a) { (a.ids || []).forEach(function (id) { note(id, null, a.at || 0); }); });
     var pa = state.placement && state.placement.answers;
-    if (pa) Object.keys(pa).forEach(function (id) { var q = questionById(id); note(id, q ? pa[id] === q.answer : null, state.placement.completedAt || 0); });
+    if (pa) Object.keys(pa).forEach(function (id) {
+      var q = questionById(id), saved = pa[id];
+      // Old placement tests saved {selected, correct, ...}; the current one saves the chosen index.
+      var ok = saved && typeof saved === 'object' ? !!saved.correct : q ? saved === q.answer : null;
+      note(id, ok, state.placement.completedAt || 0);
+    });
     if (state.placement && Array.isArray(state.placement.sections)) state.placement.sections.forEach(function (sec) { (sec.ids || []).forEach(function (id) { if (!m[id]) note(id, null, state.placement.completedAt || 0); }); });
     state.history.forEach(function (h) { note(h.id, h.correct, h.at || 0); });
     return m;
@@ -1226,6 +1510,9 @@
     var mem = questionMemory(), dayStart = new Date(todayKey() + 'T00:00:00').getTime();
     var avail = pool.filter(function (q) { return !skip[q.id]; });
     if (!avail.length) avail = pool.slice();
+    // Questions of the 20 fixed simulations stay fresh for them while other unseen questions remain.
+    var open = avail.filter(function (q) { return !simReserved[q.id]; });
+    if (open.some(function (q) { return !mem[q.id]; })) avail = open;
     if (previous && previous.passage) {
       var sibling = avail.filter(function (q) { return q.passage === previous.passage && !mem[q.id]; })[0];
       if (sibling) return {q:sibling};
@@ -1254,40 +1541,114 @@
     return content.questions.filter(function (q) { return q.type !== 'listening' && !isTyped(q) && filter(q) && !mem[q.id]; }).length;
   }
 
+  function practiceLabel() {
+    if (practiceType === 'mixed') return 'תרגול מותאם · כל התחומים';
+    if (practiceType === 'challenge') return 'אתגר רמה גבוהה · רמות 4–5';
+    if (practiceType === 'mistakes') return 'תחקור טעויות' + (practiceMistakeType ? ' · ' + practiceTypeById(practiceMistakeType).he : '');
+    if (practiceType === 'vocabulary') return 'בוחן אוצר מילים';
+    if (practiceType === 'listening') return practiceFormat === 'continuation' ? 'השלמת קטע שמע' : practiceFormat === 'lecture' ? 'הרצאה ושיחה' : 'הבנת הנשמע';
+    return skillLabel(practiceType);
+  }
+
+  function practiceHubMarkup() {
+    var mem = questionMemory(), mistakes = mistakeEntries();
+    var counts = function (t) {
+      var pool = t.writing ? [] : content.questions.filter(t.match);
+      var wrong = mistakes.filter(function (h) { var q = questionById(h.id); return q && t.match(q); }).length;
+      return {total:pool.length, fresh:pool.filter(function (q) { return !mem[q.id]; }).length, wrong:wrong};
+    };
+    var cards = PRACTICE_TYPES.map(function (t, i) {
+      var c = counts(t);
+      var seen = c.total ? Math.round((c.total - c.fresh) / c.total * 100) : 0;
+      return '<div class="hub-cell"><button class="hub-card" type="button" data-action="hub-type" data-type="' + t.id + '" aria-pressed="' + (practiceCfg.type === t.id) + '">' +
+        '<span class="hub-top"><span class="hub-code" dir="ltr">' + String(i + 1).padStart(2, '0') + ' / ' + esc(t.en.toUpperCase()) + '</span><span class="hub-ico" aria-hidden="true">' + t.icon + '</span></span>' +
+        '<b class="hub-he">' + esc(t.he) + '</b>' +
+        (t.writing ? '<span class="hub-meta"><b>' + writingTopics.length + '</b> נושאים · 90–120 מילים</span>' :
+          '<span class="hub-meta"><b>' + c.fresh.toLocaleString('he-IL') + '</b> חדשות · ' + c.total.toLocaleString('he-IL') + ' במאגר</span>' +
+          '<span class="hub-bar" title="' + seen + '% מהמאגר נפתרו"><i style="width:' + seen + '%"></i></span>') + '</button>' +
+        '<div class="hub-sub">' + (c.wrong ? '<span class="hub-wrong">' + c.wrong + ' לתחקור</span>' : '') +
+        (c.total && c.fresh < c.total ? '<button class="linklike" type="button" data-action="hub-reset" data-type="' + t.id + '">איפוס היסטוריה</button>' : '') + '</div></div>';
+    }).join('');
+    var t = practiceTypeById(practiceCfg.type), c = counts(t);
+    if (practiceCfg.mode === 'mistakes' && !c.wrong) practiceCfg.mode = 'new';
+    var rec = t.writing ? 0 : targetDifficulty(t.skill);
+    var chip = function (action, value, label, on, extra) {
+      return '<button class="seg-btn" type="button" data-action="' + action + '" data-value="' + value + '" aria-pressed="' + on + '"' + (extra || '') + '>' + label + '</button>';
+    };
+    var panel = t.writing ?
+      '<p>חיבור של 90–120 מילים ב־12 דקות, עם בדיקה מבנית אוטומטית: אורך, משפטים, מילות קישור ואותיות גדולות.</p>' +
+      '<button class="hub-go" type="button" data-action="hub-start"><span>לכתוב עכשיו</span><b dir="ltr">Essay</b><i aria-hidden="true">←</i></button>' :
+      '<h4>על מה מתרגלים?</h4><div class="seg">' + chip('hub-mode', 'new', 'שאלות חדשות · ' + c.fresh.toLocaleString('he-IL'), practiceCfg.mode === 'new') +
+        chip('hub-mode', 'mistakes', 'תחקור טעויות · ' + c.wrong, practiceCfg.mode === 'mistakes', c.wrong ? '' : ' disabled') + '</div>' +
+      (practiceCfg.mode === 'new' ? '<h4>רמת קושי</h4><div class="seg level-seg">' + chip('hub-level', 0, 'אוטו', !practiceCfg.level) + '</div>' +
+        '<div class="level-meter" role="group" aria-label="בחירת רמה 1 עד 5">' + [1,2,3,4,5].map(function (lv) {
+          var on = practiceCfg.level && lv <= practiceCfg.level;
+          return '<button class="lm-step' + (on ? ' on' : '') + (lv === rec ? ' rec' : '') + '" type="button" data-action="hub-level" data-value="' + lv + '" aria-pressed="' + (practiceCfg.level === lv) + '" aria-label="רמה ' + lv + (lv === rec ? ', מומלץ' : '') + '"><span>' + lv + '</span></button>';
+        }).join('') + '</div>' +
+        '<p class="hub-note">' + (practiceCfg.level ? 'רמה קבועה ' + practiceCfg.level + '.' : 'אוטו: הרמה זזה לפי התשובות שלך.') + ' המומלצת לך: <b>' + rec + '</b> <span class="rec-dot" aria-hidden="true"></span></p>' : '') +
+      '<h4>מתי לראות את התשובה?</h4><div class="seg">' + chip('hub-reveal', 'each', 'אחרי כל שאלה', practiceCfg.reveal === 'each') + chip('hub-reveal', 'end', 'בסוף הסט', practiceCfg.reveal === 'end') + '</div>' +
+      '<label class="hub-switch"><input type="checkbox" id="hub-timed"' + (practiceCfg.timed ? ' checked' : '') + '><span class="hub-switch-ui" aria-hidden="true"></span><span><b>שעון כמו בבחינה</b><small>' + t.set + ' שאלות ב־' + t.minutes + ' דקות</small></span></label>' +
+      '<button class="hub-go" type="button" data-action="hub-start"><span>להתחיל</span><b dir="ltr">' + esc(t.en) + '</b><i aria-hidden="true">←</i></button>';
+    return '<section class="practice-hub"><div class="hub-main"><div class="hub-quick">' +
+      '<button class="hub-quick-btn" type="button" data-action="hub-quick" data-kind="mixed"><span class="hub-code" dir="ltr">SMART MIX</span><b>תרגול מותאם</b><small>כל התחומים, עם דגש על ' + esc(skillLabel(getWeakSkill())) + '</small></button>' +
+      '<button class="hub-quick-btn dark" type="button" data-action="hub-quick" data-kind="challenge"><span class="hub-code" dir="ltr">LEVEL 4–5 · EXAM PACE</span><b>אתגר רמה גבוהה</b><small>רק שאלות קשות, עם שעון לכל שאלה</small></button></div>' +
+      '<div class="hub-grid">' + cards + '</div></div>' +
+      '<aside class="hub-panel" aria-label="הגדרות התרגול"><div class="hub-selected"><span class="hub-ico" aria-hidden="true">' + t.icon + '</span><span><small dir="ltr">SESSION SETUP</small><b>' + esc(t.he) + '</b>' +
+      (t.writing ? '' : '<small>' + t.set + ' שאלות בסט · ' + c.fresh.toLocaleString('he-IL') + ' חדשות</small>') + '</span></div>' + panel + '</aside></section>';
+  }
+
   function renderPractice() {
-    var activeHtml = '';
-    if (activePractice) activeHtml = practiceQuestionMarkup(activePractice.question);
     var dailySummary = vocabMode === 'daily' && state.dailyChallenge && state.dailyChallenge.answered.length >= state.dailyChallenge.ids.length ?
       '<div class="feedback correct">האתגר היומי הושלם: ' + state.dailyChallenge.answered.length + ' מילים תורגלו. אפשר לחזור עליו מחר.</div>' : '';
-    root.innerHTML = '<div class="view-title"><div><h2>תרגול לפי מיומנות</h2><p>הקושי וההמלצה מתעדכנים לפי תשובות קודמות. כל השאלות מקוריות.</p></div></div>' +
-      '<section class="panel"><div class="practice-tools"><label>תחום לתרגול <select id="practice-type">' +
-      '<option value="mixed">תרגול מותאם · כל התחומים</option><option value="sentence">השלמת משפטים</option><option value="restatement">ניסוח מחדש</option><option value="reading">הבנת הנקרא</option><option value="grammar">דקדוק בהקשר</option><option value="wordFormation">יצירת מילה</option><option value="listening">הבנת הנשמע · הקראה</option><option value="vocabulary">בוחן אוצר מילים</option></select></label>' +
-      '<label>סוג בוחן מילים <select id="practice-vocab-mode"><option value="en-he">אנגלית לעברית</option><option value="he-en">עברית לאנגלית</option><option value="synonym">מילים נרדפות</option><option value="fill">השלמת מילה במשפט</option><option value="context">משמעות בהקשר</option><option value="mixed">אתגר משולב</option><option value="daily">אתגר יומי · 10 מילים</option></select></label>' +
-      '<button class="button primary" type="button" data-action="next-practice">' + (activePractice ? 'שאלה חדשה' : 'התחלת תרגול') + '</button></div>' +
-      (readingPassageId ? '<p class="notice">מתרגלים שאלות על הקטע שנבחר. כדי לחזור לכל השאלות בחרו תחום אחר בתפריט.</p>' : '') +
-      '<p class="muted small">התחום המומלץ כרגע: ' + esc(skillLabel(getWeakSkill())) + ' · רמת קושי מותאמת: ' + esc(levelNames[targetDifficulty(getWeakSkill())] || 'בינונית') + '</p>' +
-      (activeHtml || dailySummary || '<div class="empty-state">בחרו תחום והתחילו. התשובות והזמן לכל שאלה יישמרו בהיסטוריה האישית.</div>') + '</section>' +
-      '<section class="panel"><h3>הבנת הנשמע</h3><p>השלמת קטע שמע ושאלות על הרצאה או שיחה, כמו בפרקים הניסיוניים ובבחינה של 2027. הדפדפן מקריא את הקטעים, והתמליל נחשף רק אחרי שעונים.</p>' +
-      '<button class="button secondary" type="button" data-action="start-listening-practice">להתחיל תרגול האזנה</button></section>' +
-      '<section class="panel" id="writing-panel"><h3>מטלת כתיבה · 90–120 מילים ב־12 דקות</h3><p>הטיוטה נשמרת בדפדפן. הבדיקה כאן מבנית בלבד: אורך, משפטים, מילות קישור ואותיות גדולות. היא לא מחליפה בדיקת דקדוק של מורה. התבנית ורשימת הבדיקה נמצאות בשיעור "מטלת הכתיבה" בקורס.</p>' +
-      '<label for="writing-draft" class="english-text writing-topic">' + esc(writingTopic()) + '</label><textarea id="writing-draft" class="write-box" dir="ltr" placeholder="Write 90–120 words in English…">' + esc(state.writingDraft || '') + '</textarea>' +
-      '<div class="practice-tools"><span id="writing-count" class="pill">' + writingWordCount(state.writingDraft || '') + ' מילים</span><button class="button secondary" type="button" data-action="analyze-writing">בדיקה מבנית</button><span id="writing-feedback" class="muted small"></span></div></section>';
-    document.getElementById('practice-type').value = practiceType;
-    document.getElementById('practice-vocab-mode').value = vocabMode;
+    if (activePractice) {
+      root.innerHTML = '<div class="practice-bar"><button class="ss-back" type="button" data-action="hub-back">→ לבחירת תרגול</button><b>' + esc(practiceLabel()) + '</b>' +
+        '<span class="pill">' + (practiceLevel ? 'רמה ' + practiceLevel : 'רמה אוטומטית · ' + targetDifficulty(activePractice.question.skill) + '/5') + '</span>' +
+        (readingPassageId ? '<span class="pill">קטע נבחר</span>' : '') + '</div>' + practiceQuestionMarkup(activePractice.question);
+    } else {
+      root.innerHTML = '<div class="view-title"><div><h2>תרגול <span class="hl">חדש</span></h2><p>על מה מתרגלים היום? בחרו סוג שאלה, רמה ואופן תרגול.</p></div></div>' + dailySummary +
+        practiceHubMarkup() +
+        '<section class="panel" id="writing-panel"><h3>מטלת כתיבה · 90–120 מילים ב־12 דקות</h3><p>הטיוטה נשמרת בדפדפן. הבדיקה כאן מבנית בלבד: אורך, משפטים, מילות קישור ואותיות גדולות. היא לא מחליפה בדיקת דקדוק של מורה. התבנית ורשימת הבדיקה נמצאות בשיעור "מטלת הכתיבה" בקורס.</p>' +
+        '<label for="writing-draft" class="english-text writing-topic">' + esc(writingTopic()) + '</label><textarea id="writing-draft" class="write-box" dir="ltr" placeholder="Write 90–120 words in English…">' + esc(state.writingDraft || '') + '</textarea>' +
+        '<div class="practice-tools"><span id="writing-count" class="pill">' + writingWordCount(state.writingDraft || '') + ' מילים</span><button class="button secondary" type="button" data-action="analyze-writing">בדיקה מבנית</button><span id="writing-feedback" class="muted small"></span></div></section>';
+    }
+    if (paceTimer) { clearInterval(paceTimer); paceTimer = null; }
+    if ((practiceType === 'challenge' || practiceTimed) && activePractice && !activePractice.answered && PACE[activePractice.question.type]) {
+      var tick = function () {
+        var el = document.getElementById('pace-timer');
+        if (!el || !activePractice || activePractice.answered) { clearInterval(paceTimer); paceTimer = null; return; }
+        var secs = Math.round((Date.now() - activePractice.startedAt) / 1000), budget = PACE[activePractice.question.type] || 60;
+        el.textContent = secs + ' / ' + budget + ' שנ׳';
+        el.classList.toggle('over', secs > budget);
+      };
+      tick();
+      paceTimer = setInterval(tick, 1000);
+    }
+  }
+
+  // Seconds per question at exam pace (section time ÷ questions; reading includes reading the passage).
+  var PACE = {sentence:60, restatement:120, reading:180, grammar:60, wordFormation:45, listening:70};
+
+  function paceMarkup(q) {
+    if ((practiceType !== 'challenge' && !practiceTimed) || !PACE[q.type]) return '';
+    if (!activePractice.answered) return '<p class="pace-line">קצב מבחן: <span id="pace-timer" class="pill">0 / ' + PACE[q.type] + ' שנ׳</span></p>';
+    var secs = Math.round((activePractice.answeredAt - activePractice.startedAt) / 1000);
+    return '<p class="pace-line ' + (secs > PACE[q.type] ? 'over' : 'ok') + '">' + (secs > PACE[q.type] ? 'לקח ' + secs + ' שניות, יותר מהתקציב של ' + PACE[q.type] + '. בבחינה כדאי לנחש ולהמשיך.' : 'בקצב: ' + secs + ' שניות מתוך ' + PACE[q.type] + '.') + '</p>';
   }
 
   function practiceQuestionMarkup(q) {
     if (!q) return '';
-    var passage = q.passage && q.type !== 'listening' ? '<blockquote class="question-passage">' + esc(q.passage) + '</blockquote>' : '';
+    var isReading = q.passage && q.type !== 'listening';
     var audio = audioTurns(q).length ? audioMarkup(q,activePractice.answered) : '';
+    var out = activePractice.out || [];
     var answerArea;
     if (isTyped(q)) {
       answerArea = '<div class="typed-answer"><label for="typed-answer" class="sr-only">התשובה שלך</label><input id="typed-answer" type="text" dir="ltr" autocomplete="off" autocapitalize="off" spellcheck="false" value="' + esc(activePractice.typed || '') + '"' + (activePractice.answered ? ' disabled' : '') + ' placeholder="type one word"></div>';
     } else {
       answerArea = '<ol class="options">' + q.options.map(function (option,index) {
         var selected = activePractice.selected === index;
-        var disabled = activePractice.answered ? ' disabled' : '';
-        return '<li><button class="option-button" type="button" data-practice-answer="' + index + '" aria-pressed="' + selected + '"' + disabled + '><span class="option-letter">' + (index + 1) + '</span><span class="option-text" dir="auto">' + esc(option) + '</span></button></li>';
+        var gone = !activePractice.answered && out.indexOf(index) !== -1;
+        var disabled = activePractice.answered || gone ? ' disabled' : '';
+        return '<li><button class="option-button' + (gone ? ' is-out' : '') + '" type="button" data-practice-answer="' + index + '" aria-pressed="' + selected + '"' + disabled + '><span class="option-letter">' + (index + 1) + '</span><span class="option-text" dir="auto">' + esc(option) + '</span></button></li>';
       }).join('') + '</ol>';
     }
     var feedback = '';
@@ -1301,8 +1662,15 @@
           '▼ הרמה ב' + esc(skillLabel(q.skill)) + ' ירדה ל־' + activePractice.levelAfter + ' מתוך 5, כדי לחזק את היסודות.') + '</p>' : '');
     }
     var ready = isTyped(q) ? true : activePractice.selected !== null;
-    return '<article class="question-card practice-question"><div class="question-meta"><span class="tag">' + esc(skillLabel(q.skill)) + '</span><span class="tag">רמה ' + esc(q.difficulty) + '</span>' + (activePractice.review ? '<span class="tag review-tag">' + (activePractice.repeat ? 'חזרה · כל השאלות בסוג הזה נפתרו' : 'חזרה על שאלה שטעית בה') + '</span>' : '') + (q.category ? '<span class="tag">' + esc({vocabulary:'משמעות',connector:'מילת קישור',phrase:'צירוף'}[q.category] || q.category) + '</span>' : '') + '</div>' +
-      audio + passage + promptMarkup(q) + answerArea + feedback +
+    var hint = '';
+    if (!activePractice.answered && !isTyped(q)) {
+      hint = activePractice.hinted ? '<div class="hint-box"><b>💡 רמז</b><p>' + esc(hintText(q)) + ' שתי תשובות שגויות כבר נפסלו.</p><p class="muted small">תשובה נכונה אחרי רמז לא מעלה רמה, כדי שהרמה תשקף את מה שאתם יודעים לבד.</p></div>' :
+        '<button class="hint-link" type="button" data-action="practice-hint">💡 זקוקים לרמז?</button>';
+    }
+    var core = promptMarkup(q) + paceMarkup(q) + answerArea + hint + feedback;
+    var saved = state.saved && state.saved[q.id];
+    return '<article class="question-card practice-question"><div class="question-meta"><button class="save-q" type="button" data-action="save-question" data-qid="' + esc(q.id) + '" aria-pressed="' + !!saved + '" title="שמירת השאלה">' + (saved ? '★ שמורה' : '☆ שמירה') + '</button><span class="tag">' + esc(skillLabel(q.skill)) + '</span><span class="tag">רמה ' + esc(q.difficulty) + '</span>' + (activePractice.review ? '<span class="tag review-tag">' + (activePractice.repeat ? 'חזרה · כל השאלות בסוג הזה נפתרו' : 'חזרה על שאלה שטעית בה') + '</span>' : '') + (q.category ? '<span class="tag">' + esc({vocabulary:'משמעות',connector:'מילת קישור',phrase:'צירוף'}[q.category] || q.category) + '</span>' : '') + '</div>' +
+      audio + (isReading ? readingSplit(q, core) : core) +
       '<div class="question-actions">' + (activePractice.answered ? '<button class="button primary" type="button" data-action="next-practice">לשאלה הבאה</button>' :
       '<button class="button primary" type="button" data-action="submit-practice" ' + (ready ? '' : 'disabled') + '>בדיקת תשובה</button>') + '</div></article>';
   }
@@ -1338,8 +1706,12 @@
       }
       if (word) q = createWordQuiz(word,vocabMode === 'daily' ? 'en-he' : vocabMode);
     } else {
+      var mistakeIds = {};
+      if (practiceType === 'mistakes') mistakeEntries().forEach(function (h) { mistakeIds[h.id] = 1; });
       var pool = content.questions.filter(function (entry) {
-        if (practiceType === 'listening') return entry.type === 'listening' && audioTurns(entry).length;
+        if (practiceType === 'listening') return entry.type === 'listening' && audioTurns(entry).length && (!practiceFormat || entry.format === practiceFormat);
+        if (practiceType === 'mistakes') return mistakeIds[entry.id] && (practiceMistakeType ? practiceTypeById(practiceMistakeType).match(entry) : entry.type !== 'listening');
+        if (practiceType === 'challenge') return entry.difficulty >= 4 && !isTyped(entry) && ['sentence','restatement','reading'].indexOf(entry.type) !== -1;
         return entry.type !== 'listening' && (practiceType === 'mixed' || entry.type === practiceType) &&
           (!readingPassageId || entry.passage === content.passages[readingPassageId]);
       });
@@ -1362,6 +1734,10 @@
         var weak = getWeakSkill();
         var weakPool = pool.filter(function (entry) { return entry.skill === weak; });
         if (weakPool.length) pool = weakPool;
+      }
+      if (practiceLevel && practiceType !== 'mistakes') {
+        var atLevel = pool.filter(function (entry) { return entry.difficulty === practiceLevel; });
+        if (atLevel.length) pool = atLevel;
       }
       var picked = pickQuestion(pool, practiceSeen, readingPassageId ? null : activePractice && activePractice.question);
       var chosen = picked && picked.q;
@@ -1407,6 +1783,7 @@
       selectedText = q.options[activePractice.selected];
     }
     activePractice.answered = true;
+    activePractice.answeredAt = Date.now();
     activePractice.correct = correct;
     var levelBefore = targetDifficulty(q.skill);
     var elapsed = Date.now() - activePractice.startedAt;
@@ -1418,6 +1795,7 @@
       correct:correct,
       selected:selectedText,
       elapsed:elapsed,
+      hinted:!!activePractice.hinted,
       terms:q.terms || [],
       at:Date.now()
     });
@@ -1433,7 +1811,7 @@
   }
 
   function recordAnswer(entry) {
-    updateAbility(entry.skill,entry.difficulty,entry.correct);
+    if (!(entry.hinted && entry.correct)) updateAbility(entry.skill,entry.difficulty,entry.correct);
     state.history.push(entry);
     if (state.history.length > 10000) state.history.splice(0,state.history.length - 10000);
     touchActivity();
@@ -1492,6 +1870,8 @@
     });
     var target = function (question) { return level || targetDifficulty(question.skill); };
     var mem = questionMemory();
+    var openPool = pool.filter(function (question) { return !simReserved[question.id]; });
+    if (openPool.length >= count * 3) pool = openPool;
     var unseen = pool.filter(function (question) { return !mem[question.id]; });
     if (type === 'reading') {
       var freshPassage = {};
@@ -1525,6 +1905,120 @@
     }
     chosen.forEach(function (question) { used.push(question.id); });
     return chosen.map(function (question) { return question.id; });
+  }
+
+  function startPracticeSet(t) {
+    var level = practiceCfg.level || targetDifficulty(t.skill);
+    var ids;
+    if (practiceCfg.mode === 'mistakes') {
+      ids = mistakeEntries().map(function (h) { return questionById(h.id); }).filter(function (q) { return q && t.match(q); }).slice(0, t.set).map(function (q) { return q.id; });
+    } else if (t.id === 'lecture' || t.id === 'continuation' || t.id === 'grammar' || t.id === 'wordFormation') {
+      ids = experimentalSection(t.id, []).questionIds || [];
+    } else {
+      ids = chooseSimulationQuestions(t.id, t.set, [], level);
+    }
+    if (!ids.length) return showNotice('אין כרגע שאלות זמינות לסט הזה. נסו סוג אחר או רמה אחרת.');
+    var duration = t.minutes * 60;
+    state.activeSimulation = {
+      mode:practiceCfg.timed ? 'timed' : 'untimed', practiceSet:true,
+      sections:[{title:'סט תרגול · ' + t.he, type:t.id, questionIds:ids, duration:duration}],
+      sectionIndex:0, questionIndex:0, answers:{}, writingDraft:'', startedAt:Date.now(), sectionStartedAt:Date.now(), questionElapsed:{},
+      deadline:practiceCfg.timed ? Date.now() + duration * 1000 : 0, level:level, levelPath:null, numberOfSections:1, experiment:''
+    };
+    saveState();
+    renderView('simulation');
+    root.scrollIntoView({block:'start'});
+  }
+
+  function fixedSimById(id) {
+    return fixedSims.filter(function (sim) { return sim.id === id; })[0] || null;
+  }
+
+  // The plan's simulation days take the next unfinished fixed simulation, starting at the tier that fits the
+  // latest estimated score (below 100 → easy, below 125 → medium, otherwise hard); later tiers follow.
+  function nextFixedSim() {
+    var last = state.simulations.filter(function (r) { return typeof r.score === 'number'; }).slice(-1)[0];
+    var score = last ? last.score : state.placement && state.placement.score || 100;
+    var start = score < 100 ? 'easy' : score < 125 ? 'medium' : 'hard';
+    var order = ['easy','medium','hard'], from = order.indexOf(start);
+    var done = function (sim) { return state.simulations.some(function (r) { return r.fixedId === sim.id; }); };
+    var pool = fixedSims.filter(function (sim) { return order.indexOf(sim.tier) >= from && !done(sim); });
+    return pool[0] || fixedSims.filter(function (sim) { return !done(sim); })[0] || null;
+  }
+
+  function startFixedSimulation(id, mode) {
+    var def = fixedSimById(id);
+    if (!def) return;
+    var sections = clone(def.sections);
+    state.activeSimulation = {
+      mode:mode, fixedId:id, sections:sections, sectionIndex:0, questionIndex:0, answers:{}, writingDraft:'',
+      startedAt:Date.now(), sectionStartedAt:Date.now(), questionElapsed:{},
+      deadline:mode === 'timed' ? Date.now() + sections[0].duration * 1000 : 0,
+      level:def.target, levelPath:null, numberOfSections:sections.length, experiment:''
+    };
+    saveState();
+    renderView('simulation');
+    root.scrollIntoView({block:'start'});
+  }
+
+  // Estimated AMIRNET score from the six scored sections (same model as the placement test),
+  // plus up to 2 bonus points from the experimental sections, as in the real exam.
+  function simScore(active) {
+    var items = [], exp = {correct:0,total:0};
+    active.sections.forEach(function (section) {
+      section.questionIds.forEach(function (id) {
+        var q = questionById(id);
+        if (!q) return;
+        var ok = isTyped(q) ? typedResult(q,active.answers[id]) === 'correct' : active.answers[id] === q.answer;
+        if (section.experimental) { exp.total++; if (ok) exp.correct++; }
+        else items.push({b:plB(q.difficulty), x:ok});
+      });
+    });
+    if (items.length < 10) return null;
+    var score = plScore(plEstimate(items).theta) + (exp.total ? Math.round(2 * exp.correct / exp.total) : 0);
+    return Math.min(150, score);
+  }
+
+  function scoreChart(runs) {
+    if (runs.length < 1) return '';
+    var W = 640, H = 230, L = 40, R = 18, T = 26, B = 34;
+    var x = function (i) { return runs.length === 1 ? (L + W - R) / 2 : L + i * (W - L - R) / (runs.length - 1); };
+    var y = function (v) { return T + (150 - v) * (H - T - B) / 100; };
+    var grid = [50,75,100,125,150].map(function (v) { return '<line x1="' + L + '" x2="' + (W - R) + '" y1="' + y(v) + '" y2="' + y(v) + '" class="sc-grid"/><text x="' + (L - 8) + '" y="' + (y(v) + 4) + '" class="sc-axis" text-anchor="end">' + v + '</text>'; }).join('');
+    var path = runs.map(function (r, i) { return (i ? 'L' : 'M') + x(i).toFixed(1) + ' ' + y(r.score).toFixed(1); }).join(' ');
+    var area = path + ' L' + x(runs.length - 1).toFixed(1) + ' ' + y(50) + ' L' + x(0).toFixed(1) + ' ' + y(50) + ' Z';
+    var dots = runs.map(function (r, i) {
+      var d = new Date(r.at);
+      return '<circle cx="' + x(i) + '" cy="' + y(r.score) + '" r="5" class="sc-dot"/><text x="' + x(i) + '" y="' + (y(r.score) - 10) + '" class="sc-val" text-anchor="middle">' + r.score + '</text>' +
+        '<text x="' + x(i) + '" y="' + (H - 10) + '" class="sc-axis" text-anchor="middle">' + d.getDate() + '/' + (d.getMonth() + 1) + '</text>';
+    }).join('');
+    return '<svg class="score-chart" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="ציונים משוערים בסימולציות האחרונות">' + grid +
+      '<rect x="' + L + '" y="' + y(150) + '" width="' + (W - L - R) + '" height="' + (y(134) - y(150)) + '" class="sc-zone"/>' +
+      '<line x1="' + L + '" x2="' + (W - R) + '" y1="' + y(134) + '" y2="' + y(134) + '" class="sc-exempt"/><text x="' + (L + 8) + '" y="' + (y(134) - 6) + '" class="sc-exempt-label">פטור 134</text>' +
+      '<path d="' + area + '" class="sc-area"/><path d="' + path + '" class="sc-line"/>' + dots + '</svg>';
+  }
+
+  function fixedSimsMarkup() {
+    if (!fixedSims.length) return '';
+    var scored = state.simulations.filter(function (r) { return typeof r.score === 'number'; });
+    var last = scored[scored.length - 1], best = scored.reduce(function (m, r) { return Math.max(m, r.score); }, 0);
+    var groups = [['easy','קלות'],['medium','בינוניות'],['hard','קשות']];
+    var list = groups.map(function (g) {
+      var sims = fixedSims.filter(function (sim) { return sim.tier === g[0]; });
+      return '<h4 class="sim-tier ' + g[0] + '">' + sims.length + ' סימולציות ' + g[1] + '</h4><div class="sim-cards">' + sims.map(function (sim) {
+        var runs = state.simulations.filter(function (r) { return r.fixedId === sim.id && typeof r.score === 'number'; });
+        var top = runs.reduce(function (m, r) { return Math.max(m, r.score); }, 0);
+        var status = runs.length ? 'ציון: <b>' + runs[runs.length - 1].score + '</b>' + (runs.length > 1 ? ' · שיא: ' + top : '') + ' · ' + formatDate(runs[runs.length - 1].at) : 'עוד לא בוצעה · ' + esc(sim.label);
+        return '<article class="sim-card' + (runs.length ? ' done' : '') + '"><div><b>סימולציה ' + sim.n + '</b><span class="tag tier-' + sim.tier + '">' + esc(sim.label) + '</span><p class="muted small">' + status + '</p></div>' +
+          '<button class="button ' + (runs.length ? 'secondary' : 'primary') + '" type="button" data-action="start-fixed" data-sim="' + esc(sim.id) + '">' + (runs.length ? 'בצע שוב' : 'התחלה') + '</button></article>';
+      }).join('') + '</div>';
+    }).join('');
+    return '<section class="panel sims-panel"><div class="sims-head"><div><h3>הסימולציות שלי</h3>' +
+      (last ? '<p>האחרונה: <b>' + last.score + '</b> · השיא: <b>' + best + '</b></p>' : '<p>הציון המשוער של כל סימולציה מלאה יופיע כאן, על סולם 50–150.</p>') + '</div>' +
+      '<label class="sims-mode">זמן <select id="fixed-mode"><option value="timed">כמו בבחינה</option><option value="untimed">בלי טיימר</option></select></label></div>' +
+      scoreChart(scored.slice(-10)) +
+      '<p class="muted small">20 סימולציות קבועות במבנה המלא של הבחינה: 6 פרקים עם הזמנים הרשמיים ועוד 2 פרקים ניסיוניים. השאלות לא חוזרות בין הסימולציות ושמורות להן בלבד. מומלץ להתחיל מהקלות ולהתקדם. הציון הוא הערכה, לא ציון רשמי.</p>' +
+      list + '</section>';
   }
 
   function startSimulation(mode, numberOfSections, experiment) {
@@ -1622,8 +2116,9 @@
     }
     var active = state.activeSimulation;
     if (!active) {
-      root.innerHTML = '<div class="view-title"><div><h2>סימולציות תרגול</h2><p>תרגול מדורג, מתוזמן או ללא הגבלת זמן. התוצאות הן אישיות ואינן ציון רשמי.</p></div></div>' +
-        '<section class="panel"><h3>לפני שמתחילים</h3><p>הסימולציה כוללת 6 פרקי תרגול עיקריים ופרק ניסיוני אחד או שניים. השאלות מקוריות.</p>' +
+      root.innerHTML = '<div class="view-title"><div><h2>סימולציות</h2><p>20 סימולציות מלאות לפי רמות, וגם סימולציה אדפטיבית שמשתנה לפי הביצועים שלך. התוצאות הן הערכה אישית ואינן ציון רשמי.</p></div></div>' +
+        fixedSimsMarkup() +
+        '<section class="panel"><h3>סימולציה אדפטיבית</h3><p>הסימולציה כוללת 6 פרקי תרגול עיקריים ופרק ניסיוני אחד או שניים. השאלות מקוריות.</p>' +
         '<p class="notice">המבנה והזמנים כמו בבחינה לפי מאל״ו: 4 ו־4 דקות להשלמת משפטים, 15 לקטע הקריאה, 6 ו־6 לניסוח מחדש ו־4 להשלמת משפטים. אחריהם שני פרקים ניסיוניים, או מטלת כתיבה אחת של 12 דקות. הפרקים הניסיוניים מוצגים בנפרד בתוצאות, כי בבחינה הם רק בונוס של עד 2 נקודות.</p>' +
         '<div class="simulation-tools"><label>מצב אימון<select id="sim-kind"><option value="full">סימולציה מלאה · 7 או 8 פרקים</option><option value="section">תרגול פרק יחיד</option></select></label>' +
         '<label id="sim-section-select" hidden>תחום הפרק היחיד<select id="sim-section-type"><option value="sentence">השלמת משפטים</option><option value="reading">הבנת הנקרא</option><option value="restatement">ניסוח מחדש</option></select></label>' +
@@ -1631,14 +2126,18 @@
         '<label id="sim-number-select">מספר פרקים בסימולציה<select id="sim-sections"><option value="8">8 פרקים · שני פרקים ניסיוניים</option><option value="7">7 פרקים · מטלת כתיבה</option></select></label>' +
         '<label id="sim-experiment-select">סוג הפרקים הניסיוניים<select id="sim-experiment"><option value="random">אקראי, כמו בבחינה</option><option value="continuation">השלמת קטע שמע</option><option value="lecture">הרצאה/שיחה ושאלות</option><option value="grammar">דקדוק בהקשר</option><option value="wordFormation">יצירת מילה (הקלדה)</option></select></label>' +
         '<button class="button primary" type="button" data-action="start-simulation">התחלת סימולציה</button></div></section>' +
-        (state.simulations.length ? '<section class="panel"><h3>תוצאות קודמות</h3><ul class="result-list">' + state.simulations.slice().reverse().slice(0,5).map(function (sim) { return '<li>' + formatDate(sim.at) + ' · ' + sim.correct + '/' + sim.total + ' תשובות נכונות</li>'; }).join('') + '</ul></section>' : '');
+        (state.simulations.length ? '<section class="panel"><h3>תוצאות קודמות</h3><ul class="result-list">' + state.simulations.slice().reverse().slice(0,8).map(function (sim) {
+          var def = sim.fixedId ? fixedSimById(sim.fixedId) : null;
+          return '<li>' + formatDate(sim.at) + ' · ' + (def ? 'סימולציה ' + def.n + ' · ' : '') + (typeof sim.score === 'number' ? 'ציון ' + sim.score + ' · ' : '') + sim.correct + '/' + sim.total + ' תשובות נכונות</li>';
+        }).join('') + '</ul></section>' : '');
       return;
     }
     var section = currentSimulationSection();
     if (!section) return finishSimulation();
     activeSimQuestion = Math.min(active.questionIndex,Math.max(section.questionIds.length - 1,0));
     var timerHtml = active.mode === 'timed' ? '<span id="sim-timer" class="sim-timer"></span>' : '<span class="sim-timer">ללא טיימר</span>';
-    var progress = '<div class="sim-status"><span>פרק ' + (active.sectionIndex + 1) + ' מתוך ' + active.sections.length + ' · ' + esc(section.title) + '</span>' + timerHtml + '</div>';
+    var fixedDef = active.fixedId ? fixedSimById(active.fixedId) : null;
+    var progress = '<div class="sim-status"><span>' + (fixedDef ? 'סימולציה ' + fixedDef.n + ' · ' + esc(fixedDef.label) + ' · ' : '') + 'פרק ' + (active.sectionIndex + 1) + ' מתוך ' + active.sections.length + ' · ' + esc(section.title) + '</span>' + timerHtml + '</div>';
     var body;
     if (section.type === 'writing') {
       body = '<article class="question-card"><p class="tag">מטלת כתיבה ניסיונית · 90–120 מילים · ללא ציון אוטומטי</p><p class="question-prompt english-text">' + esc(section.topic || writingTopic()) + '</p>' +
@@ -1655,16 +2154,22 @@
       }
       body = question ? '<article class="question-card"><div class="question-meta"><span class="tag">' + esc(skillLabel(question.skill)) + '</span><span class="tag">שאלה ' + (active.questionIndex + 1) + ' מתוך ' + section.questionIds.length + '</span></div>' +
         (audioTurns(question).length ? audioMarkup(question,false) : '') +
-        (question.passage && question.type !== 'listening' ? '<blockquote class="question-passage">' + esc(question.passage) + '</blockquote>' : '') +
-        promptMarkup(question) + answerArea + '</article>' :
+        (question.passage && question.type !== 'listening' ? readingSplit(question, promptMarkup(question) + answerArea) : promptMarkup(question) + answerArea) + '</article>' :
         '<div class="empty-state">השאלה אינה זמינה בסביבה המקומית.</div>';
     }
     var nav = section.questionIds.length > 1 ? '<div class="sim-nav" aria-label="ניווט בשאלות בפרק">' + section.questionIds.map(function (id,index) {
       return '<button type="button" data-sim-question="' + index + '" aria-current="' + (index === active.questionIndex) + '" aria-pressed="' + (active.answers[id] !== undefined) + '">' + (index + 1) + '</button>';
     }).join('') + '</div>' : '';
     var sectionButton = active.sectionIndex < active.sections.length - 1 ? 'לפרק הבא' : 'סיום הסימולציה';
-    root.innerHTML = '<div class="view-title"><div><h2>סימולציה · ' + (active.mode === 'timed' ? 'מתוזמנת' : 'ללא טיימר') + '</h2><p>אפשר לשנות תשובות ולנווט בתוך הפרק הפעיל. לאחר המעבר לא ניתן לחזור לפרק קודם.</p></div>' +
-      '<button class="button secondary" type="button" data-action="quit-simulation">יציאה מהסימולציה</button></div>' + progress + nav + body +
+    var coreTotal = 0, coreBefore = 0;
+    active.sections.forEach(function (sec, k) {
+      if (sec.experimental) return;
+      coreTotal += sec.questionIds.length || sec.count || 0;
+      if (k < active.sectionIndex) coreBefore += sec.questionIds.length || 0;
+    });
+    var overall = !section.experimental && coreTotal ? '<span class="sim-overall">שאלה ' + (coreBefore + active.questionIndex + 1) + '/' + coreTotal + '</span>' : '';
+    root.innerHTML = '<div class="view-title"><div><h2>' + (active.practiceSet ? 'סט תרגול' : 'סימולציה') + ' · ' + (active.mode === 'timed' ? 'מתוזמנת' : 'ללא טיימר') + '</h2><p>אפשר לשנות תשובות ולנווט בתוך הפרק הפעיל. לאחר המעבר לא ניתן לחזור לפרק קודם.</p></div>' +
+      '<div class="sim-tools"><button class="button secondary" type="button" data-action="sim-fullscreen" aria-label="מסך מלא">⛶ מסך מלא</button><button class="button secondary" type="button" data-action="quit-simulation">יציאה מהסימולציה</button></div></div>' + progress + nav + overall + body +
       '<div class="question-actions"><button class="button secondary" type="button" data-action="sim-previous-question" ' + (active.questionIndex === 0 || !section.questionIds.length ? 'disabled' : '') + '>שאלה קודמת</button>' +
       '<button class="button secondary" type="button" data-action="sim-next-question" ' + (active.questionIndex >= section.questionIds.length - 1 || !section.questionIds.length ? 'disabled' : '') + '>שאלה הבאה</button>' +
       '<button class="button primary" type="button" data-action="advance-simulation">' + sectionButton + '</button></div>';
@@ -1789,7 +2294,13 @@
       });
     });
     if (state.history.length > 10000) state.history.splice(0,state.history.length - 10000);
-    state.simulations.push(result);
+    if (active.fixedId || result.type === 'full') {
+      var estimate = simScore(active);
+      if (estimate !== null) { result.score = estimate; result.band = PL_BANDS[plBand(estimate)][2]; }
+    }
+    if (active.fixedId) result.fixedId = active.fixedId;
+    if (active.practiceSet) result.practiceSet = true;
+    else state.simulations.push(result);
     state.activeSimulation = null;
     touchActivity();
     saveState();
@@ -1806,13 +2317,16 @@
       if (!q) return '';
       return '<li>' + esc(skillLabel(q.skill)) + (entry.experimental ? ' · ניסיוני' : '') + ': ' + esc(q.prompt) + '<br><span class="muted">תשובה: ' + esc(isTyped(q) ? q.accepted.join(' / ') : q.options[q.answer]) + '</span></li>';
     }).join('') || '<li>כל התשובות שנבדקו נכונות. יפה!</li>';
-    root.innerHTML = '<div class="panel report-card"><p class="eyebrow">סיכום סימולציה · לא ציון רשמי</p><h2>' + result.correct + ' מתוך ' + result.total + ' תשובות נכונות</h2>' +
+    var fixedDone = result.fixedId ? fixedSimById(result.fixedId) : null;
+    root.innerHTML = '<div class="panel report-card"><p class="eyebrow">' + (fixedDone ? 'סימולציה ' + fixedDone.n + ' · ' + esc(fixedDone.label) + ' · ' : '') + 'סיכום סימולציה · לא ציון רשמי</p>' +
+      (typeof result.score === 'number' ? '<div class="sim-score"><span class="sim-score-num">' + result.score + '</span><span>ציון משוער · ' + esc(result.band) + (result.score >= 134 ? ' 🎉' : ' · עוד ' + (134 - result.score) + ' נקודות לפטור') + '</span></div>' : '') +
+      '<h2>' + result.correct + ' מתוך ' + result.total + ' תשובות נכונות</h2>' +
       '<p>דיוק בששת הפרקים העיקריים: ' + percent(result.correct / Math.max(1,result.total)) + '% · משך כולל: ' + Math.round(result.duration / 60000) + ' דקות · ' + result.sections + ' פרקים.</p>' +
       (result.experimental && result.experimental.total ? '<p class="muted">פרקים ניסיוניים: ' + result.experimental.correct + ' מתוך ' + result.experimental.total + ' נכונות. בבחינה הם מוסיפים עד 2 נקודות ולא מורידים.</p>' : '') +
       (result.levelPath && result.levelPath.length > 1 ? '<p><b>מסלול הקושי בפרקים:</b> <bdi dir="ltr">' + result.levelPath.join(' → ') + '</bdi> מתוך 5. כמו בבחינה האמיתית, כל פרק נבחר לפי הביצועים בפרקים שלפניו, אז רמה שעולה היא סימן טוב.</p>' : '') +
       '<h3>ביצועים לפי סוג שאלה</h3><ul class="result-list">' + bySkill + '</ul><h3>שאלות לחזרה</h3><ul class="result-list">' + wrong + '</ul>' +
       (result.writing ? '<h3>דוגמת כתיבה ניסיונית · ללא בדיקת דקדוק אוטומטית</h3><blockquote class="question-passage">' + esc(result.writing) + '</blockquote>' : '') +
-      '<p><b>המלצה להמשך:</b> ' + esc(recommendation()) + '</p>' + (session && session.date === todayKey() ? '<button class="button primary" type="button" data-action="ss-next">חזרה לשיעור של היום ←</button> ' : '') + '<button class="button ' + (session && session.date === todayKey() ? 'secondary' : 'primary') + '" type="button" data-action="new-simulation">סימולציה נוספת</button></div>';
+      '<p><b>המלצה להמשך:</b> ' + esc(recommendation()) + '</p>' + (session && session.date === todayKey() ? '<button class="button primary" type="button" data-action="ss-next">חזרה לשיעור של היום ←</button> ' : '') + '<button class="button ' + (session && session.date === todayKey() ? 'secondary' : 'primary') + '" type="button" data-action="' + (result.practiceSet ? 'hub-back' : 'new-simulation') + '">' + (result.practiceSet ? 'חזרה לתרגול' : fixedDone ? 'לכל הסימולציות' : 'סימולציה נוספת') + '</button></div>';
   }
 
   // ---- Personal study plan, from today to exam day ----
@@ -1828,6 +2342,48 @@
   ];
   var PLAN_PER_Q = {sentence:1.2,restatement:2,reading:3,vocabulary:.4,grammar:1,mixed:1.5};
   var PLAN_SECTION_MIN = {sentence:4,restatement:6,reading:15};
+  var PLAN_DAILY_DRILL = {sentence:6,restatement:4,reading:5,grammar:6};
+
+  function dailyLessons() { return course && Array.isArray(course.daily) ? course.daily : []; }
+
+  // Daily lessons alternate between the authored series (da.., db..) so consecutive days vary.
+  function dailyOrder() {
+    var series = {};
+    dailyLessons().forEach(function (l) { var p = String(l.id).slice(0, 2); (series[p] = series[p] || []).push(l); });
+    var keys = Object.keys(series).sort().reverse(), out = [];
+    for (var k = 0; keys.some(function (s) { return series[s][k]; }); k++) keys.forEach(function (s) { if (series[s][k]) out.push(series[s][k]); });
+    return out;
+  }
+
+  function planIsSimDay(i, sh) {
+    var phase = planPhaseOf(i, sh);
+    return (phase === 1 && (i - sh.found) % 7 === 6) || (phase === 2 && (i - sh.found - sh.build) % 3 === 1) ||
+      (sh.peak === 0 && sh.build === 0 && i === sh.found - 1 && sh.found >= 3);
+  }
+
+  function planHasCoreLesson(i, sh) {
+    var L = PLAN_LESSONS.length;
+    return PLAN_LESSONS.some(function (id, k) { return Math.min(sh.found - 1, Math.floor(k * sh.found / L)) === i; });
+  }
+
+  function planDailyEligible(i, sh) {
+    var phase = planPhaseOf(i, sh);
+    return phase < 3 && !planIsSimDay(i, sh) && (phase > 0 || !planHasCoreLesson(i, sh));
+  }
+
+  // One daily lesson per regular day, in order. Today skips a lesson that was already done on an earlier day.
+  function planDailyLesson(i, sh) {
+    var order = dailyOrder();
+    if (!order.length || !planDailyEligible(i, sh)) return null;
+    var n = 0;
+    for (var j = 0; j < i; j++) if (planDailyEligible(j, sh)) n++;
+    var lesson = order[n % order.length], repeat = n >= order.length;
+    var key = planDate(state.plan.startDate, i), doneAt = state.course.completed[lesson.id];
+    if (!repeat && key === todayKey() && doneAt && !planOnDay(key, doneAt)) {
+      lesson = order.filter(function (l) { return !state.course.completed[l.id]; })[0] || lesson;
+    }
+    return {lesson:lesson, repeat:repeat};
+  }
 
   function planDate(base, n) { var d = new Date(base + 'T12:00:00'); d.setDate(d.getDate() + n); return todayKey(d); }
   function planDiff(a, b) { return Math.round((new Date(b + 'T12:00:00') - new Date(a + 'T12:00:00')) / 86400000); }
@@ -1865,7 +2421,16 @@
     var practice = function (skill, budget) {
       var n = Math.max(skill === 'vocabulary' ? 10 : 3, Math.round(budget / PLAN_PER_Q[skill]));
       if (skill === 'vocabulary') n = Math.min(25, Math.round(n / 5) * 5);
+      var same = tasks.filter(function (t) { return t.kind === 'practice' && t.skill === skill; })[0];
+      if (same) { var extra = Math.round(n * PLAN_PER_Q[skill]); same.n += n; same.min += extra; used += extra; return; }
       add({kind:'practice', skill:skill, n:n, min:Math.round(n * PLAN_PER_Q[skill])});
+    };
+    var addDaily = function () {
+      var daily = planDailyLesson(i, sh);
+      if (!daily) return;
+      add({kind:'lesson', lesson:daily.lesson.id, min:daily.lesson.minutes || 10, daily:true, repeat:daily.repeat});
+      var drill = daily.lesson.drill && daily.lesson.drill.practiceType;
+      if (PLAN_DAILY_DRILL[drill]) add({kind:'practice', skill:drill, n:PLAN_DAILY_DRILL[drill], min:Math.round(PLAN_DAILY_DRILL[drill] * PLAN_PER_Q[drill]), drill:true});
     };
     var words = planNewWords(M);
     if (phase === 3) {
@@ -1881,8 +2446,7 @@
       return {key:key, phase:phase, tasks:tasks, minutes:used};
     }
     // Weekly full simulation in build, every third day in peak; at least one before the exam.
-    var simDay = (phase === 1 && (i - sh.found) % 7 === 6) || (phase === 2 && (i - sh.found - sh.build) % 3 === 1) ||
-      (sh.peak === 0 && sh.build === 0 && i === sh.found - 1 && sh.found >= 3);
+    var simDay = planIsSimDay(i, sh);
     var retest = sh.total >= 28 && i === sh.found + Math.floor(sh.build / 2) && !simDay;
     if (simDay) {
       add({kind:'sim', min:60});
@@ -1891,6 +2455,7 @@
     }
     if (retest) add({kind:'retest', min:45});
     add({kind:'words', n:phase === 2 ? Math.round(words / 2) : words, min:Math.round(M * (phase === 0 ? .25 : phase === 1 ? .2 : .15))});
+    addDaily();
     if (phase === 0) {
       // Lessons spread over the foundation days; an unfinished earlier lesson is carried to today.
       var L = PLAN_LESSONS.length;
@@ -1938,7 +2503,10 @@
     if (manual) return 'manual';
     var on = planOnDay(key);
     var hist = state.history.filter(function (h) { return on(h.at); });
-    if (t.kind === 'lesson') return state.course.completed[t.lesson] ? 'auto' : '';
+    if (t.kind === 'lesson') {
+      var doneAt = state.course.completed[t.lesson];
+      return doneAt && (!t.repeat || on(doneAt)) ? 'auto' : '';
+    }
     if (t.kind === 'words') {
       var rated = Object.keys(state.wordProgress).filter(function (id) { return on(state.wordProgress[id].lastReviewedAt); }).length;
       return rated >= (t.n || 10) ? 'auto' : '';
@@ -1956,7 +2524,7 @@
     var L = t.lesson && lessonById(t.lesson);
     if (t.kind === 'words') return t.light ? ['חזרה על מילים', 'רק המילים שמחכות לחזרה. בלי מילים חדשות.'] :
       [t.n + ' מילים חדשות + החזרות של היום', 'בוחרים את הפירוש הנכון. מילה שטעית בה חוזרת עד שתדע אותה. הרמה שלך: ' + vocabTarget().toFixed(1) + ' מתוך 5.'];
-    if (t.kind === 'lesson') return ['שיעור: ' + (L ? L.title : t.lesson), (t.overdue ? 'נשאר מיום קודם. ' : '') + (L ? L.subtitle : '')];
+    if (t.kind === 'lesson') return [(t.daily ? 'שיעור יומי: ' : 'שיעור: ') + (L ? L.title : t.lesson), (t.overdue ? 'נשאר מיום קודם. ' : '') + (t.repeat ? 'חזרה על שיעור שכבר למדת. ' : '') + (L ? L.subtitle : '')];
     if (t.kind === 'practice') return [t.n + ' שאלות ב' + skillLabel(t.skill), 'ברמה ' + targetDifficulty(t.skill) + ' מתוך 5. קוראים את ההסבר אחרי כל טעות.'];
     if (t.kind === 'review') return [t.n + ' שאלות בתרגול מותאם', 'כולל חזרה על שאלות שטעית בהן.'];
     if (t.kind === 'section') return ['פרק ' + skillLabel(t.section) + ' בזמן אמת', PLAN_SECTION_MIN[t.section] + ' דקות, בלי עצירות. כמו בבחינה.'];
@@ -2329,7 +2897,7 @@
   }
 
   function lessonById(id) {
-    return courseLessons.filter(function (lesson) { return lesson.id === id; })[0] || null;
+    return courseLessons.concat(dailyLessons()).filter(function (lesson) { return lesson.id === id; })[0] || null;
   }
 
   function courseProgress() {
@@ -2375,6 +2943,22 @@
     return '';
   }
 
+  var courseQuery = '';
+  var openModule = '';
+  var COURSE_MODULES = [
+    {id:'basics', title:'מבוא ואסטרטגיה', icon:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg>', color:'teal', core:['exam','time','examday'], skills:['strategy']},
+    {id:'sentence', title:'השלמת משפטים', icon:'<svg viewBox="0 0 24 24"><path d="M3 7h6M15 7h6M3 12h18M3 17h9"/><path d="M10.5 4.5h3M12 4.5v5"/></svg>', color:'violet', core:['sentence','connectors'], skills:['sentence'], types:['sentence']},
+    {id:'restatement', title:'ניסוח מחדש', icon:'<svg viewBox="0 0 24 24"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg>', color:'teal', core:['restatement'], skills:['restatement'], types:['restatement']},
+    {id:'reading', title:'הבנת הנקרא', icon:'<svg viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5zM12 6.5v13"/></svg>', color:'pink', core:['reading'], skills:['reading'], types:['reading']},
+    {id:'vocab', title:'מילים וביטויים', icon:'<svg viewBox="0 0 24 24"><path d="M4 18 7.5 7 11 18M5.2 14.5h4.6M14 7v11h3.5a2.75 2.75 0 0 0 0-5.5H14M14 12.5h3a2.75 2.75 0 0 0 0-5.5h-3"/></svg>', color:'orange', core:['vocabulary','wordparts'], skills:['vocabulary','wordFormation'], types:['wordFormation']},
+    {id:'grammar', title:'דקדוק', icon:'<svg viewBox="0 0 24 24"><path d="M3 18 7.5 6 12 18M4.7 14h5.6M15 12.5a3 3 0 1 1 0 4.5V10"/></svg>', color:'green', core:['grammar'], skills:['grammar'], types:['grammar']},
+    {id:'pilot', title:'פרקים ניסיוניים: האזנה וכתיבה', icon:'<svg viewBox="0 0 24 24"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg>', color:'blue', core:['experimental','writing'], skills:['listening','writing'], types:['listening']}
+  ];
+
+  function moduleLessons(m) {
+    return m.core.map(lessonById).filter(Boolean).concat(dailyOrder().filter(function (l) { return m.skills.indexOf(l.skill) !== -1; }));
+  }
+
   function renderCourse() {
     if (!courseLessons.length) {
       root.innerHTML = '<div class="empty-state">תוכן הקורס לא נטען. רעננו את העמוד.</div>';
@@ -2384,32 +2968,49 @@
     var lesson = activeLessonId ? lessonById(activeLessonId) : null;
     if (!lesson) {
       activeLessonId = '';
-      var groups = [];
-      courseLessons.forEach(function (item) { if (groups.indexOf(item.group) === -1) groups.push(item.group); });
-      var cards = groups.map(function (group) {
-        return '<h3 class="course-group">' + esc(group) + '</h3><div class="lesson-grid">' + courseLessons.filter(function (item) { return item.group === group; }).map(function (item) {
-          var number = courseLessons.indexOf(item) + 1;
-          var done = !!state.course.completed[item.id];
-          return '<button class="lesson-card' + (done ? ' done' : '') + '" type="button" data-action="open-lesson" data-lesson="' + esc(item.id) + '">' +
-            '<span class="lesson-num">' + (done ? '✓' : String(number).padStart(2,'0')) + '</span><span class="lesson-body"><b>' + esc(item.title) + '</b><small>' + esc(item.subtitle) + '</small></span><span class="tag">' + item.minutes + ' דק׳</span></button>';
+      var all = courseLessons.concat(dailyOrder());
+      var nextLesson = all.filter(function (l) { return !state.course.completed[l.id]; })[0];
+      var query = (courseQuery || '').trim().toLowerCase();
+      var lessonRow = function (l) {
+        var done = !!state.course.completed[l.id];
+        return '<li><button class="module-lesson' + (done ? ' done' : '') + '" type="button" data-action="open-lesson" data-lesson="' + esc(l.id) + '"><span class="ml-dot">' + (done ? '✓' : '') + '</span><span><b>' + esc(l.title) + '</b><small>' + esc(l.subtitle || '') + '</small></span><span class="tag">' + (l.minutes || 10) + ' דק׳</span></button></li>';
+      };
+      var body;
+      if (query) {
+        var found = all.filter(function (l) { return (l.title + ' ' + (l.subtitle || '')).toLowerCase().indexOf(query) !== -1; });
+        body = '<section class="panel"><h3>' + found.length + ' שיעורים נמצאו</h3><ul class="module-lessons">' + found.map(lessonRow).join('') + '</ul></section>';
+      } else {
+        body = '<div class="module-grid">' + COURSE_MODULES.map(function (m, mi) {
+          var items = moduleLessons(m), done = items.filter(function (l) { return state.course.completed[l.id]; }).length;
+          var pct = items.length ? Math.round(done / items.length * 100) : 0;
+          var qn = m.types ? content.questions.filter(function (q) { return m.types.indexOf(q.type) !== -1; }).length : 0;
+          var R = 22, C = 2 * Math.PI * R;
+          var ring = '<svg class="mod-ring" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="' + R + '" class="mr-bg"/>' + (pct ? '<circle cx="28" cy="28" r="' + R + '" class="mr-fg" stroke-dasharray="' + (C * pct / 100).toFixed(1) + ' ' + C.toFixed(1) + '"/>' : '') + '</svg>';
+          var complete = done === items.length && items.length;
+          return '<details class="module-card' + (complete ? ' complete' : '') + '"' + (openModule === m.id ? ' open' : '') + ' data-module="' + m.id + '"><summary>' +
+            '<span class="mod-head"><span class="hub-code" dir="ltr">MODULE ' + String(mi + 1).padStart(2, '0') + '</span><span class="hub-ico" aria-hidden="true">' + m.icon + '</span></span>' +
+            '<span class="module-text"><b>' + esc(m.title) + '</b><small>' + items.length + ' שיעורים' + (qn ? ' · ' + qn.toLocaleString('he-IL') + ' שאלות' : '') + '</small></span>' +
+            '<span class="mod-stat"><span class="mod-ring-wrap">' + ring + '<b>' + (complete ? '✓' : pct + '%') + '</b></span><small>' + done + '/' + items.length + '<br>הושלמו</small></span></summary>' +
+            '<ul class="module-lessons">' + items.map(lessonRow).join('') + '</ul></details>';
         }).join('') + '</div>';
-      }).join('');
-      var pct = Math.round((progress.done / progress.total) * 100);
+      }
       var links = (course.officialLinks || []).map(function (link) { return '<li><a href="' + esc(link.url) + '" target="_blank" rel="noopener noreferrer">' + esc(link.label) + '</a></li>'; }).join('');
-      root.innerHTML = '<div class="view-title"><div><h2>קורס אמירנט</h2><p>' + progress.total + ' שיעורים קצרים שמבוססים על ההנחיות הרשמיות של מאל״ו ועל השיטות שמורים ואתרי הכנה ממליצים עליהן. בכל שיעור יש בדיקה עצמית ותרגול מתאים.</p></div><span class="pill">' + progress.done + '/' + progress.total + ' שיעורים</span></div>' +
-        '<section class="panel course-hero"><div class="progress-track"><span style="width:' + pct + '%"></span></div>' +
-        (progress.next ? '<p>השיעור הבא שלך: <b>' + esc(progress.next.title) + '</b></p><button class="button primary" type="button" data-action="open-lesson" data-lesson="' + esc(progress.next.id) + '">להמשיך בקורס ←</button>' :
-          '<p><b>סיימתם את כל השיעורים.</b> עכשיו הכי חשוב לתרגל: סימולציות מלאות ותרגול בתחום החלש.</p><button class="button primary" type="button" data-view="simulation">לסימולציה מלאה</button>') + '</section>' +
-        cards + '<section class="panel"><h3>חומרים רשמיים של מאל״ו</h3><p>מאל״ו מספק שלוש בחינות התנסות בממשק האמיתי (בכרום, במסך Full HD) ומפתחות תשובות. מומלץ לעשות את שלושתן.</p><ul class="result-list">' + links + '</ul>' +
+      var savedCount = Object.keys(state.saved || {}).length;
+      root.innerHTML = '<div class="view-title"><div><h2>כל <span class="hl">תכני הקורס</span></h2><p>' + all.length + ' שיעורים לפי פרקים: יסודות, שיטה לכל סוג שאלה, מילים, דקדוק ופרקים ניסיוניים, עם בדיקה עצמית ותרגול בכל שיעור.</p></div>' +
+        (nextLesson ? '<button class="button primary" type="button" data-action="open-lesson" data-lesson="' + esc(nextLesson.id) + '">המשך ללמוד ←</button>' : '') + '</div>' +
+        '<div class="course-search"><input id="course-search" type="search" placeholder="חיפוש בתכני הקורס" value="' + esc(courseQuery || '') + '" aria-label="חיפוש בתכני הקורס"></div>' +
+        '<div class="course-tools"><button class="hub-chip" type="button" data-action="open-saved">★ השאלות ששמרתי · ' + savedCount + '</button><button class="hub-chip" type="button" data-view="mistakes">טעויות לתחקור</button></div>' +
+        body + '<section class="panel"><h3>חומרים רשמיים של מאל״ו</h3><p>מאל״ו מספק שלוש בחינות התנסות בממשק האמיתי (בכרום, במסך Full HD) ומפתחות תשובות. מומלץ לעשות את שלושתן.</p><ul class="result-list">' + links + '</ul>' +
         '<p class="muted small">המידע עודכן ב־' + esc(formatDate(course.updated)) + '. מאל״ו עשוי לעדכן את מבנה הבחינה, אז לפני הבחינה בדקו באתר הרשמי.</p></section>';
       return;
     }
-    var position = courseLessons.indexOf(lesson);
-    var prev = courseLessons[position - 1];
-    var next = courseLessons[position + 1];
+    var list = courseLessons.indexOf(lesson) !== -1 ? courseLessons : dailyOrder();
+    var position = list.indexOf(lesson);
+    var prev = list[position - 1];
+    var next = list[position + 1];
     var done = !!state.course.completed[lesson.id];
     var sources = (lesson.sources || []).map(function (source) { return '<li><a href="' + esc(source.url) + '" target="_blank" rel="noopener noreferrer">' + esc(source.label) + '</a></li>'; }).join('');
-    root.innerHTML = '<div class="view-title"><div><p class="eyebrow">שיעור ' + (position + 1) + ' מתוך ' + courseLessons.length + ' · ' + esc(lesson.group) + '</p><h2>' + esc(lesson.title) + '</h2><p>' + esc(lesson.subtitle) + ' · כ־' + lesson.minutes + ' דקות</p></div>' +
+    root.innerHTML = '<div class="view-title"><div><p class="eyebrow">' + (list === courseLessons ? 'שיעור ' : 'שיעור יומי ') + (position + 1) + ' מתוך ' + list.length + ' · ' + esc(lesson.group) + '</p><h2>' + esc(lesson.title) + '</h2><p>' + esc(lesson.subtitle) + ' · כ־' + lesson.minutes + ' דקות</p></div>' +
       '<button class="button secondary" type="button" data-action="course-home">לכל השיעורים</button></div>' +
       '<article class="panel lesson">' + lesson.sections.map(function (section,index) { return lessonSectionMarkup(section,lesson,index); }).join('') +
       (sources ? '<details class="lesson-sources"><summary>מקורות</summary><ul>' + sources + '</ul></details>' : '') + '</article>' +
@@ -2472,6 +3073,7 @@
     else if (view === 'plan') renderPlan();
     else if (view === 'session') renderSession();
     else if (view === 'analytics') renderAnalytics();
+    else if (view === 'mistakes') renderMistakes();
   }
 
   function openDashboard() {
@@ -2595,7 +3197,9 @@
     if (action === 'ss-q-next') { session.q = null; renderSession(); return root.scrollIntoView({block:'start'}); }
     if (action === 'ss-manual') { sessionMarkDone(target.dataset.key); touchActivity(); return sessionNext(); }
     if (action === 'ss-lesson-done') {
-      if (!state.course.completed[target.dataset.lesson]) state.course.completed[target.dataset.lesson] = Date.now();
+      var finishedLesson = lessonById(target.dataset.lesson);
+      // Daily lessons can come back in a long plan; finishing again stamps today so the repeat day counts.
+      if (!state.course.completed[target.dataset.lesson] || (finishedLesson && dailyLessons().indexOf(finishedLesson) !== -1)) state.course.completed[target.dataset.lesson] = Date.now();
       touchActivity();
       saveState();
       return sessionNext();
@@ -2627,6 +3231,8 @@
     }
     if (action === 'plan-section' || action === 'plan-sim') {
       if (state.activeSimulation && !window.confirm('כבר יש סימולציה פעילה. להתחיל חדשה במקומה?')) return;
+      var nextFixed = action === 'plan-sim' ? nextFixedSim() : null;
+      if (nextFixed) return startFixedSimulation(nextFixed.id, 'timed');
       renderView('simulation');
       startSimulation('timed', action === 'plan-sim' ? 8 : target.dataset.section, '');
       return root.scrollIntoView({block:'start'});
@@ -2710,7 +3316,137 @@
       window.speechSynthesis.speak(utterance);
       return;
     }
+    if (action === 'vocab-tab') { vocabTab = target.dataset.tab === 'book' ? 'book' : 'cards'; return renderVocabulary(); }
+    if (action === 'book-letter') { book.letter = target.dataset.letter || ''; book.page = 0; return renderBook(); }
+    if (action === 'book-page') {
+      book.page = Math.max(0, book.page + Number(target.dataset.dir || 0));
+      renderBook();
+      return root.scrollIntoView({block:'start'});
+    }
+    if (action === 'dict-rate') {
+      rateWord(target.dataset.word, target.dataset.rating);
+      var row = target.closest('.book-row'), y = row ? row.getBoundingClientRect().top : 0;
+      renderBook();
+      var again = document.querySelector('.book-row [data-word="' + target.dataset.word + '"]');
+      if (again) window.scrollBy(0, again.closest('.book-row').getBoundingClientRect().top - y);
+      return;
+    }
+    if (action === 'book-export') return exportBook();
     if (action === 'start-vocab-quiz') return beginVocabularyQuiz();
+    if (action === 'hub-type') { practiceCfg.type = target.dataset.type; return renderPractice(); }
+    if (action === 'hub-mode') { practiceCfg.mode = target.dataset.value; return renderPractice(); }
+    if (action === 'hub-level') { practiceCfg.level = Number(target.dataset.value) || 0; return renderPractice(); }
+    if (action === 'hub-reveal') { practiceCfg.reveal = target.dataset.value; return renderPractice(); }
+    if (action === 'hub-back') {
+      activePractice = null;
+      stopAudio();
+      renderView('practice');
+      return root.scrollIntoView({block:'start'});
+    }
+    if (action === 'hub-reset') {
+      var rt = practiceTypeById(target.dataset.type);
+      if (!window.confirm('לאפס את ההיסטוריה של ' + rt.he + '? כל השאלות מהסוג הזה יחזרו להיות "חדשות" ויוסרו מרשימת התחקור. הסטטיסטיקה הכללית נשמרת.')) return;
+      state.practiceReset = state.practiceReset || {};
+      state.practiceReset[rt.id] = Date.now();
+      saveState();
+      return renderPractice();
+    }
+    if (action === 'hub-quick') {
+      practiceType = target.dataset.kind === 'challenge' ? 'challenge' : 'mixed';
+      practiceLevel = 0; practiceFormat = ''; practiceTimed = false; practiceMistakeType = '';
+      readingPassageId = ''; activePractice = null; practiceSeen = {};
+      nextPracticeQuestion();
+      return root.scrollIntoView({block:'start'});
+    }
+    if (action === 'hub-start') {
+      var ht = practiceTypeById(practiceCfg.type);
+      if (ht.writing) {
+        var wpanel = document.getElementById('writing-panel');
+        if (wpanel) wpanel.scrollIntoView({block:'start'});
+        var wfield = document.getElementById('writing-draft');
+        if (wfield) wfield.focus();
+        return;
+      }
+      practiceLevel = practiceCfg.mode === 'new' ? practiceCfg.level : 0;
+      practiceTimed = practiceCfg.timed;
+      practiceFormat = ht.format || '';
+      practiceMistakeType = practiceCfg.mode === 'mistakes' ? ht.id : '';
+      practiceType = practiceCfg.mode === 'mistakes' ? 'mistakes' : ht.ptype;
+      readingPassageId = ''; activePractice = null; practiceSeen = {};
+      if (practiceCfg.reveal === 'end') return startPracticeSet(ht);
+      nextPracticeQuestion();
+      return root.scrollIntoView({block:'start'});
+    }
+    if (action === 'save-question') {
+      state.saved = state.saved || {};
+      if (state.saved[target.dataset.qid]) delete state.saved[target.dataset.qid];
+      else state.saved[target.dataset.qid] = Date.now();
+      saveState();
+      target.setAttribute('aria-pressed', String(!!state.saved[target.dataset.qid]));
+      target.textContent = state.saved[target.dataset.qid] ? '★ שמורה' : '☆ שמירה';
+      return;
+    }
+    if (action === 'open-saved') { mistakeFilter = 'saved'; return renderView('mistakes'); }
+    if (action === 'export-progress') {
+      var blob = new Blob([JSON.stringify(state)], {type:'application/json'});
+      var link = document.createElement('a');
+      link.href = URL.createObjectURL(blob);
+      link.download = 'amirnet-progress-' + todayKey() + '.json';
+      document.body.appendChild(link);
+      link.click();
+      setTimeout(function () { URL.revokeObjectURL(link.href); link.remove(); }, 0);
+      return;
+    }
+    if (action === 'import-progress') {
+      var picker = document.getElementById('import-file');
+      if (picker) picker.click();
+      return;
+    }
+    if (action === 'practice-hint') {
+      if (!activePractice || activePractice.answered || activePractice.hinted || !activePractice.question.options) return;
+      var hq = activePractice.question;
+      var wrongIdx = shuffle(hq.options.map(function (o, i) { return i; }).filter(function (i) { return i !== hq.answer; })).slice(0, 2);
+      activePractice.hinted = true;
+      activePractice.out = wrongIdx;
+      if (wrongIdx.indexOf(activePractice.selected) !== -1) activePractice.selected = null;
+      return renderPractice();
+    }
+    if (action === 'mistake-filter') { mistakeFilter = target.dataset.filter || 'all'; mistakeShown = 20; return renderMistakes(); }
+    if (action === 'mistakes-more') { mistakeShown += 20; return renderMistakes(); }
+    if (action === 'practice-mistakes') {
+      practiceType = 'mistakes';
+      readingPassageId = '';
+      activePractice = null;
+      practiceSeen = {};
+      renderView('practice');
+      nextPracticeQuestion();
+      return root.scrollIntoView({block:'start'});
+    }
+    if (action === 'retry-question') {
+      var rq = questionById(target.dataset.qid);
+      if (!rq) return;
+      practiceType = rq.type === 'listening' ? 'listening' : 'mistakes';
+      readingPassageId = '';
+      practiceSeen = {};
+      practiceSeen[rq.id] = true;
+      activePractice = {question:rq, selected:null, answered:false, startedAt:Date.now(), review:true};
+      renderView('practice');
+      return root.scrollIntoView({block:'start'});
+    }
+    if (action === 'review-hard-words') {
+      vocabTab = 'book';
+      book.status = 'hard';
+      book.letter = '';
+      book.page = 0;
+      renderView('vocabulary');
+      return root.scrollIntoView({block:'start'});
+    }
+    if (action === 'sim-fullscreen') {
+      var docEl = document.documentElement;
+      if (document.fullscreenElement) { if (document.exitFullscreen) document.exitFullscreen(); }
+      else if (docEl.requestFullscreen) docEl.requestFullscreen().catch(function () {});
+      return;
+    }
     if (action === 'next-practice') return nextPracticeQuestion();
     if (action === 'submit-practice') return submitPractice();
     if (action === 'play-audio') {
@@ -2764,6 +3500,11 @@
       return startSimulation(mode,sections,experiment);
     }
     if (action === 'advance-simulation') return advanceSimulation(false);
+    if (action === 'start-fixed') {
+      if (state.activeSimulation && !window.confirm('כבר יש סימולציה פעילה. להתחיל את זו במקומה?')) return;
+      var fixedMode = document.getElementById('fixed-mode');
+      return startFixedSimulation(target.dataset.sim, fixedMode ? fixedMode.value : 'timed');
+    }
     if (action === 'sim-next-question' || action === 'sim-previous-question') {
       var active = state.activeSimulation;
       var section = currentSimulationSection();
@@ -2882,6 +3623,25 @@
       if (navButton) navButton.setAttribute('aria-pressed',String(!!field.value.trim()));
       return;
     }
+    if (field.id === 'course-search') {
+      courseQuery = field.value;
+      var pos = field.selectionStart;
+      renderCourse();
+      var cs = document.getElementById('course-search');
+      cs.focus();
+      cs.setSelectionRange(pos, pos);
+      return;
+    }
+    if (field.id === 'book-search') {
+      book.query = field.value;
+      book.page = 0;
+      var caret = field.selectionStart;
+      renderBook();
+      var box = document.getElementById('book-search');
+      box.focus();
+      box.setSelectionRange(caret, caret);
+      return;
+    }
     if (field.id === 'wiktionary-search') {
       renderWiktionaryResults(field.value);
       return;
@@ -2908,6 +3668,30 @@
       document.getElementById('sim-experiment-select').hidden = !isFull || document.getElementById('sim-sections').value === '7';
     } else if (field.id === 'sim-sections') {
       document.getElementById('sim-experiment-select').hidden = field.value === '7' || document.getElementById('sim-kind').value === 'section';
+    } else if (field.id === 'hub-timed') {
+      practiceCfg.timed = field.checked;
+      return renderPractice();
+    } else if (field.id === 'import-file' && field.files && field.files[0]) {
+      var reader = new FileReader();
+      reader.onload = function () {
+        try {
+          var data = JSON.parse(reader.result);
+          if (!data || data.schema !== defaults.schema || !Array.isArray(data.history)) throw new Error('bad file');
+          if (!window.confirm('לייבא את ההתקדמות מהקובץ? ההתקדמות הנוכחית במכשיר הזה תוחלף.')) return;
+          data.savedAt = Date.now();
+          localStorage.setItem(storageKey, JSON.stringify(data));
+          try { window.dispatchEvent(new CustomEvent('uriq:save')); } catch (e) {}
+          location.reload();
+        } catch (error) {
+          showNotice('הקובץ לא נראה כמו גיבוי התקדמות של סביבת האנגלית.');
+        }
+      };
+      reader.readAsText(field.files[0]);
+      return;
+    } else if (field.id === 'book-level' || field.id === 'book-status') {
+      book[field.id === 'book-level' ? 'level' : 'status'] = field.value;
+      book.page = 0;
+      return renderBook();
     } else if (field.id === 'vocab-unit') vocabFilters.unit = field.value;
     else if (field.id === 'vocab-part') vocabFilters.part = field.value;
     else if (field.id === 'vocab-difficulty') vocabFilters.difficulty = field.value;

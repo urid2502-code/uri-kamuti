@@ -1,0 +1,622 @@
+{
+  "passages": [
+    {
+      "id": "pd1",
+      "title": "The Box That Changed Shipping",
+      "topic": "מכולות",
+      "difficulty": 2,
+      "text": "Before the middle of the twentieth century, loading a cargo ship was slow and expensive work. Goods arrived in sacks, barrels and crates of every size, and teams of dockworkers carried them onto the ship one piece at a time. A single ship could spend a week or more in port, and some of the cargo was often damaged or stolen along the way.\n\nIn 1956, an American trucking businessman named Malcom McLean tried a different idea. Instead of unloading his trucks and handling each item separately, he asked a simple question: why not lift the entire box from the truck and put it straight onto the ship? That year, an old tanker called the Ideal X sailed from New Jersey to Texas carrying fifty-eight metal containers. At the other end, the containers were lifted onto trucks and driven away without ever being opened.\n\nThe idea sounds simple, but it took years to spread. Ports had to build huge cranes and large open areas for storing the boxes, and companies had to agree on standard sizes so that a container from one country would fit on ships, trains and trucks in another. Many dockworkers also lost their jobs, because machines now did much of the work.\n\nOnce these problems were solved, however, the results were dramatic. Loading costs fell sharply, ships spent hours rather than days in port, and theft became much less common because the goods stayed locked inside. Today, most of the things people buy have spent part of their journey inside one of these ordinary-looking steel boxes."
+    },
+    {
+      "id": "pd2",
+      "title": "From a Burr to a Fastener",
+      "topic": "המצאות",
+      "difficulty": 2,
+      "text": "One day in the 1940s, a Swiss engineer named George de Mestral returned from a mountain walk with his dog and noticed that his trousers and the dog's fur were covered with burrs, small seed heads. Most people would simply have pulled them off and forgotten about them. De Mestral, however, wanted to know why they held on so tightly. It was this curiosity that led to one of the most familiar inventions of the twentieth century.\n\nWhen he looked at a burr under a microscope, he saw that it was covered with hundreds of tiny hooks. These hooks caught easily on anything with loops, such as threads of cloth or animal hair. In nature, this helps the plant spread its seeds, which are carried far away by passing animals. De Mestral realized that the same idea could be used to join two pieces of material: one side with hooks, the other with loops.\n\nThis idea was not easy to turn into a product. The weavers he asked for help were doubtful, and early versions made of cotton wore out quickly. After years of experiments, he found that nylon made strong hooks and loops that lasted for thousands of uses. He called his invention Velcro, combining the French words velours (velvet) and crochet (hook).\n\nAt first, the fashion world was not impressed, since many people thought the fastener looked cheap. Its popularity grew when it proved useful in situations where buttons and zips were awkward, for example for astronauts who had to handle equipment while wearing thick gloves. Today it is found on shoes, bags and medical equipment."
+    },
+    {
+      "id": "pd3",
+      "title": "A Cable Across the Atlantic",
+      "topic": "תקשורת",
+      "difficulty": 3,
+      "text": "For most of human history, news could travel no faster than the ship or horse that carried it. In the mid-nineteenth century, a message from London to New York still took around ten days to arrive. The electric telegraph had already transformed communication on land, but the Atlantic Ocean seemed an impossible barrier, until a group of investors led by the American businessman Cyrus Field decided to lay a cable across its floor.\n\nThe first serious attempt, in 1858, ended in a famous but short-lived triumph. After several failures, ships managed to connect Ireland and Newfoundland, and celebrations broke out on both sides of the ocean. Yet the signal was so weak that a short greeting from Queen Victoria to the American president took many hours to transmit. Within a few weeks the cable stopped working altogether, partly, it is believed, because an engineer had applied too much voltage in an effort to push messages through faster.\n\nThe failure taught valuable lessons. The physicist William Thomson, later Lord Kelvin, had argued that a long underwater cable behaves differently from a wire on land: the signal spreads out and blurs as it travels, so stronger currents do not solve the problem. Instead, he designed extremely sensitive instruments that could detect very faint signals. Engineers also improved the cable itself, making it thicker and better insulated.\n\nIn 1866, the enormous steamship Great Eastern, the only vessel large enough to carry the entire cable, finally laid a line that worked reliably. Messages that had once needed days now crossed the ocean in minutes. Merchants, governments and newspapers quickly came to depend on the connection, and within a few decades cables linked most of the world's continents."
+    },
+    {
+      "id": "pd4",
+      "title": "How the Railway Set the Clock",
+      "topic": "תחבורה",
+      "difficulty": 3,
+      "text": "Until the nineteenth century, almost every town kept its own time. Clocks were set by the sun, so noon was the moment when the sun stood highest in the sky. Because the sun appears to move from east to west, noon in a town to the east arrived a few minutes earlier than in a town to the west. For people who travelled by horse, these small differences hardly mattered.\n\nThe railway changed this. A train could cover in a few hours a distance that crossed many different local times, and timetables became confusing. Railway companies sometimes printed tables listing dozens of local times, and passengers could easily miss a connection. More seriously, when trains in opposite directions shared a single track, a mistake about the time could lead to accidents.\n\nThe solution was to agree on a common time over large areas. In Britain, railway companies gradually adopted London time during the 1840s, and most towns soon followed. In North America, where distances were far greater, the railways introduced a system of time zones in 1883, each one hour apart from the next. On the day of the change, clocks in many places were adjusted, and some cities experienced noon twice. A year later, an international conference chose the line passing through Greenwich, near London, as the reference point for counting time zones around the world.\n\nNot everyone welcomed the new arrangement. Some people complained that \"railroad time\" had been imposed by private companies, and a few towns continued to use local time for years. Yet the advantages proved too great to resist. Today we take it for granted that clocks across a region show the same hour, rarely remembering that this agreement was created largely to keep trains running on schedule."
+    },
+    {
+      "id": "pd5",
+      "title": "The Crowded Sky: The Problem of Space Debris",
+      "topic": "חלל",
+      "difficulty": 4,
+      "text": "When the first artificial satellite was launched in 1957, space seemed limitless. Since then, however, thousands of satellites have been sent into orbit, and many of them have remained there long after they stopped working. Together with spent rocket stages and fragments from explosions and collisions, they form a growing cloud of debris circling the Earth. Most of it is concentrated in low Earth orbit, the same region used by many communication and observation satellites, as well as by crewed space stations.\n\nThe danger lies less in the size of these objects than in their speed. In low orbit, debris travels at roughly seven to eight kilometres per second, so even a fragment the size of a marble can strike with the force of a small explosion. Larger pieces can be tracked from the ground, allowing operators to steer valuable spacecraft out of the way; the International Space Station has had to perform such manoeuvres on a number of occasions. The vast majority of fragments, however, are too small to follow yet large enough to cause serious harm.\n\nIn 1978, the NASA scientist Donald Kessler warned of a more alarming possibility. If the density of objects in a particular orbit became high enough, he argued, collisions would generate fragments that caused further collisions, setting off a chain reaction that might continue even if no new satellites were ever launched. Such a cascade could eventually render certain orbits unusable for generations. For years this scenario remained largely theoretical, but the accidental collision of two satellites in 2009, which produced well over a thousand trackable pieces of debris, lent it new credibility.\n\nResponses have so far focused mainly on prevention. Many space agencies now expect operators to remove satellites from crowded orbits within a set period after their missions end, either by lowering them so that they burn up in the atmosphere or by moving them to little-used \"graveyard\" orbits. More ambitious proposals involve actively capturing old satellites with nets, harpoons or robotic arms, and several of these techniques have been tested in small demonstrations. Whether such methods can be made affordable on a large scale, though, remains an open question."
+    },
+    {
+      "id": "pd6",
+      "title": "QWERTY: A Famous Story Reconsidered",
+      "topic": "טכנולוגיה",
+      "difficulty": 4,
+      "text": "Look at the top row of letters on almost any English keyboard and you will find the sequence Q-W-E-R-T-Y. The layout dates back to the typewriters of the 1870s, and a popular story explains its odd arrangement: early machines tended to jam when neighbouring keys were struck in quick succession, so their designers supposedly scattered common letter pairs across the keyboard. According to this account, the layout was meant to slow typists down, and yet it has survived into an age of computers that cannot jam at all.\n\nIn the 1980s, the economist Paul David turned this story into a celebrated example of what is known as \"path dependence.\" Once a technology becomes widely adopted, he argued, the costs of switching, such as retraining millions of typists and replacing equipment, can lock society into it, even when a better alternative exists. That alternative, in David's account, was the layout patented by August Dvorak in the 1930s, which placed the most frequently used letters on the middle row and was said to allow much faster typing.\n\nSome years later, however, two other economists, Stan Liebowitz and Stephen Margolis, challenged the tale. Examining the studies that had been cited in Dvorak's favour, they found that several were poorly controlled and that some had been conducted by Dvorak himself, hardly a neutral party. More careful comparisons, they noted, found at most a modest advantage for his design. If the gain was small, then the survival of QWERTY might reflect not a failure of the market but a reasonable judgement that switching was simply not worth the effort.\n\nThe debate matters because the keyboard has often been used as evidence that markets can get \"stuck\" with inferior technologies. The critics do not deny that lock-in can occur; their point is that this particular example may be far weaker than its fame suggests. Perhaps the most useful lesson of the QWERTY story, then, is a methodological one: a compelling anecdote should not be mistaken for proof, however often it is repeated."
+    },
+    {
+      "id": "pd7",
+      "title": "Graphene: Between Breakthrough and Hype",
+      "topic": "חומרים",
+      "difficulty": 5,
+      "text": "For much of the twentieth century, many physicists doubted that a material only one atom thick could exist in a stable, free-standing form. Theoretical arguments suggested that such a sheet would be inherently unstable, liable to crumple or curl up. It was therefore with some astonishment that the scientific community greeted the announcement, in 2004, that two researchers at the University of Manchester, Andre Geim and Konstantin Novoselov, had isolated graphene, a single layer of carbon atoms arranged in a hexagonal lattice, by repeatedly peeling flakes of graphite with ordinary adhesive tape. The disarmingly low-tech method belied the significance of the result, which earned the pair the Nobel Prize in Physics in 2010.\n\nThe properties subsequently measured seemed almost extravagant. Graphene proved to be among the strongest materials ever tested relative to its thickness, while conducting electricity and heat exceptionally well and remaining nearly transparent. Such a combination prompted a wave of predictions: flexible touchscreens, ultrafast transistors, featherweight composites and batteries that would recharge in minutes. Funding agencies and investors responded accordingly, and the number of publications and patents mentioning the material multiplied at a remarkable rate.\n\nTwo decades on, the reality appears considerably more modest. Part of the difficulty is intrinsic. Unlike silicon, graphene lacks a so-called band gap, which means that a transistor made from it cannot readily be switched fully off, a serious drawback for digital electronics, which depend on an unambiguous distinction between \"on\" and \"off.\" Other obstacles are industrial: producing large, defect-free sheets consistently and cheaply has proved stubbornly difficult, and products marketed as graphene have sometimes turned out, on analysis, to consist largely of considerably thicker graphite flakes.\n\nIt would nonetheless be premature to dismiss graphene as a mere bubble. Many transformative materials have required decades to migrate from laboratory to market; aluminium, for instance, was once so difficult to extract that it was regarded as a precious metal, until an inexpensive industrial process was devised. Graphene is already employed, albeit in modest quantities, to reinforce composites and coatings, and research on related two-dimensional materials has opened lines of inquiry that its discoverers could scarcely have anticipated. Its trajectory may ultimately reveal less about the material itself than about a persistent tendency to conflate scientific breakthroughs with imminent commercial revolutions."
+    },
+    {
+      "id": "pd8",
+      "title": "The Ironies of Automation",
+      "topic": "הנדסה",
+      "difficulty": 5,
+      "text": "It is commonly assumed that automating a task eliminates the possibility of human error, since a fallible operator is replaced by a dependable machine. In an influential paper published in 1983, the psychologist Lisanne Bainbridge argued that this reasoning conceals a series of \"ironies.\" The designer who automates a process, she observed, typically leaves to the human operator precisely those tasks that could not be automated, and these tend to be the rarest, least predictable and most demanding of all.\n\nThe first irony concerns monitoring. Once a system runs itself, the operator's role shifts from active control to passive supervision, yet decades of research on vigilance indicate that people are poorly suited to watching for events that seldom occur. Attention tends to drift within a surprisingly short time, so that a warning sign may pass unnoticed precisely because the system has been so reliable. The more dependable the automation, paradoxically, the less prepared its supervisor may be to detect its failures.\n\nA second irony concerns skill. Expertise is maintained largely through practice, but automation deprives operators of the very practice that would keep their abilities sharp. When an unusual situation finally forces the human to take over, he or she must perform a difficult manual task, often under severe time pressure, with skills that may have quietly deteriorated through disuse. Aviation offers a frequently cited illustration: as autopilots have grown more capable, some specialists have voiced concern that pilots receive too few opportunities to fly by hand, and training authorities in several countries have encouraged airlines to provide such practice deliberately.\n\nThese concerns have acquired fresh relevance with the development of partially automated cars, which may drive themselves under favourable conditions but expect a human to intervene when they encounter situations beyond their capabilities. Critics contend that such systems demand precisely the kind of abrupt handover that Bainbridge identified as especially hazardous, since a driver who has been disengaged for many minutes can hardly be expected to regain full awareness within seconds. None of this implies that automation should be abandoned; its benefits in many domains are well documented. Rather, the lesson is that the human component cannot be treated as an afterthought: systems must be designed so that people remain meaningfully engaged, rather than merely present."
+    }
+  ],
+  "questions": [
+    {
+      "id": "rd3001", "skill": "reading", "type": "reading", "difficulty": 2, "passageId": "pd1", "qtype": "main-idea",
+      "prompt": "The passage mainly deals with -",
+      "options": [
+        "the history of the American trucking industry",
+        "how a simple change in handling cargo transformed shipping",
+        "the difficult working conditions of dockworkers",
+        "the reasons cargo ships became larger after 1956"
+      ],
+      "answer": 1,
+      "explanation": "הקטע מתאר את הבעיה בטעינת סחורות (פסקה 1), את הרעיון של McLean להעביר \"the entire box\" (פסקה 2), את הקשיים בהפצתו (פסקה 3) ואת התוצאות \"dramatic\" (פסקה 4). לכן התשובה הנכונה היא (2). אפשרות (3) מפתה, אך הפועלים נזכרים רק בקצרה בפסקאות 1 ו-3 ואינם הנושא המרכזי. אפשרות (1) שגויה, כי McLean הוא בעל חברת משאיות, אך הקטע אינו עוסק בתעשיית המשאיות.",
+      "terms": ["container", "cargo", "dockworkers"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3002", "skill": "reading", "type": "reading", "difficulty": 2, "passageId": "pd1", "qtype": "detail",
+      "prompt": "According to paragraph 2, when the Ideal X reached Texas, the containers -",
+      "options": [
+        "were moved onto trucks without being unpacked",
+        "were opened so that the goods could be checked",
+        "were loaded onto another ship",
+        "were returned empty to New Jersey"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 2 נאמר: \"the containers were lifted onto trucks and driven away without ever being opened\". לכן התשובה הנכונה היא (1). אפשרות (2) מפתה, משום שבשיטה הישנה טיפלו בכל פריט בנפרד, אך הקטע מדגיש שהמכולות לא נפתחו כלל. אפשרויות (3) ו-(4) אינן מוזכרות בקטע.",
+      "terms": ["unpacked", "lifted", "driven away"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3003", "skill": "reading", "type": "reading", "difficulty": 2, "passageId": "pd1", "qtype": "vocabulary",
+      "prompt": "In paragraph 3, the word \"standard\" (\"agree on standard sizes\") is closest in meaning to -",
+      "options": [
+        "very large",
+        "high-quality",
+        "fixed and shared by all",
+        "easy to change"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 3 נאמר שהחברות היו צריכות להסכים על \"standard sizes\" כדי שמכולה ממדינה אחת \"would fit on ships, trains and trucks in another\" – כלומר גדלים אחידים ומוסכמים על כולם. לכן התשובה הנכונה היא (3). אפשרות (2) מפתה, כי standard יכול להתקשר לרמת איכות, אך בהקשר זה המטרה היא התאמה בין מדינות ולא איכות. אפשרות (4) הפוכה למשמעות.",
+      "terms": ["standard", "agree on", "fit"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3004", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pd1", "qtype": "except",
+      "prompt": "Paragraph 3 mentions all of the following as difficulties connected with the spread of containers EXCEPT -",
+      "options": [
+        "the need to build large cranes at ports",
+        "the need for companies to agree on box sizes",
+        "the loss of jobs among dockworkers",
+        "the high cost of producing steel boxes"
+      ],
+      "answer": 3,
+      "explanation": "פסקה 3 מזכירה את הצורך ב-\"huge cranes\", את הצורך \"to agree on standard sizes\" ואת העובדה ש-\"Many dockworkers also lost their jobs\". עלות ייצור הקופסאות אינה מוזכרת, ולכן התשובה הנכונה היא (4). אפשרות (3) מפתה, כי אובדן משרות נשמע כתוצאה ולא כקושי, אך הוא מוצג בפסקה כחלק מהמחיר של השינוי.",
+      "terms": ["cranes", "standard sizes", "lost their jobs"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3005", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pd1", "qtype": "inference",
+      "prompt": "It can be inferred from paragraphs 1 and 4 that, before containers were used, theft at ports was more common because -",
+      "options": [
+        "the goods were handled openly by many people",
+        "ships spent less time in port",
+        "ports were smaller and harder to guard",
+        "the goods were too heavy to lock away"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 1 מתואר כיצד פועלים רבים נשאו את הסחורה \"one piece at a time\", ובפסקה 4 נאמר שהגניבות פחתו \"because the goods stayed locked inside\". מכאן ניתן להסיק שבעבר הסחורה הייתה חשופה לידיים רבות, ולכן התשובה הנכונה היא (1). אפשרות (2) מפתה, אך היא הפוכה לקטע: לפני המכולות אוניות שהו בנמל זמן רב יותר (\"a week or more\"). אפשרות (3) אינה נזכרת כלל.",
+      "terms": ["theft", "locked inside", "one piece at a time"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3006", "skill": "reading", "type": "reading", "difficulty": 2, "passageId": "pd2", "qtype": "title",
+      "prompt": "Which of the following is the most suitable title for the passage?",
+      "options": [
+        "How Plants Spread Their Seeds",
+        "Why Fashion Designers Reject New Materials",
+        "The Life of a Swiss Engineer",
+        "From a Walk in the Mountains to a Worldwide Invention"
+      ],
+      "answer": 3,
+      "explanation": "הקטע עוקב אחר המצאת ה-Velcro: מהטיול שבו נדבקו הזרעים (פסקה 1), דרך הבדיקה במיקרוסקופ והניסויים (פסקאות 2-3) ועד לשימוש הנרחב בו היום (\"Today it is found on shoes, bags and medical equipment\"). לכן התשובה הנכונה היא (4). אפשרות (1) מפתה, אך הפצת הזרעים מוזכרת בפסקה 2 רק כהסבר לאופן שבו הקרסים עובדים. אפשרות (3) רחבה מדי, כי הקטע אינו מתאר את חייו של המהנדס אלא המצאה אחת.",
+      "terms": ["burrs", "invention", "Velcro"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3007", "skill": "reading", "type": "reading", "difficulty": 2, "passageId": "pd2", "qtype": "detail",
+      "prompt": "According to paragraph 2, burrs stick to cloth and fur because -",
+      "options": [
+        "they are covered with a sticky liquid",
+        "their tiny hooks catch on loops",
+        "they are attracted by body heat",
+        "they are lighter than other seeds"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 2 נאמר שהזרע \"was covered with hundreds of tiny hooks\" וש-\"These hooks caught easily on anything with loops\". לכן התשובה הנכונה היא (2). אפשרות (1) מפתה, כי היא נשמעת כהסבר טבעי להיצמדות, אך הקטע אינו מזכיר נוזל דביק כלל. אפשרויות (3) ו-(4) אינן נזכרות בקטע.",
+      "terms": ["hooks", "loops", "microscope"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3008", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pd2", "qtype": "purpose",
+      "prompt": "The example of astronauts in paragraph 4 is given in order to ____ .",
+      "options": [
+        "show a situation in which the fastener was especially practical",
+        "prove that the invention was first designed for space travel",
+        "explain why the fashion world liked the product",
+        "suggest that the fastener was too expensive for ordinary people"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 4 נאמר שהפופולריות של ההמצאה גדלה \"when it proved useful in situations where buttons and zips were awkward\", והאסטרונאוטים עם הכפפות העבות מובאים כדוגמה לכך. לכן התשובה הנכונה היא (1). אפשרות (2) מפתה, אך לפי הקטע ההמצאה נוצרה בעקבות טיול בהרים בשנות ה-40, ולא לצורכי חלל. אפשרות (3) סותרת את הנאמר: \"the fashion world was not impressed\".",
+      "terms": ["awkward", "astronauts", "thick gloves"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3009", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pd2", "qtype": "attitude",
+      "prompt": "The author's attitude toward de Mestral's behaviour in paragraph 1 can best be described as -",
+      "options": [
+        "critical",
+        "indifferent",
+        "appreciative",
+        "amused"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 1 הכותב מנגיד את דה מסטרל ל-\"Most people\" שהיו פשוט מסירים את הזרעים, ומסכם: \"It was this curiosity that led to one of the most familiar inventions\". הכותב מציג את הסקרנות כתכונה חיובית שהובילה להישג, ולכן התשובה הנכונה היא (3). אפשרות (4) מפתה, כי הסיפור על הכלב והמכנסיים נשמע משעשע, אך הכותב אינו לועג לדה מסטרל אלא מעריך את סקרנותו.",
+      "terms": ["curiosity", "attitude", "appreciative"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3010", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pd2", "qtype": "inference",
+      "prompt": "Which of the following can be inferred from paragraphs 2 and 3?",
+      "options": [
+        "De Mestral's first cotton version was immediately successful.",
+        "De Mestral's invention copied a method that a plant uses in nature.",
+        "Burrs can stick only to animal hair, not to cloth.",
+        "The weavers agreed at once that the idea would work."
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 2 נאמר שהקרסים עוזרים לצמח להפיץ את זרעיו, ושדה מסטרל הבין \"the same idea could be used to join two pieces of material\" – כלומר ההמצאה מעתיקה פתרון מהטבע. לכן התשובה הנכונה היא (2). אפשרות (1) מפתה, אך בפסקה 3 נאמר שגרסאות הכותנה \"wore out quickly\". אפשרות (4) סותרת את הנאמר שהאורגים \"were doubtful\".",
+      "terms": ["the same idea", "nature", "doubtful"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3011", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pd3", "qtype": "main-idea",
+      "prompt": "The main purpose of the passage is to describe ____ .",
+      "options": [
+        "why the telegraph was more important than newspapers",
+        "the scientific career of William Thomson",
+        "how a lasting communication link across the Atlantic was finally achieved",
+        "the growth of trade between Britain and America"
+      ],
+      "answer": 2,
+      "explanation": "הקטע מתאר את הניסיון הכושל ב-1858 (פסקה 2), את הלקחים שהופקו (פסקה 3) ואת ההצלחה ב-1866, כאשר הונח כבל \"that worked reliably\" (פסקה 4). לכן התשובה הנכונה היא (3). אפשרות (2) מפתה, כי Thomson ממלא תפקיד חשוב בפסקה 3, אך הוא רק חלק מהסיפור ולא נושאו המרכזי. אפשרות (4) אינה נדונה, והסוחרים נזכרים רק בקצרה בסוף.",
+      "terms": ["telegraph", "cable", "reliably"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3012", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pd3", "qtype": "detail",
+      "prompt": "According to paragraph 2, the cable laid in 1858 -",
+      "options": [
+        "carried messages faster than any cable laid later",
+        "was laid successfully on the first attempt",
+        "connected London directly with New York",
+        "worked only for a short time"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 2 הכבל מתואר כ-\"short-lived triumph\" ונאמר: \"Within a few weeks the cable stopped working altogether\". לכן התשובה הנכונה היא (4). אפשרות (2) מפתה, כי הכבל אכן חיבר בין היבשות, אך זה קרה רק \"After several failures\". אפשרות (3) שגויה, כי הכבל חיבר את אירלנד וניופאונדלנד.",
+      "terms": ["short-lived", "triumph", "stopped working"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3013", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pd3", "qtype": "reference",
+      "prompt": "In paragraph 3, the word \"it\" in \"the signal spreads out and blurs as it travels\" refers to -",
+      "options": [
+        "the cable",
+        "the signal",
+        "the wire on land",
+        "the current"
+      ],
+      "answer": 1,
+      "explanation": "במשפט בפסקה 3 נאמר \"the signal spreads out and blurs as it travels\" – מה שמתפזר ומיטשטש בזמן שהוא נע הוא האות עצמו, ולכן \"it\" מתייחס ל-signal, והתשובה הנכונה היא (2). אפשרות (1) מפתה, כי ה-cable מוזכר ממש לפני כן, אך הכבל אינו \"נע\"; הוא מונח על קרקעית הים. אפשרות (4) מופיעה רק אחרי המילה it, בחלק אחר של המשפט.",
+      "terms": ["signal", "blurs", "reference"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3014", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pd3", "qtype": "inference",
+      "prompt": "It can be inferred from paragraphs 2 and 3 that Thomson would probably have viewed the use of high voltage on the 1858 cable as -",
+      "options": [
+        "based on a misunderstanding of how long underwater cables behave",
+        "a sensible way to make messages travel faster",
+        "necessary because sensitive instruments did not yet exist",
+        "less harmful than the poor insulation of the cable"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 2 נאמר שהמהנדס הגביר את המתח \"in an effort to push messages through faster\", ובפסקה 3 Thomson טוען שבכבל תת-ימי \"stronger currents do not solve the problem\". מכאן שלדעתו הפעולה נבעה מהבנה שגויה של אופן פעולת הכבל, ולכן התשובה הנכונה היא (1). אפשרות (2) מפתה, כי זו אכן הייתה כוונת המהנדס, אך היא הפוכה לעמדתו של Thomson. אפשרות (4) אינה נתמכת בקטע, שאינו משווה בין שני הגורמים.",
+      "terms": ["voltage", "stronger currents", "faint signals"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3015", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pd3", "qtype": "detail",
+      "prompt": "According to paragraph 4, the Great Eastern was used to lay the 1866 cable because -",
+      "options": [
+        "it was the fastest steamship of its time",
+        "it had carried the 1858 cable as well",
+        "it was the only ship big enough to carry the whole cable",
+        "it was owned by the newspapers that needed the connection"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 4 ה-Great Eastern מתוארת כ-\"the only vessel large enough to carry the entire cable\". לכן התשובה הנכונה היא (3). אפשרות (1) מפתה, משום שמדובר באונייה מרשימה ובחידוש טכנולוגי, אך הקטע מדגיש את גודלה ולא את מהירותה. אפשרויות (2) ו-(4) אינן מוזכרות בקטע.",
+      "terms": ["vessel", "entire", "steamship"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3016", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pd4", "qtype": "main-idea",
+      "prompt": "Which of the following best expresses the main idea of the passage?",
+      "options": [
+        "The needs of the railways led to the creation of shared standard time.",
+        "Local solar time was more accurate than standard time.",
+        "Railway accidents in the nineteenth century were mostly caused by poor tracks.",
+        "Britain and North America disagreed about how to measure time."
+      ],
+      "answer": 0,
+      "explanation": "הקטע מסביר כיצד הרכבת יצרה בלבול בין זמנים מקומיים (פסקה 2) והובילה לאימוץ זמן משותף (פסקה 3), ומסכם שההסכמה נוצרה \"largely to keep trains running on schedule\" (פסקה 4). לכן התשובה הנכונה היא (1). אפשרות (3) מפתה, כי תאונות מוזכרות בפסקה 2, אך שם הן נובעות מ-\"a mistake about the time\" ולא ממסילות גרועות. אפשרות (4) שגויה, כי שתי המדינות פשוט פתרו את הבעיה בדרכים שונות בשל הבדלי המרחקים.",
+      "terms": ["standard time", "local time", "on schedule"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3017", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pd4", "qtype": "detail",
+      "prompt": "According to paragraph 1, compared with a town further west, noon in a town further east -",
+      "options": [
+        "arrived at exactly the same moment",
+        "arrived a few hours later",
+        "was not measured by the sun",
+        "arrived a few minutes earlier"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 1 נאמר: \"noon in a town to the east arrived a few minutes earlier than in a town to the west\". לכן התשובה הנכונה היא (4). אפשרות (2) מפתה, כי היא מבלבלת את הכיוון ומגזימה בגודל ההפרש; הקטע מדבר על דקות ספורות ועל הקדמה, לא על איחור של שעות. אפשרות (3) סותרת את הנאמר: \"Clocks were set by the sun\".",
+      "terms": ["noon", "east", "earlier"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3018", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pd4", "qtype": "purpose",
+      "prompt": "The author mentions trains that \"shared a single track\" (paragraph 2) in order to ____ .",
+      "options": [
+        "explain why passengers often missed their connections",
+        "describe how railway timetables were printed",
+        "show that confusion about time could be dangerous, not only inconvenient",
+        "argue that railway companies should have built more tracks"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 2 הכותב מזכיר תחילה בעיות של אי-נוחות (לוחות זמנים מבלבלים, החמצת רכבות), ואז עובר לבעיה חמורה יותר: \"More seriously... a mistake about the time could lead to accidents\". לכן התשובה הנכונה היא (3). אפשרות (1) מפתה, כי החמצת קשרים מוזכרת באותה פסקה, אך היא מופיעה לפני הדוגמה של המסילה הבודדת ושייכת לבעיית אי-הנוחות. אפשרות (4) אינה נטענת בקטע.",
+      "terms": ["single track", "more seriously", "accidents"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3019", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pd4", "qtype": "vocabulary",
+      "prompt": "In paragraph 4, the word \"imposed\" (\"had been imposed by private companies\") is closest in meaning to -",
+      "options": [
+        "suggested politely",
+        "forced on people",
+        "explained clearly",
+        "paid for"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 4 נאמר ש-\"Not everyone welcomed the new arrangement\" ושאנשים \"complained\" שהזמן החדש \"had been imposed by private companies\". התלונה מראה שהשינוי נכפה עליהם ללא הסכמתם, ולכן התשובה הנכונה היא (2). אפשרות (1) מפתה, כי היא מתארת פעולה של חברות כלפי הציבור, אך הצעה מנומסת אינה מתיישבת עם התלונות ועם העובדה שעיירות סירבו.",
+      "terms": ["imposed", "complained", "welcomed"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3020", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pd4", "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 3 that North American railways used several time zones rather than one common time because -",
+      "options": [
+        "Britain had refused to share London time with them",
+        "the railways wanted noon to occur twice every day",
+        "they did not trust clocks that were set by the sun",
+        "a single time would not suit such a wide area"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 3 נאמר שבבריטניה אומץ זמן אחד (London time), ואילו בצפון אמריקה, \"where distances were far greater\", הונהגו כמה אזורי זמן. מכאן ניתן להסיק שזמן אחיד אחד לא היה מתאים לשטח כה רחב, ולכן התשובה הנכונה היא (4). אפשרות (2) מפתה, כי \"noon twice\" מוזכר בפסקה, אך זו הייתה תוצאה חד-פעמית של יום המעבר, לא מטרה. אפשרות (1) אינה מוזכרת כלל.",
+      "terms": ["time zones", "distances", "far greater"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3021", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pd5", "qtype": "main-idea",
+      "prompt": "The passage is mainly concerned with -",
+      "options": [
+        "the history of the first artificial satellites",
+        "the growing problem of debris in orbit and ways of dealing with it",
+        "the design of the International Space Station",
+        "a comparison between crewed and uncrewed space missions"
+      ],
+      "answer": 1,
+      "explanation": "הקטע מתאר את היווצרות ענן הפסולת (פסקה 1), את הסכנה שבה (פסקה 2), את תרחיש שרשרת ההתנגשויות (פסקה 3) ואת התגובות האפשריות: \"Responses have so far focused mainly on prevention\" (פסקה 4). לכן התשובה הנכונה היא (2). אפשרות (1) מפתה, כי הקטע נפתח בשיגור הלוויין הראשון ב-1957, אך זו רק נקודת פתיחה. אפשרות (3) שגויה, כי תחנת החלל מוזכרת רק כדוגמה בפסקה 2.",
+      "terms": ["debris", "orbit", "prevention"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3022", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pd5", "qtype": "detail",
+      "prompt": "According to paragraph 2, most fragments of debris are particularly problematic because they -",
+      "options": [
+        "are larger than most working satellites",
+        "move more slowly than tracking systems expect",
+        "cannot be tracked but can still cause serious damage",
+        "are concentrated around the International Space Station"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 2 נאמר: \"The vast majority of fragments, however, are too small to follow yet large enough to cause serious harm\". לכן התשובה הנכונה היא (3). אפשרות (1) מפתה, כי הפסקה עוסקת בגודל העצמים, אך היא מדגישה דווקא שגם רסיס \"the size of a marble\" מסוכן, כלומר הבעיה היא במהירות ולא בגודל. אפשרות (2) הפוכה, כי הרסיסים נעים במהירות עצומה.",
+      "terms": ["tracked", "fragments", "serious harm"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3023", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pd5", "qtype": "vocabulary",
+      "prompt": "In paragraph 3, the word \"render\" (\"could eventually render certain orbits unusable\") is closest in meaning to -",
+      "options": [
+        "make",
+        "give back",
+        "describe",
+        "repair"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 3 נאמר ששרשרת התנגשויות \"could eventually render certain orbits unusable\" – כלומר עלולה להפוך מסלולים מסוימים לבלתי שמישים. במבנה render + שם עצם + שם תואר, המשמעות היא \"לגרום להיות\", ולכן התשובה הנכונה היא (1). אפשרות (2) מפתה, כי לפועל render יש גם משמעות של \"למסור\" או \"להשיב\", אך היא אינה מתאימה להקשר. אפשרות (4) הפוכה למשמעות המשפט.",
+      "terms": ["render", "cascade", "unusable"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3024", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pd5", "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 3 that the satellite collision of 2009 -",
+      "options": [
+        "was the first event that allowed scientists to track debris",
+        "proved that some orbits had already become unusable",
+        "was itself the result of a long chain reaction",
+        "made Kessler's warning seem more realistic than before"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 3 נאמר שהתרחיש של Kessler היה במשך שנים \"largely theoretical\", אך ההתנגשות ב-2009 \"lent it new credibility\". מכאן שההתנגשות חיזקה את הסבירות של האזהרה, ולכן התשובה הנכונה היא (4). אפשרות (2) מפתה, אך הקטע מדבר על כך שהשרשרת \"could eventually\" להפוך מסלולים לבלתי שמישים – אפשרות עתידית, ולא דבר שכבר קרה. אפשרות (3) אינה נטענת: ההתנגשות מתוארת כ-\"accidental\", ולא כתוצאה של שרשרת.",
+      "terms": ["credibility", "theoretical", "collision"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3025", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pd5", "qtype": "except",
+      "prompt": "Paragraph 4 mentions all of the following as ways of dealing with space debris EXCEPT -",
+      "options": [
+        "lowering old satellites so that they burn up",
+        "moving satellites to rarely used orbits",
+        "covering new satellites with thick protective shields",
+        "catching old satellites with nets or robotic arms"
+      ],
+      "answer": 2,
+      "explanation": "פסקה 4 מזכירה הנמכת לוויינים כך ש-\"they burn up in the atmosphere\", העברתם ל-\"graveyard orbits\" ולכידתם \"with nets, harpoons or robotic arms\". מיגון לוויינים חדשים אינו מוזכר, ולכן התשובה הנכונה היא (3). אפשרות (2) מפתה, כי המונח graveyard orbits אינו מפורש, אך \"little-used\" פירושו בדיוק מסלולים שבהם משתמשים לעתים רחוקות.",
+      "terms": ["graveyard orbits", "burn up", "harpoons"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3026", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pd6", "qtype": "title",
+      "prompt": "Which of the following is the most suitable title for the passage?",
+      "options": [
+        "QWERTY and Lock-In: Questioning a Famous Example",
+        "Why Early Typewriters Jammed",
+        "How to Type Faster with the Dvorak Layout",
+        "The Decline of the Typewriter Industry"
+      ],
+      "answer": 0,
+      "explanation": "הקטע מציג את סיפור ה-QWERTY כדוגמה מפורסמת ל-lock-in (פסקה 2), את הביקורת עליו (פסקה 3) ואת המסקנה ש-\"this particular example may be far weaker than its fame suggests\" (פסקה 4). לכן התשובה הנכונה היא (1). אפשרות (2) מפתה, כי ההיתקעות של מכונות הכתיבה מוזכרת בפסקה 1, אך זו רק נקודת הפתיחה לדיון. אפשרות (3) שגויה, כי הקטע דווקא מטיל ספק ביתרון של Dvorak.",
+      "terms": ["path dependence", "lock-in", "QWERTY"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3027", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pd6", "qtype": "detail",
+      "prompt": "According to paragraph 2, Paul David believed that QWERTY survived mainly because -",
+      "options": [
+        "it allowed much faster typing than any other layout",
+        "computers were designed to work only with it",
+        "Dvorak's layout had not yet been patented",
+        "the costs of switching to another layout were too high"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 2 נאמר ש-David טען כי \"the costs of switching... can lock society into it, even when a better alternative exists\". לכן התשובה הנכונה היא (4). אפשרות (1) מפתה, כי מהירות הקלדה נזכרת בפסקה, אך לפי David דווקא הפריסה של Dvorak נחשבה מהירה יותר, לא QWERTY. אפשרות (3) סותרת את הקטע, שלפיו הפריסה נרשמה כפטנט בשנות ה-30.",
+      "terms": ["costs of switching", "lock", "alternative"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3028", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pd6", "qtype": "inference",
+      "prompt": "The phrase \"hardly a neutral party\" in paragraph 3 suggests that Dvorak -",
+      "options": [
+        "did not know how to conduct a scientific experiment",
+        "had a personal interest in showing that his layout was better",
+        "refused to take part in any studies of his design",
+        "was a member of a political organization"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 3 נאמר שחלק מהמחקרים \"had been conducted by Dvorak himself, hardly a neutral party\" – כלומר הממציא עצמו בדק את המצאתו, ולכן היה לו אינטרס שהתוצאות יהיו לטובתה. התשובה הנכונה היא (2). אפשרות (1) מפתה, כי באותו משפט נאמר שמחקרים היו \"poorly controlled\", אך הביטוי neutral party מתייחס לאינטרס ולא לחוסר מיומנות. אפשרות (4) נשענת על המילה party במשמעות אחרת (מפלגה).",
+      "terms": ["neutral party", "conducted", "poorly controlled"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3029", "skill": "reading", "type": "reading", "difficulty": 5, "passageId": "pd6", "qtype": "attitude",
+      "prompt": "The author's attitude toward the use of QWERTY as proof that markets get \"stuck\" with inferior technologies is best described as -",
+      "options": [
+        "complete acceptance",
+        "open hostility toward economists",
+        "cautious skepticism",
+        "lack of interest"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 4 הכותב מקבל את טענת המבקרים ש-\"this particular example may be far weaker than its fame suggests\", ומסכם ש-\"a compelling anecdote should not be mistaken for proof\". עם זאת, הוא אינו שולל את קיומו של lock-in (\"The critics do not deny that lock-in can occur\"), ולכן מדובר בספקנות זהירה – תשובה (3). אפשרות (2) מפתה, כי הכותב אכן מבקר, אך הביקורת מכוונת לדוגמה אחת ולא לכלכלנים בכלל, והטון מתון.",
+      "terms": ["skepticism", "anecdote", "proof"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3030", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pd6", "qtype": "detail",
+      "prompt": "According to paragraph 4, the critics of David's account argue that ____ .",
+      "options": [
+        "the QWERTY case may be a much weaker example of lock-in than people think",
+        "lock-in can never happen in real markets",
+        "Dvorak's layout is in fact slower than QWERTY",
+        "stories about technology are always false"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 4 נאמר: \"The critics do not deny that lock-in can occur; their point is that this particular example may be far weaker than its fame suggests\". לכן התשובה הנכונה היא (1). אפשרות (2) מפתה, כי המבקרים חולקים על David, אך הקטע אומר במפורש שהם אינם שוללים את האפשרות של lock-in. אפשרות (3) מגזימה: לפי פסקה 3 נמצא ל-Dvorak \"at most a modest advantage\", לא חיסרון.",
+      "terms": ["lock-in", "deny", "fame"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3031", "skill": "reading", "type": "reading", "difficulty": 5, "passageId": "pd7", "qtype": "main-idea",
+      "prompt": "The passage as a whole is best described as ____ .",
+      "options": [
+        "a celebration of graphene as a material that has already transformed electronics",
+        "a technical guide to producing graphene in the laboratory",
+        "a criticism of the decision to award a Nobel Prize for graphene",
+        "a balanced account of graphene's discovery, early promise and practical limitations"
+      ],
+      "answer": 3,
+      "explanation": "הקטע מתאר את גילוי הגרפן (פסקה 1), את הציפיות הגבוהות (פסקה 2), את המכשולים – \"the reality appears considerably more modest\" (פסקה 3), ולבסוף מזהיר שמוקדם \"to dismiss graphene as a mere bubble\" (פסקה 4). זהו תיאור מאוזן, ולכן התשובה הנכונה היא (4). אפשרות (1) מפתה, כי פסקה 2 מונה תכונות מרשימות, אך פסקה 3 מבהירה שהמהפכה הצפויה טרם התממשה. אפשרות (3) שגויה, כי הכותב אינו מבקר את הפרס.",
+      "terms": ["graphene", "promise", "limitations"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3032", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pd7", "qtype": "detail",
+      "prompt": "According to paragraph 1, the isolation of graphene astonished scientists because -",
+      "options": [
+        "adhesive tape had never before been used in a laboratory",
+        "it had been widely thought that such a thin sheet could not remain stable",
+        "graphite had been considered too rare to experiment with",
+        "the researchers had not been trained as physicists"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 1 נאמר שפיזיקאים רבים \"doubted that a material only one atom thick could exist in a stable, free-standing form\", ולכן ההודעה התקבלה \"with some astonishment\". התשובה הנכונה היא (2). אפשרות (1) מפתה, כי הקטע מדגיש את השיטה הפשוטה (\"disarmingly low-tech\"), אך ההפתעה נבעה מהציפייה התאורטית שיריעה כזו אינה יציבה, ולא מהשימוש בנייר דבק.",
+      "terms": ["astonishment", "free-standing", "inherently unstable"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3033", "skill": "reading", "type": "reading", "difficulty": 5, "passageId": "pd7", "qtype": "vocabulary",
+      "prompt": "In paragraph 1, the word \"belied\" (\"The disarmingly low-tech method belied the significance of the result\") is closest in meaning to -",
+      "options": [
+        "concealed",
+        "confirmed",
+        "exaggerated",
+        "explained"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 1 נאמר שהשיטה הפשוטה (\"disarmingly low-tech\") \"belied the significance of the result\" – כלומר הפשטות הסתירה את החשיבות העצומה של התוצאה, שזיכתה בפרס נובל. לכן התשובה הנכונה היא (1). אפשרות (2) מפתה, כי מיד לאחר מכן נאמר שהתוצאה זיכתה בפרס נובל, אך דווקא הניגוד בין שיטה פשוטה לתוצאה חשובה מראה שהשיטה לא שיקפה את חשיבותה. אפשרות (3) הפוכה: שיטה פשוטה אינה מגזימה בחשיבות התוצאה.",
+      "terms": ["belie", "disarmingly", "significance"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3034", "skill": "reading", "type": "reading", "difficulty": 5, "passageId": "pd7", "qtype": "purpose",
+      "prompt": "The author mentions aluminium in paragraph 4 in order to -",
+      "options": [
+        "compare the strength of aluminium with that of graphene",
+        "suggest that graphene will one day be cheaper than aluminium",
+        "show that a long delay between discovery and wide use is not unusual",
+        "explain how graphene is extracted from graphite"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 4 הכותב טוען ש-\"Many transformative materials have required decades to migrate from laboratory to market\", ומביא את האלומיניום כדוגמה (\"for instance\") לחומר שהיה יקר עד שנמצא תהליך ייצור זול. המטרה היא להראות שעיכוב כזה אינו חריג, ולכן התשובה הנכונה היא (3). אפשרות (2) מפתה, כי הדוגמה עוסקת בירידת מחיר, אך הכותב אינו משווה מחירים עתידיים בין שני החומרים. אפשרות (1) אינה נדונה.",
+      "terms": ["for instance", "transformative", "migrate"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3035", "skill": "reading", "type": "reading", "difficulty": 5, "passageId": "pd7", "qtype": "inference",
+      "prompt": "The last sentence of the passage suggests that the disappointment surrounding graphene -",
+      "options": [
+        "proves that the material has no practical value",
+        "was caused mainly by products falsely sold as graphene",
+        "will disappear once a band gap is added to graphene",
+        "reflects, at least in part, unrealistic expectations rather than the material alone"
+      ],
+      "answer": 3,
+      "explanation": "במשפט האחרון נאמר שמסלולו של הגרפן \"may ultimately reveal less about the material itself than about a persistent tendency to conflate scientific breakthroughs with imminent commercial revolutions\" – כלומר האכזבה נובעת במידה רבה מהציפייה המוטעית למהפכה מסחרית מיידית. לכן התשובה הנכונה היא (4). אפשרות (2) מפתה, כי מוצרים מזויפים מוזכרים בפסקה 3, אך שם הם רק אחד המכשולים התעשייתיים ואינם נושא המשפט האחרון. אפשרות (1) סותרת את פסקה 4, שלפיה הגרפן כבר נמצא בשימוש.",
+      "terms": ["conflate", "imminent", "trajectory"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3036", "skill": "reading", "type": "reading", "difficulty": 5, "passageId": "pd8", "qtype": "main-idea",
+      "prompt": "The main idea of the passage is that -",
+      "options": [
+        "automation should be abandoned in aviation and driving",
+        "automation can create new difficulties for the people who work with it",
+        "human operators are always more reliable than machines",
+        "partially automated cars are safer than fully automated ones"
+      ],
+      "answer": 1,
+      "explanation": "הקטע מציג את ה-\"ironies\" של Bainbridge: האוטומציה משאירה לאדם את המשימות הקשות (פסקה 1), פוגעת ביכולת הניטור (פסקה 2) ובמיומנות (פסקה 3), ובפסקה 4 נאמר ש-\"systems must be designed so that people remain meaningfully engaged\". לכן התשובה הנכונה היא (2). אפשרות (1) מפתה, כי הקטע מבקר את האוטומציה, אך בפסקה 4 נאמר במפורש: \"None of this implies that automation should be abandoned\".",
+      "terms": ["ironies", "automation", "engaged"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3037", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pd8", "qtype": "detail",
+      "prompt": "According to paragraph 1, the tasks that are left to human operators after automation tend to be -",
+      "options": [
+        "unusual, unpredictable and especially difficult",
+        "simple and repetitive",
+        "the tasks that machines perform most reliably",
+        "mainly concerned with designing new systems"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 1 נאמר שהמתכנן משאיר למפעיל את המשימות שלא ניתן היה להפוך לאוטומטיות, \"and these tend to be the rarest, least predictable and most demanding of all\". לכן התשובה הנכונה היא (1). אפשרות (2) מפתה, כי זו ההנחה הרווחת שהאדם נשאר עם משימות קלות, אך Bainbridge טוענת את ההפך. אפשרות (3) שגויה, כי המשימות שהמכונה מבצעת היטב הן בדיוק אלה שהועברו אליה.",
+      "terms": ["demanding", "least predictable", "operator"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3038", "skill": "reading", "type": "reading", "difficulty": 5, "passageId": "pd8", "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 2 that an operator is most likely to miss a warning sign when -",
+      "options": [
+        "the system has failed many times before",
+        "the operator is actively controlling the system",
+        "the operator has just started a work shift",
+        "the system has rarely, if ever, failed"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 2 נאמר ש-\"a warning sign may pass unnoticed precisely because the system has been so reliable\" ו-\"The more dependable the automation... the less prepared its supervisor may be\". מכאן שהסיכון הגבוה ביותר הוא כאשר המערכת כמעט לא נכשלה, ולכן התשובה הנכונה היא (4). אפשרות (1) מפתה, כי נראה הגיוני שמערכת כושלת מסוכנת יותר, אך לפי הקטע כשלים תכופים דווקא שומרים על ערנות. אפשרות (3) הפוכה, כי הקשב \"tends to drift\" עם הזמן.",
+      "terms": ["vigilance", "unnoticed", "dependable"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3039", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pd8", "qtype": "reference",
+      "prompt": "In paragraph 3, the phrase \"such practice\" refers to -",
+      "options": [
+        "training on flight simulators",
+        "monitoring the autopilot",
+        "flying the aircraft by hand",
+        "taking over from other pilots"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 3 נאמר שמומחים חוששים שהטייסים מקבלים \"too few opportunities to fly by hand\", ושרשויות עודדו את חברות התעופה \"to provide such practice deliberately\" – כלומר תרגול טיסה ידנית. לכן התשובה הנכונה היא (3). אפשרות (2) מפתה, כי ניטור הוא נושא מרכזי בקטע, אך הוא נדון בפסקה 2, ובפסקה 3 הבעיה היא דווקא מחסור בתרגול ידני. אפשרות (1) אינה מוזכרת בקטע.",
+      "terms": ["such practice", "fly by hand", "autopilots"],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rd3040", "skill": "reading", "type": "reading", "difficulty": 5, "passageId": "pd8", "qtype": "attitude",
+      "prompt": "The author's attitude toward automation, as expressed in paragraph 4, can best be described as -",
+      "options": [
+        "enthusiastic and uncritical",
+        "generally positive but concerned about how humans are included",
+        "openly hostile",
+        "undecided because there is no evidence of its benefits"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 4 הכותב מכיר בכך ש-\"its benefits in many domains are well documented\", אך מדגיש ש-\"the human component cannot be treated as an afterthought\". זו עמדה חיובית בעיקרה, המלווה בדאגה לגבי מקומו של האדם, ולכן התשובה הנכונה היא (2). אפשרות (3) מפתה, כי רוב הקטע מציג בעיות של אוטומציה, אך הכותב קובע במפורש שאין לנטוש אותה. אפשרות (4) סותרת את הטענה שהיתרונות \"well documented\".",
+      "terms": ["afterthought", "well documented", "attitude"],
+      "source": "URI Learning original practice content"
+    }
+  ]
+}

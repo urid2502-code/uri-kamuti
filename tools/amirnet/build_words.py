@@ -16,6 +16,8 @@ UNITS = {
     '01': 'Connectors', '02': 'Core Verbs', '03': 'Core Nouns', '04': 'Adjectives',
     '05': 'Adverbs & Degree', '06': 'Science & Health', '07': 'Society, Economy & Law',
     '08': 'Mind & Character', '09': 'Phrasal Verbs & Phrases',
+    '10': 'High-Level Academic', '11': 'High-Level Academic', '12': 'High-Level Academic', '13': 'High-Level Academic',
+    '14': 'Exam Core', '15': 'Exam Core', '16': 'Exam Core', '17': 'Exam Core',
 }
 POS = {'phrase': 'phrase', 'phrasal': 'phrase'}
 

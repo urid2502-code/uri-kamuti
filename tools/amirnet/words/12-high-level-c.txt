@@ -1,0 +1,277 @@
+# High-level academic words (researched), part C
+ozone|noun|5|אוזון|trioxygen|A thin layer of ozone high in the atmosphere absorbs most harmful ultraviolet radiation.
+peak|noun|4|פסגה; שיא|summit, pinnacle|The climbers reached the peak of the mountain shortly after sunrise.
+peninsula|noun|4|חצי אי|cape, promontory|The peninsula is surrounded by water on three sides, so fishing is its main industry.
+petal|noun|4|עלה כותרת|floral leaf|Each petal of the flower reflects ultraviolet light that bees are able to detect.
+picturesque|adjective|4|ציורי; יפה כתמונה|scenic, charming|The picturesque village attracts painters who wish to capture its green hills and old houses.
+pollinate|verb|5|להאביק|fertilize|Many crops depend on bees and other insects to pollinate their flowers.
+pollutant|noun|5|מזהם; חומר מזהם|contaminant, toxin|Lead is a dangerous pollutant that can accumulate in soil and drinking water.
+reef|noun|4|שונית|coral bank, shoal|The coral reef provides shelter for thousands of species of fish.
+reptile|noun|4|זוחל|lizard, cold-blooded animal|Like every reptile, the lizard relies on external heat to regulate its body temperature.
+reservoir|noun|4|מאגר; מאגר מים|basin, store, stockpile|After the dry winter, the city's main reservoir held less than half its usual volume.
+ridge|noun|5|רכס|crest, range|Hikers followed the narrow ridge that connects the two highest peaks in the region.
+rodent|noun|5|מכרסם|rat, mouse|Every rodent has front teeth that keep growing throughout its entire life.
+scenic|adjective|4|נופי; בעל נוף יפה|picturesque, beautiful|The scenic coastal road offers spectacular views of cliffs and the open sea.
+sediment|noun|5|משקע; סחף|deposit, silt|Over thousands of years, layers of sediment at the bottom of the lake hardened into rock.
+shore|noun|4|חוף|coast, beach|Storms gradually erode the shore, forcing residents to move their homes further inland.
+shrub|noun|5|שיח|bush|The desert shrub stores water in its thick leaves to survive long droughts.
+slope|noun|4|מדרון; שיפוע|incline, gradient|Trees planted on the steep slope help prevent soil from washing away in heavy rain.
+swamp|noun|4|ביצה|marsh, bog|The swamp is home to alligators, wading birds and countless insects.
+swarm|noun|5|נחיל; המון|horde, cloud, throng|A swarm of locusts can consume an entire field of crops within hours.
+terrain|noun|5|פני שטח; שטח|landscape, ground, topography|The rocky terrain made it extremely difficult for the expedition to transport supplies.
+thaw|verb|5|להפשיר; להימס|melt, defrost|As global temperatures rise, frozen soils in the Arctic have begun to thaw.
+tide|noun|4|גאות ושפל; זרם; מגמה|current, tidal flow, trend|At low tide, visitors can walk across the sand to the small island.
+timber|noun|4|עצים לבנייה; עץ|lumber, wood|The region's forests supplied timber for shipbuilding for several centuries.
+tremor|noun|5|רעד; רעידה|quake, vibration, shudder|A minor tremor shook the city, but no damage to buildings was reported.
+tsunami|noun|4|צונאמי; גל ענק|tidal wave|An undersea earthquake can trigger a tsunami that crosses thousands of kilometers of ocean.
+turbulent|adjective|5|סוער; הפכפך|stormy, chaotic, unstable|The small research vessel struggled through turbulent waters during the storm.
+erupt|verb|4|להתפרץ|explode, burst|Scientists monitor the volcano closely because it could erupt at any time.
+wilderness|noun|4|שממה; טבע פראי|wilds, wasteland|Few people live in this vast wilderness of forests, lakes and mountains.
+insect|noun|3|חרק|bug|Each insect has six legs and a body divided into three main parts.
+clarity|noun|4|בהירות|clearness, lucidity|The professor praised the clarity of the student's argument and its logical structure.
+appraise|verb|5|להעריך; לשום|assess, evaluate|Experts were invited to appraise the value of the ancient manuscript.
+argue|verb|3|לטעון; להתווכח|claim, contend, dispute|Some economists argue that higher wages can actually increase productivity.
+cogent|adjective|5|משכנע; מבוסס היטב|convincing, persuasive, compelling|The author presents a cogent case for reforming the education system, supported by extensive data.
+compelling|adjective|4|משכנע; מרתק|convincing, persuasive, gripping|Researchers have found compelling evidence that sleep plays a role in memory formation.
+comprehend|verb|4|להבין; לתפוס|understand, grasp|Young children often fail to comprehend abstract concepts such as infinity.
+counterargument|noun|5|טיעון נגדי|rebuttal, objection|A strong essay anticipates at least one counterargument and responds to it convincingly.
+delusion|noun|5|אשליה; הזיה|illusion, misconception, fantasy|The belief that the company could never fail proved to be a dangerous delusion.
+discern|verb|5|להבחין; לזהות|perceive, detect, distinguish|It can be difficult to discern genuine scientific findings from exaggerated media reports.
+dogma|noun|5|דוגמה; עיקרון נוקשה|doctrine, creed|Scientific progress often requires challenging an accepted dogma rather than blindly following it.
+envision|verb|5|לדמיין; לחזות|imagine, foresee, picture|The architects envision a city where private cars are no longer necessary.
+fathom|verb|5|לרדת לעומק; להבין|understand, comprehend|Many people cannot fathom the enormous distances between stars.
+grasp|verb|4|להבין; לתפוס|understand, comprehend, seize|Students who grasp the basic principles find the advanced material much easier.
+idealistic|adjective|5|אידיאליסטי; נאיבי|utopian, visionary|Critics dismissed the proposal as idealistic, claiming it ignored economic realities.
+interpretation|noun|4|פרשנות; פירוש|explanation, reading|The same historical evidence can support more than one interpretation of events.
+mislead|verb|4|להטעות; להוליך שולל|deceive, misinform|Graphs with distorted scales can mislead readers about the size of a change.
+misleading|adjective|4|מטעה|deceptive, confusing|The advertisement was banned because its health claims were misleading.
+objection|noun|4|התנגדות; טענה נגדית|protest, criticism|The main objection to the plan was its high cost.
+oversimplify|verb|5|לפשט יתר על המידה|trivialize, reduce|Popular articles sometimes oversimplify complex research, leaving readers with false conclusions.
+ponder|verb|5|להרהר; לשקול|consider, contemplate, reflect on|Philosophers continue to ponder the nature of consciousness and free will.
+presuppose|verb|5|להניח מראש; להתבסס על הנחה|assume, presume|Many economic models presuppose that people always act rationally.
+scrutiny|noun|5|בדיקה מדוקדקת; ביקורת|examination, inspection|The study's methods came under close scrutiny after other labs failed to replicate the results.
+simplistic|adjective|5|פשטני|oversimplified, naive|Blaming a single cause for the economic crisis is a simplistic view of a complex event.
+theoretical|adjective|4|תיאורטי|hypothetical, abstract|The theoretical model has not yet been tested in real-world conditions.
+thesis|noun|4|תזה; טענה מרכזית; עבודת גמר|argument, proposition, dissertation|The author's central thesis is that cities grow faster than their infrastructure.
+underlie|verb|5|לעמוד בבסיס; להיות ביסוד|underpin, cause|Scientists are trying to identify the genetic factors that underlie the disease.
+underlying|adjective|4|בסיסי; שבבסיס; נסתר|basic, fundamental, hidden|Treating the symptoms without addressing the underlying cause rarely leads to recovery.
+viewpoint|noun|4|נקודת מבט; השקפה|perspective, standpoint|The novel tells the same story from the viewpoint of three different characters.
+open-minded|adjective|4|בעל ראש פתוח; פתוח לרעיונות|receptive, tolerant|Good researchers remain open-minded about results that contradict their expectations.
+narrow-minded|adjective|4|צר אופקים|intolerant, bigoted|His narrow-minded refusal to consider other opinions weakened the committee's decisions.
+deceptive|adjective|4|מטעה; מתעתע|misleading, deceiving|The calm surface of the river is deceptive, since strong currents flow beneath it.
+unbiased|adjective|4|לא משוחד; אובייקטיבי; חסר פניות|impartial, objective, neutral|An unbiased sample is essential for drawing valid conclusions about a population.
+arduous|adjective|5|מפרך; קשה|difficult, strenuous, grueling|The arduous journey across the mountains took the explorers nearly three months.
+baffling|adjective|5|מבלבל; מתמיה|puzzling, perplexing|The baffling results forced the scientists to reconsider their original hypothesis.
+cryptic|adjective|5|סתום; מסתורי; מוצפן|mysterious, obscure, enigmatic|The ancient inscription contains cryptic symbols that scholars have yet to decode.
+cumbersome|adjective|5|מסורבל; מגושם|unwieldy, awkward, clumsy|The old registration process was so cumbersome that many students gave up halfway.
+daunting|adjective|5|מרתיע; מאיים|intimidating, formidable|Writing a doctoral dissertation can seem like a daunting task at first.
+deadlock|noun|5|מבוי סתום; קיפאון|stalemate, impasse|Negotiations reached a deadlock when neither side was willing to compromise.
+demanding|adjective|4|תובעני; קשה|challenging, exacting, tough|Medicine is a demanding profession that requires years of intensive training.
+effortless|adjective|4|קל; ללא מאמץ|easy, smooth|Years of practice made the pianist's performance appear effortless.
+enigmatic|adjective|5|מסתורי; חידתי|mysterious, puzzling, cryptic|The enigmatic smile in the portrait has fascinated viewers for centuries.
+formidable|adjective|5|אדיר; מאיים; קשה במיוחד|daunting, impressive, powerful|Climate change presents a formidable challenge to agriculture in dry regions.
+grapple|verb|5|להתמודד; להיאבק|struggle, wrestle, contend|Many governments continue to grapple with the rising cost of healthcare.
+grueling|adjective|5|מתיש; מפרך|exhausting, arduous|After a grueling twelve-hour shift, the nurses finally had time to rest.
+hardship|noun|4|מצוקה; קושי|suffering, adversity, difficulty|Many families faced severe economic hardship during the years of the depression.
+hurdle|noun|4|מכשול; משוכה|obstacle, barrier|Funding remains the biggest hurdle for many young researchers.
+impasse|noun|5|מבוי סתום|deadlock, stalemate|The two committees reached an impasse and asked an outside expert to mediate.
+convoluted|adjective|5|מסובך; מפותל|complicated, intricate, tangled|The convoluted instructions confused even experienced users of the software.
+laborious|adjective|5|מייגע; כרוך בעמל רב|tedious, arduous, painstaking|Before computers, analyzing census data was a laborious process that took years.
+manageable|adjective|4|בר טיפול; נשלט|controllable, feasible|Dividing the project into smaller tasks made the workload far more manageable.
+mundane|adjective|4|שגרתי; יומיומי; משעמם|ordinary, routine, dull|The diary describes mundane daily activities, yet historians find it extremely valuable.
+nuisance|noun|4|מטרד|annoyance, bother|Noise from the construction site became a serious nuisance for nearby residents.
+onerous|adjective|5|מכביד; מעיק|burdensome, heavy, taxing|Small businesses often find the new reporting requirements onerous and expensive.
+ordeal|noun|5|ייסורים; חוויה קשה|trial, nightmare, hardship|The survivors described their days adrift at sea as a terrible ordeal.
+perplexing|adjective|5|מבלבל; מתמיה|puzzling, baffling|The perplexing behavior of the particles could not be explained by existing theories.
+persevere|verb|4|להתמיד|persist, endure|Students who persevere despite early failures often make the greatest progress.
+plight|noun|5|מצוקה; מצב קשה|predicament, hardship|The documentary drew attention to the plight of endangered animals in shrinking forests.
+predicament|noun|5|מצב ביש; מצוקה; דילמה|dilemma, plight, quandary|Rising costs and falling sales put the company in a difficult predicament.
+quandary|noun|5|דילמה; התלבטות|dilemma, predicament|Doctors face a quandary when two effective treatments carry very different risks.
+simplify|verb|4|לפשט|clarify, streamline|Teachers often use diagrams to simplify complex scientific ideas.
+stalemate|noun|5|קיפאון; תיקו; מבוי סתום|deadlock, impasse|The debate ended in a stalemate, with neither side able to persuade the other.
+straightforward|adjective|4|פשוט; ישיר; גלוי|simple, direct, uncomplicated|The instructions were straightforward, so most participants completed the task quickly.
+streamline|verb|5|לייעל; לפשט|simplify, rationalize, optimize|The university hopes to streamline its admission process by moving it online.
+strenuous|adjective|5|מאומץ; מפרך|exhausting, demanding, vigorous|Patients with heart conditions are often advised to avoid strenuous exercise.
+surmount|verb|5|להתגבר על|overcome, conquer|The team had to surmount numerous technical problems before launching the satellite.
+taxing|adjective|5|מתיש; מכביד|demanding, exhausting, burdensome|Caring for elderly parents can be emotionally and physically taxing.
+toil|verb|5|לעמול; לעבוד קשה|labor, slave, work hard|Farmers once had to toil in the fields from dawn until dusk.
+acclaimed|adjective|4|מהולל; זוכה לשבחים|praised, celebrated|The acclaimed novelist has won several international literary prizes.
+cardinal|adjective|5|עיקרי; יסודי; מכריע|fundamental, chief, principal|Accuracy is a cardinal rule of responsible scientific reporting.
+consequential|adjective|5|רב השלכות; משמעותי|significant, momentous, important|The decision to build the dam proved highly consequential for the entire region.
+core|adjective|4|מרכזי; עיקרי; בסיסי|central, essential, fundamental|Reading and writing remain core skills in every school curriculum.
+cornerstone|noun|5|אבן פינה; יסוד|foundation, basis|Peer review is considered a cornerstone of modern scientific publishing.
+crux|noun|5|לב העניין; עיקר|core, essence, heart|The crux of the debate is whether the benefits outweigh the environmental costs.
+distinguished|adjective|4|מכובד; דגול; נכבד|eminent, respected, prominent|The opening lecture was delivered by a distinguished professor of history.
+esteemed|adjective|5|מוערך; נערץ|respected, admired, honored|The journal is esteemed by scholars for its rigorous review standards.
+foremost|adjective|5|מוביל; ראשון במעלה|leading, chief, preeminent|She is one of the foremost experts on ancient languages.
+gist|noun|5|תמצית; עיקר|essence, main point, substance|You do not need every word to understand the gist of the article.
+hallmark|noun|5|סימן היכר; תו ייחודי|trademark, characteristic|Careful use of evidence is a hallmark of good historical writing.
+iconic|adjective|5|אייקוני; סמלי|emblematic, celebrated, symbolic|The iconic tower has become the best-known symbol of the city.
+illustrious|adjective|5|מהולל; מפורסם; מזהיר|celebrated, renowned, eminent|The scientist ended her illustrious career with a major international award.
+invaluable|adjective|4|יקר ערך; שלא יסולא בפז|priceless, indispensable|The volunteers provided invaluable help during the data collection phase.
+legendary|adjective|4|אגדי; מפורסם|famous, fabled, renowned|The legendary explorer's journals are still studied by geographers today.
+momentous|adjective|5|היסטורי; גורלי; רב משמעות|historic, crucial, pivotal|The invention of the printing press was a momentous event in European history.
+notable|adjective|4|ראוי לציון; בולט|remarkable, significant|One notable exception to the trend was the rapid growth of rural schools.
+noteworthy|adjective|4|ראוי לציון|remarkable, notable|It is noteworthy that the effect appeared only among older participants.
+paramount|adjective|5|עליון; חשוב ביותר|supreme, foremost, crucial|In medical research, the safety of participants is paramount.
+peripheral|adjective|5|שולי; היקפי|marginal, minor, secondary|The committee focused on the main issues and ignored peripheral details.
+pertinent|adjective|5|רלוונטי; נוגע לעניין|relevant, applicable|The lawyer asked only questions that were pertinent to the case.
+pivotal|adjective|5|מכריע; מרכזי|crucial, central, decisive|The discovery of penicillin played a pivotal role in modern medicine.
+prestigious|adjective|4|יוקרתי|esteemed, respected|She received a scholarship to study at a prestigious university abroad.
+principal|adjective|4|ראשי; עיקרי|main, chief, primary|The principal aim of the study was to measure changes in reading speed.
+renowned|adjective|4|נודע; מפורסם|famous, celebrated, acclaimed|The museum is renowned for its collection of ancient Egyptian art.
+salient|adjective|5|בולט; עיקרי|prominent, striking, conspicuous|The report summarizes the salient features of the new policy in a single page.
+secondary|adjective|4|משני|minor, subordinate, lesser|Cost was a secondary concern compared to the safety of the new design.
+worthy|adjective|4|ראוי; בעל ערך|deserving, admirable|The proposal is worthy of serious consideration by the research committee.
+precedence|noun|5|קדימות; עדיפות|priority, preference|In emergencies, patient safety takes precedence over administrative procedures.
+priceless|adjective|4|יקר מפז; שלא יסולא בפז|invaluable, precious|The fire destroyed priceless paintings that could never be replaced.
+akin|adjective|5|דומה; קרוב|similar, comparable, related|Learning a new language as an adult is akin to rebuilding a house while living in it.
+alike|adjective|4|דומה; זהה|similar, identical|The twins look alike, yet their personalities differ considerably.
+analogous|adjective|5|מקביל; אנלוגי; דומה|comparable, parallel, similar|The heart is analogous to a pump that circulates fluid through a system of pipes.
+anomalous|adjective|5|חריג; יוצא דופן|abnormal, irregular, atypical|The anomalous readings were later traced to a faulty sensor.
+antithesis|noun|5|ניגוד גמור; היפך|opposite, reverse, contrast|His cautious approach was the antithesis of his predecessor's bold style.
+atypical|adjective|5|לא אופייני; חריג|unusual, abnormal, irregular|The patient showed atypical symptoms, which made the diagnosis difficult.
+commonplace|adjective|5|נפוץ; שגרתי|ordinary, common, routine|Smartphones, once a luxury, are now commonplace in most countries.
+comparable|adjective|4|דומה; בר השוואה|similar, equivalent|The two groups were comparable in age, education and income.
+converse|adjective|5|הפוך; מנוגד|opposite, reverse, contrary|The researchers also tested the converse hypothesis, that stress reduces rather than increases appetite.
+corresponding|adjective|4|מקביל; תואם|matching, equivalent, parallel|Each rise in temperature produced a corresponding increase in energy use.
+counterfeit|adjective|5|מזויף|fake, forged|Police seized thousands of counterfeit banknotes that looked almost identical to real ones.
+deviate|verb|4|לסטות|diverge, depart, stray|Results that deviate sharply from the average should be checked for errors.
+dichotomy|noun|5|דיכוטומיה; חלוקה לשניים; ניגוד|division, split, contrast|The essay challenges the traditional dichotomy between nature and nurture.
+disparate|adjective|5|שונה בתכלית; נבדל|different, dissimilar, diverse|The study combines data from disparate sources, including hospitals and schools.
+distinctive|adjective|4|ייחודי; מובחן|characteristic, unique, distinct|The bird is easily identified by its distinctive red crest.
+divergent|adjective|5|שונה; מתפצל; סותר|different, differing, conflicting|Experts hold divergent views on how quickly the economy will recover.
+diverge|verb|5|להתפצל; לסטות; להיות שונה|differ, split, deviate|The two species began to diverge after their populations became geographically separated.
+duplicate|verb|4|לשכפל; להעתיק|copy, replicate, reproduce|Other laboratories were unable to duplicate the original experiment's results.
+heterogeneous|adjective|5|הטרוגני; מגוון|diverse, varied, mixed|The class was heterogeneous, including students of very different ages and backgrounds.
+idiosyncratic|adjective|5|ייחודי; אופייני לאדם מסוים; משונה|peculiar, individual, quirky|The author's idiosyncratic spelling makes the old manuscript difficult to read.
+inverse|adjective|5|הפוך|opposite, reverse, converse|There is an inverse relationship between price and demand for most goods.
+likeness|noun|5|דמיון; דיוקן|resemblance, similarity, portrait|The portrait captures a remarkable likeness of the young queen.
+mirror|verb|4|לשקף|reflect, echo, imitate|Changes in the stock market often mirror shifts in public confidence.
+resemblance|noun|4|דמיון|similarity, likeness|The new species bears a striking resemblance to its extinct ancestor.
+unconventional|adjective|5|לא שגרתי; לא מקובל|unusual, unorthodox, original|The scientist's unconventional methods were initially rejected but later widely adopted.
+unlike|preposition|4|בניגוד ל; שלא כמו|in contrast to, different from|Unlike mammals, most reptiles lay eggs rather than giving birth to live young.
+unorthodox|adjective|5|לא שגרתי; חריג|unconventional, unusual, nonconformist|The coach's unorthodox training methods surprised many experts.
+imitate|verb|4|לחקות|copy, mimic, emulate|Infants learn many social behaviors by trying to imitate the adults around them.
+mimic|verb|5|לחקות|imitate, copy|Some harmless insects mimic the colors of poisonous species to avoid predators.
+contrast|noun|4|ניגוד; הבדל|difference, distinction, opposition|The contrast between the two cities' economic growth rates is striking.
+acclaim|noun|5|שבחים; תשבחות|praise, applause, recognition|The film received widespread critical acclaim and several international awards.
+boast|verb|4|להתרברב; להתהדר|brag, show off, pride oneself|The university can boast one of the largest libraries in the country.
+allegory|noun|5|אלגוריה; משל|parable, fable, symbol|The novel can be read as an allegory of the struggle between freedom and control.
+applause|noun|4|מחיאות כפיים|clapping, ovation|The speech ended to loud applause from the audience.
+articulate|verb|4|לבטא; לנסח בבהירות|express, voice, formulate|Students must articulate their ideas clearly in the written section of the exam.
+broadcast|verb|4|לשדר; להפיץ|transmit, air, announce|The station will broadcast the debate live on radio and television.
+cajole|verb|5|לשדל; לפתות|coax, persuade, wheedle|Parents often try to cajole young children into eating vegetables.
+censure|noun|5|גינוי; נזיפה|condemnation, criticism, reprimand|The doctor faced professional censure for ignoring safety guidelines.
+coax|verb|5|לשדל; לפתות בעדינות|persuade, cajole, entice|The researchers tried to coax shy participants into sharing their opinions.
+commentary|noun|4|פרשנות; פירוש|analysis, interpretation, remarks|The edition includes a detailed commentary explaining difficult passages in the text.
+commentator|noun|4|פרשן|analyst, critic, observer|One commentator suggested that the policy would have little long-term effect.
+compliment|noun|4|מחמאה|praise, tribute|Being compared to her mentor was the highest compliment the young scientist had received.
+confess|verb|4|להודות; להתוודות|admit, acknowledge|Some authors confess that they rarely plan their stories in advance.
+connotation|noun|5|קונוטציה; משמעות נלווית|implication, association, nuance|Although the two words have similar meanings, one carries a clearly negative connotation.
+correspondence|noun|5|התכתבות; התאמה|letters, communication, correlation|Historians studied the scientist's private correspondence to understand his early ideas.
+deride|verb|5|ללעוג|mock, ridicule, scorn|Critics who used to deride the theory later admitted that it was correct.
+derision|noun|5|לעג; בוז|mockery, ridicule, scorn|The proposal was met with derision by experts who considered it unrealistic.
+dialect|noun|4|ניב; דיאלקט|vernacular, variety|The villagers speak a dialect that differs significantly from the national language.
+disseminate|verb|5|להפיץ|spread, circulate, distribute|Health agencies use social media to disseminate information quickly during outbreaks.
+divulge|verb|5|לגלות; לחשוף|reveal, disclose|Journalists are often unwilling to divulge the identity of their sources.
+entreat|verb|5|להפציר; להתחנן|beg, implore, plead|The villagers wrote to the governor to entreat him to repair the bridge.
+euphemism|noun|5|לשון נקייה; ביטוי מעודן|softened term, polite expression|Passed away is a common euphemism used to avoid saying that someone died.
+eulogy|noun|5|הספד|tribute, elegy, funeral speech|Her former student delivered a moving eulogy at the professor's funeral.
+exhort|verb|5|להפציר; לדרבן; לעודד|urge, encourage, press|Public health campaigns exhort citizens to exercise regularly and eat less sugar.
+flatter|verb|4|להחמיא; להחניף|compliment, praise, butter up|Salespeople sometimes flatter customers in order to encourage a purchase.
+flattering|adjective|4|מחמיא|complimentary, favorable|The review was flattering, describing the book as a landmark in its field.
+gossip|noun|4|רכילות|rumor, hearsay, chatter|Researchers suggest that gossip may help groups enforce social norms.
+heckle|verb|5|להפריע בקריאות ביניים|interrupt, jeer, taunt|A few members of the audience began to heckle the speaker during the lecture.
+hint|noun|4|רמז|clue, suggestion, sign|The teacher gave a small hint to help students solve the final problem.
+idiom|noun|4|ניב; ביטוי|expression, phrase, saying|Learners often misunderstand an idiom because its meaning differs from its literal words.
+implore|verb|5|להתחנן; להפציר|beg, plead, entreat|Scientists implore governments to act before environmental damage becomes irreversible.
+insinuate|verb|5|לרמוז; לרמוז בעקיפין|imply, suggest, hint|The reviewer seemed to insinuate that the data had been manipulated.
+jargon|noun|5|ז'רגון; עגה מקצועית|terminology, technical language|Good science writers avoid jargon so that general readers can follow their arguments.
+jeer|verb|5|ללעוג; לצעוק בלעג|mock, taunt, scoff|Fans began to jeer when the referee made a controversial decision.
+libel|noun|5|הוצאת דיבה; לשון הרע|defamation, slander|The newspaper was sued for libel after publishing false accusations against a local businessman.
+metaphor|noun|4|מטפורה; השאלה|figure of speech, image, symbol|The poet uses the sea as a metaphor for memory and loss.
+mumble|verb|4|למלמל|mutter, murmur|Nervous speakers tend to mumble, which makes them difficult to understand.
+murmur|verb|4|למלמל; לרחוש|whisper, mutter|Visitors began to murmur quietly as the guide approached the ancient tomb.
+narrate|verb|5|לספר; לקריין|tell, recount, relate|An elderly fisherman was chosen to narrate the documentary about the island's history.
+narrative|noun|4|סיפור; נרטיב; עלילה|story, account, tale|The museum presents a narrative of the city's development over two thousand years.
+nuance|noun|5|ניואנס; דקות|subtlety, shade, distinction|A skilled translator must preserve every nuance of the original text.
+paraphrase|verb|4|לנסח מחדש; לפרפרז|rephrase, reword, restate|Students should paraphrase sources in their own words rather than copying them directly.
+parody|noun|5|פרודיה|satire, spoof, imitation|The play is a clever parody of old adventure novels.
+plea|noun|5|תחינה; בקשה; טענה|appeal, request, entreaty|The scientists issued an urgent plea for more funding to protect the coral reefs.
+ramble|verb|5|לדבר בלי סדר; לשוטט|digress, babble, wander|Speakers who ramble without a clear structure quickly lose their audience's attention.
+recite|verb|4|לדקלם|repeat, quote, declaim|Pupils were once required to recite long poems from memory.
+recount|verb|5|לספר; לתאר|narrate, describe, relate|In her memoir, the author tries to recount her childhood in a small fishing village.
+reproach|noun|5|נזיפה; תוכחה|criticism, rebuke, reprimand|The manager's letter contained a mild reproach for missing the deadline.
+reprimand|verb|5|לנזוף|scold, rebuke, censure|The committee decided to reprimand the researcher for failing to report a conflict of interest.
+rebuke|verb|5|לנזוף; להוכיח|reprimand, scold, criticize|The judge chose to rebuke the lawyer publicly for repeatedly interrupting witnesses.
+rhetoric|noun|5|רטוריקה; אמנות השכנוע; מליצות ריקות|oratory, eloquence|Ancient Greek schools taught rhetoric as the art of persuasive public speaking.
+rhetorical|adjective|5|רטורי|oratorical, stylistic|The speaker asked a rhetorical question, not expecting anyone to answer.
+ridicule|verb|5|ללעוג|mock, deride, scorn|Many contemporaries chose to ridicule the idea that the Earth moves around the sun.
+satire|noun|5|סאטירה|parody, irony, lampoon|The novel uses satire to expose the absurdity of bureaucratic rules.
+scold|verb|4|לנזוף|reprimand, rebuke, chide|Teachers who scold students publicly may damage their motivation.
+scorn|noun|5|בוז|contempt, disdain, derision|The critics treated the new art movement with scorn at first.
+slander|noun|5|השמצה; לשון הרע|defamation, libel, smear|Spreading false spoken claims that damage a person's reputation may be considered slander.
+slang|noun|4|סלנג; עגה|colloquialism, informal language|Teenagers often use slang that older generations find difficult to understand.
+stammer|verb|5|לגמגם|stutter|Nervous children sometimes stammer when asked to speak in front of the class.
+stipulate|verb|5|לקבוע כתנאי; להתנות|specify, require, state|The regulations stipulate that all participants must give written consent.
+succinct|adjective|5|תמציתי; קולע|concise, brief, terse|The abstract should provide a succinct summary of the study's main findings.
+summarize|verb|4|לסכם|sum up, condense, outline|In the final paragraph, try to summarize your main arguments briefly.
+taunt|verb|5|להתגרות; ללעוג|mock, tease, jeer|Older students would taunt the newcomers until teachers introduced stricter rules.
+terminology|noun|5|מינוח; טרמינולוגיה|vocabulary, nomenclature, jargon|Medical terminology can be confusing for patients without scientific training.
+terse|adjective|5|קצר ולעניין; תמציתי; קר|brief, curt, concise|The director gave a terse reply and refused to answer further questions.
+tribute|noun|5|מחווה; הוקרה|homage, honor, testimonial|The concert was a tribute to the composer on the hundredth anniversary of his birth.
+urge|verb|4|להפציר; לדחוק; לעודד|encourage, press, exhort|Doctors urge patients to complete the full course of antibiotics.
+utter|verb|5|לבטא; לומר; להוציא מהפה|say, voice, pronounce|The witness was so shocked that she could not utter a single word.
+verbose|adjective|5|ארכני; רב מלל|wordy, long-winded|Editors asked the author to shorten the verbose introduction to a single page.
+withhold|verb|4|לעכב; למנוע; להסתיר|hold back, conceal, retain|The company was accused of trying to withhold important safety data from regulators.
+proverb|noun|4|פתגם; משל|saying, adage, maxim|An old proverb claims that knowledge is a form of power.
+syllable|noun|4|הברה|sound unit|Children learn to read long words by breaking them into parts, one syllable at a time.
+declare|verb|4|להכריז; להצהיר|announce, proclaim, state|Authorities may declare a state of emergency when floods threaten populated areas.
+criticize|verb|4|לבקר; למתוח ביקורת|censure, condemn, fault|Several scholars criticize the study for relying on a very small sample.
+academia|noun|5|האקדמיה; העולם האקדמי|the academic world, higher education|Many graduates leave academia for better-paid jobs in industry.
+archetype|noun|5|ארכיטיפ; אב טיפוס; דגם מקורי|prototype, model, epitome|The wise old mentor is a common archetype in myths and fairy tales.
+antique|adjective|4|עתיק|ancient, old, vintage|The museum displays antique furniture collected from European palaces.
+apprentice|noun|4|שוליה; חניך|trainee, novice, learner|In medieval times, an apprentice lived with a master craftsman for several years.
+archaeology|noun|4|ארכאולוגיה|excavation, study of antiquities|Modern archaeology uses satellite images to locate buried settlements.
+artifact|noun|4|ממצא; חפץ עתיק|relic, object, antiquity|Each artifact recovered from the site was carefully cleaned and catalogued.
+autobiography|noun|4|אוטוביוגרפיה|memoir, life story|In his autobiography, the scientist describes the failures that preceded his discoveries.
+biography|noun|4|ביוגרפיה; תולדות חיים|life story, profile|The new biography draws on letters that were unavailable to earlier historians.
+canvas|noun|4|בד ציור; קנבס|painting, cloth, fabric|The artist stretched the canvas over a wooden frame before applying the first layer of paint.
+cathedral|noun|4|קתדרלה|church, minster|Construction of the medieval cathedral took more than a century to complete.
+ceremony|noun|3|טקס|ritual, rite, celebration|The graduation ceremony was held in the university's main hall.
+chronicle|noun|5|כרוניקה; רשומות; דברי הימים|record, account, annals|The monk's chronicle provides a detailed record of events in the twelfth century.
+classical|adjective|4|קלאסי|traditional, ancient, standard|Students of classical literature read works written in ancient Greek and Latin.
+composer|noun|4|מלחין|songwriter, musician|The composer completed the symphony shortly before his death.
+compose|verb|4|להלחין; לחבר; להרכיב|write, create, constitute|It took the musician three years to compose the opera.
+curator|noun|5|אוצר; אוצרת|custodian, keeper|The curator selected each painting to illustrate how the artist's style evolved.
+curriculum|noun|4|תוכנית לימודים|syllabus, program of study|The new curriculum places greater emphasis on critical thinking and research skills.
+dissertation|noun|5|עבודת דוקטורט; עבודת מחקר|thesis, treatise|She spent four years researching and writing her dissertation on ancient trade routes.
+epic|adjective|4|אפי; הרואי; עצום|heroic, grand, monumental|The epic poem describes a hero's long and dangerous journey home.
+erudite|adjective|5|למדן; בקיא; מלומד|learned, scholarly, knowledgeable|The erudite professor could quote from texts in six different languages.
+excavate|verb|5|לחפור; לחשוף בחפירה|dig, unearth|Archaeologists plan to excavate the site next summer, hoping to find the ancient temple.
+exhibition|noun|4|תערוכה|display, show, exposition|The exhibition features more than two hundred photographs from the early twentieth century.
+fable|noun|4|משל; אגדה|parable, tale, allegory|In the fable, a slow tortoise defeats an overconfident hare in a race.
+faculty|noun|4|פקולטה; סגל; יכולת|department, staff, ability|Members of the faculty met to discuss changes to the graduate program.
+folklore|noun|5|פולקלור; מסורת עממית|tradition, legends, myths|Local folklore describes a spirit that protects the forest from intruders.
+fresco|noun|5|פרסקו; ציור קיר|mural, wall painting|The fresco was painted directly onto wet plaster, which helped preserve its colors.
+gallery|noun|4|גלריה; אולם תצוגה|exhibition hall, museum|The gallery exhibits works by young artists from around the world.
+genre|noun|4|ז'אנר; סוגה|category, type, style|Science fiction is a genre that often explores the social effects of technology.
+intellect|noun|4|שכל; אינטלקט; תבונה|intelligence, mind, reason|Her sharp intellect made her one of the most respected scholars of her generation.
+legend|noun|4|אגדה; מיתוס|myth, tale, folk story|According to legend, the city was founded by two brothers raised by a wolf.
+lineage|noun|5|שושלת; ייחוס; מוצא|ancestry, descent, pedigree|Genetic testing allowed the family to trace their lineage back several centuries.
+literary|adjective|4|ספרותי|poetic, bookish, written|The novel won a major literary prize for its innovative structure.
+lyrics|noun|4|מילות שיר|words, verses|The lyrics of the song describe the experience of leaving one's homeland.
+manuscript|noun|4|כתב יד|document, draft, text|Scholars discovered an unknown manuscript hidden in the monastery's library.
+masterpiece|noun|4|יצירת מופת|classic, masterwork, gem|Many critics consider the painting to be the artist's greatest masterpiece.
+melody|noun|4|מנגינה; לחן|tune, air|The simple melody returns throughout the symphony in several different forms.
+memoir|noun|5|ספר זיכרונות; זיכרונות|autobiography, recollections|In her memoir, the former diplomat reflects on decades of international negotiations.
+mentor|noun|4|חונך; מדריך; מורה דרך|adviser, guide, tutor|Every new researcher is assigned a mentor who provides guidance during the first year.
+monastery|noun|4|מנזר|abbey, cloister, priory|The monks of the monastery preserved ancient texts by copying them by hand.
+monument|noun|4|אנדרטה; מונומנט|memorial, statue, landmark|The monument was built to honor the scientists who founded the institute.
+mural|noun|5|ציור קיר|fresco, wall painting|Students painted a colorful mural on the wall of the school library.
+novelist|noun|4|סופר; רומניסט|author, writer|The novelist spent years researching the historical period in which her book is set.
+novice|noun|4|טירון; מתחיל|beginner, newcomer, apprentice|The software is designed so that even a complete novice can use it easily.
+opera|noun|4|אופרה|musical drama|The opera combines singing, orchestral music and elaborate stage design.
+orchestra|noun|4|תזמורת|ensemble, symphony, band|The orchestra performed the entire symphony without a conductor.
+philosopher|noun|4|פילוסוף; הוגה דעות|thinker, sage|The philosopher argued that knowledge begins with careful observation of the world.

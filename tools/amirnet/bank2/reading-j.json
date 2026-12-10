@@ -1,0 +1,982 @@
+{
+  "passages": [
+    {
+      "id": "pj1",
+      "title": "The Ray Nobody Expected",
+      "topic": "היסטוריה של המדע",
+      "difficulty": 2,
+      "text": "In November 1895, the German physicist Wilhelm Röntgen was working alone in his laboratory in Würzburg. He was studying cathode rays, a kind of electrical discharge produced inside a glass tube from which most of the air had been removed. To block the light from the tube, he had covered it with black cardboard. Yet he noticed that a screen coated with a special chemical, lying some distance away, began to glow whenever the tube was switched on.\n\nRöntgen realized that some unknown kind of ray was passing through the cardboard and reaching the screen. Because he did not know what these rays were, he called them \"X-rays,\" using the letter that mathematicians use for an unknown quantity. Over the next few weeks he tested the rays on many materials. He found that they passed easily through paper and wood but were stopped by metals and, to a large degree, by bone.\n\nThe most famous result of his work was an image of his wife's hand. Her bones and her wedding ring appeared clearly, while the flesh around them was only a faint shadow. When Röntgen published his findings at the end of 1895, the news spread around the world within weeks. Doctors quickly began using X-rays to find broken bones and objects such as swallowed coins.\n\nIn 1901 Röntgen received the first Nobel Prize in Physics. He chose not to patent his discovery, believing that it should benefit everyone. At the time, however, few people understood that the rays could also be harmful, and many early users suffered injuries before safety rules were introduced."
+    },
+    {
+      "id": "pj2",
+      "title": "From Mould to Medicine",
+      "topic": "היסטוריה של הרפואה",
+      "difficulty": 2,
+      "text": "In September 1928, the Scottish scientist Alexander Fleming returned to his laboratory in London after a summer holiday. Among the dishes he had left behind was one in which he had been growing bacteria. He noticed that a mould had begun to grow on the dish, and that the bacteria around the mould had died. Fleming concluded that the mould was producing a substance that killed bacteria, and he named it penicillin.\n\nFleming published his observations in 1929, but his discovery attracted little attention at first. Penicillin was very difficult to extract from the mould, and Fleming did not have the chemical skills or the resources to produce it in useful quantities. For about ten years, the substance remained a laboratory curiosity rather than a medicine.\n\nThe situation changed at the end of the 1930s, when a team at the University of Oxford, led by Howard Florey and Ernst Chain, decided to study penicillin again. Working with simple equipment, they found ways to purify the substance and showed that it could protect infected mice. In 1941 they treated their first human patient, a policeman with a serious infection. He began to recover, but the team ran out of penicillin and he later died.\n\nThe lesson was clear: penicillin worked, but far more of it was needed. During the Second World War, companies in the United States developed methods to produce it on a large scale, and by the end of the war it was saving many thousands of lives. In 1945 Fleming, Florey and Chain shared the Nobel Prize in Physiology or Medicine."
+    },
+    {
+      "id": "pj3",
+      "title": "Mendeleev's Empty Spaces",
+      "topic": "כימיה",
+      "difficulty": 3,
+      "text": "By the middle of the nineteenth century, chemists had identified more than sixty elements, but they had no satisfactory way of organizing them. Some scientists had noticed that certain elements shared similar properties, and a few had tried to arrange them in patterns. None of these attempts, however, won general acceptance.\n\nIn 1869 the Russian chemist Dmitri Mendeleev, who was then writing a chemistry textbook, published a table that arranged the known elements in order of increasing atomic weight. He placed elements with similar chemical behaviour in the same column, so that the table revealed a repeating, or \"periodic,\" pattern. Mendeleev was not the only scientist working along these lines; the German chemist Lothar Meyer developed a similar system at around the same time.\n\nWhat made Mendeleev's table stand out was his willingness to leave empty spaces. Where no known element fitted the pattern, he did not force one into place. Instead, he argued that the gap belonged to an element that had not yet been discovered, and he went further by predicting its properties, such as its approximate atomic weight and density. In a few cases he even suggested that the accepted atomic weights of known elements were wrong.\n\nThese bold predictions were soon tested. In 1875 a French chemist discovered gallium, whose properties closely matched those Mendeleev had predicted for one of his gaps. Scandium and germanium followed within the next eleven years. Each discovery strengthened confidence in the table and helped turn Mendeleev's system from an interesting idea into a central tool of chemistry.\n\nThe table was later refined. In the early twentieth century, scientists showed that elements are better ordered by atomic number, the number of protons in the nucleus, than by atomic weight. Yet the basic structure Mendeleev proposed has survived, and versions of it hang in classrooms around the world."
+    },
+    {
+      "id": "pj4",
+      "title": "Reading the Rosetta Stone",
+      "topic": "ארכאולוגיה",
+      "difficulty": 3,
+      "text": "In 1799, French soldiers rebuilding a fort near the town of Rosetta, in the Nile Delta, came across a broken slab of dark stone covered in writing. The stone carried the same official decree in three scripts: Egyptian hieroglyphs, a later Egyptian script known as Demotic, and ancient Greek. Because scholars could still read ancient Greek, they immediately recognized that the stone might be the key to understanding hieroglyphs, which no one had been able to read for well over a thousand years.\n\nThe task proved far harder than expected. Many scholars assumed that hieroglyphs were purely symbolic, with each picture representing an idea rather than a sound. This belief led them in the wrong direction for years. One important step was taken by the English scientist Thomas Young, who showed that the oval rings called cartouches contained the names of rulers, and who identified the sounds of some signs in the name Ptolemy.\n\nThe decisive breakthrough came from the French scholar Jean-François Champollion. Champollion had studied many languages, including Coptic, the late form of the Egyptian language that was still used in the services of the Coptic Church. In 1822 he announced that he had worked out the system. He showed that hieroglyphs combined signs representing sounds with signs representing whole words or ideas. His knowledge of Coptic allowed him to recognize Egyptian words once he could sound them out.\n\nChampollion's work opened the way to reading thousands of texts, from royal monuments to letters and accounts. The stone itself, which passed to the British in 1801, is today one of the most visited objects in the British Museum. Its fame, however, rests less on its own content, a fairly routine decree, than on the doors it opened."
+    },
+    {
+      "id": "pj5",
+      "title": "Making Light Stay",
+      "topic": "היסטוריה של הטכנולוגיה",
+      "difficulty": 4,
+      "text": "The camera obscura, a darkened box or room in which a small opening projects an image of the outside world onto a surface, had been known for centuries before the invention of photography. Artists used it as a drawing aid. What no one could do was make the projected image stay. The challenge of photography was therefore not optical but chemical: finding a substance that would record light permanently.\n\nThe first person to succeed was the French inventor Joseph Nicéphore Niépce. Around 1826 or 1827 he produced what is generally regarded as the oldest surviving photograph taken with a camera, a blurry view from an upstairs window of his country house. The image was made on a plate coated with a type of bitumen that hardened when exposed to light, and it required an exposure lasting many hours. As a result, sunlight appears to fall on both sides of the buildings in the picture.\n\nNiépce later formed a partnership with Louis Daguerre, who continued the work after Niépce's death in 1833. The process Daguerre eventually developed produced remarkably sharp images on silver-coated copper plates, and the exposure time was reduced to minutes. In 1839 the French government acquired the rights to the process and presented it to the public, and the \"daguerreotype\" spread with astonishing speed. Within a few years, portrait studios had opened in many European and American cities.\n\nThe daguerreotype, however, had a fundamental limitation: each plate was a unique object that could not be copied. In England, William Henry Fox Talbot was developing a rival method. His process produced a negative on paper, from which any number of positive prints could be made. Talbot's images were softer and less detailed than daguerreotypes, and for a time many observers judged them inferior.\n\nIn the long run, though, it was Talbot's principle that proved decisive. The negative-positive system, in improved forms, dominated photography for well over a century, until digital cameras largely replaced film. The history of early photography thus illustrates a recurring pattern in technology: the most impressive invention of its day is not necessarily the one whose underlying idea endures."
+    },
+    {
+      "id": "pj6",
+      "title": "Waves Without Wires",
+      "topic": "פיזיקה",
+      "difficulty": 4,
+      "text": "In the 1860s the Scottish physicist James Clerk Maxwell developed a set of equations that described electricity and magnetism as two aspects of a single phenomenon. One striking consequence of his theory was that electromagnetic waves should travel through space at the speed of light; indeed, light itself appeared to be such a wave. For two decades, however, no one had deliberately produced and detected waves of this kind in a laboratory.\n\nThat changed in the late 1880s, when the German physicist Heinrich Hertz built an apparatus in which an electric spark generated invisible waves that caused a second spark to jump across a small gap some distance away. Hertz demonstrated that these waves could be reflected and focused much as light can, providing powerful confirmation of Maxwell's theory. Hertz is often reported to have said that his discovery had no practical use, a remark that, if accurate, shows how difficult it can be to foresee the applications of basic research.\n\nOthers were quicker to see possibilities. Several inventors in different countries experimented with sending signals by electromagnetic waves, but the young Italian Guglielmo Marconi was especially determined to turn the idea into a practical communication system. Moving to Britain in 1896, he steadily increased the distance over which his signals could be sent, partly by using taller antennas. In December 1901 he announced that a signal, the Morse code letter \"S,\" had crossed the Atlantic from Cornwall to Newfoundland. Some historians have since questioned whether that faint signal was truly received, but later transmissions removed any doubt that long-distance wireless was possible.\n\nEarly wireless sent only coded pulses, not voices or music; the broadcasting of speech came later, after further technical advances. Yet even simple wireless telegraphy had dramatic effects, especially at sea, where ships had previously been cut off from the shore once they sailed out of sight of land. In 1909 Marconi shared the Nobel Prize in Physics with the German physicist Ferdinand Braun for their contributions to wireless telegraphy."
+    },
+    {
+      "id": "pj7",
+      "title": "Did Print Fix the Text?",
+      "topic": "היסטוריה",
+      "difficulty": 5,
+      "text": "Few technological innovations have been credited with consequences as sweeping as those attributed to the printing press. Around the middle of the fifteenth century, Johannes Gutenberg of Mainz combined several elements, namely individually cast metal type, an oil-based ink that adhered to metal, and a screw press adapted from those long used in wine-making, into a coherent system for reproducing texts. His celebrated Bible, completed around 1455, demonstrated that the method could rival the finest manuscripts in legibility. Ironically, Gutenberg himself derived little lasting profit from the venture; a legal dispute with his financial backer, Johann Fust, deprived him of much of his equipment.\n\nThe technique nevertheless proliferated with remarkable rapidity. Printers, many of them trained in Mainz, carried their skills along commercial routes, and by 1500 presses had been established in more than two hundred European towns. Historians estimate that these early presses produced millions of copies before the century's end, a volume that would have been inconceivable in the era of scribal copying.\n\nIn an influential study published in 1979, the historian Elizabeth Eisenstein argued that print constituted a genuine \"agent of change.\" Because identical copies could circulate widely, she contended, scholars dispersed across the continent could compare the same text, detect errors, and build cumulatively on one another's corrections. In her account, the standardization and preservation afforded by print, what she termed its \"fixity,\" underpinned subsequent transformations in scholarship and science.\n\nLater scholars have qualified this thesis considerably. Critics observe that early printed editions were frequently riddled with errors, that unauthorized reprints proliferated, and that copies within a single edition sometimes differed because corrections were introduced while printing was under way. From this perspective, the reliability of printed books was not an inherent property of the technology but an achievement painstakingly constructed over generations through the conventions of printers, booksellers, and readers. Moreover, manuscript copying did not vanish; it persisted for centuries alongside print.\n\nNeither position wholly negates the other. The press undeniably expanded the scale on which texts could be disseminated, yet the trust readers came to place in print was contingent on social institutions rather than guaranteed by mechanics alone. The debate thus offers a salutary caution against technological determinism, the assumption that machines, by themselves, dictate the course of history."
+    },
+    {
+      "id": "pj8",
+      "title": "The Script That Turned Out to Be Greek",
+      "topic": "ארכאולוגיה",
+      "difficulty": 5,
+      "text": "When the British archaeologist Arthur Evans excavated the palace of Knossos on Crete at the beginning of the twentieth century, he unearthed thousands of clay tablets inscribed in an unknown script, which he named Linear B. Evans was convinced that the Bronze Age civilization of Crete, which he called Minoan, was culturally distinct from mainland Greece, and he maintained that the language of the tablets could not be Greek. His considerable authority made this assumption something close to orthodoxy for decades.\n\nDecipherment faced formidable obstacles. No bilingual inscription comparable to the Rosetta Stone existed, the underlying language was unidentified, and Evans published only a fraction of the material during his lifetime. Progress therefore depended on painstaking internal analysis. In the 1940s the American classicist Alice Kober demonstrated that certain words appeared in several variant forms, suggesting that the language was inflected, that is, that word endings changed to express grammatical relationships. By tabulating these variations, she inferred which signs were likely to share consonants or vowels, without assigning them any phonetic values.\n\nKober died in 1950, before her methodology could be carried to its conclusion. The decisive step was taken by Michael Ventris, an English architect who had been fascinated by the script since hearing Evans lecture when he was a schoolboy. Ventris constructed elaborate grids relating signs to one another and then experimented by assigning tentative sound values. To his own surprise, since he had long suspected a connection with Etruscan, the resulting words began to resemble an archaic form of Greek, including recognizable place names on Crete. In 1952 he announced his conclusion, and he subsequently collaborated with the Cambridge philologist John Chadwick to substantiate it; the two later set out their case in detail in a jointly written book published in 1956.\n\nCorroboration arrived swiftly. A tablet excavated at Pylos on the Greek mainland, read using Ventris's values, listed tripod vessels beside small drawings of tripods, a correspondence difficult to attribute to coincidence. Although a few scholars remained skeptical, the decipherment soon won broad acceptance. Its implications were profound: Greek was being written centuries earlier than previously believed, and the tablets, predominantly administrative inventories, illuminated the economic organization of the palaces. The related Linear A script, however, remains undeciphered."
+    }
+  ],
+  "questions": [
+    {
+      "id": "rj4001",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 2,
+      "passageId": "pj1",
+      "qtype": "main-idea",
+      "prompt": "The passage mainly describes -",
+      "options": [
+        "the dangers of using X-rays in early medicine",
+        "how cathode rays are produced inside glass tubes",
+        "how X-rays were discovered and first put to use",
+        "why Röntgen refused to patent his inventions"
+      ],
+      "answer": 2,
+      "explanation": "הקטע מתאר את הגילוי המקרי בפסקה 1, את ניסוי הקרניים ושמן \"X-rays\" בפסקה 2, ואת השימוש הרפואי המהיר בהן \"to find broken bones\" בפסקה 3. לכן (3) נכונה. אפשרות (1) מפתה משום שבפסקה 4 נאמר ש-\"many early users suffered injuries\", אך זהו פרט אחד בסוף הקטע ולא נושאו המרכזי. אפשרות (2) מתייחסת לרקע הטכני בלבד.",
+      "terms": [
+        "discovery",
+        "cathode ray",
+        "patent"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4002",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 2,
+      "passageId": "pj1",
+      "qtype": "detail",
+      "prompt": "According to paragraph 1, Röntgen first noticed something unusual when ____ .",
+      "options": [
+        "a screen some distance from the covered tube began to glow",
+        "the black cardboard around the tube started to burn",
+        "light escaped through a hole in the cardboard",
+        "the air was removed from the glass tube"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 1 נאמר שמסך מצופה בחומר מיוחד, שהיה מונח במרחק מה, \"began to glow whenever the tube was switched on\". לכן (1) נכונה. אפשרות (3) מפתה, אך הקרטון נועד \"To block the light\", ולא נאמר שאור דלף דרכו; דווקא העובדה שהאור נחסם הפכה את זוהר המסך למפתיע.",
+      "terms": [
+        "glow",
+        "block",
+        "coat"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4003",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 2,
+      "passageId": "pj1",
+      "qtype": "purpose",
+      "prompt": "Why does the author mention mathematicians in paragraph 2?",
+      "options": [
+        "to show that Röntgen had also been trained in mathematics",
+        "to suggest that mathematicians helped Röntgen measure the rays",
+        "to compare the methods of physics with those of mathematics",
+        "to explain where the name \"X-rays\" came from"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 2 נאמר שרנטגן קרא לקרניים \"X-rays\" משום שהשתמש באות שמתמטיקאים משתמשים בה \"for an unknown quantity\". האזכור מסביר אפוא את מקור השם, ולכן (4) נכונה. אפשרות (1) מפתה בגלל הקשר בין רנטגן למתמטיקה, אך הקטע אינו אומר דבר על השכלתו – הוא רק שאל סימון מקובל.",
+      "terms": [
+        "unknown quantity",
+        "refer to",
+        "mention"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4004",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pj1",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraphs 2 and 3 that the wedding ring appeared clearly in the image because ____ .",
+      "options": [
+        "Röntgen had placed it on the screen separately",
+        "it was made of a material that X-rays do not pass through easily",
+        "it was larger than the bones of the hand",
+        "the flesh around it had been removed"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 2 נאמר שהקרניים \"were stopped by metals\", ובפסקה 3 נאמר שהטבעת נראתה בבירור לעומת הבשר שהיה רק \"a faint shadow\". מכאן שהטבעת, העשויה מתכת, חסמה את הקרניים, ולכן (2) נכונה. אפשרות (3) מפתה, אך גודל הטבעת אינו מוזכר; ההבדל בתמונה נובע מסוג החומר ולא מגודלו.",
+      "terms": [
+        "faint",
+        "shadow",
+        "flesh"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4005",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 2,
+      "passageId": "pj1",
+      "qtype": "inference",
+      "prompt": "Paragraph 4 suggests that many early users of X-rays -",
+      "options": [
+        "were protected by safety rules that Röntgen had written",
+        "had to pay Röntgen for the right to use the rays",
+        "did not realize that the rays could cause harm",
+        "refused to use the rays until Röntgen won the Nobel Prize"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 4 נאמר ש-\"few people understood that the rays could also be harmful\" ושמשתמשים רבים נפגעו \"before safety rules were introduced\". לכן (3) נכונה. אפשרות (1) מפתה משום שכללי בטיחות מוזכרים, אך הם הונהגו רק מאוחר יותר ואין קשר בינם לבין רנטגן. אפשרות (2) סותרת את העובדה שרנטגן לא רשם פטנט.",
+      "terms": [
+        "harmful",
+        "injury",
+        "introduce"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4006",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 2,
+      "passageId": "pj2",
+      "qtype": "title",
+      "prompt": "Which of the following is the most suitable title for the passage?",
+      "options": [
+        "Alexander Fleming's Summer Holiday",
+        "Penicillin: From Discovery to Useful Medicine",
+        "How Bacteria Defeat Modern Medicines",
+        "Medicine During the Second World War"
+      ],
+      "answer": 1,
+      "explanation": "הקטע עוקב אחר הפניצילין מהגילוי של פלמינג בפסקה 1, דרך התקופה שבה היה \"a laboratory curiosity\" (פסקה 2) ועבודת הצוות באוקספורד (פסקה 3), ועד לייצור ההמוני (פסקה 4). לכן (2) נכונה. אפשרות (1) מפתה משום שהחופשה מוזכרת בפתיחה, אך היא רק פרט רקע בפסקה 1. אפשרות (4) מתאימה לחלק מפסקה 4 בלבד.",
+      "terms": [
+        "mould",
+        "bacteria",
+        "title"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4007",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 2,
+      "passageId": "pj2",
+      "qtype": "detail",
+      "prompt": "According to paragraph 2, penicillin remained \"a laboratory curiosity\" for about ten years mainly because -",
+      "options": [
+        "Fleming lost interest in his discovery",
+        "other scientists did not believe Fleming's results",
+        "the mould stopped growing in Fleming's laboratory",
+        "it was hard to obtain enough of it in a usable form"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 2 נאמר שהפניצילין \"was very difficult to extract from the mould\" ושלפלמינג לא היו הכלים לייצר אותו \"in useful quantities\". לכן (4) נכונה. אפשרות (2) מפתה משום שנאמר שהגילוי \"attracted little attention\", אך חוסר עניין אינו אומר שמדענים לא האמינו לתוצאות – דבר שלא נאמר בקטע.",
+      "terms": [
+        "extract",
+        "quantity",
+        "curiosity"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4008",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 2,
+      "passageId": "pj2",
+      "qtype": "vocabulary",
+      "prompt": "The word \"extract\" in paragraph 2 is closest in meaning to -",
+      "options": [
+        "take out",
+        "destroy",
+        "recognize",
+        "grow"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 2 נאמר שהיה קשה \"to extract\" את הפניצילין \"from the mould\", כלומר להפריד ולהוציא את החומר מן העובש. לכן (1) take out נכונה. אפשרות (4) grow מפתה משום שבפסקה 1 העובש \"had begun to grow\", אך הקושי לא היה לגדל את העובש אלא להוציא ממנו את החומר.",
+      "terms": [
+        "extract",
+        "mould",
+        "resources"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4009",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pj2",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 3 that the first patient died because ____ .",
+      "options": [
+        "penicillin turned out to be harmful to humans",
+        "the experiments on mice had failed",
+        "the treatment could not be continued long enough",
+        "he had been given the wrong substance"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 3 נאמר שהשוטר \"began to recover, but the team ran out of penicillin\", ורק אחר כך מת. מכאן שהטיפול הועיל אך נקטע בגלל מחסור, ולכן (3) נכונה. אפשרות (1) מפתה משום שהחולה מת, אך העובדה שהחל להחלים מראה שהתרופה דווקא עבדה, כפי שגם נאמר בפסקה 4: \"penicillin worked\".",
+      "terms": [
+        "recover",
+        "run out of",
+        "purify"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4010",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 2,
+      "passageId": "pj2",
+      "qtype": "purpose",
+      "prompt": "The main purpose of paragraph 4 is to -",
+      "options": [
+        "explain how the problem of supply was finally solved",
+        "argue that Fleming deserved the Nobel Prize alone",
+        "describe the medical problems of the Second World War",
+        "show that penicillin was not effective in humans"
+      ],
+      "answer": 0,
+      "explanation": "פסקה 4 פותחת בכך ש-\"far more of it was needed\" ומתארת כיצד חברות בארצות הברית פיתחו שיטות \"to produce it on a large scale\". לכן מטרתה להסביר כיצד נפתרה בעיית הכמות, ו-(1) נכונה. אפשרות (3) מפתה משום שהמלחמה מוזכרת, אך היא רק מסגרת הזמן ולא נושא הפסקה. אפשרות (2) סותרת את העובדה שהפרס חולק בין שלושה.",
+      "terms": [
+        "large scale",
+        "supply",
+        "share"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4011",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pj3",
+      "qtype": "main-idea",
+      "prompt": "The passage is mainly concerned with -",
+      "options": [
+        "the life and education of Dmitri Mendeleev",
+        "the competition between Mendeleev and Lothar Meyer",
+        "the discovery of gallium, scandium and germanium",
+        "how Mendeleev's table was developed and why it became accepted"
+      ],
+      "answer": 3,
+      "explanation": "הקטע מתאר את בניית הטבלה (פסקה 2), את הרווחים שהשאיר מנדלייב (פסקה 3), את אישור תחזיותיו שהפך אותה ל-\"a central tool of chemistry\" (פסקה 4) ואת שרידותה (פסקה 5). לכן (4) נכונה. אפשרות (3) מפתה, אך גילוי היסודות מובא בפסקה 4 רק כראיה לתחזיות, ולכן הוא צר מדי. אפשרות (2) נשענת על משפט אחד בלבד.",
+      "terms": [
+        "periodic",
+        "element",
+        "acceptance"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4012",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pj3",
+      "qtype": "detail",
+      "prompt": "According to paragraph 2, Mendeleev placed elements in the same column when they -",
+      "options": [
+        "had been discovered in the same period",
+        "behaved in similar ways chemically",
+        "had exactly the same atomic weight",
+        "were described in the same textbook"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 2 נאמר: \"He placed elements with similar chemical behaviour in the same column\". לכן (2) נכונה. אפשרות (3) מפתה משום שמשקל אטומי מוזכר באותה פסקה, אך הוא שימש לסידור היסודות \"in order of increasing atomic weight\", כלומר לפי משקל עולה, ולא כקריטריון לעמודה.",
+      "terms": [
+        "column",
+        "atomic weight",
+        "behaviour"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4013",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pj3",
+      "qtype": "inference",
+      "prompt": "Paragraph 3 suggests that Mendeleev ____ .",
+      "options": [
+        "did not trust any of the atomic weights measured in his time",
+        "left gaps because he lacked the time to complete the table",
+        "was confident enough in his pattern to question accepted data",
+        "learned about several undiscovered elements from other chemists"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 3 נאמר שמנדלייב \"did not force one into place\" וש-\"In a few cases he even suggested that the accepted atomic weights of known elements were wrong\". הוא העדיף את הדפוס על פני נתונים מקובלים, ולכן (3) נכונה. אפשרות (1) מפתה, אך היא מגזימה: מדובר רק ב-\"a few cases\" ולא בכל המשקלים האטומיים.",
+      "terms": [
+        "willingness",
+        "gap",
+        "approximate"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4014",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pj3",
+      "qtype": "purpose",
+      "prompt": "Why does the author mention gallium in paragraph 4?",
+      "options": [
+        "to give an example of a prediction that was confirmed",
+        "to show that French chemists were more advanced than Russian ones",
+        "to explain why Mendeleev later changed his table",
+        "to point out a weakness in Mendeleev's system"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 4 נאמר שתכונות הגליום \"closely matched those Mendeleev had predicted for one of his gaps\". זוהי דוגמה לתחזית שאוששה, ולכן (1) נכונה. אפשרות (3) מפתה משום ששינוי הטבלה מוזכר בהמשך, אך הוא מופיע בפסקה 5 ונוגע למספר האטומי, לא לגליום, שדווקא חיזק את הטבלה.",
+      "terms": [
+        "prediction",
+        "confirm",
+        "strengthen"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4015",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pj3",
+      "qtype": "detail",
+      "prompt": "According to paragraph 5, the later change to the table involved ____ .",
+      "options": [
+        "removing the empty spaces Mendeleev had left",
+        "replacing Mendeleev's structure with a completely new one",
+        "adding columns for elements discovered after 1869",
+        "ordering the elements by a different property"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 5 נאמר שהיסודות \"are better ordered by atomic number ... than by atomic weight\", כלומר הסידור שונה לפי תכונה אחרת, ולכן (4) נכונה. אפשרות (2) מפתה משום שמדובר בשינוי, אך באותה פסקה נאמר במפורש ש-\"the basic structure Mendeleev proposed has survived\", ולכן לא הוחלף המבנה כולו.",
+      "terms": [
+        "refine",
+        "nucleus",
+        "survive"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4016",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pj4",
+      "qtype": "main-idea",
+      "prompt": "The main purpose of the passage is to -",
+      "options": [
+        "explain how the Rosetta Stone helped scholars learn to read hieroglyphs",
+        "compare the achievements of Thomas Young and Champollion",
+        "describe the content of an official decree from ancient Egypt",
+        "describe the French military campaign in Egypt"
+      ],
+      "answer": 0,
+      "explanation": "הקטע מתאר את מציאת האבן ואת חשיבותה כ-\"the key to understanding hieroglyphs\" (פסקה 1), את הקשיים ואת תרומתו של יאנג (פסקה 2), את פריצת הדרך של שמפוליון (פסקה 3) ואת \"the doors it opened\" (פסקה 4). לכן (1) נכונה. אפשרות (2) מפתה משום ששני החוקרים מוזכרים, אך הקטע אינו משווה ביניהם; הם חלק מסיפור הפענוח.",
+      "terms": [
+        "decipher",
+        "script",
+        "decree"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4017",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pj4",
+      "qtype": "detail",
+      "prompt": "According to paragraph 1, the stone seemed promising to scholars because -",
+      "options": [
+        "it was found by soldiers who could read hieroglyphs",
+        "it was the only surviving example of Demotic writing",
+        "one of its texts was in a language they could already read",
+        "its text explained how hieroglyphs should be read"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 1 נאמר שהאבן נשאה את אותו צו בשלושה כתבים, ו-\"Because scholars could still read ancient Greek\" הבינו שהיא עשויה להיות המפתח. לכן (3) נכונה. אפשרות (4) מפתה משום שהאבן אכן הייתה \"the key\", אך תוכנה היה צו רשמי ולא הסבר על קריאת הכתב.",
+      "terms": [
+        "slab",
+        "promising",
+        "recognize"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4018",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pj4",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 2 that the belief that hieroglyphs were \"purely symbolic\" -",
+      "options": [
+        "was first put forward by Thomas Young",
+        "kept scholars from looking for the sounds the signs represented",
+        "was supported by the discovery of the cartouches",
+        "was held by only a small group of scholars"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 2 נאמר שחוקרים רבים הניחו שכל תמונה מייצגת \"an idea rather than a sound\", וש-\"This belief led them in the wrong direction\". מכאן שההנחה מנעה מהם לחפש את ערכי הצליל של הסימנים, ולכן (2) נכונה. אפשרות (1) מפתה משום שיאנג מוזכר מיד אחר כך, אך דווקא הוא זיהה \"the sounds of some signs\", כלומר פעל בניגוד לאמונה הזאת.",
+      "terms": [
+        "symbolic",
+        "cartouche",
+        "assume"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4019",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pj4",
+      "qtype": "except",
+      "prompt": "According to paragraph 3, all of the following helped Champollion EXCEPT -",
+      "options": [
+        "his study of many languages",
+        "his knowledge of Coptic",
+        "the understanding that hieroglyphs included signs for sounds",
+        "a translation of hieroglyphs left by earlier priests"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 3 נאמר ששמפוליון \"had studied many languages, including Coptic\", שהבין שהכתב משלב \"signs representing sounds\", ושידיעת הקופטית אפשרה לו לזהות מילים. תרגום שהשאירו כוהנים אינו מוזכר כלל, ולכן (4) היא התשובה. אפשרות (2) עלולה לבלבל משום שהקופטית מתוארת כשפה ששימשה בטקסים דתיים, אך היא אכן עזרה לו ולכן אינה החריגה.",
+      "terms": [
+        "breakthrough",
+        "combine",
+        "sound out"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4020",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pj4",
+      "qtype": "reference",
+      "prompt": "The word \"Its\" in the last sentence of paragraph 4 refers to -",
+      "options": [
+        "the British Museum's",
+        "the stone's",
+        "Champollion's work's",
+        "the decree's"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 4 נאמר \"Its fame ... rests less on its own content ... than on the doors it opened\". מדובר בתהילתה של האבן, שמוזכרת במשפט הקודם כ-\"one of the most visited objects\", ולכן (2) נכונה. אפשרות (1) מפתה משום שהמוזיאון הוא שם העצם הקרוב ביותר, אך למוזיאון אין \"content\" שהוא \"a fairly routine decree\" – זה תוכן האבן.",
+      "terms": [
+        "fame",
+        "routine",
+        "refer to"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4021",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pj5",
+      "qtype": "main-idea",
+      "prompt": "The passage mainly discusses -",
+      "options": [
+        "the use of the camera obscura by artists",
+        "the reasons the daguerreotype was superior to Talbot's method",
+        "the early development of photography and the lasting influence of one approach",
+        "the role of the French government in supporting science"
+      ],
+      "answer": 2,
+      "explanation": "הקטע מתאר את ניסיונו של ניֶפְּס (פסקה 2), את הדאגרוטיפ (פסקה 3) ואת שיטתו של טלבוט (פסקה 4), ומסכם ש-\"it was Talbot's principle that proved decisive\" (פסקה 5). לכן (3) נכונה. אפשרות (2) מפתה משום שהדאגרוטיפ אכן היה חד יותר, אך הקטע מדגיש דווקא את מגבלתו ואת ניצחונו ארוך הטווח של העיקרון של טלבוט.",
+      "terms": [
+        "camera obscura",
+        "principle",
+        "endure"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4022",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pj5",
+      "qtype": "detail",
+      "prompt": "According to paragraph 1, the main problem that early photographers had to solve was -",
+      "options": [
+        "building a box dark enough to project an image",
+        "making the projected image sharper",
+        "persuading artists to give up drawing",
+        "finding a material that would keep a record of light"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 1 נאמר שהאתגר \"was therefore not optical but chemical: finding a substance that would record light permanently\". לכן (4) נכונה. אפשרות (2) מפתה משום שחדות התמונה מוזכרת בהמשך הקטע, אך פסקה 1 קובעת במפורש שהבעיה לא הייתה אופטית, ואילו חדות היא עניין אופטי.",
+      "terms": [
+        "project",
+        "optical",
+        "permanently"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4023",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pj5",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 2 that sunlight appears to fall on both sides of the buildings because ____ .",
+      "options": [
+        "the sun moved across the sky during the long exposure",
+        "Niépce photographed the buildings from two windows",
+        "the bitumen reflected light in several directions",
+        "the house was surrounded by open fields"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 2 נאמר שהתמונה \"required an exposure lasting many hours\", והמשפט הבא נפתח במילים \"As a result\". במשך שעות רבות השמש נעה בשמיים והאירה את הבניינים מכיוונים שונים, ולכן (1) נכונה. אפשרות (3) מפתה משום שהביטומן מוזכר באותה פסקה, אך תכונתו היחידה המתוארת היא שהוא \"hardened when exposed to light\", לא החזרת אור.",
+      "terms": [
+        "exposure",
+        "blurry",
+        "harden"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4024",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pj5",
+      "qtype": "vocabulary",
+      "prompt": "The word \"acquired\" in paragraph 3 is closest in meaning to -",
+      "options": [
+        "improved",
+        "obtained",
+        "rejected",
+        "tested"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 3 נאמר שממשלת צרפת \"acquired the rights to the process and presented it to the public\" – כלומר השיגה את הזכויות ולאחר מכן מסרה אותן לציבור. לכן (2) obtained נכונה. אפשרות (1) improved מפתה משום שהתהליך שופר בפסקה זו, אך את השיפור עשה דאגר, ולא הממשלה.",
+      "terms": [
+        "acquire",
+        "rights",
+        "astonishing"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4025",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pj5",
+      "qtype": "attitude",
+      "prompt": "The author's attitude toward the daguerreotype can best be described as -",
+      "options": [
+        "dismissive, since it never became popular",
+        "enthusiastic, since it was the best photographic method ever developed",
+        "appreciative of its quality but aware of its limited long-term influence",
+        "critical of the government that promoted it"
+      ],
+      "answer": 2,
+      "explanation": "הכותב מתאר תמונות \"remarkably sharp\" והתפשטות \"with astonishing speed\" (פסקה 3), אך מציין גם את \"a fundamental limitation\" (פסקה 4) וקובע שההמצאה המרשימה ביותר \"is not necessarily the one whose underlying idea endures\" (פסקה 5). לכן (3) נכונה. אפשרות (2) מפתה בגלל המילים החיוביות, אך היא מתעלמת מן ההסתייגות. אפשרות (1) סותרת את הצלחת סטודיו הדיוקנאות.",
+      "terms": [
+        "limitation",
+        "inferior",
+        "decisive"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4026",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pj6",
+      "qtype": "title",
+      "prompt": "Which of the following would be the best title for the passage?",
+      "options": [
+        "The Life of Guglielmo Marconi",
+        "From Theory to Wireless: The Early History of Radio",
+        "Why Hertz Rejected Practical Research",
+        "The First Radio Broadcasts of Music"
+      ],
+      "answer": 1,
+      "explanation": "הקטע עובר מהתאוריה של מקסוול (פסקה 1), דרך האישור הניסויי של הרץ (פסקה 2), אל המערכת המעשית של מרקוני (פסקה 3) והשפעותיה (פסקה 4). לכן (2) נכונה. אפשרות (1) מפתה משום שמרקוני תופס מקום נרחב, אך הקטע אינו עוסק בחייו ומתחיל עשרות שנים לפני פעילותו. אפשרות (4) סותרת את פסקה 4: \"not voices or music\".",
+      "terms": [
+        "wireless",
+        "transmission",
+        "telegraphy"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4027",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pj6",
+      "qtype": "detail",
+      "prompt": "According to paragraph 1, which of the following was predicted by Maxwell's theory?",
+      "options": [
+        "Electromagnetic waves should move at the speed of light.",
+        "Sparks could be used to send messages over long distances.",
+        "Light is not related to electricity or magnetism.",
+        "Waves cannot travel through empty space."
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 1 נאמר ש-\"electromagnetic waves should travel through space at the speed of light\". לכן (1) נכונה. אפשרות (2) מפתה משום שניצוצות ושליחת אותות מוזכרים בהמשך, אך הניצוצות שייכים לניסוי של הרץ בפסקה 2, ושליחת המסרים לעבודתו של מרקוני – לא לתחזית של מקסוול. אפשרות (3) הפוכה לנאמר: האור \"appeared to be such a wave\".",
+      "terms": [
+        "consequence",
+        "phenomenon",
+        "predict"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4028",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pj6",
+      "qtype": "purpose",
+      "prompt": "The author mentions Hertz's remark in paragraph 2 in order to -",
+      "options": [
+        "prove that Hertz did not understand his own experiments",
+        "show that Hertz was mainly interested in making money",
+        "criticize scientists who refuse to work on practical problems",
+        "illustrate that the uses of a discovery may not be obvious at first"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 2 נאמר שההערה, \"if accurate, shows how difficult it can be to foresee the applications of basic research\". לכן (4) נכונה. אפשרות (3) מפתה משום שהיא נוגעת למחקר מעשי, אך הכותב אינו מבקר את הרץ או מדענים אחרים; הוא מציג את ההערה כדוגמה לקושי לחזות שימושים, ואף מסייג אותה במילים \"if accurate\".",
+      "terms": [
+        "remark",
+        "foresee",
+        "application"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4029",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pj6",
+      "qtype": "except",
+      "prompt": "According to paragraph 3, all of the following are true about Marconi EXCEPT that he -",
+      "options": [
+        "moved to Britain in 1896",
+        "used taller antennas to increase the range of his signals",
+        "was the only inventor experimenting with wireless signals",
+        "announced a transatlantic signal in 1901"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 3 נאמר ש-\"Several inventors in different countries experimented with sending signals\", ולכן מרקוני לא היה הממציא היחיד, ו-(3) היא התשובה. שאר הפרטים מופיעים בפסקה במפורש. אפשרות (4) עלולה לבלבל משום שהיסטוריונים \"have since questioned whether that faint signal was truly received\", אך הספק נוגע לקליטת האות, ולא לעובדה שמרקוני הכריז עליו.",
+      "terms": [
+        "determined",
+        "antenna",
+        "faint"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4030",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pj6",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 4 that before wireless telegraphy, ships far from land ____ .",
+      "options": [
+        "had no means of communicating with people on shore",
+        "sent messages across the ocean using signal lights",
+        "were not allowed to sail out of sight of land",
+        "received news through broadcasts of speech"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 4 נאמר שספינות \"had previously been cut off from the shore once they sailed out of sight of land\". מכאן שלפני הטלגרף האלחוטי לא הייתה להן דרך לתקשר עם החוף, ולכן (1) נכונה. אפשרות (2) מפתה משום שאותות אור הם אמצעי ימי מוכר, אך הקטע אינו מזכיר אותם, והמילים \"cut off\" מעידות דווקא על היעדר קשר. אפשרות (4) סותרת את העובדה שהשידור הקולי בא מאוחר יותר.",
+      "terms": [
+        "cut off",
+        "dramatic",
+        "coded pulse"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4031",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pj7",
+      "qtype": "main-idea",
+      "prompt": "The passage is primarily concerned with -",
+      "options": [
+        "describing the technical components of Gutenberg's press",
+        "explaining why Gutenberg failed to profit from his invention",
+        "showing that manuscripts remained superior to printed books",
+        "presenting a debate about the nature of print's historical influence"
+      ],
+      "answer": 3,
+      "explanation": "לאחר רקע על ההמצאה והתפשטותה (פסקאות 1-2), הקטע מציג את התזה של אייזנשטיין על \"fixity\" (פסקה 3), את הביקורת עליה (פסקה 4) ומסכם ש-\"Neither position wholly negates the other\" (פסקה 5). לכן (4) נכונה. אפשרות (1) מפתה משום שרכיבי המכבש מפורטים בפסקה 1, אך הם רק רקע לדיון. אפשרות (3) מגזימה את הנאמר על המשך ההעתקה בכתב יד.",
+      "terms": [
+        "thesis",
+        "determinism",
+        "disseminate"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4032",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pj7",
+      "qtype": "vocabulary",
+      "prompt": "The word \"coherent\" in paragraph 1 is closest in meaning to -",
+      "options": [
+        "inexpensive",
+        "secret",
+        "unified",
+        "temporary"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 1 נאמר שגוטנברג \"combined several elements ... into a coherent system\", כלומר חיבר רכיבים נפרדים למערכת אחת מתואמת ושלמה. לכן (3) unified נכונה. אפשרות (1) inexpensive מפתה משום שהפסקה עוסקת גם בכסף ובמשקיע, אך המחיר אינו מוזכר, והמילה מתארת את אופן חיבור הרכיבים ולא את עלותם.",
+      "terms": [
+        "coherent",
+        "adhere",
+        "legibility"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4033",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pj7",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 2 that the spread of printing ____ .",
+      "options": [
+        "was carefully planned by Gutenberg and Fust",
+        "owed much to the movement of skilled workers",
+        "was slowed by a shortage of trained printers",
+        "was largely confined to towns near Mainz"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 2 נאמר שמדפיסים, \"many of them trained in Mainz, carried their skills along commercial routes\", ובכך התפשטה הטכניקה. לכן (2) נכונה. אפשרות (4) מפתה משום שמיינץ מוזכרת, אך היא מקום ההכשרה בלבד; עד 1500 הוקמו בתי דפוס \"in more than two hundred European towns\", כך שההתפשטות לא הוגבלה לסביבתה.",
+      "terms": [
+        "proliferate",
+        "rapidity",
+        "inconceivable"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4034",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pj7",
+      "qtype": "detail",
+      "prompt": "According to paragraph 3, Eisenstein believed that print's \"fixity\" -",
+      "options": [
+        "allowed scholars in different places to work with identical texts and correct them",
+        "prevented any errors from appearing in printed books",
+        "mattered less than the speed at which books could be produced",
+        "was achieved gradually through the efforts of booksellers and readers"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 3 נאמר שבזכות \"identical copies\" יכלו חוקרים \"dispersed across the continent\" להשוות את אותו טקסט, לאתר שגיאות ולהתבסס על תיקוני עמיתיהם. לכן (1) נכונה. אפשרות (4) מפתה, אך זו עמדת המבקרים בפסקה 4, שלפיה האמינות הייתה \"an achievement painstakingly constructed over generations\", ולא עמדתה של אייזנשטיין.",
+      "terms": [
+        "fixity",
+        "dispersed",
+        "cumulatively"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4035",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pj7",
+      "qtype": "attitude",
+      "prompt": "The author's attitude toward Eisenstein's thesis is best described as -",
+      "options": [
+        "entirely dismissive of it as an outdated idea",
+        "fully supportive of it without reservation",
+        "uninterested in whether it is correct",
+        "accepting part of it while warning against overstating it"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 5 הכותב קובע ש-\"Neither position wholly negates the other\": הדפוס \"undeniably expanded the scale\" של הפצת טקסטים, אך האמון בו היה \"contingent on social institutions\". הוא מקבל חלק מהתזה ומזהיר מפני \"technological determinism\", ולכן (4) נכונה. אפשרות (1) מפתה משום שהכותב מציג את הביקורת בהרחבה, אך הוא אינו דוחה את התזה כליל.",
+      "terms": [
+        "qualify",
+        "contingent",
+        "salutary"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4036",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pj8",
+      "qtype": "main-idea",
+      "prompt": "The passage mainly describes -",
+      "options": [
+        "how Linear B came to be deciphered despite significant obstacles",
+        "the differences between Minoan and mainland Greek civilization",
+        "why the Linear A script remains a mystery",
+        "the life and career of the archaeologist Arthur Evans"
+      ],
+      "answer": 0,
+      "explanation": "הקטע מציג את התגלית ואת ההנחה השגויה של אוונס (פסקה 1), את \"formidable obstacles\" ואת עבודתה של קובר (פסקה 2), את פריצת הדרך של ונטריס (פסקה 3) ואת אישורה (פסקה 4). לכן (1) נכונה. אפשרות (4) מפתה משום שאוונס מוזכר בפתיחה ובפסקה 3, אך הקטע אינו עוסק בקורות חייו. אפשרות (3) מבוססת על המשפט האחרון בלבד.",
+      "terms": [
+        "decipherment",
+        "excavate",
+        "obstacle"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4037",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pj8",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 1 that Evans's view about the language of the tablets ____ .",
+      "options": [
+        "was based on a careful study of all the tablets",
+        "discouraged other scholars from considering that the language was Greek",
+        "was rejected by most scholars during his lifetime",
+        "was later confirmed by Ventris's work"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 1 נאמר ש-\"His considerable authority made this assumption something close to orthodoxy for decades\", כלומר מעמדו של אוונס הפך את ההנחה שהשפה אינה יוונית לכמעט מוסכמת, וחוקרים נטו שלא לבחון אפשרות אחרת. לכן (2) נכונה. אפשרות (1) מפתה, אך הקטע מציג את עמדתו כשכנוע אישי (\"was convinced\"), ובפסקה 2 נאמר שפרסם \"only a fraction of the material\". אפשרות (4) הפוכה: ונטריס הראה שהשפה יוונית.",
+      "terms": [
+        "authority",
+        "orthodoxy",
+        "distinct"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4038",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pj8",
+      "qtype": "vocabulary",
+      "prompt": "According to paragraph 2, an \"inflected\" language is one in which -",
+      "options": [
+        "words are written from right to left",
+        "the same sign can represent several different sounds",
+        "the endings of words change according to their grammatical role",
+        "many words are borrowed from other languages"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 2 המילה מוסברת מיד: \"that is, that word endings changed to express grammatical relationships\". לכן (3) נכונה. אפשרות (2) מפתה משום שהפסקה עוסקת בסימנים ובצלילים (\"share consonants or vowels\"), אך זה מה שקובר הסיקה מן ההטיות, ולא הגדרת המונח עצמו.",
+      "terms": [
+        "inflected",
+        "variant",
+        "tabulate"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4039",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pj8",
+      "qtype": "detail",
+      "prompt": "According to paragraph 2, Kober's analysis -",
+      "options": [
+        "identified the sound values of most Linear B signs",
+        "relied on a bilingual inscription found at Knossos",
+        "proved that the tablets were written in Greek",
+        "revealed relationships among signs without determining their sounds"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 2 נאמר שקובר הסיקה אילו סימנים \"were likely to share consonants or vowels, without assigning them any phonetic values\". לכן (4) נכונה. אפשרות (1) מפתה משום שעבודתה עסקה בצלילים, אך היא במפורש לא קבעה ערכי צליל; את זה עשה ונטריס בפסקה 3. אפשרות (2) סותרת את הקביעה ש-\"No bilingual inscription ... existed\".",
+      "terms": [
+        "phonetic",
+        "painstaking",
+        "infer"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rj4040",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pj8",
+      "qtype": "purpose",
+      "prompt": "The tablet from Pylos is mentioned in paragraph 4 as -",
+      "options": [
+        "an example of the doubts some scholars continued to have",
+        "evidence that strongly supported Ventris's decipherment",
+        "the first Linear B tablet ever found outside Crete",
+        "proof that Linear A was related to Linear B"
+      ],
+      "answer": 1,
+      "explanation": "פסקה 4 נפתחת ב-\"Corroboration arrived swiftly\", והלוח מפילוס, שבו הופיעו כלים לצד ציורים שלהם, מתואר כהתאמה \"difficult to attribute to coincidence\". לכן הוא מובא כראיה מחזקת, ו-(2) נכונה. אפשרות (3) מפתה משום שפילוס אכן נמצאת ביבשת, אך הקטע אינו אומר שזה היה הלוח הראשון שנמצא מחוץ לכרתים.",
+      "terms": [
+        "corroboration",
+        "coincidence",
+        "inventory"
+      ],
+      "source": "URI Learning original practice content"
+    }
+  ]
+}

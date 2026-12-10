@@ -1,0 +1,982 @@
+{
+  "passages": [
+    {
+      "id": "pa1",
+      "title": "The Long Journey Home",
+      "topic": "זואולוגיה",
+      "difficulty": 3,
+      "text": "Every year, millions of Pacific salmon complete one of the most remarkable journeys in the animal world. After spending several years feeding in the open ocean, often thousands of kilometres from land, adult salmon return to the very stream in which they hatched. There they lay their eggs and, in most species, die soon afterwards. For a long time, scientists wondered how a fish with a small brain could find a single stream among the thousands that flow into the sea.\n\nPart of the answer lies in the salmon's excellent sense of smell. Every stream carries a unique mixture of chemicals from the soil, rocks and plants along its banks. Young salmon appear to memorize this \"chemical signature\" before they leave for the ocean. In experiments carried out in the 1950s and 1960s, researchers blocked the noses of returning fish. These salmon were much less successful at choosing the correct stream than fish whose sense of smell had not been affected.\n\nSmell, however, works only over short distances, once the fish are near the coast. In the open sea, salmon seem to rely on a different tool: the Earth's magnetic field. The strength and angle of the field differ slightly from place to place, so each stretch of coastline has its own magnetic \"address.\" Studies of young salmon raised in tanks have shown that the fish respond to changes in magnetic conditions by turning in the direction that would lead them toward their feeding grounds.\n\nUnderstanding these navigation systems is not only of scientific interest. Dams, pollution and warming rivers can change the chemical and physical conditions that salmon depend on. If the \"smell\" of a stream changes too much, returning fish may fail to recognize it. Protecting salmon, therefore, means protecting not only the fish themselves but also the rivers that guide them home."
+    },
+    {
+      "id": "pa2",
+      "title": "The Hidden Colours of Autumn",
+      "topic": "בוטניקה",
+      "difficulty": 3,
+      "text": "In many parts of the world, autumn is marked by a dramatic change in the landscape, as green forests turn yellow, orange and red. Although the sight is familiar, the chemistry behind it is more complex than most people realize. The colours do not simply appear because leaves are dying; rather, they are the result of a carefully controlled process that helps the tree prepare for winter.\n\nDuring spring and summer, leaves are filled with chlorophyll, the green pigment that allows plants to capture energy from sunlight. Chlorophyll is so plentiful that it hides other pigments present in the leaf. Among these are carotenoids, which produce yellow and orange shades. As days grow shorter and temperatures fall, trees stop producing chlorophyll and begin to break down the chlorophyll that remains. Valuable nutrients such as nitrogen are moved from the leaves into the branches and roots, where they are stored until spring. Once the green has faded, the yellow and orange colours that were there all along become visible.\n\nRed colours are a different story. They come from pigments called anthocyanins, which, unlike carotenoids, are not usually present in summer leaves. Instead, many trees actually produce them in autumn. This puzzled scientists, since making new pigments costs energy at a time when the tree is preparing to drop its leaves. One widely accepted explanation is that anthocyanins act as a kind of sunscreen. They protect the leaf from strong light while the tree is still removing nutrients, allowing the process to be completed more efficiently.\n\nWeather also plays a role. A series of sunny days and cool, but not freezing, nights tends to produce the brightest reds. This is why the intensity of autumn colours can vary greatly from one year to the next, even in the same forest."
+    },
+    {
+      "id": "pa3",
+      "title": "A Theory Ahead of Its Time",
+      "topic": "גאולוגיה",
+      "difficulty": 4,
+      "text": "In 1912, the German scientist Alfred Wegener proposed an idea that most of his colleagues found absurd. The continents, he argued, had not always been in their present positions. Instead, they had once formed a single giant landmass, which he later called Pangaea, and had slowly drifted apart over millions of years. Today, this view is a cornerstone of modern geology, yet for nearly half a century it was largely rejected.\n\nWegener's evidence was varied and, in many ways, compelling. He noted that the coastlines of South America and Africa fit together like pieces of a puzzle. More importantly, identical fossils were found on continents now separated by vast oceans. Some of these creatures, such as a small freshwater reptile, could not possibly have crossed salt water. Matching rock formations on different continents pointed in the same direction.\n\nWhy, then, was Wegener's theory dismissed? The main objection concerned mechanism. Wegener could not convincingly explain what force was powerful enough to move entire continents. His suggestion that continents ploughed through the ocean floor like ships through ice was easily shown to be physically impossible. Critics argued, reasonably enough, that a theory without a credible cause should not be accepted. Some, however, went further, mocking Wegener as an outsider: he had trained in astronomy and meteorology rather than geology.\n\nThe missing mechanism was found only after Wegener's death in 1930. In the 1950s and 1960s, studies of the ocean floor revealed underwater mountain ranges where new crust is constantly formed, pushing older crust aside. These findings led to the theory of plate tectonics, which holds that the Earth's outer shell is divided into huge plates that move slowly, carrying the continents with them.\n\nWegener's story is often told as a tale of a lone genius ignored by a narrow-minded establishment. The reality is more complicated. His critics were right to demand a mechanism, even if some of them dismissed his evidence too quickly. In science, a correct idea may still need to wait for the evidence that can support it."
+    },
+    {
+      "id": "pa4",
+      "title": "The Greatest Migration on Earth",
+      "topic": "אוקיינוגרפיה",
+      "difficulty": 4,
+      "text": "When people think of animal migration, they usually picture herds of wildebeest crossing the African plains or flocks of birds flying south for the winter. Yet the largest migration on the planet takes place every single day, largely unseen, in the world's oceans. Each evening, countless small animals, including tiny crustaceans, jellyfish and small fish, rise from depths of several hundred metres toward the surface. Before dawn, they sink back down into the darkness. This daily movement is known as diel vertical migration.\n\nThe phenomenon was first noticed in an unexpected way. During the Second World War, navy ships using sonar to search for submarines detected what appeared to be a false sea floor, far shallower than the real one. Strangely, this \"floor\" rose at night and descended during the day. Scientists later realized that the sonar signals were bouncing off dense layers of living creatures, which became known as the deep scattering layer.\n\nThe reason for this exhausting journey seems to be a trade-off between food and safety. Most of the ocean's food is produced near the surface, where sunlight allows microscopic algae to grow. However, the surface is also dangerous in daylight, because fish and other predators that hunt by sight can easily spot their prey. By feeding at the surface only in darkness and retreating to the deep, dim waters during the day, migrating animals reduce their risk of being eaten. Light, in other words, appears to be the key signal that tells them when to move.\n\nThe migration matters far beyond the lives of the animals themselves. After feeding at the surface, the migrators digest their food and release waste at depth. In doing so, they carry carbon from the upper ocean into deeper waters, where it may remain for long periods. Some researchers estimate that this process plays a significant role in the ocean's ability to absorb carbon dioxide from the atmosphere, although exact figures remain uncertain. For this reason, scientists are increasingly interested in how warming seas might affect the migration."
+    },
+    {
+      "id": "pa5",
+      "title": "Do Trees Talk Underground?",
+      "topic": "אקולוגיה",
+      "difficulty": 4,
+      "text": "Beneath almost every forest lies a hidden partnership. The roots of most plants are connected to fungi, which form thin threads that spread through the soil. These relationships, called mycorrhizae, benefit both sides: the fungi help the plant absorb water and minerals such as phosphorus, and in return the plant supplies the fungi with sugars produced through photosynthesis. Such partnerships are ancient; fossil evidence suggests they existed when plants first colonized land, over 400 million years ago.\n\nIn recent decades, this partnership has attracted enormous public attention. Some researchers have reported that the fungal threads can link several trees together, forming what the media have nicknamed the \"wood wide web.\" According to popular accounts, large \"mother trees\" use these networks to send food to their young, warn neighbours of insect attacks, and even recognize their own relatives. Books and documentaries have presented this picture of a cooperative, almost social forest to millions of readers and viewers.\n\nMany scientists, however, believe the popular story has gone well beyond the evidence. A recent review of the research found that while fungal networks clearly exist, it is difficult to show that they are continuous across whole forests in natural conditions. Moreover, in many experiments it is unclear whether nutrients moved between trees through the fungi or simply through the soil. Claims that trees deliberately help their offspring, the reviewers argued, are based on a small number of studies, some of which have not been repeated. Some of the original researchers have responded that the critics are too demanding, and the discussion continues.\n\nNone of this means that the underground world is unimportant. On the contrary, mycorrhizal fungi play an essential role in forest health, and their sensitivity to pollution and soil disturbance deserves serious study. The debate is rather about how to describe what happens there. Scientists warn that attractive stories, once widely shared, can be hard to correct, and that the forest is remarkable enough without them."
+    },
+    {
+      "id": "pa6",
+      "title": "Archives in the Ice",
+      "topic": "אקלים",
+      "difficulty": 5,
+      "text": "Of the many sources from which scientists attempt to reconstruct the Earth's climatic past, few are as informative as the vast ice sheets of Antarctica and Greenland. Accumulated layer upon layer over hundreds of thousands of years, these sheets constitute what is, in effect, a frozen archive. By drilling cylinders of ice, known as ice cores, from depths of up to three kilometres, researchers have been able to retrieve records of atmospheric conditions extending back, in the case of Antarctic cores, approximately 800,000 years.\n\nThe value of these cores derives principally from two features. First, the ratio of heavier to lighter forms of oxygen and hydrogen in the ice varies with the temperature at which the original snow fell, enabling scientists to estimate past temperatures with considerable, though not unlimited, precision. Second, as snow is gradually compressed into ice, tiny bubbles of air become trapped within it. These bubbles are, quite literally, samples of ancient atmosphere, and their analysis has made it possible to measure directly the concentrations of greenhouse gases such as carbon dioxide and methane at times long before any instruments existed.\n\nThe picture that emerges is striking. Throughout the period covered by the cores, temperature and carbon dioxide levels have risen and fallen in close correspondence, cycling between glacial and warmer interglacial periods. Paradoxically, detailed analyses suggest that at the end of some ice ages, warming in Antarctica may have begun slightly before carbon dioxide increased, a finding that sceptics have occasionally cited as evidence that the gas plays no causal role. Most climate scientists regard this interpretation as mistaken: the initial warming is generally attributed to regular variations in the Earth's orbit, with the subsequent rise in carbon dioxide amplifying and globalizing a change that would otherwise have been considerably more modest.\n\nIce-core data are not, of course, without limitations. Layers near the base of an ice sheet may be distorted by the flow of the ice, complicating the dating of the oldest samples, and the gas in a bubble is invariably somewhat younger than the ice surrounding it, since air continues to circulate through the snow before it is sealed. Nevertheless, such uncertainties have been extensively studied, and the broad conclusions derived from the cores have been corroborated by independent evidence from ocean sediments and cave formations. Perhaps most significantly, the records demonstrate that present-day carbon dioxide concentrations considerably exceed any recorded in the cores, a fact that lends the archive more than merely historical interest."
+    },
+    {
+      "id": "pa7",
+      "title": "Losing Sight in the Dark",
+      "topic": "אבולוציה",
+      "difficulty": 5,
+      "text": "Among the most intriguing subjects in evolutionary biology is the Mexican tetra, Astyanax mexicanus, a small freshwater fish that exists in two strikingly different forms. Populations inhabiting rivers and streams possess functional eyes and ordinary silvery pigmentation, whereas those that colonized lightless caves, apparently on several separate occasions, are largely blind and pale. Because the two forms can still interbreed, the species offers researchers an unusual opportunity to investigate the genetic basis of what is sometimes termed regressive evolution: the loss, rather than the acquisition, of a complex trait.\n\nAt first glance, the disappearance of eyes in perpetual darkness might seem self-explanatory: an organ that serves no purpose is simply abandoned. Yet this intuition conceals a genuine puzzle. Evolution does not operate by discarding what is unnecessary; a trait disappears only if some mechanism actively favours, or at least permits, its decline. Two principal hypotheses have been advanced. The first holds that, once eyes ceased to be useful, random mutations damaging them were no longer eliminated by natural selection and gradually accumulated. The second maintains that eye loss was itself advantageous, chiefly because eyes and the brain tissue that processes visual information are metabolically expensive to maintain, a non-trivial consideration in caves, where food is frequently scarce.\n\nThe evidence hitherto gathered lends some support to both views, though the balance appears to favour the latter. Measurements indicate that the eye and associated tissue of a young river fish consume a substantial proportion of its energy, implying that cave populations save considerably by forgoing them. Moreover, some genetic changes associated with eye reduction appear to be linked to the enhancement of other traits, such as an increased number of taste buds, that are plainly beneficial in the dark. Paradoxically, then, the loss of one sense may partly be a by-product of the sharpening of others.\n\nSuch findings have implications extending well beyond a single species. Researchers investigating regressive traits in other organisms, from flightless birds to burrowing mammals with reduced eyes, increasingly suspect that loss is seldom merely passive. Nonetheless, caution is warranted: the relative contribution of each mechanism probably varies between populations, and the two hypotheses are by no means mutually exclusive. Indeed, separate cave populations of the tetra may have reached a similar outcome by somewhat different genetic routes."
+    },
+    {
+      "id": "pa8",
+      "title": "Beyond the Goldilocks Zone",
+      "topic": "אסטרונומיה",
+      "difficulty": 5,
+      "text": "Until the 1990s, whether stars other than the Sun possessed planets was a matter of speculation. Today, more than five thousand such worlds, known as exoplanets, have been confirmed, and estimates derived from survey data suggest that planets are, if anything, more numerous in our galaxy than stars. The great majority have been detected indirectly, most commonly by the transit method, which registers the minute, periodic dimming of a star as a planet passes in front of it, as seen from Earth.\n\nGiven the ubiquity of planets, attention has inevitably turned to the question of which, if any, might harbour life. For decades, the guiding concept has been the so-called habitable zone, often nicknamed the \"Goldilocks zone\": the range of distances from a star within which a planet with a suitable atmosphere could maintain liquid water on its surface, neither so close that its oceans boil away nor so distant that they freeze. Because liquid water is indispensable to all known life, a location within this zone has frequently been treated as the principal criterion for identifying promising targets.\n\nIncreasingly, however, astronomers caution that the concept, though useful, is a crude instrument. A planet's surface temperature depends not only on its distance from its star but also on the composition and thickness of its atmosphere; Venus, which lies near the inner edge of the Sun's habitable zone, is rendered uninhabitable by a dense atmosphere of carbon dioxide. Furthermore, many of the most promising candidates orbit red dwarfs, small, cool stars whose habitable zones lie so close that orbiting planets are probably exposed to intense flares, which could strip away an atmosphere altogether. Conversely, some moons of Jupiter and Saturn, though far outside the conventional zone, are thought to conceal oceans of liquid water beneath their icy crusts, warmed not by sunlight but by tidal forces.\n\nNone of this renders the habitable zone obsolete; it remains a reasonable starting point for narrowing an otherwise unmanageable list of candidates. What it cannot do is serve as a reliable indicator of habitability on its own. Telescopes now coming into operation may soon be capable of analysing the atmospheres of some nearby exoplanets, which could mitigate this limitation considerably, though, given the faintness of the signals involved, few researchers expect definitive answers soon."
+    }
+  ],
+  "questions": [
+    {
+      "id": "ra01",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pa1",
+      "qtype": "main-idea",
+      "prompt": "The main purpose of the passage is to -",
+      "options": [
+        "describe the life cycle of Pacific salmon from birth to death",
+        "argue that dams are the main threat to salmon populations",
+        "explain how salmon are able to find the stream in which they were born",
+        "compare the sense of smell of salmon with that of other fish"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 1 מוצגת השאלה כיצד דג מוצא \"a single stream among the thousands\", ובפסקאות 2-3 מוסברים שני הכלים שבהם הוא נעזר: חוש הריח והשדה המגנטי. לכן (3) היא התשובה הנכונה. אפשרות (1) מפתה, אך מחזור החיים מתואר רק בפסקה 1 כרקע, ולכן היא צרה מדי. אפשרות (2) נוגעת רק לפסקה 4, ואין בה טענה שהסכרים הם האיום העיקרי.",
+      "terms": [
+        "navigation",
+        "hatch",
+        "stream"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra02",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pa1",
+      "qtype": "detail",
+      "prompt": "According to paragraph 2, the salmon whose noses were blocked -",
+      "options": [
+        "were less able to choose the right stream",
+        "could not survive the return journey",
+        "relied on the magnetic field instead",
+        "returned to a stream near the one they were born in"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 2 נאמר שהדגים שאפם נחסם \"were much less successful at choosing the correct stream\". זהו בדיוק תוכן אפשרות (1). אפשרות (3) מפתה משום שהשדה המגנטי מוזכר בהמשך הקטע, אך הוא מופיע בפסקה 3 ולא כתגובה לחסימת האף – מידע שלא נאמר.",
+      "terms": [
+        "block",
+        "sense of smell",
+        "affect"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra03",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pa1",
+      "qtype": "vocabulary",
+      "prompt": "In paragraph 3, the phrase \"its own magnetic 'address'\" means that -",
+      "options": [
+        "each coastline is named after its magnetic properties",
+        "salmon leave magnetic marks along the coast",
+        "the magnetic field is strongest near the coast",
+        "each part of the coast has magnetic features that identify it"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 3 מוסבר ש-\"The strength and angle of the field differ slightly from place to place\", ולכן לכל קטע חוף יש \"כתובת\" – מאפיינים מגנטיים המזהים אותו, כאמור באפשרות (4). אפשרות (3) מפתה כי היא עוסקת בשדה המגנטי, אך בטקסט לא נאמר שהשדה חזק יותר ליד החוף. המילה address משמשת כאן בהשאלה ולא במובן של שם או סימון.",
+      "terms": [
+        "address",
+        "magnetic field",
+        "stretch"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra04",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pa1",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 3 that salmon use the magnetic field mainly -",
+      "options": [
+        "after they have entered their home stream",
+        "when they are far from the coast",
+        "only while they are young",
+        "when the smell of a stream has changed"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 3 נאמר שהריח פועל רק \"once the fish are near the coast\", ואילו \"In the open sea\" הדגים נעזרים בשדה המגנטי. מכאן שהשימוש במגנטיות הוא בעיקר הרחק מהחוף – אפשרות (2). אפשרות (3) מפתה כי הניסויים נערכו בדגים צעירים, אך זו רק שיטת המחקר, ואין פירוש הדבר שרק דגים צעירים נעזרים בשדה.",
+      "terms": [
+        "rely on",
+        "open sea",
+        "coast"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra05",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pa1",
+      "qtype": "inference",
+      "prompt": "Which of the following can be inferred from paragraph 4?",
+      "options": [
+        "Most salmon populations have already disappeared because of dams.",
+        "Scientists study salmon navigation mainly in order to build better dams.",
+        "Changes to a river might prevent salmon from returning to it to lay eggs.",
+        "Salmon can learn to recognize the smell of a new stream as adults."
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 4 נאמר: \"If the 'smell' of a stream changes too much, returning fish may fail to recognize it\". מכאן ששינויים בנהר עלולים למנוע מהדגים לחזור אליו להטלה – אפשרות (3). אפשרות (1) מפתה אך קיצונית: הטקסט מזכיר סכרים כגורם סיכון, אך אינו טוען שרוב האוכלוסיות כבר נעלמו.",
+      "terms": [
+        "recognize",
+        "pollution",
+        "protect"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra06",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pa2",
+      "qtype": "detail",
+      "prompt": "According to paragraph 2, yellow and orange colours appear in autumn because -",
+      "options": [
+        "trees produce carotenoids when temperatures fall",
+        "the chlorophyll that covered them is no longer present",
+        "nutrients move from the branches into the leaves",
+        "leaves absorb less sunlight as days grow shorter"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 2 נאמר שהכלורופיל \"hides other pigments\", ושלאחר שהירוק דוהה, הצבעים הצהובים והכתומים \"that were there all along\" נעשים גלויים – אפשרות (2). אפשרות (1) מפתה אך סותרת את הטקסט: הקרוטנואידים אינם מיוצרים בסתיו אלא נמצאים בעלה כל הזמן. אפשרות (3) הופכת את כיוון התנועה של חומרי המזון.",
+      "terms": [
+        "pigment",
+        "plentiful",
+        "fade"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra07",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pa2",
+      "qtype": "except",
+      "prompt": "All of the following are mentioned in paragraph 2 as happening when days grow shorter EXCEPT -",
+      "options": [
+        "trees stop producing chlorophyll",
+        "existing chlorophyll is broken down",
+        "nitrogen is moved out of the leaves",
+        "carotenoids are moved into the roots"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 2 מוזכרים הפסקת ייצור הכלורופיל (1), פירוק הכלורופיל הקיים (2) והעברת \"nutrients such as nitrogen\" לענפים ולשורשים (3). על העברת קרוטנואידים לשורשים לא נאמר דבר – הם פשוט נחשפים בעלה – ולכן (4) היא התשובה הנכונה. אפשרות (3) מפתה כי גם בה מוזכרת העברה אל מחוץ לעלה, אך היא אכן מופיעה בטקסט.",
+      "terms": [
+        "break down",
+        "nutrient",
+        "store"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra08",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pa2",
+      "qtype": "purpose",
+      "prompt": "The author mentions that making new pigments \"costs energy\" (paragraph 3) in order to -",
+      "options": [
+        "explain why the production of anthocyanins seemed surprising",
+        "show that trees lose most of their energy in autumn",
+        "argue that anthocyanins do not really protect leaves",
+        "explain why red colours vary from year to year"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 3 נאמר: \"This puzzled scientists, since making new pigments costs energy at a time when the tree is preparing to drop its leaves\". כלומר, המחיר האנרגטי מוזכר כדי להסביר מדוע ייצור האנתוציאנינים נראה מפתיע – אפשרות (1). אפשרות (2) מפתה, אך הטקסט אינו טוען שהעץ מאבד את רוב האנרגיה שלו בסתיו; זהו מידע שלא נאמר.",
+      "terms": [
+        "puzzle",
+        "anthocyanins",
+        "sunscreen"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra09",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pa2",
+      "qtype": "inference",
+      "prompt": "Based on paragraph 4, which of the following autumns would most likely produce the brightest red leaves?",
+      "options": [
+        "A cloudy autumn with mild nights",
+        "A sunny autumn with frequent nights below freezing",
+        "A sunny autumn with chilly nights that stay above freezing",
+        "A cloudy autumn with chilly nights that stay above freezing"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 4 נאמר שהאדום הבוהק ביותר מתקבל מ-\"sunny days and cool, but not freezing, nights\". רק אפשרות (3) עונה על שני התנאים. אפשרות (2) מפתה משום שיש בה ימים שטופי שמש, אך הלילות בה קפואים – בניגוד ל-\"not freezing\".",
+      "terms": [
+        "intensity",
+        "freezing",
+        "vary"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra10",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pa2",
+      "qtype": "title",
+      "prompt": "Which of the following is the most suitable title for the passage?",
+      "options": [
+        "The Chemistry Behind Autumn Colours",
+        "How Trees Survive Freezing Winters",
+        "Anthocyanins: Nature's Sunscreen",
+        "Why Some Years Have Brighter Autumns"
+      ],
+      "answer": 0,
+      "explanation": "הקטע כולו מסביר את התהליכים הכימיים שמאחורי צבעי הסתיו: הצהוב והכתום (פסקה 2), האדום (פסקה 3) והשפעת מזג האוויר (פסקה 4); כבר בפסקה 1 נאמר ש-\"the chemistry behind it is more complex\". לכן (1) היא הכותרת המתאימה. אפשרות (3) מפתה אך צרה מדי – היא מתאימה לפסקה 3 בלבד. אפשרות (2) רחבה מדי ואינה נושא הקטע.",
+      "terms": [
+        "landscape",
+        "chlorophyll",
+        "carotenoids"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra11",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pa3",
+      "qtype": "detail",
+      "prompt": "According to paragraph 2, the fossils of the freshwater reptile were important because -",
+      "options": [
+        "they were the oldest fossils Wegener discovered",
+        "they showed that ancient glaciers had covered Africa",
+        "they proved that the coastlines of two continents fit together",
+        "the animal could not have travelled between the continents by sea"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 2 נאמר שהזוחל של מים מתוקים \"could not possibly have crossed salt water\". לכן מציאת מאובניו ביבשות שונות מלמדת שהיבשות היו מחוברות – אפשרות (4). אפשרות (3) מפתה כי התאמת קווי החוף מוזכרת באותה פסקה, אך זו ראיה נפרדת ולא מה שהמאובן הוכיח.",
+      "terms": [
+        "fossil",
+        "compelling",
+        "identical"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra12",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pa3",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 3 that Wegener's critics would have been more willing to accept his theory if he had -",
+      "options": [
+        "presented more fossil evidence",
+        "offered a believable explanation of how continents move",
+        "trained in astronomy rather than geology",
+        "published his idea before 1912"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 3 נאמר ש-\"The main objection concerned mechanism\" ושהמבקרים טענו ש-\"a theory without a credible cause should not be accepted\". מכאן שהסבר אמין לתנועת היבשות היה מגביר את הנכונות לקבל את התאוריה – אפשרות (2). אפשרות (1) מפתה, אך בפסקה 2 הראיות מתוארות כ-\"compelling\", והבעיה לא הייתה מחסור בראיות. אפשרות (3) סותרת את הטקסט – וגנר אכן הוכשר באסטרונומיה, וזה אף נזקף לחובתו.",
+      "terms": [
+        "objection",
+        "mechanism",
+        "credible"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra13",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pa3",
+      "qtype": "reference",
+      "prompt": "In paragraph 4, \"The missing mechanism\" refers to -",
+      "options": [
+        "the ocean floor's underwater mountain ranges",
+        "the fossil evidence Wegener could not find",
+        "the force that causes continents to move",
+        "the instruments used to study the ocean floor"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 3 נאמר שוגנר \"could not convincingly explain what force was powerful enough to move entire continents\". הביטוי \"The missing mechanism\" בפסקה 4 מתייחס אפוא לכוח המניע את היבשות – אפשרות (3). אפשרות (1) מפתה כי רכסי קרקעית הים מוזכרים מיד אחר כך, אך הם הממצאים שחשפו את המנגנון ולא המנגנון עצמו.",
+      "terms": [
+        "mechanism",
+        "crust",
+        "plate tectonics"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra14",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pa3",
+      "qtype": "attitude",
+      "prompt": "The author's attitude toward Wegener's critics can best be described as -",
+      "options": [
+        "partly sympathetic",
+        "openly admiring",
+        "entirely neutral",
+        "completely dismissive"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 3 הכותב אומר שהמבקרים טענו \"reasonably enough\", ובפסקה 5: \"His critics were right to demand a mechanism\", אך הוא מציין גם שחלקם לעגו לוגנר ודחו את ראיותיו מהר מדי. זו עמדה של אהדה חלקית – אפשרות (1). אפשרות (4) מפתה כי הכותב מבקר חלק מהם, אך \"completely dismissive\" קיצונית וסותרת את הצדקת דרישתם למנגנון.",
+      "terms": [
+        "reasonably",
+        "mock",
+        "dismiss"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra15",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pa3",
+      "qtype": "main-idea",
+      "prompt": "Which of the following best expresses the main idea of the passage?",
+      "options": [
+        "Wegener was a lone genius whose ideas were rejected only because he was not a geologist.",
+        "The theory of plate tectonics was developed in the 1950s and 1960s.",
+        "Fossil evidence is more reliable than physical explanations in geology.",
+        "Wegener's correct theory was long rejected, partly for good reason, until a mechanism was found."
+      ],
+      "answer": 3,
+      "explanation": "הקטע מתאר את התאוריה של וגנר, את דחייתה בשל היעדר מנגנון ואת אישושה לאחר שהתגלתה תנועת הלוחות; בפסקה 5 נאמר ש-\"a correct idea may still need to wait for the evidence\". לכן (4) היא התשובה הנכונה. אפשרות (1) מפתה, אך הכותב מציג אותה במפורש כגרסה פשטנית: \"The reality is more complicated\". אפשרות (2) צרה מדי – זהו פרט מפסקה 4.",
+      "terms": [
+        "cornerstone",
+        "establishment",
+        "drift"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra16",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pa4",
+      "qtype": "purpose",
+      "prompt": "The author mentions wildebeest and birds in paragraph 1 in order to -",
+      "options": [
+        "contrast familiar migrations with a less well-known one",
+        "show that land animals migrate further than sea animals",
+        "explain why ocean animals migrate every day",
+        "give examples of animals that migrate at night"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 1 הכותב מזכיר נדידות מוכרות ומיד מנגיד: \"Yet the largest migration on the planet takes place every single day, largely unseen\". הדוגמאות נועדו אפוא ליצור ניגוד לנדידה שאינה מוכרת – אפשרות (1). אפשרות (2) מפתה, אך הטקסט אינו משווה בין מרחקי הנדידה של בעלי חיים ביבשה ובים – זהו מידע שלא נאמר.",
+      "terms": [
+        "migration",
+        "herd",
+        "unseen"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra17",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pa4",
+      "qtype": "detail",
+      "prompt": "According to paragraph 2, the \"false sea floor\" was -",
+      "options": [
+        "an error caused by faulty navy equipment",
+        "a layer of submarines hiding in deep water",
+        "a dense layer of animals that reflected sonar signals",
+        "the real sea floor seen from a different angle"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 2 נאמר ש-\"the sonar signals were bouncing off dense layers of living creatures\". כלומר, \"קרקעית הים המדומה\" הייתה שכבה צפופה של בעלי חיים – אפשרות (3). אפשרות (1) מפתה כי הקרקעית מכונה \"false\", אך הטקסט אינו מייחס זאת לתקלה בציוד; האותות שהתקבלו היו אמיתיים.",
+      "terms": [
+        "sonar",
+        "shallow",
+        "deep scattering layer"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra18",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pa4",
+      "qtype": "inference",
+      "prompt": "Which of the following findings would best support the explanation given in paragraph 3?",
+      "options": [
+        "Migrating animals find more food in deep water than at the surface.",
+        "Animals migrate less in waters where there are few predators that hunt by sight.",
+        "Microscopic algae grow faster at night than during the day.",
+        "Animals that migrate are larger than those that stay near the surface."
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 3 נאמר שבעלי החיים נודדים משום שפני המים מסוכנים ביום, שכן \"predators that hunt by sight can easily spot their prey\". אם ההסבר נכון, היינו מצפים לנדידה מועטה יותר במקום שבו טורפים כאלה מעטים – אפשרות (2). אפשרות (1) מפתה, אך היא סותרת את הטקסט: \"Most of the ocean's food is produced near the surface\".",
+      "terms": [
+        "trade-off",
+        "predator",
+        "retreat"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra19",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pa4",
+      "qtype": "attitude",
+      "prompt": "The author's attitude toward the estimates mentioned in paragraph 4 can best be described as -",
+      "options": [
+        "dismissive",
+        "enthusiastic",
+        "indifferent",
+        "cautious"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 4 הכותב מציג את ההערכות בלשון מסויגת – \"Some researchers estimate\" – ומוסיף \"although exact figures remain uncertain\". זוהי עמדה זהירה – אפשרות (4). אפשרות (1) מפתה בגלל הסייג, אך הכותב אינו דוחה את ההערכות; הוא מציג אותן ברצינות ומסייג רק את המספרים המדויקים.",
+      "terms": [
+        "estimate",
+        "absorb",
+        "uncertain"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra20",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pa4",
+      "qtype": "main-idea",
+      "prompt": "The passage mainly deals with -",
+      "options": [
+        "the role of sonar in the Second World War",
+        "a daily ocean migration, how it was discovered and why it matters",
+        "the effect of warming seas on ocean animals",
+        "the ways in which ocean predators hunt their prey"
+      ],
+      "answer": 1,
+      "explanation": "הקטע מתאר נדידה יומית באוקיינוס (פסקה 1), את גילויה באמצעות סונאר (פסקה 2), את הסיבה לה (פסקה 3) ואת חשיבותה למחזור הפחמן (פסקה 4) – אפשרות (2). אפשרות (1) מפתה כי הסונאר מוזכר, אך הוא רק הדרך שבה התגלתה התופעה, ולכן אפשרות זו צרה מדי. גם אפשרות (3) צרה מדי – היא נוגעת למשפט האחרון בלבד.",
+      "terms": [
+        "diel vertical migration",
+        "phenomenon",
+        "carbon"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra21",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pa5",
+      "qtype": "detail",
+      "prompt": "According to paragraph 1, in a mycorrhizal partnership the plant provides the fungi with -",
+      "options": [
+        "water",
+        "phosphorus",
+        "sugars",
+        "protection from insects"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 1 נאמר: \"the plant supplies the fungi with sugars produced through photosynthesis\" – אפשרות (3). אפשרויות (1) ו-(2) מפתות, אך הן מתארות את מה שהפטרייה נותנת לצמח – \"help the plant absorb water and minerals such as phosphorus\" – כלומר הן הופכות את כיוון החליפין.",
+      "terms": [
+        "mycorrhizae",
+        "absorb",
+        "photosynthesis"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra22",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pa5",
+      "qtype": "except",
+      "prompt": "According to paragraph 2, popular accounts claim that \"mother trees\" do all of the following EXCEPT -",
+      "options": [
+        "send food to young trees",
+        "warn other trees of insect attacks",
+        "recognize trees they are related to",
+        "produce fungi in order to connect with neighbours"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 2 נאמר שעל פי התיאורים הפופולריים, \"mother trees\" מסוגלים \"send food to their young, warn neighbours of insect attacks, and even recognize their own relatives\" – אפשרויות (1)-(3). על כך שהעצים מייצרים פטריות לא נאמר דבר; הפטריות הן שותפות נפרדות (פסקה 1). לכן (4) היא התשובה הנכונה. אפשרות (2) מפתה כי גם המילה neighbours מופיעה בה, אך היא אכן מוזכרת בטקסט.",
+      "terms": [
+        "account",
+        "relatives",
+        "cooperative"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra23",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pa5",
+      "qtype": "vocabulary",
+      "prompt": "In paragraph 3, the phrase \"gone well beyond the evidence\" means that the popular story -",
+      "options": [
+        "makes claims that research does not clearly support",
+        "is based on evidence that is too old",
+        "is more detailed than the scientific studies",
+        "has been proven false by new experiments"
+      ],
+      "answer": 0,
+      "explanation": "הביטוי \"gone well beyond the evidence\" פירושו שהסיפור הפופולרי טוען יותר ממה שהמחקר מבסס, ואכן בהמשך פסקה 3 נאמר שהטענות \"are based on a small number of studies\". לכן (1). אפשרות (4) מפתה אך קיצונית: לא נאמר שהטענות הופרכו, אלא שאינן מבוססות דיין – והוויכוח אף \"continues\".",
+      "terms": [
+        "evidence",
+        "review",
+        "deliberately"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra24",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pa5",
+      "qtype": "inference",
+      "prompt": "Which of the following can be inferred from paragraph 3?",
+      "options": [
+        "Fungal networks do not exist in natural forests.",
+        "Nutrients found in a tree might have reached it without passing through fungi.",
+        "The critics have repeated all of the original experiments.",
+        "The original researchers have accepted the reviewers' conclusions."
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 3 נאמר: \"it is unclear whether nutrients moved between trees through the fungi or simply through the soil\". מכאן שייתכן שחומרי מזון הגיעו לעץ בלי לעבור דרך הפטריות – אפשרות (2). אפשרות (1) מפתה בשל הספקנות שבפסקה, אך היא סותרת את \"fungal networks clearly exist\". אפשרות (4) סותרת את המשפט האחרון בפסקה.",
+      "terms": [
+        "continuous",
+        "offspring",
+        "demanding"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra25",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pa5",
+      "qtype": "title",
+      "prompt": "Which of the following is the most suitable title for the passage?",
+      "options": [
+        "Underground Networks: Separating Evidence from Story",
+        "How Fungi Help Plants Absorb Water",
+        "The Proof That Trees Care for Their Young",
+        "Pollution and the Decline of Forest Fungi"
+      ],
+      "answer": 0,
+      "explanation": "הקטע מציג את השותפות התת-קרקעית (פסקה 1), את הסיפור הפופולרי על ה-\"wood wide web\" (פסקה 2) ואת הביקורת המדעית עליו (פסקאות 3-4) – כלומר הפרדה בין ראיות לסיפור, אפשרות (1). אפשרות (3) מפתה כי היא קשורה לנושא, אך היא מציגה כ\"הוכחה\" את מה שהקטע מטיל בו ספק – כלומר סותרת את הטקסט. אפשרות (2) צרה מדי ומתאימה לפסקה 1 בלבד.",
+      "terms": [
+        "network",
+        "fungi",
+        "debate"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra26",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pa6",
+      "qtype": "detail",
+      "prompt": "According to paragraph 2, the air bubbles in ice cores are valuable because they -",
+      "options": [
+        "reveal the temperature at which the original snow fell",
+        "allow direct measurement of past greenhouse gas levels",
+        "show how thick the ice sheet was in the past",
+        "contain the oldest forms of oxygen on Earth"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 2 נאמר שהבועות הן \"samples of ancient atmosphere\" ושניתוחן מאפשר \"to measure directly the concentrations of greenhouse gases\". זו אפשרות (2). אפשרות (1) מפתה כי היא מופיעה באותה פסקה, אך הטמפרטורה מוסקת מהיחס בין צורות החמצן והמימן בקרח עצמו, ולא מבועות האוויר.",
+      "terms": [
+        "compress",
+        "trapped",
+        "concentration"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra27",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pa6",
+      "qtype": "vocabulary",
+      "prompt": "In paragraph 3, the word \"Paradoxically\" indicates that the finding described -",
+      "options": [
+        "seems to contradict the close link between temperature and carbon dioxide",
+        "was discovered by accident",
+        "has been confirmed by many independent studies",
+        "was first reported by sceptics of climate science"
+      ],
+      "answer": 0,
+      "explanation": "המילה Paradoxically מציינת ממצא שנראה סותר את המצופה. בתחילת פסקה 3 תואר \"close correspondence\" בין טמפרטורה לפחמן דו-חמצני, ואילו הממצא מראה שההתחממות \"may have begun slightly before carbon dioxide increased\" – ולכן (1). אפשרות (4) מפתה כי הספקנים מוזכרים באותו משפט, אך לא נאמר שהם גילו את הממצא; הם רק \"cited\" אותו.",
+      "terms": [
+        "paradoxically",
+        "correspondence",
+        "causal"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra28",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pa6",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 3 that, according to most climate scientists, -",
+      "options": [
+        "changes in the Earth's orbit have little effect on climate",
+        "carbon dioxide caused the initial warming at the end of every ice age",
+        "the ice-core data on carbon dioxide are unreliable",
+        "without the rise in carbon dioxide, the warming at the end of ice ages would have been smaller"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 3 נאמר שלדעת רוב המדענים, עליית הפחמן הדו-חמצני הגבירה שינוי \"that would otherwise have been considerably more modest\". מכאן שבלעדיה ההתחממות הייתה קטנה יותר – אפשרות (4). אפשרות (2) מפתה, אך היא סותרת את הטקסט: את ההתחממות הראשונית מייחסים \"to regular variations in the Earth's orbit\" ולא לפחמן הדו-חמצני.",
+      "terms": [
+        "attribute",
+        "amplify",
+        "subsequent"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra29",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pa6",
+      "qtype": "attitude",
+      "prompt": "The author's attitude toward the limitations of ice-core data described in paragraph 4 is best described as -",
+      "options": [
+        "alarmed: they undermine the main conclusions",
+        "dismissive: they are too minor to deserve attention",
+        "balanced: they are real but do not overturn the main findings",
+        "doubtful: it is not yet clear whether the data can be trusted"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 4 הכותב מכיר במגבלות של ממש (\"not, of course, without limitations\"), אך מוסיף \"Nevertheless\" וקובע שהמסקנות \"have been corroborated by independent evidence\". זו עמדה מאוזנת – אפשרות (3). אפשרות (4) מפתה בגלל העיסוק באי-ודאות, אך הכותב מציין שהמגבלות \"have been extensively studied\" ואינו מטיל ספק באמינות הנתונים.",
+      "terms": [
+        "corroborate",
+        "invariably",
+        "distort"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra30",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pa6",
+      "qtype": "main-idea",
+      "prompt": "The main purpose of the passage is to -",
+      "options": [
+        "argue that carbon dioxide does not cause climate change",
+        "describe the techniques used to drill deep into ice sheets",
+        "compare ice cores with ocean sediments and cave formations",
+        "explain how ice cores reveal past climate and what they show"
+      ],
+      "answer": 3,
+      "explanation": "הקטע מסביר מהו ארכיון הקרח (פסקה 1), כיצד מפיקים ממנו נתוני טמפרטורה וגזים (פסקה 2), מה הנתונים מראים (פסקה 3) ומהן מגבלותיהם (פסקה 4) – אפשרות (4). אפשרות (1) סותרת את הטקסט: הטענה שהגז \"plays no causal role\" מוצגת כפרשנות שרוב המדענים רואים בה \"mistaken\". אפשרות (3) צרה מדי – משקעי האוקיינוס והמערות מוזכרים רק כראיה תומכת.",
+      "terms": [
+        "reconstruct",
+        "archive",
+        "ice core"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra31",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pa7",
+      "qtype": "detail",
+      "prompt": "According to paragraph 1, the Mexican tetra is especially useful for research because -",
+      "options": [
+        "it has lived in caves longer than any other fish",
+        "it is the only fish known to have lost its eyes",
+        "its eyes can regrow when it is returned to the light",
+        "its river and cave forms are still able to breed with each other"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 1 נאמר: \"Because the two forms can still interbreed, the species offers researchers an unusual opportunity\". זו אפשרות (4). אפשרות (2) מפתה כי הדג מתואר כמקרה מיוחד, אך היא קיצונית ולא נאמרה; בפסקה 4 אף מוזכרים בעלי חיים נוספים שעיניהם התנוונו.",
+      "terms": [
+        "interbreed",
+        "inhabit",
+        "regressive"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra32",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pa7",
+      "qtype": "purpose",
+      "prompt": "The author's main purpose in paragraph 2 is to -",
+      "options": [
+        "prove that eyes are useless in darkness",
+        "describe how cave fish find food without eyes",
+        "show why eye loss requires an explanation and present two possible ones",
+        "argue that random mutations are the main cause of eye loss"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 2 הכותב טוען שההסבר האינטואיטיבי \"conceals a genuine puzzle\", ולאחר מכן מציג \"Two principal hypotheses\". לכן (3) היא התשובה הנכונה. אפשרות (4) מפתה כי ההשערה הראשונה עוסקת במוטציות אקראיות, אך בפסקה זו הכותב רק מציג אותה ואינו מעדיף אותה; בפסקה 3 אף נאמר שהראיות נוטות דווקא להשערה השנייה.",
+      "terms": [
+        "intuition",
+        "conceal",
+        "hypothesis"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra33",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pa7",
+      "qtype": "except",
+      "prompt": "All of the following are presented in the passage as supporting the view that eye loss was advantageous EXCEPT -",
+      "options": [
+        "the high energy cost of eyes and visual brain tissue",
+        "the accumulation of random mutations that were not eliminated",
+        "the link between eye reduction and more taste buds",
+        "the scarcity of food in caves"
+      ],
+      "answer": 1,
+      "explanation": "ההשערה שאובדן העיניים היה מועיל נתמכת בעלות האנרגטית של העיניים (1) ובמחסור במזון במערות (4) – שתיהן בפסקה 2 – ובקשר לריבוי בלוטות הטעם (3) בפסקה 3. הצטברות מוטציות אקראיות שייכת להשערה האחרת – \"The first holds that... random mutations... accumulated\" – ולכן (2) היא התשובה. אפשרות (4) מפתה כי מחסור במזון אינו יתרון כשלעצמו, אך הוא מוצג במפורש כשיקול התומך בהשערה השנייה.",
+      "terms": [
+        "advantageous",
+        "metabolically",
+        "scarce"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra34",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pa7",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 4 that the author would most likely agree that -",
+      "options": [
+        "in a given cave population, both mechanisms may have contributed to eye loss",
+        "flightless birds lost their wings for exactly the same reasons as cave fish lost their eyes",
+        "the second hypothesis has now been proven correct",
+        "regressive evolution is a passive process in most organisms"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 4 נאמר ש-\"the two hypotheses are by no means mutually exclusive\" ושתרומת כל מנגנון \"probably varies between populations\". מכאן שבאוכלוסייה מסוימת ייתכן ששני המנגנונים פעלו יחד – אפשרות (1). אפשרות (3) מפתה כי בפסקה 3 נאמר ש-\"the balance appears to favour the latter\", אך זו נטייה בלבד ולא הוכחה, והכותב אף קורא ל-\"caution\". אפשרות (4) סותרת את \"loss is seldom merely passive\".",
+      "terms": [
+        "mutually exclusive",
+        "warranted",
+        "seldom"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra35",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pa7",
+      "qtype": "title",
+      "prompt": "Which of the following is the most suitable title for the passage?",
+      "options": [
+        "The Mexican Tetra: A Guide to Its Habitat",
+        "How Natural Selection Creates New Senses",
+        "Losing Sight: Explaining a Case of Regressive Evolution",
+        "Why Caves Contain So Little Food"
+      ],
+      "answer": 2,
+      "explanation": "הקטע עוסק באובדן העיניים אצל דגי המערות ובהסברים לתופעה של \"regressive evolution\" (פסקאות 1-4), ולכן (3) היא הכותרת המתאימה. אפשרות (4) מפתה כי המחסור במזון במערות מוזכר, אך זהו פרט אחד בלבד – צרה מדי. אפשרות (2) מחמיצה את עניינו של הקטע, שהוא אובדן תכונות ולא יצירתן.",
+      "terms": [
+        "trait",
+        "acquisition",
+        "by-product"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra36",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pa8",
+      "qtype": "detail",
+      "prompt": "According to paragraph 1, the transit method detects planets by -",
+      "options": [
+        "measuring a slight, repeated decrease in a star's brightness",
+        "photographing planets directly as they pass a star",
+        "observing changes in a star's colour",
+        "recording light reflected from a planet's atmosphere"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 1 נאמר ששיטת המעבר \"registers the minute, periodic dimming of a star as a planet passes in front of it\", כלומר ירידה קלה וחוזרת בבהירות הכוכב – אפשרות (1). אפשרות (2) מפתה כי גם בה כוכב הלכת עובר לפני הכוכב, אך היא סותרת את הטקסט: רוב כוכבי הלכת התגלו \"indirectly\", ולא בצילום ישיר.",
+      "terms": [
+        "transit",
+        "dimming",
+        "periodic"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra37",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pa8",
+      "qtype": "vocabulary",
+      "prompt": "In paragraph 2, the word \"ubiquity\" is closest in meaning to -",
+      "options": [
+        "distance",
+        "widespread presence",
+        "small size",
+        "uncertainty"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 1 נאמר שכוכבי לכת הם \"more numerous in our galaxy than stars\", ובפסקה 2 הכותב מסיק מכך: \"Given the ubiquity of planets\". ubiquity פירושה אפוא נוכחות נרחבת, בכל מקום – אפשרות (2). אפשרות (1) מפתה כי המרחק מהכוכב הוא נושא מרכזי בפסקה 2, אך אין לו קשר למשמעות המילה.",
+      "terms": [
+        "ubiquity",
+        "harbour",
+        "indispensable"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra38",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pa8",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 3 that a planet located within its star's habitable zone -",
+      "options": [
+        "must have liquid water on its surface",
+        "is more likely to have an atmosphere than a moon of Jupiter",
+        "may nonetheless be unable to support life",
+        "cannot be orbiting a red dwarf"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 3 מובאת נוגה, הנמצאת \"near the inner edge of the Sun's habitable zone\" ועם זאת היא \"uninhabitable\", וכן כוכבי לכת סביב ננסים אדומים שעלולים לאבד את האטמוספרה שלהם. מכאן שכוכב לכת באזור הנוח לחיים עלול בכל זאת שלא לאפשר חיים – אפשרות (3). אפשרות (4) סותרת את הטקסט: לננסים אדומים יש אזורים נוחים לחיים, אלא שהם קרובים אליהם מאוד. אפשרות (1) קיצונית.",
+      "terms": [
+        "habitable",
+        "crude",
+        "flare"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra39",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pa8",
+      "qtype": "attitude",
+      "prompt": "The author's attitude toward the possibility that new telescopes will settle the question of habitability is best described as -",
+      "options": [
+        "highly optimistic",
+        "completely pessimistic",
+        "indifferent",
+        "cautiously hopeful"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 4 נאמר שהטלסקופים החדשים \"could mitigate this limitation considerably\", אך מיד לאחר מכן: \"few researchers expect definitive answers soon\". זו תקווה זהירה – אפשרות (4). אפשרות (1) מפתה בגלל המילים \"could mitigate... considerably\", אך הסייג שבסוף המשפט שולל אופטימיות גורפת.",
+      "terms": [
+        "mitigate",
+        "definitive",
+        "faintness"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ra40",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pa8",
+      "qtype": "main-idea",
+      "prompt": "Which of the following best expresses the main idea of the passage?",
+      "options": [
+        "Most exoplanets have been discovered using the transit method.",
+        "The habitable zone is a helpful but limited guide in the search for life beyond Earth.",
+        "Moons of Jupiter and Saturn are better places to look for life than exoplanets.",
+        "New telescopes will soon prove whether life exists on other planets."
+      ],
+      "answer": 1,
+      "explanation": "הקטע מציג את מושג ה-\"habitable zone\" (פסקה 2), את מגבלותיו (פסקה 3), וקובע בפסקה 4 שהוא \"a reasonable starting point\" אך אינו יכול לשמש \"a reliable indicator of habitability on its own\" – אפשרות (2). אפשרות (1) נכונה כשלעצמה (פסקה 1) אך צרה מדי. אפשרות (4) סותרת את \"few researchers expect definitive answers soon\".",
+      "terms": [
+        "obsolete",
+        "criterion",
+        "exoplanet"
+      ],
+      "source": "URI Learning original practice content"
+    }
+  ]
+}

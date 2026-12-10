@@ -1,0 +1,982 @@
+{
+  "passages": [
+    {
+      "id": "pk1",
+      "title": "Sowing Seeds on a Wooden Board",
+      "topic": "משחקים ותרבות",
+      "difficulty": 2,
+      "text": "Mancala is not the name of a single game but of a large family of board games played for centuries across Africa, the Middle East and parts of Asia. The word itself comes from an Arabic verb meaning \"to move.\" Hundreds of local versions exist, such as oware in Ghana and bao in East Africa, and each has its own rules. Yet they all share a basic idea that makes them easy to recognize.\n\nA typical mancala board has two or four rows of small holes, or pits. At the start of the game, each pit holds the same number of seeds, stones or shells. On each turn, a player picks up all the seeds from one pit and drops them one by one into the pits that follow, a movement known as \"sowing.\" Depending on where the last seed lands, the player may capture seeds from the board. The player who collects the most seeds usually wins.\n\nAlthough the rules are simple to learn, the games are hard to master. Since no dice are used, there is no luck involved; every result depends on the choices the players make. Good players must count carefully and plan several moves ahead, much as in chess. For this reason, teachers in some countries have used mancala to help children practise arithmetic.\n\nMancala also needs very little equipment. Beautifully carved wooden boards are highly valued, but a game can easily be played with pebbles and two rows of holes dug in the sand. This may help explain why the games spread so widely along ancient trade routes."
+    },
+    {
+      "id": "pk2",
+      "title": "What Happens Between the Panels",
+      "topic": "קומיקס ואיור",
+      "difficulty": 2,
+      "text": "A comic strip seems to tell its story through pictures and words. However, an important part of the story is told by something that is not drawn at all: the empty space between the panels. Comic artists call this narrow strip of white space the \"gutter.\" Most readers hardly notice it, yet without it, a comic would be little more than a collection of separate pictures.\n\nIn his well-known book Understanding Comics, published in 1993, the American cartoonist Scott McCloud argued that the gutter is where much of the reader's work takes place. Imagine two panels. In the first, a man raises an axe over a tree. In the second, a fallen tree lies on the ground. Nobody has drawn the axe hitting the wood, yet every reader \"sees\" it happen. McCloud called this mental act of connecting separate images \"closure.\"\n\nClosure means that readers are not passive. They fill in the missing moments using their own imagination and experience, and no two readers fill them in in exactly the same way. Artists can control how much is left out. Small changes from one panel to the next slow the story down, while large jumps in time or place speed it up and demand more from the reader.\n\nThis idea also helps explain how comics differ from film. A film shows twenty-four images every second, so the viewer's eye does not notice the gaps between them. In comics, the gaps are visible, and the reader decides how long to spend on each picture. In a sense, the reader becomes a partner in creating the story."
+    },
+    {
+      "id": "pk3",
+      "title": "How Long Is a Song?",
+      "topic": "מוזיקה פופולרית",
+      "difficulty": 3,
+      "text": "Why do so many popular songs last about three minutes? The answer has less to do with artistic taste than with technology. For the first half of the twentieth century, most recorded music was sold on shellac discs that spun at about 78 revolutions per minute. A standard ten-inch disc of this type could hold only around three minutes of sound on each side. Musicians who wanted their work recorded had little choice but to fit it into this narrow space.\n\nThe limitation shaped music in surprising ways. Jazz bands, which often stretched a tune far longer in live performance, shortened their solos for the studio. Classical works had to be divided into several parts and sold as sets of discs, so listeners had to get up and turn or change the record every few minutes. In fact, the word \"album\" originally described a book-like set of paper sleeves holding several separate records.\n\nChange came after the Second World War. In 1948, Columbia Records introduced the long-playing record, or LP, which turned at 33⅓ revolutions per minute and was made of vinyl, a lighter and less fragile material than shellac. An LP could hold over twenty minutes of music per side. A year later, its rival RCA Victor introduced a smaller seven-inch vinyl disc that played at 45 revolutions per minute and held a single song on each side.\n\nRather than replacing one another, the two formats came to serve different purposes. The 45 became the format of the hit single, sold cheaply to young buyers and played on jukeboxes and radio, so the three-minute song survived. The LP, meanwhile, gave artists room to create longer, connected works. By the late 1960s, some musicians were treating the album as a unified artistic statement rather than a collection of singles. A technical limitation had become a creative tradition that lasted long after the limitation itself disappeared."
+    },
+    {
+      "id": "pk4",
+      "title": "From Paper Cranes to Solar Panels",
+      "topic": "אומנות ועיצוב",
+      "difficulty": 3,
+      "text": "Origami, the art of folding paper into shapes, has a long history in Japan, where folded paper was used in ceremonies and to decorate gifts before folding became a popular pastime. In its traditional form, a model is made from a single square sheet, without cutting or gluing. For centuries, designs such as the famous crane were passed from person to person, mostly by direct demonstration rather than in writing.\n\nIn the twentieth century, the craft was transformed. The Japanese artist Akira Yoshizawa created thousands of new models and developed a simple system of lines and arrows for recording each fold, a system that Western authors later adopted and expanded. Still in use today, it made it possible to share designs in books that could be followed regardless of the reader's language. As a result, origami became an international hobby with its own community of designers.\n\nLater in the century, mathematicians became interested as well. They showed that folding follows strict geometric rules, and that some problems that cannot be solved with a ruler and compass alone can be solved by folding paper. With the help of computer programs, designers learned to plan extremely complex models, such as insects with legs, wings and antennae, before making a single fold.\n\nThese discoveries soon found practical uses. In the 1970s, the Japanese astrophysicist Koryo Miura developed a fold that allows a large flat sheet to be opened and closed in a single motion. The Miura fold was later tested on a Japanese satellite launched in 1995, where it was used to unfold a solar panel in space. Engineers have since studied folding patterns for medical devices, car airbags and portable shelters. A craft once associated with ceremonies and children's play has thus become a source of ideas for science and engineering."
+    },
+    {
+      "id": "pk5",
+      "title": "Soft Focus and Sharp Lines",
+      "topic": "צילום ואמנות",
+      "difficulty": 4,
+      "text": "When photography was introduced to the public in 1839, many critics doubted that it could ever become an art. A painter, they argued, expressed a personal vision through skill and deliberate choice, whereas a camera merely recorded whatever happened to be in front of it. The French poet Charles Baudelaire went so far as to declare that photography should be the humble \"servant\" of the arts and sciences, a useful tool that ought not to presume to compete with painting.\n\nToward the end of the nineteenth century, a movement of photographers set out to answer such critics. Known as the Pictorialists, they deliberately made their pictures resemble paintings or drawings. They used soft-focus lenses, favoured poetic and often misty subjects, and manipulated their prints by hand, brushing or scratching the surface of the image or using processes that produced textures reminiscent of charcoal or watercolour. Their aim was to demonstrate that the photographer, like the painter, could transform reality rather than simply copy it. In 1902 the American photographer Alfred Stieglitz founded the Photo-Secession to promote this approach, and his journal Camera Work became its leading voice.\n\nIronically, it was Stieglitz himself who helped steer photography in a different direction. By the 1910s he had begun to champion \"straight\" photography, which relied on sharp focus, clear detail and unmanipulated prints. In 1917 the final issue of Camera Work was devoted to the young photographer Paul Strand, whose bold, sharply focused images of city streets and everyday objects were praised as purely photographic. Supporters of this view maintained that photography would never earn respect by imitating painting; it should instead cultivate the qualities that only the camera possessed.\n\nThe new approach acquired something like a manifesto in 1932, when a group of Californian photographers, including Ansel Adams and Edward Weston, formed Group f/64. The name referred to a very small lens opening that keeps an entire scene, from foreground to background, in sharp focus. To these photographers, the blurred effects of Pictorialism amounted to a kind of dishonesty. Yet the two camps shared more than either cared to admit: both believed that photography could be art, and both were attempting to define what made it so. Their disagreement concerned not whether the photographer made choices, but which choices were legitimate."
+    },
+    {
+      "id": "pk6",
+      "title": "Towers That Catch the Wind",
+      "topic": "אדריכלות",
+      "difficulty": 4,
+      "text": "Long before the invention of electric air conditioning, builders in the hot, dry regions of the Middle East developed ingenious ways of keeping homes cool. Among the most striking is the windcatcher, known in Persian as the badgir: a tall tower rising above the roof of a house, with openings near the top facing one or more directions. In the Iranian desert city of Yazd, so many of these towers rise above the old town that they have become a symbol of the city's identity.\n\nThe principle behind the windcatcher is straightforward. Winds blowing above the rooftops are stronger and cleaner than the air at street level, which is often still and laden with dust. The tower captures this moving air and channels it down a shaft into the rooms below, while warm indoor air is forced out through other openings. Even when there is no wind, the tower remains useful. Because hot air rises, the tall shaft acts something like a chimney, drawing warm air upward and out of the building and pulling in cooler air to replace it.\n\nIn some buildings, the cooling effect was enhanced by combining the windcatcher with water. Incoming air was led over a pool or past an underground channel, known as a qanat, that carried water from distant mountains. As some of the water evaporated, it absorbed heat, so the air that reached the living spaces was noticeably cooler. Thick walls of mud brick, which absorb heat slowly during the day and release it at night, further added to the comfort of these homes.\n\nFor much of the twentieth century, such techniques were regarded as old-fashioned and were frequently abandoned in favour of mechanical cooling. Today, however, architects are studying them with renewed interest. Air conditioners consume vast amounts of electricity, and their use is increasing rapidly as global temperatures rise. Windcatchers, by contrast, require no energy beyond that supplied by the wind and the sun. Contemporary designers have adapted the idea in buildings in Europe and the Middle East, sometimes adding sensors and adjustable vents. Traditional methods cannot satisfy every modern need, but they offer lessons that a world concerned about energy can hardly afford to ignore."
+    },
+    {
+      "id": "pk7",
+      "title": "How Old Is a Fairy Tale?",
+      "topic": "פולקלור",
+      "difficulty": 5,
+      "text": "The Brothers Grimm, whose first volume of household tales appeared in 1812, were convinced that the stories they had gathered were relics of remote antiquity, fragments of a shared heritage preserved by ordinary people across countless generations. Subsequent scholars grew increasingly sceptical of such romantic claims. Many folklorists came to regard the tales as comparatively recent creations, some perhaps originating in the literary collections of early modern Europe, such as those of Giambattista Basile and Charles Perrault, and only subsequently disseminated by word of mouth. Since oral narratives leave no physical trace, the controversy appeared to be essentially irresolvable.\n\nIn the past two decades, however, a number of researchers have approached the question with tools borrowed from an unexpected discipline: evolutionary biology. Phylogenetic methods, originally devised to reconstruct the relationships among species from shared inherited characteristics, can in principle be applied to any body of material that is transmitted, with modification, from one generation to the next. Treating the presence or absence of particular tale types in various societies as analogous to inherited traits, and mapping these onto established family trees of languages, investigators have attempted to infer which tales were probably already told by the common ancestors of related linguistic groups.\n\nThe results have been provocative. One widely publicized study concluded that several tales, among them a story in which a blacksmith strikes a bargain with a malevolent supernatural being, may have originated thousands of years ago, possibly among speakers of the reconstructed ancestral language of the Indo-European family, and thus long before writing existed in Europe. Ironically, such conclusions partially vindicate the very intuition of the Grimms that their academic successors had so confidently dismissed.\n\nNevertheless, the approach is far from uncontroversial. Critics observe that, unlike genes, stories are readily borrowed between neighbouring communities irrespective of linguistic kinship, a phenomenon that could generate spurious patterns if not adequately controlled for. Moreover, the method depends heavily on the classification of tales into discrete types, categories that were themselves constructed by scholars and that may obscure the inherent fluidity of oral tradition. Proponents counter that they explicitly tested for borrowing and excluded tales whose distribution suggested diffusion between neighbours. The debate thus remains unresolved; what seems undeniable is that these methods have reopened a question once deemed beyond the reach of evidence."
+    },
+    {
+      "id": "pk8",
+      "title": "Writing Down Movement",
+      "topic": "מחול",
+      "difficulty": 5,
+      "text": "Of all the performing arts, dance has perhaps been the most susceptible to oblivion. Whereas music has for centuries possessed a widely accepted system of notation, enabling a symphony to be performed long after its composer's death, choreography has typically been transmitted from body to body, through demonstration and imitation in the rehearsal studio. Consequently, innumerable works have vanished entirely, surviving, if at all, only in fragmentary descriptions, drawings or the fallible memories of former performers.\n\nAttempts to remedy this ephemerality are by no means recent. In 1700 the French dancing master Raoul-Auger Feuillet published a system that recorded the floor patterns and steps of fashionable court dances, and his treatise circulated widely across Europe. The most ambitious modern scheme, however, was devised by the Hungarian-born theorist Rudolf Laban, who in 1928 published a notation intended to capture virtually any human movement, not merely the vocabulary of a particular style. Known in English-speaking countries as Labanotation, it represents parts of the body in vertical columns read from bottom to top, the shape of each symbol indicating direction and its length denoting duration. A rival system, devised by Rudolf and Joan Benesh in the 1950s and written on a five-line staff reminiscent of musical notation, was subsequently adopted by several major ballet companies.\n\nDespite their sophistication, such systems have never attained anything approaching the ubiquity of musical notation. Reading and writing them fluently requires years of specialized training, and a notator may need to attend weeks or even months of rehearsals to document a single work. As a result, comparatively few dancers or choreographers can read a score, and the painstaking task of reconstruction typically devolves upon a small cadre of specialists.\n\nThe advent of affordable video recording might appear to have rendered notation obsolete, yet its advocates contend otherwise. A video, they point out, documents a particular performance, complete with the idiosyncrasies and errors of individual dancers, rather than the work itself; it cannot readily distinguish what the choreographer intended from what a performer happened to do on a given evening. A score, by contrast, is an analytical record that specifies the essential elements of the choreography. Many archives therefore now regard the two media as complementary rather than competing, each compensating for the deficiencies of the other."
+    }
+  ],
+  "questions": [
+    {
+      "id": "rk4001",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 2,
+      "passageId": "pk1",
+      "qtype": "main-idea",
+      "prompt": "The passage is mainly about -",
+      "options": [
+        "the history of the Arabic word \"mancala\"",
+        "a family of board games and the features they share",
+        "the differences between oware and bao",
+        "the way chess developed from older games"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 1 נאמר שמנקלה היא \"a large family of board games\" שכולם חולקים \"a basic idea\", ושאר הקטע מתאר את הלוח, את חוקי המשחק, את הקושי ואת התפוצה. לכן (2) נכונה. אפשרות (1) מפתה כי מקור המילה מוזכר בפסקה 1, אך זהו פרט צדדי בלבד ולא הנושא של הקטע כולו. גם oware ו-bao מוזכרים רק כדוגמאות.",
+      "terms": [
+        "board game",
+        "version",
+        "recognize"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4002",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 2,
+      "passageId": "pk1",
+      "qtype": "detail",
+      "prompt": "According to paragraph 2, \"sowing\" refers to -",
+      "options": [
+        "placing the same number of seeds in each pit at the start",
+        "capturing the seeds of the other player",
+        "planting real seeds in rows of holes",
+        "dropping seeds one at a time into the pits that follow"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 2 נאמר שהשחקן מרים את כל הזרעים מגומה אחת \"and drops them one by one into the pits that follow\", ותנועה זו נקראת sowing. לכן (4) נכונה. אפשרות (1) מפתה כי גם היא מתוארת בפסקה 2, אך היא מתארת את מצב הפתיחה של המשחק ולא את הפעולה שנקראת sowing.",
+      "terms": [
+        "sow",
+        "pit",
+        "capture"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4003",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 2,
+      "passageId": "pk1",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 3 that a player who loses a game of mancala ____ .",
+      "options": [
+        "cannot blame bad luck for the result",
+        "probably did not understand the rules",
+        "most likely used too many seeds",
+        "would also lose a game of chess"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 3 נאמר שאין קוביות ולכן \"there is no luck involved; every result depends on the choices the players make\". מכאן שמי שהפסיד אינו יכול לתלות את ההפסד במזל, כאמור ב-(1). אפשרות (4) מפתה כי השחמט מוזכר באותה פסקה, אך הוא מובא רק כדי להמחיש את הצורך בתכנון מראש, ואין בקטע קשר בין הצלחה במשחק אחד להצלחה בשני.",
+      "terms": [
+        "luck",
+        "master",
+        "plan ahead"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4004",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 2,
+      "passageId": "pk1",
+      "qtype": "purpose",
+      "prompt": "The author mentions chess in paragraph 3 in order to -",
+      "options": [
+        "argue that mancala is older than chess",
+        "explain why mancala is used in schools",
+        "show that mancala also requires planning several moves ahead",
+        "suggest that chess players prefer mancala"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 3 נכתב: \"plan several moves ahead, much as in chess\" – השחמט מובא כהשוואה כדי להראות שגם במנקלה נדרש תכנון מראש, כאמור ב-(3). אפשרות (2) מפתה כי השימוש בבתי ספר מופיע מיד אחר כך, אך הוא מוסבר בכך שהמשחק דורש ספירה, ולא באמצעות ההשוואה לשחמט.",
+      "terms": [
+        "chess",
+        "arithmetic",
+        "practise"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4005",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 2,
+      "passageId": "pk1",
+      "qtype": "detail",
+      "prompt": "According to paragraph 4, one possible reason that mancala spread so widely is that -",
+      "options": [
+        "carved wooden boards were sold along trade routes",
+        "it can be played without any special equipment",
+        "it was taught in villages as well as in cities",
+        "its rules were the same everywhere"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 4 נאמר שהמשחק \"needs very little equipment\" ואפשר לשחק בו עם חלוקי אבן וגומות בחול, ו-\"This may help explain why the games spread so widely\". לכן (2) נכונה. אפשרות (1) מפתה כי בפסקה מוזכרים גם לוחות מגולפים וגם נתיבי מסחר, אך לא נאמר שהלוחות נמכרו בנתיבים אלה. אפשרות (4) סותרת את פסקה 1, שבה נאמר שלכל גרסה חוקים משלה.",
+      "terms": [
+        "equipment",
+        "pebble",
+        "trade route"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4006",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 2,
+      "passageId": "pk2",
+      "qtype": "title",
+      "prompt": "Which of the following is the best title for the passage?",
+      "options": [
+        "How to Draw a Comic Strip",
+        "Comics and Film: A Shared History",
+        "The Hidden Role of the Empty Space",
+        "Scott McCloud: A Life in Comics"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 1 נאמר שחלק חשוב מהסיפור מסופר על ידי \"the empty space between the panels\", ושאר הקטע מסביר כיצד הקורא ממלא את הרווח הזה. לכן (3) היא הכותרת המתאימה. אפשרות (2) מפתה כי הקולנוע מוזכר בפסקה 4, אך שם הוא משמש רק להשוואה ולא לתיאור היסטוריה משותפת. אפשרות (4) צרה מדי – McCloud מוזכר רק כמי שטבע את המושג.",
+      "terms": [
+        "panel",
+        "gutter",
+        "comic strip"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4007",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 2,
+      "passageId": "pk2",
+      "qtype": "vocabulary",
+      "prompt": "In paragraph 1, the word \"gutter\" refers to -",
+      "options": [
+        "the blank area that separates two panels",
+        "the frame drawn around each picture",
+        "a picture that has been left unfinished",
+        "the words that appear inside a panel"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 1 מוגדר ה-gutter כ-\"this narrow strip of white space\" שבין המסגרות – כלומר השטח הריק המפריד ביניהן, כאמור ב-(1). אפשרות (2) מפתה כי גם המסגרת קשורה לגבולות התמונה, אך המסגרת היא חלק מן הציור, ואילו ה-gutter הוא דווקא מה ש-\"is not drawn at all\".",
+      "terms": [
+        "gutter",
+        "strip",
+        "separate"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4008",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 2,
+      "passageId": "pk2",
+      "qtype": "detail",
+      "prompt": "According to paragraph 2, in the example of the tree, readers ____ .",
+      "options": [
+        "see the axe hitting the wood in the second panel",
+        "do not understand why the tree has fallen",
+        "need words to explain what has happened",
+        "imagine an action that was never drawn"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 2 נאמר: \"Nobody has drawn the axe hitting the wood, yet every reader 'sees' it happen\". הקוראים מדמיינים פעולה שלא צוירה, כאמור ב-(4). אפשרות (1) מפתה כי היא משתמשת באותן מילים מן הטקסט, אך לפי הקטע המכה אינה מופיעה באף אחת מן המסגרות – הקוראים רק \"רואים\" אותה בדמיונם.",
+      "terms": [
+        "closure",
+        "axe",
+        "connect"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4009",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 2,
+      "passageId": "pk2",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 3 that an artist who wants a scene to feel slow would probably -",
+      "options": [
+        "add a large jump in time between panels",
+        "show only small changes from one panel to the next",
+        "leave out most of the events of the scene",
+        "use fewer panels on each page"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 3 נאמר: \"Small changes from one panel to the next slow the story down\". לכן אמן שרוצה סצנה איטית יבחר בשינויים קטנים, כאמור ב-(2). אפשרות (1) מפתה כי היא מתייחסת לאותו משפט, אך לפיו קפיצות גדולות בזמן דווקא \"speed it up\", כלומר מאיצות את הסיפור.",
+      "terms": [
+        "passive",
+        "slow down",
+        "demand"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4010",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 2,
+      "passageId": "pk2",
+      "qtype": "except",
+      "prompt": "According to paragraph 4, all of the following are true of comics EXCEPT that -",
+      "options": [
+        "the gaps between the images are visible",
+        "the reader decides how long to look at each picture",
+        "the reader becomes a partner in creating the story",
+        "the images are shown at a fixed speed"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 4 נאמר על הקומיקס ש-\"the gaps are visible\", שהקורא \"decides how long to spend on each picture\" ושהוא \"a partner in creating the story\" – אלה אפשרויות (1)-(3). קצב קבוע של עשרים וארבע תמונות בשנייה מיוחס דווקא לקולנוע, ולכן (4) היא התשובה. אפשרות (2) עלולה לבלבל כי היא נשמעת כמו מאפיין של צופה בסרט, אך בטקסט היא מיוחסת במפורש לקורא הקומיקס.",
+      "terms": [
+        "film",
+        "gap",
+        "partner"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4011",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pk3",
+      "qtype": "main-idea",
+      "prompt": "The main purpose of the passage is to -",
+      "options": [
+        "show how recording formats influenced the length and form of popular music",
+        "compare the sound quality of shellac and vinyl records",
+        "describe the competition between Columbia Records and RCA Victor",
+        "argue that albums are artistically superior to singles"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 1 נאמר שאורך השירים קשור \"less to do with artistic taste than with technology\", והקטע כולו מתאר כיצד תקליטי 78, LP ו-45 עיצבו את אורך השירים ואת צורת האלבום. לכן (1) נכונה. אפשרות (3) מפתה כי שתי החברות מוזכרות בפסקה 3, אך התחרות ביניהן היא פרט אחד בלבד ולא מטרת הקטע.",
+      "terms": [
+        "format",
+        "revolution",
+        "limitation"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4012",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pk3",
+      "qtype": "detail",
+      "prompt": "According to paragraph 2, jazz bands in the recording studio -",
+      "options": [
+        "refused to divide their works into several parts",
+        "recorded their music on sets of discs",
+        "played shorter solos than in live performance",
+        "preferred to record classical works"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 2 נאמר שלהקות ג'אז, שנהגו למתוח קטע בהופעה חיה, \"shortened their solos for the studio\". לכן (3) נכונה. אפשרות (2) מפתה כי בפסקה מוזכרים סטים של תקליטים, אך הדבר נאמר על יצירות קלאסיות ולא על להקות ג'אז.",
+      "terms": [
+        "solo",
+        "studio",
+        "stretch"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4013",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pk3",
+      "qtype": "vocabulary",
+      "prompt": "In paragraph 2, the word \"album\" originally referred to -",
+      "options": [
+        "a long record containing many songs",
+        "a set of sleeves holding several separate records",
+        "a book of photographs of musicians",
+        "a collection of hit singles"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 2 נאמר שהמילה album \"originally described a book-like set of paper sleeves holding several separate records\", כאמור ב-(2). אפשרות (1) מפתה כי זו המשמעות המוכרת לנו היום, אך השאלה עוסקת במשמעות המקורית – תקליט ארוך אחד הופיע רק עם ה-LP בפסקה 3.",
+      "terms": [
+        "album",
+        "sleeve",
+        "originally"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4014",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pk3",
+      "qtype": "detail",
+      "prompt": "According to paragraph 3, the 45-rpm disc, unlike the LP, ____ .",
+      "options": [
+        "was made of shellac",
+        "was introduced by Columbia Records",
+        "could hold over twenty minutes per side",
+        "held only one song on each side"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 3 נאמר שהתקליט של RCA Victor \"held a single song on each side\", בעוד שה-LP הכיל \"over twenty minutes of music per side\". לכן (4) נכונה. אפשרות (1) מפתה כי shellac מוזכר באותה פסקה, אך שני הפורמטים החדשים עשויים vinyl – גם תקליט ה-45 מתואר כ-\"vinyl disc\".",
+      "terms": [
+        "vinyl",
+        "fragile",
+        "rival"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4015",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pk3",
+      "qtype": "inference",
+      "prompt": "Which of the following can be inferred from paragraph 4?",
+      "options": [
+        "Many songs may still be short partly because of a limitation that no longer exists.",
+        "The LP soon replaced the single as the main format for young buyers.",
+        "Musicians in the 1960s stopped recording singles altogether.",
+        "Jukeboxes were designed to play LPs as well as singles."
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 4 נאמר שהמגבלה הטכנית הפכה למסורת \"that lasted long after the limitation itself disappeared\" – כלומר השיר בן שלוש הדקות נשאר גם כשהמגבלה כבר לא קיימת, כאמור ב-(1). אפשרות (2) מפתה, אך הפסקה פותחת ב-\"Rather than replacing one another\" ומציינת שה-45 נמכר דווקא לקונים צעירים.",
+      "terms": [
+        "single",
+        "jukebox",
+        "unified"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4016",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pk4",
+      "qtype": "title",
+      "prompt": "Which of the following is the best title for the passage?",
+      "options": [
+        "The Origins of the Paper Crane",
+        "Why Japanese Ceremonies Use Paper",
+        "Satellites and Solar Energy",
+        "Folding as Art, Mathematics and Engineering"
+      ],
+      "answer": 3,
+      "explanation": "הקטע עוקב אחר האוריגמי ממלאכה טקסית (פסקה 1), דרך תחביב בינלאומי (פסקה 2) ומחקר מתמטי (פסקה 3), ועד יישומים הנדסיים (פסקה 4), שם נאמר שהיא \"a source of ideas for science and engineering\". לכן (4) מתאימה. אפשרות (3) מפתה כי הלוויין מתואר בפסקה 4, אך זו דוגמה אחת בלבד ולכן הכותרת צרה מדי.",
+      "terms": [
+        "fold",
+        "craft",
+        "pastime"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4017",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pk4",
+      "qtype": "detail",
+      "prompt": "According to paragraph 2, the system of lines and arrows was important because it ____ .",
+      "options": [
+        "helped Yoshizawa invent thousands of new models",
+        "allowed designs to be shared in books regardless of language",
+        "replaced the traditional crane with new designs",
+        "was the first system invented by Western authors"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 2 נאמר שהשיטה \"made it possible to share designs in books that could be followed regardless of the reader's language\", כאמור ב-(2). אפשרות (1) מפתה כי Yoshizawa אכן יצר אלפי דגמים, אך הקטע אינו אומר שהשיטה עזרה לו להמציא אותם. אפשרות (4) שגויה, כי לפי הקטע Yoshizawa פיתח את השיטה והכותבים המערביים רק אימצו והרחיבו אותה.",
+      "terms": [
+        "record",
+        "adopt",
+        "regardless of"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4018",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pk4",
+      "qtype": "except",
+      "prompt": "According to paragraph 4, folding patterns have been studied for use in all of the following EXCEPT -",
+      "options": [
+        "medical devices",
+        "car airbags",
+        "computer screens",
+        "portable shelters"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 4 נאמר שמהנדסים חקרו דפוסי קיפול \"for medical devices, car airbags and portable shelters\" – אפשרויות (1), (2) ו-(4). מסכי מחשב אינם מוזכרים, ולכן (3) היא התשובה. אפשרות (4) עלולה להטעות מי שלא זוכר את המילה shelters, אך היא מופיעה במפורש ברשימה.",
+      "terms": [
+        "device",
+        "airbag",
+        "shelter"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4019",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pk4",
+      "qtype": "reference",
+      "prompt": "In paragraph 4, the phrase \"These discoveries\" refers to -",
+      "options": [
+        "the mathematical findings about folding described in paragraph 3",
+        "the new models created by Akira Yoshizawa",
+        "the uses of folded paper in Japanese ceremonies",
+        "the experiments carried out on a Japanese satellite"
+      ],
+      "answer": 0,
+      "explanation": "הביטוי \"These discoveries\" פותח את פסקה 4 ומתייחס למה שתואר ממש לפניו בפסקה 3: מתמטיקאים \"showed that folding follows strict geometric rules\". לכן (1) נכונה. אפשרות (4) מפתה כי הלוויין מופיע בפסקה 4, אך הוא מוזכר רק אחרי הביטוי, כאחד היישומים המעשיים של אותן תגליות.",
+      "terms": [
+        "discovery",
+        "geometric",
+        "practical"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4020",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pk4",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 1 that before the twentieth century, a person who wanted to learn a new origami model would most likely -",
+      "options": [
+        "buy a book of written instructions",
+        "cut and glue several sheets of paper",
+        "watch someone else fold it",
+        "use a ruler and compass"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 1 נאמר שדגמים הועברו \"mostly by direct demonstration rather than in writing\", ולכן סביר שמי שרצה ללמוד דגם צפה במישהו אחר מקפל אותו, כאמור ב-(3). אפשרות (1) מפתה כי ספרים מוזכרים בפסקה 2, אך הם הופיעו רק במאה העשרים, אחרי פיתוח שיטת הסימון.",
+      "terms": [
+        "demonstration",
+        "ceremony",
+        "sheet"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4021",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pk5",
+      "qtype": "main-idea",
+      "prompt": "The passage mainly discusses ____ .",
+      "options": [
+        "the technical development of camera lenses",
+        "two opposing approaches to establishing photography as an art",
+        "the influence of Baudelaire on early photographers",
+        "the career of Alfred Stieglitz as a publisher"
+      ],
+      "answer": 1,
+      "explanation": "פסקה 1 מציגה את הספק אם הצילום הוא אמנות, ופסקאות 2-4 מתארות את ה-Pictorialists לעומת \"straight\" photography ו-Group f/64, ומסכמות ש-\"both believed that photography could be art\". לכן (2) נכונה. אפשרות (4) מפתה כי Stieglitz מופיע בפסקאות 2-3, אך הוא משמש דוגמה לשני הזרמים ואינו נושא הקטע.",
+      "terms": [
+        "manifesto",
+        "manipulate",
+        "legitimate"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4022",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pk5",
+      "qtype": "purpose",
+      "prompt": "Baudelaire's statement in paragraph 1 is mentioned in order to -",
+      "options": [
+        "show that poets were the first to accept photography",
+        "explain why photography was invented in France",
+        "suggest that photography was more useful to science than to painting",
+        "illustrate the view that photography was a tool rather than an art"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 1 מובאת טענת המבקרים שהמצלמה \"merely recorded\" את המציאות, ו-Baudelaire מובא כדוגמה קיצונית: לצילום יש להיות \"servant\" – \"a useful tool\" שאינו מתחרה בציור. לכן (4) נכונה. אפשרות (3) מפתה כי המדע מוזכר בציטוט, אך Baudelaire מצמיד את הצילום הן לאמנויות והן למדעים, ואינו משווה ביניהם.",
+      "terms": [
+        "servant",
+        "presume",
+        "deliberate"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4023",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pk5",
+      "qtype": "detail",
+      "prompt": "According to paragraph 2, the Pictorialists manipulated their prints in order to -",
+      "options": [
+        "show that photographers, like painters, could transform reality",
+        "correct technical faults caused by soft-focus lenses",
+        "make their photographs cheaper to reproduce",
+        "record their subjects with greater accuracy"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 2 נאמר: \"Their aim was to demonstrate that the photographer, like the painter, could transform reality rather than simply copy it\", כאמור ב-(1). אפשרות (4) מפתה כי היא נשמעת כמו מטרה טבעית של צילום, אך היא הפוכה למטרת ה-Pictorialists – הדיוק והחדות אפיינו דווקא את ה-straight photography שבפסקה 3.",
+      "terms": [
+        "resemble",
+        "reminiscent of",
+        "transform"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4024",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pk5",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 3 that the final issue of Camera Work -",
+      "options": [
+        "marked the end of Paul Strand's career",
+        "was devoted to Pictorialist paintings",
+        "reflected a change in Stieglitz's own views about photography",
+        "was published by the members of Group f/64"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 2 נאמר שכתב העת של Stieglitz קידם את ה-Pictorialism, ובפסקה 3 נאמר ש-\"it was Stieglitz himself who helped steer photography in a different direction\" והגיליון האחרון הוקדש לתצלומים החדים של Strand. מכאן שהגיליון שיקף שינוי בעמדותיו, כאמור ב-(3). אפשרות (1) מפתה כי מדובר ב-\"final issue\", אך הסיום נוגע לכתב העת ולא ל-Strand, שמתואר כ-\"young photographer\".",
+      "terms": [
+        "champion",
+        "devote",
+        "issue"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4025",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pk5",
+      "qtype": "attitude",
+      "prompt": "The author's attitude toward the dispute between the Pictorialists and Group f/64 is best described as -",
+      "options": [
+        "supportive of Group f/64, whose approach is presented as more honest",
+        "dismissive of both groups, whose debate is called pointless",
+        "uncertain whether photography can be considered an art",
+        "balanced, stressing what the two sides had in common"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 4 הכותב מציין ש-\"the two camps shared more than either cared to admit\" ומסביר שהמחלוקת הייתה רק על \"which choices were legitimate\". זו עמדה מאוזנת, כאמור ב-(4). אפשרות (1) מפתה כי המילה dishonesty מופיעה בפסקה, אך זו עמדתם של צלמי Group f/64 עצמם (\"To these photographers\"), ולא עמדת הכותב.",
+      "terms": [
+        "camp",
+        "dishonesty",
+        "admit"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4026",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pk6",
+      "qtype": "main-idea",
+      "prompt": "The main purpose of the passage is to -",
+      "options": [
+        "trace the history of the Iranian city of Yazd",
+        "compare different materials used in desert homes",
+        "describe a traditional cooling method and explain its renewed relevance",
+        "argue that air conditioners should be banned in hot countries"
+      ],
+      "answer": 2,
+      "explanation": "פסקאות 1-3 מתארות את ה-windcatcher ואת אופן פעולתו, ופסקה 4 מסבירה מדוע אדריכלים חוקרים אותו כיום \"with renewed interest\". לכן (3) נכונה. אפשרות (4) מפתה כי בפסקה 4 מוזכרת צריכת החשמל של מזגנים, אך הכותב אינו קורא לאסור אותם ואף מודה ש-\"Traditional methods cannot satisfy every modern need\".",
+      "terms": [
+        "ingenious",
+        "windcatcher",
+        "renewed"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4027",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pk6",
+      "qtype": "detail",
+      "prompt": "According to paragraph 2, on a day without wind, a windcatcher ____ .",
+      "options": [
+        "can still help cool the house by letting warm air rise out of it",
+        "stops working until the wind returns",
+        "brings dusty air from the street into the house",
+        "must be combined with a pool in order to work"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 2 נאמר: \"Even when there is no wind, the tower remains useful\", כי הפיר מושך אוויר חם \"upward and out of the building\". לכן (1) נכונה. אפשרות (4) מפתה כי השילוב עם מים מתואר בפסקה 3, אך שם הוא מוצג כדרך לשפר את הקירור \"In some buildings\" ולא כתנאי לפעולת המגדל ביום ללא רוח.",
+      "terms": [
+        "shaft",
+        "channel",
+        "laden"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4028",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pk6",
+      "qtype": "vocabulary",
+      "prompt": "In paragraph 2, the phrase \"acts something like a chimney\" means that the shaft -",
+      "options": [
+        "is used to remove smoke from cooking fires",
+        "is built from the same materials as a chimney",
+        "heats the air before it enters the rooms",
+        "allows rising warm air to escape upward"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 2 הביטוי מוסבר מיד: \"Because hot air rises\", הפיר פועל כמו ארובה – \"drawing warm air upward and out of the building\". לכן (4) נכונה. אפשרות (1) מפתה כי זה התפקיד המילולי של ארובה, אך כאן מדובר בהשוואה בלבד, ובקטע אין כל אזכור של עשן או של בישול.",
+      "terms": [
+        "chimney",
+        "draw",
+        "replace"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4029",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pk6",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 3 that a home with a windcatcher but no nearby water would probably -",
+      "options": [
+        "be impossible to cool at all",
+        "be somewhat less cool than a similar home that combined the two",
+        "need thinner walls to release heat more quickly",
+        "receive air that is cooler than the outside air at night"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 3 נאמר שהשילוב עם מים \"enhanced\" את אפקט הקירור, ושהאוויר שעבר ליד המים היה \"noticeably cooler\". מכאן שבית ללא מים יהיה מעט פחות קריר, אך עדיין ייהנה מהמגדל, כאמור ב-(2). אפשרות (1) מפתה, אך היא קיצונית מדי: לפי פסקה 2 המגדל מקרר גם בלי מים, והמים רק מגבירים את האפקט.",
+      "terms": [
+        "enhance",
+        "evaporate",
+        "qanat"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4030",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pk6",
+      "qtype": "attitude",
+      "prompt": "In paragraph 4, the author's attitude toward traditional cooling methods can best be described as -",
+      "options": [
+        "appreciative, though aware of their limitations",
+        "enthusiastic, since they can fully replace air conditioning",
+        "nostalgic, but doubtful of their practical value",
+        "neutral, avoiding any judgement of their usefulness"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 4 הכותב טוען שהשיטות מציעות לקחים ש-\"a world concerned about energy can hardly afford to ignore\", אך גם מסייג: \"Traditional methods cannot satisfy every modern need\". זו הערכה עם מודעות למגבלות, כאמור ב-(1). אפשרות (2) מפתה בגלל הטון החיובי, אך היא נכשלת בגלל אותו סייג – הכותב אינו טוען שהשיטות יכולות להחליף לגמרי את המזגן.",
+      "terms": [
+        "abandon",
+        "consume",
+        "afford"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4031",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pk7",
+      "qtype": "title",
+      "prompt": "Which of the following is the best title for the passage?",
+      "options": [
+        "Dating Folk Tales with the Tools of Biology",
+        "The Brothers Grimm and Their Sources",
+        "Why Folk Tales Change in Oral Transmission",
+        "The Origins of the Indo-European Languages"
+      ],
+      "answer": 0,
+      "explanation": "פסקה 1 מציגה את השאלה עד כמה עתיקות האגדות, ופסקאות 2-4 מתארות את השימוש ב-\"tools borrowed from... evolutionary biology\" כדי לענות עליה, את תוצאותיו ואת הביקורת עליו. לכן (1) היא הכותרת המתאימה. אפשרות (2) מפתה כי האחים גרים פותחים את הקטע, אך הם משמשים רקע בלבד, ומקורותיהם כלל אינם נידונים.",
+      "terms": [
+        "relic",
+        "antiquity",
+        "phylogenetic"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4032",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pk7",
+      "qtype": "detail",
+      "prompt": "According to paragraph 1, many later folklorists believed that the tales ____ .",
+      "options": [
+        "were fragments of a heritage shared across countless generations",
+        "had left physical traces that could be used to date them",
+        "may have spread orally from relatively recent written collections",
+        "were invented by the Brothers Grimm themselves"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 1 נאמר שחוקרים מאוחרים ראו בסיפורים \"comparatively recent creations\" שאולי מקורם בקובצי סיפורים ספרותיים ו-\"only subsequently disseminated by word of mouth\". לכן (3) נכונה. אפשרות (1) מפתה כי היא לקוחה מאותה פסקה, אך זו עמדת האחים גרים, שהחוקרים המאוחרים היו \"sceptical\" כלפיה.",
+      "terms": [
+        "sceptical",
+        "disseminate",
+        "irresolvable"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4033",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pk7",
+      "qtype": "vocabulary",
+      "prompt": "In paragraph 3, the word \"vindicate\" is closest in meaning to -",
+      "options": [
+        "openly reject",
+        "partly rephrase",
+        "make more complicated",
+        "show to be justified"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 3 נאמר שהממצאים \"partially vindicate the very intuition of the Grimms\" – כלומר מראים שהתחושה של האחים גרים, שהסיפורים עתיקים מאוד, הייתה מוצדקת בחלקה, כאמור ב-(4). אפשרות (1) מפתה כי המשפט מזכיר דחייה (\"so confidently dismissed\"), אך את הדחייה ביצעו החוקרים המאוחרים, ואילו הממצאים החדשים דווקא תומכים בגרים – ומכאן המילה Ironically.",
+      "terms": [
+        "vindicate",
+        "intuition",
+        "provocative"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4034",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pk7",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 4 that critics fear that a tale shared by two neighbouring societies with related languages ____ .",
+      "options": [
+        "must have been invented by a single storyteller",
+        "might be wrongly treated as inherited when it was in fact borrowed",
+        "could not have been classified into a discrete type",
+        "would have been excluded by the researchers from the start"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 4 המבקרים טוענים ש-\"stories are readily borrowed between neighbouring communities irrespective of linguistic kinship\", וכי הדבר עלול ליצור \"spurious patterns\". לכן סיפור משותף לשכנים קרובים לשונית עלול להתפרש בטעות כירושה מאב קדמון משותף, כאמור ב-(2). אפשרות (4) מפתה כי התומכים טוענים שהוציאו סיפורים כאלה, אך זו תשובתם למבקרים, ולא החשש של המבקרים עצמם.",
+      "terms": [
+        "kinship",
+        "spurious",
+        "diffusion"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4035",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pk7",
+      "qtype": "purpose",
+      "prompt": "The main purpose of paragraph 2 is to -",
+      "options": [
+        "show that folk tales evolve in the same way as species",
+        "list the tales that are shared by Indo-European peoples",
+        "explain how a method from another field was adapted to the study of tales",
+        "criticize biologists for ignoring the history of literature"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 2 מתואר כיצד \"Phylogenetic methods, originally devised to reconstruct the relationships among species\" הותאמו לחקר האגדות, תוך התייחסות לסוגי סיפורים \"as analogous to inherited traits\". לכן (3) נכונה. אפשרות (1) מפתה, אך הפסקה מציגה אנלוגיה שהחוקרים משתמשים בה, ואינה טוענת שהסיפורים באמת מתפתחים כמו מינים – ובפסקה 4 אף מודגש ההבדל: \"unlike genes\".",
+      "terms": [
+        "discipline",
+        "analogous",
+        "infer"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4036",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pk8",
+      "qtype": "main-idea",
+      "prompt": "The passage is primarily concerned with -",
+      "options": [
+        "the differences between court dances and modern ballet",
+        "the life and work of the theorist Rudolf Laban",
+        "the reasons why video has replaced written records of dance",
+        "efforts to preserve choreography in written form and their limitations"
+      ],
+      "answer": 3,
+      "explanation": "פסקה 1 מציגה את הבעיה – יצירות מחול נעלמות – פסקה 2 מתארת את שיטות הרישום, פסקה 3 את מגבלותיהן ופסקה 4 את היחס בינן לבין וידאו. לכן (4) נכונה. אפשרות (3) מפתה כי וידאו נדון בפסקה 4, אך שם נאמר במפורש שהרישום לא הפך \"obsolete\" ושהשניים \"complementary rather than competing\".",
+      "terms": [
+        "choreography",
+        "notation",
+        "oblivion"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4037",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pk8",
+      "qtype": "detail",
+      "prompt": "According to paragraph 2, Laban's notation differed from Feuillet's system in that it -",
+      "options": [
+        "was written on a five-line staff",
+        "was intended to record virtually any human movement",
+        "was adopted by several major ballet companies",
+        "recorded the floor patterns of court dances"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 2 נאמר ש-Laban פיתח שיטה \"intended to capture virtually any human movement, not merely the vocabulary of a particular style\", בעוד ש-Feuillet תיעד ריקודי חצר מסוימים. לכן (2) נכונה. אפשרות (1) מפתה כי חמשת הקווים מופיעים באותה פסקה, אך הם מאפיינים את שיטת Benesh, ואילו שיטת Laban נכתבת ב-\"vertical columns\".",
+      "terms": [
+        "treatise",
+        "duration",
+        "staff"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4038",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pk8",
+      "qtype": "reference",
+      "prompt": "In paragraph 2, the phrase \"this ephemerality\" refers to -",
+      "options": [
+        "the tendency of dance works to disappear over time",
+        "the short careers of most professional dancers",
+        "the rapid changes in fashionable court dances",
+        "the brief duration of each symbol in a score"
+      ],
+      "answer": 0,
+      "explanation": "הביטוי פותח את פסקה 2 ומתייחס לבעיה שתוארה בפסקה 1: מחול \"most susceptible to oblivion\" ויצירות רבות \"have vanished entirely\". לכן (1) נכונה. אפשרות (4) מפתה כי המילה duration מופיעה בהמשך פסקה 2 בהקשר של אורך הסמלים, אך ephemerality מתאר את חוסר הקביעות של המחול עצמו ולא מאפיין של הכתב.",
+      "terms": [
+        "ephemerality",
+        "remedy",
+        "vanish"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4039",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pk8",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 3 that a choreographer who wants a new work to be recorded in notation would most likely need to ____ .",
+      "options": [
+        "write the score personally after the first performance",
+        "learn the system in a few days of study",
+        "rely on a trained specialist to document it",
+        "ask the dancers to read the score during rehearsals"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 3 נאמר ש-\"comparatively few dancers or choreographers can read a score\" ושהמשימה \"typically devolves upon a small cadre of specialists\". מכאן שהכוריאוגרף יזדקק כנראה למומחה, כאמור ב-(3). אפשרות (1) מפתה כי הכוריאוגרף הוא יוצר העבודה, אך לפי הפסקה רוב הכוריאוגרפים כלל אינם יודעים לקרוא תווים כאלה, ולימודם נמשך \"years\".",
+      "terms": [
+        "ubiquity",
+        "painstaking",
+        "devolve upon"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rk4040",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pk8",
+      "qtype": "detail",
+      "prompt": "According to paragraph 4, advocates of notation argue that video is limited because it -",
+      "options": [
+        "is too expensive for most archives",
+        "records one performance rather than the work as intended",
+        "cannot show the movements of individual dancers",
+        "has replaced the need for trained notators"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 4 נאמר שווידאו \"documents a particular performance... rather than the work itself\" ואינו מבחין בין כוונת הכוריאוגרף לבין מה שרקדן עשה באותו ערב. לכן (2) נכונה. אפשרות (3) מפתה כי הרקדנים הבודדים מוזכרים, אך הטענה הפוכה: הווידאו מתעד דווקא יותר מדי מהם – \"the idiosyncrasies and errors of individual dancers\".",
+      "terms": [
+        "advent",
+        "idiosyncrasy",
+        "complementary"
+      ],
+      "source": "URI Learning original practice content"
+    }
+  ]
+}

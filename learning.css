@@ -157,3 +157,6 @@
   .track-meta li{font-size:.78rem;padding:5px 10px}
 }
 @media(prefers-reduced-motion:reduce){.track-tabs button::after,.track-enter span{transition:none}}
+
+.selector-intro h1 em{transition:color .35s ease}
+.track-selector[data-track="english"]{--brand:#a9ccff}

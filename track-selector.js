@@ -12,6 +12,8 @@
     current = Math.max(0, Math.min(slides.length - 1, index));
     slides.forEach(function (slide, i) { slide.hidden = i !== current; });
     tabs.forEach(function (tab, i) { tab.setAttribute('aria-current', i === current ? 'true' : 'false'); });
+    // The page accent (e.g. "היום?" in the heading) follows the selected track: green for quant, blue for English.
+    document.body.setAttribute('data-track', slides[current].classList.contains('track-english') ? 'english' : 'quant');
     previous.disabled = current === 0;
     next.disabled = current === slides.length - 1;
     counter.innerHTML = '0' + (current + 1) + ' <span>/</span> 0' + slides.length;

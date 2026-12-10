@@ -1,0 +1,277 @@
+# High-level academic words (researched), part B
+hesitant|adjective|4|מהסס; מסויג|reluctant, unsure, wavering|Many patients remain hesitant to try new treatments until long-term safety data become available.
+horrified|adjective|4|מזועזע; מבוהל|appalled, shocked, aghast|Residents were horrified to learn that the river had been polluted for decades.
+indignant|adjective|5|ממורמר; זועם על עוול|resentful, aggrieved, offended|The workers grew indignant when managers awarded themselves bonuses during the layoffs.
+infuriate|verb|5|להרגיז מאוד; להכעיס|enrage, anger, incense|Repeated delays in the project are likely to infuriate investors and customers alike.
+irate|adjective|5|זועם; כועס מאוד|furious, livid, enraged|Irate commuters demanded compensation after the trains were cancelled for the third time.
+jealous|adjective|4|קנאי; מקנא|envious, resentful|Some siblings become jealous when parents seem to devote more attention to a newborn.
+lament|verb|5|לקונן; להצטער על; להתאבל|mourn, bemoan, deplore|Many historians lament the loss of ancient texts destroyed in the library fire.
+loathe|verb|5|לתעב; לשנוא|detest, abhor, hate|Many students loathe memorizing formulas but enjoy solving problems that require real reasoning.
+longing|noun|5|כמיהה; געגועים|yearning, desire, craving|The poems express a deep longing for the homeland the author was forced to leave.
+mourn|verb|5|להתאבל; לקונן|grieve, lament|Communities often gather to mourn the victims of a disaster and to support survivors.
+mournful|adjective|5|עצוב; נוגה; אבל|sorrowful, melancholy, doleful|The composer's final symphony opens with a slow, mournful melody played by the cellos.
+outrage|noun|4|זעם; שערורייה|fury, indignation, scandal|The decision to close the public hospital provoked widespread outrage among local residents.
+passionate|adjective|4|נלהב; מלא תשוקה|ardent, fervent, enthusiastic|She was a passionate advocate for science education in rural schools.
+pensive|adjective|5|מהורהר; שקוע במחשבות|thoughtful, reflective, contemplative|The portrait shows a pensive young woman gazing quietly out of a window.
+perplexed|adjective|5|מבולבל; נבוך; תמה|puzzled, baffled, bewildered|Astronomers were perplexed by the unusual signal, which matched no known source.
+perturbed|adjective|5|מוטרד; מודאג|disturbed, troubled, unsettled|Officials were perturbed by reports that the dam had developed small cracks.
+pity|noun|4|רחמים; חמלה|compassion, sympathy|The novel invites readers to feel pity rather than contempt for its flawed hero.
+relieved|adjective|4|חש הקלה; רגוע|reassured, comforted, eased|Doctors were relieved when the patient's fever finally dropped after three days of treatment.
+rejoice|verb|5|לשמוח; לעלוז|celebrate, delight, exult|Farmers had reason to rejoice when the long drought finally ended in early spring.
+resigned|adjective|5|משלים עם המצב; כנוע|accepting, submissive, stoical|After years of failed appeals, the villagers seemed resigned to losing their land.
+revere|verb|5|להעריץ; לרחוש כבוד עמוק|venerate, admire, honor|Many cultures revere their elders as keepers of tradition and practical wisdom.
+serene|adjective|5|שליו; רגוע; שקט|calm, peaceful, tranquil|The monastery stands beside a serene mountain lake, far from the noise of the city.
+solace|noun|5|נחמה; מקור עידוד|comfort, consolation, relief|Many patients find solace in music during long and difficult hospital stays.
+startled|adjective|4|נבהל; מופתע|alarmed, surprised, shocked|The startled deer froze for a moment before disappearing into the forest.
+sulk|verb|5|לכעוס בשתיקה; להיעלב ולהסתגר|pout, brood, mope|Young children may sulk for hours when they are denied something they want.
+sullen|adjective|5|זעוף; קודר; ממורמר|sulky, morose, gloomy|The sullen teenager refused to answer any questions and stared silently at the floor.
+sympathetic|adjective|4|אוהד; מלא הבנה; אמפתי|compassionate, understanding, supportive|The committee was sympathetic to the students' complaints and promised to review the policy.
+terrified|adjective|4|מבועת; מפוחד מאוד|petrified, frightened, scared|Many people are terrified of flying, although air travel is statistically very safe.
+thrilled|adjective|4|נרגש מאוד; שמח מאוד|delighted, overjoyed, elated|The research team was thrilled when their findings were accepted by a leading journal.
+tranquil|adjective|5|שליו; שקט; רגוע|calm, peaceful, serene|The tranquil surface of the lake reflected the surrounding mountains like a mirror.
+unease|noun|5|אי נוחות; חשש; דאגה|anxiety, disquiet, apprehension|The sudden rise in prices created a sense of unease among small business owners.
+weary|adjective|4|עייף; תשוש; שנמאס לו|exhausted, tired, fatigued|After the long campaign, weary voters showed little interest in another election.
+wistful|adjective|5|נוגה; מתגעגע; עורג|nostalgic, longing, melancholy|The old sailor spoke in a wistful tone about the years he had spent at sea.
+yearn|verb|5|לכמוה; להשתוקק; להתגעגע|long, crave, pine|Many emigrants continue to yearn for the landscapes and language of their childhood.
+algorithm|noun|5|אלגוריתם; שיטת חישוב|procedure, method, formula|The search engine uses a complex algorithm to rank pages by relevance.
+document|verb|4|לתעד; לרשום|record, chronicle, register|Researchers must carefully document every step of the experiment so others can replicate it.
+apparatus|noun|5|מכשיר; מערכת; מנגנון|equipment, device, machinery|The laboratory built a special apparatus to measure tiny changes in air pressure.
+automation|noun|5|אוטומציה; מיכון|mechanization, computerization|Automation has replaced many routine factory jobs while creating demand for technical skills.
+benchmark|noun|5|אמת מידה; נקודת ייחוס|standard, yardstick, criterion|The new chip's performance became the benchmark against which all competitors were judged.
+calibrate|verb|5|לכייל; לכוונן|adjust, tune, standardize|Technicians must calibrate the sensors regularly to ensure that their measurements remain accurate.
+constituent|noun|5|רכיב; מרכיב; בוחר באזור בחירה|component, element, ingredient|Oxygen is a major constituent of both water and the air we breathe.
+data|noun|4|נתונים; מידע|information, figures, statistics|The researchers collected data from more than two thousand participants over five years.
+deduce|verb|4|להסיק; לגזור מסקנה|infer, conclude, derive|From the shape of the fossil teeth, scientists can deduce what the animal ate.
+discovery|noun|4|תגלית; גילוי|finding, breakthrough, detection|The discovery of penicillin transformed the treatment of bacterial infections.
+entity|noun|5|ישות; גוף|being, body, unit|The court ruled that the company is a separate legal entity from its owners.
+equation|noun|4|משוואה|formula, expression|Students were asked to solve the equation without using a calculator.
+estimate|verb|4|להעריך; לאמוד|gauge, approximate, assess|Economists estimate that the new policy will cost about two billion dollars per year.
+evaporate|verb|4|להתאדות; להתנדף; להיעלם|vaporize, vanish, disappear|In hot climates, shallow ponds can evaporate completely within a few weeks.
+extrapolate|verb|5|להסיק על סמך נתונים קיימים; לחזות מגמה|infer, project, extend|It is risky to extrapolate from a small sample to the entire population.
+findings|noun|4|ממצאים|results, conclusions|The findings suggest that regular exercise may slow age-related memory loss.
+formula|noun|4|נוסחה; מתכון|equation, recipe, method|The chemist wrote the formula for the new compound on the board.
+galaxy|noun|4|גלקסיה; מערכת כוכבים|star system|Our solar system is located in one of the spiral arms of the Milky Way galaxy.
+inference|noun|5|הסקה; מסקנה|deduction, conclusion|The inference that the drug caused the improvement was not supported by the data.
+instrument|noun|4|מכשיר; כלי; אמצעי|tool, device, implement|Galileo improved the telescope, an instrument that changed how people viewed the heavens.
+methodology|noun|5|מתודולוגיה; שיטת מחקר|method, approach, procedure|Critics questioned the methodology of the survey, noting that its sample was very small.
+neuron|noun|5|תא עצב; נוירון|nerve cell|Each neuron in the brain can form thousands of connections with other cells.
+observation|noun|4|תצפית; הבחנה; הערה|monitoring, examination, remark|Careful observation of animal behavior in the wild can reveal surprising patterns.
+paradigm|noun|5|פרדיגמה; מודל; דפוס חשיבה|model, framework, pattern|Einstein's theory of relativity created a new paradigm in physics.
+phenomena|noun|5|תופעות|occurrences, events|Scientists still struggle to explain some natural phenomena, such as ball lightning.
+prevalence|noun|5|שכיחות; תפוצה|frequency, commonness, incidence|The prevalence of diabetes has risen sharply in many countries over recent decades.
+prototype|noun|5|אב טיפוס; דגם ראשוני|model, mock-up, pilot|Engineers tested the prototype for months before the car went into mass production.
+qualitative|adjective|5|איכותני; איכותי|descriptive, non-numerical|The study combined surveys with qualitative interviews that explored participants' personal experiences.
+quantitative|adjective|5|כמותי; מספרי|numerical, statistical, measurable|Quantitative methods allow researchers to measure trends precisely across large populations.
+synthesize|verb|5|לסנתז; ליצור באופן מלאכותי; למזג|combine, produce, integrate|Chemists learned to synthesize the vitamin in the laboratory, reducing its cost dramatically.
+synthetic|adjective|4|סינתטי; מלאכותי|artificial, man-made, manufactured|Synthetic fibers such as nylon are cheaper and more durable than many natural materials.
+taxonomy|noun|5|טקסונומיה; מיון; סיווג|classification, categorization|In biological taxonomy, every known species is assigned to a genus and a family.
+theorem|noun|5|משפט מתמטי; טענה מוכחת|proposition, principle|The Pythagorean theorem relates the lengths of the three sides of a right triangle.
+theory|noun|4|תאוריה; השערה|hypothesis, thesis, explanation|Darwin's theory of evolution explains how species change over many generations.
+velocity|noun|5|מהירות; קצב|speed, rate, pace|The rocket must reach a velocity of about eleven kilometers per second to escape Earth's gravity.
+cosmos|noun|5|היקום; הקוסמוס|universe, creation|Ancient astronomers believed that the cosmos revolved around a motionless Earth.
+microorganism|noun|5|מיקרואורגניזם; יצור זעיר|microbe, germ, bacterium|A single microorganism can multiply into millions within hours under favorable conditions.
+vertebrate|noun|5|בעל חוליות; חולייתן|backboned animal|Every vertebrate, from fish to humans, has a backbone that protects the spinal cord.
+concession|noun|4|ויתור; הקלה; זיכיון|compromise, allowance, grant|As a concession to the strikers, management agreed to shorten the working week.
+forfeit|verb|5|לאבד זכות; להפסיד כעונש; לוותר על|lose, surrender, relinquish|Tenants who break the contract may forfeit their deposit and other benefits.
+administration|noun|4|מנהל; הנהלה; ממשל|management, government, executive|The new administration promised to reform the health care system within two years.
+advocacy|noun|5|תמיכה פעילה; קידום עמדה; סנגור|support, promotion, championing|Years of advocacy by patient groups helped secure funding for rare-disease research.
+aristocracy|noun|5|אצולה; אריסטוקרטיה|nobility, gentry, upper class|In medieval Europe, the aristocracy controlled most of the land and political power.
+arbitration|noun|5|בוררות|mediation, adjudication, settlement|The two companies agreed to settle their dispute through arbitration rather than in court.
+assimilate|verb|5|להיטמע; לקלוט; להטמיע|absorb, integrate, incorporate|Immigrant children often assimilate into the new culture faster than their parents do.
+ballot|noun|5|פתק הצבעה; הצבעה חשאית|vote, poll|Each citizen may cast only one ballot in the national election.
+bipartisan|adjective|5|דו-מפלגתי; בהסכמת שתי המפלגות|cross-party, joint|The bill passed with bipartisan support, reflecting rare agreement between the two parties.
+breach|noun|4|הפרה; פרצה; קרע|violation, infringement, gap|Publishing the private emails was a clear breach of the confidentiality agreement.
+bribery|noun|5|שוחד; מתן שוחד|corruption, graft|The official was convicted of bribery after accepting cash in exchange for building permits.
+cabinet|noun|4|ממשלה; קבינט; ארון|ministry, council, cupboard|The prime minister met with the cabinet to discuss the budget crisis.
+citizenship|noun|4|אזרחות|nationality, citizenry|Applicants must live in the country for several years before they can request citizenship.
+civic|adjective|5|אזרחי; עירוני; ציבורי|civil, public, municipal|Volunteering and voting are common forms of civic participation in democratic societies.
+clause|noun|5|סעיף; פסוקית|provision, article, section|A clause in the contract allows either side to cancel with thirty days' notice.
+colony|noun|4|מושבה; קולוניה; מושבת בעלי חיים|settlement, territory, dependency|The island remained a British colony until it gained independence in the twentieth century.
+colonial|adjective|4|קולוניאלי; של תקופת המושבות|imperial, settler|The city's colonial architecture reflects nearly three centuries of foreign rule.
+conquest|noun|5|כיבוש; השתלטות|takeover, subjugation, invasion|The Norman conquest of England in 1066 changed the English language profoundly.
+coup|noun|5|הפיכה; מהלך מבריק|takeover, overthrow, putsch|The general seized power in a military coup and suspended the constitution.
+decree|noun|5|צו; גזירה; פקודה|order, edict, ruling|The king issued a decree that required all merchants to pay a new tax.
+defendant|noun|4|נאשם; נתבע|accused, respondent|The defendant pleaded not guilty and asked the court for a jury trial.
+demographic|adjective|5|דמוגרפי; הנוגע לאוכלוסייה|population, statistical|Demographic changes, such as an aging population, put pressure on pension systems.
+detain|verb|4|לעצור; לעכב|hold, arrest, delay|Police may detain a suspect for a limited period before filing formal charges.
+dictator|noun|4|רודן; דיקטטור|tyrant, despot, autocrat|The dictator banned opposition parties and controlled every newspaper in the country.
+diplomat|noun|4|דיפלומט; נציג מדיני|envoy, ambassador, emissary|An experienced diplomat was sent to negotiate an end to the border dispute.
+dynasty|noun|5|שושלת|lineage, house, line|The Ming dynasty ruled China for nearly three centuries.
+electorate|noun|5|ציבור הבוחרים|voters, constituency|Candidates tailor their messages to the concerns of an increasingly diverse electorate.
+elite|noun|4|עילית; אליטה; שכבה עליונה|upper class, establishment, best|A small elite controlled the nation's wealth while most citizens lived in poverty.
+empire|noun|4|אימפריה; ממלכה|realm, kingdom, dominion|At its height, the Roman Empire stretched from Britain to the Middle East.
+equity|noun|5|הוגנות; שוויון; הון עצמי|fairness, justice, ownership|The reform aims to improve equity in education by funding schools in poorer neighborhoods.
+ethnic|adjective|4|אתני; עדתי|cultural, racial, national|The city is home to dozens of ethnic communities, each with its own traditions.
+exile|noun|4|גלות; גולה; הגליה|banishment, expulsion, deportation|The poet spent twenty years in exile before he was allowed to return home.
+faction|noun|5|פלג; סיעה|group, bloc, wing|A rival faction within the party opposed the leader's plan to raise taxes.
+felony|noun|5|פשע חמור; עבירה פלילית חמורה|crime, offense|In many legal systems, large-scale fraud is treated as a felony punishable by prison.
+heir|noun|4|יורש|successor, inheritor, beneficiary|As the eldest son, he was the heir to both the throne and the family fortune.
+imprison|verb|4|לכלוא; לאסור|jail, incarcerate, confine|The regime continued to imprison journalists who criticized its economic policies.
+invasion|noun|4|פלישה; חדירה|incursion, attack, intrusion|The invasion of an alien plant species threatened the native vegetation of the island.
+legislate|verb|5|לחוקק|enact, legalize, regulate|Parliament has the authority to legislate on matters of taxation and public health.
+legislature|noun|5|בית מחוקקים; רשות מחוקקת|parliament, congress, assembly|The state legislature approved a new budget after weeks of heated debate.
+litigation|noun|5|התדיינות משפטית; ליטיגציה|lawsuit, legal action, prosecution|The company spent millions on litigation over the patent before reaching a settlement.
+lobby|verb|5|לשדל; להפעיל לחץ על מקבלי החלטות|campaign, press, petition|Environmental groups continue to lobby lawmakers for stricter limits on industrial pollution.
+mandate|noun|5|מנדט; ייפוי כוח; הוראה מחייבת|authority, commission, order|The election victory gave the new government a clear mandate to reform the tax system.
+marginalize|verb|5|לדחוק לשוליים|exclude, sideline, isolate|Policies that marginalize rural communities can deepen economic inequality over time.
+monarch|noun|4|מונרך; מלך; שליט|sovereign, ruler, king|In a constitutional system, the monarch has mostly ceremonial rather than political power.
+nullify|verb|5|לבטל; לאיין|cancel, invalidate, annul|A single procedural error may nullify the results of an otherwise valid election.
+offender|noun|5|עבריין; עובר עבירה|wrongdoer, criminal, lawbreaker|Programs that teach job skills can reduce the chance that an offender will return to crime.
+oppress|verb|5|לדכא; לרדות|persecute, subjugate, repress|Historians describe how feudal lords used heavy taxes to oppress the peasants on their estates.
+ordinance|noun|5|חוק עזר עירוני; תקנה; צו|regulation, bylaw, rule|A city ordinance prohibits loud construction work after ten o'clock at night.
+partisan|adjective|5|מפלגתי; משוחד; מוטה|biased, one-sided, factional|Partisan disagreements delayed the budget, as each side refused to accept the other's proposals.
+persecute|verb|5|לרדוף; להתנכל|oppress, harass, victimize|Throughout history, some rulers chose to persecute scientists whose ideas challenged official beliefs.
+philanthropy|noun|5|פילנתרופיה; נדבנות; צדקה|charity, generosity, benevolence|Through philanthropy, the industrialist funded hundreds of public libraries across the country.
+plaintiff|noun|5|תובע; עותר|claimant, complainant|The plaintiff argued that the company had sold her a defective product.
+prosecutor|noun|4|תובע; פרקליט מטעם המדינה|attorney, lawyer|The prosecutor presented new evidence that linked the suspect to the stolen documents.
+referendum|noun|5|משאל עם|plebiscite, public vote|Voters rejected the proposal in a national referendum held last spring.
+repeal|verb|5|לבטל חוק; לבטל רשמית|revoke, abolish, rescind|Lawmakers voted to repeal the outdated law that restricted shop opening hours.
+rescind|verb|5|לבטל; לשלול; לחזור בו מהחלטה|revoke, cancel, retract|The university decided to rescind its offer after discovering errors in the applicant's records.
+rebellion|noun|4|מרד; התקוממות|revolt, uprising, insurrection|The rebellion began when farmers refused to pay the new taxes imposed by the crown.
+revolt|noun|4|מרד; התקוממות|rebellion, uprising, mutiny|The peasants' revolt was suppressed within weeks, but it inspired later reform movements.
+segregate|verb|5|להפריד; לבודד|separate, isolate, divide|Hospitals segregate patients with contagious diseases to prevent infections from spreading.
+segregation|noun|5|הפרדה; הפרדה גזעית|separation, isolation, discrimination|The court ruled that racial segregation in public schools was unconstitutional.
+senator|noun|4|סנאטור|legislator, lawmaker|The senator introduced a bill to expand funding for public universities.
+sentence|noun|4|גזר דין; עונש; משפט תחבירי|penalty, punishment, verdict|The judge imposed a lighter sentence because the defendant had cooperated with investigators.
+smuggle|verb|4|להבריח|traffic, sneak, bootleg|Criminal networks attempt to smuggle rare animals across borders to sell them illegally.
+sovereign|adjective|5|ריבוני; עצמאי; עליון|independent, autonomous, supreme|Every sovereign state has the right to control its own borders and pass its own laws.
+stakeholder|noun|5|בעל עניין|participant, shareholder, interested party|Each stakeholder, including residents and businesses, was invited to comment on the plan.
+statute|noun|5|חוק; חוק כתוב; תקנון|law, act, regulation|The statute requires employers to provide safety training for all new workers.
+stigma|noun|5|סטיגמה; אות קלון; תיוג שלילי|disgrace, shame, stain|The stigma attached to mental illness often prevents people from seeking professional help.
+taboo|noun|5|טאבו; איסור; נושא אסור|prohibition, ban, restriction|In many cultures, there is a strong taboo against discussing money at the dinner table.
+tribe|noun|4|שבט|clan, group, people|Each tribe in the region maintained its own language, customs, and system of leadership.
+truce|noun|5|הפוגה; שביתת נשק|ceasefire, armistice, peace|The two sides agreed to a temporary truce so that aid could reach civilians.
+tyranny|noun|5|עריצות; רודנות|oppression, despotism, dictatorship|The constitution divided power among several branches to protect citizens from tyranny.
+unrest|noun|5|אי שקט; תסיסה; מהומות|turmoil, disorder, agitation|Rising food prices led to social unrest in several cities across the region.
+uprising|noun|5|התקוממות; מרד|revolt, rebellion, insurrection|The uprising spread quickly from the capital to the provinces within a few days.
+overthrow|verb|5|להפיל שלטון; להדיח|topple, depose, oust|The rebels tried to overthrow the king but were defeated within a month.
+trespass|verb|5|להסיג גבול; לחדור שלא כחוק|intrude, encroach, infringe|Visitors who trespass on the private nature reserve may be fined by the authorities.
+expire|verb|4|לפוג; לפקוע; להסתיים תוקפו|lapse, end, run out|Most patents expire twenty years after the application is filed, allowing competitors to copy the invention.
+auction|noun|4|מכירה פומבית|sale, bidding|The rare manuscript was sold at auction for more than a million dollars.
+bankruptcy|noun|4|פשיטת רגל|insolvency, ruin, failure|After years of losses, the airline filed for bankruptcy and stopped all flights.
+barter|verb|5|לסחור בחליפין; להחליף סחורות|trade, exchange, swap|Before money existed, communities would barter grain for tools, cloth, and livestock.
+boom|noun|4|גאות; פריחה כלכלית; צמיחה מהירה|upturn, expansion, surge|The housing boom ended suddenly when interest rates began to rise.
+capital|noun|4|הון; עיר בירה|funds, assets, wealth|Small firms often struggle to raise the capital they need to expand.
+collateral|noun|5|בטוחה; ערובה; משכון|security, guarantee, pledge|The bank required the farmer to offer his land as collateral for the loan.
+commercial|adjective|4|מסחרי|business, trade, profit-making|The drug proved effective in trials but was never a commercial success.
+competitor|noun|4|מתחרה|rival, opponent, contender|The company lowered its prices to win customers from its main competitor.
+consumption|noun|4|צריכה; תצרוכת|use, usage, intake|Energy consumption tends to rise sharply during heat waves as people use air conditioners.
+corporation|noun|4|תאגיד; חברה|company, firm, enterprise|The corporation employs thousands of workers in factories across three continents.
+deflation|noun|5|דפלציה; ירידת מחירים כללית|price decline, contraction|Prolonged deflation can harm an economy because consumers delay purchases expecting lower prices.
+demand|noun|4|ביקוש; דרישה|need, call, requirement|When demand for a product exceeds supply, its price usually rises.
+entrepreneur|noun|5|יזם; איש עסקים|businessperson, founder, innovator|The young entrepreneur launched her first company while still studying engineering.
+fiscal|adjective|5|פיסקלי; תקציבי; כספי|financial, budgetary, economic|The government announced strict fiscal measures to reduce the national deficit.
+franchise|noun|5|זיכיון; זכות הצבעה|license, concession, charter|The restaurant chain grew rapidly by selling a franchise to local owners in each city.
+haggle|verb|5|להתמקח|bargain, negotiate, barter|In many traditional markets, customers are expected to haggle over the price of goods.
+hoard|verb|5|לאגור; לצבור בסתר|stockpile, accumulate, stash|During shortages, some consumers hoard food and fuel, which makes the shortage worse.
+insolvent|adjective|5|חדל פירעון; פושט רגל|bankrupt, broke, ruined|The bank was declared insolvent after it failed to repay its creditors.
+investor|noun|4|משקיע|shareholder, backer, financier|A cautious investor spreads money across many assets to reduce risk.
+levy|noun|5|היטל; מס; גבייה|tax, duty, tariff|The city introduced a small levy on plastic bags to discourage their use.
+liquidate|verb|5|לפרק חברה; לממש נכסים; לחסל|dissolve, sell off, close down|The court ordered the owners to liquidate the failing company and repay its creditors.
+manufacture|verb|4|לייצר|produce, make, fabricate|The factory will manufacture electric buses for several European cities.
+merchandise|noun|5|סחורה; מוצרים|goods, products, commodities|The store returned the damaged merchandise to the supplier for a full refund.
+merger|noun|5|מיזוג|amalgamation, union, consolidation|The merger of the two banks created the largest financial institution in the country.
+monetary|adjective|5|מוניטרי; כספי|financial, fiscal, economic|Central banks use monetary policy, such as changing interest rates, to control inflation.
+outsource|verb|5|להעביר למיקור חוץ|subcontract, contract out, delegate|Many firms outsource customer service to companies in countries with lower labor costs.
+overpriced|adjective|4|יקר מדי; מתומחר ביתר|expensive, exorbitant, inflated|Critics argued that the new apartments were overpriced compared with similar homes nearby.
+productivity|noun|4|פריון; תפוקה|efficiency, output, yield|New technologies have greatly increased agricultural productivity over the past century.
+prosperity|noun|4|שגשוג; רווחה|wealth, affluence, success|Decades of trade and investment brought prosperity to the once poor coastal region.
+refund|noun|4|החזר כספי|reimbursement, repayment, rebate|Customers who return the product within thirty days are entitled to a full refund.
+reimburse|verb|5|להחזיר הוצאות; לפצות|repay, refund, compensate|The university will reimburse researchers for travel costs related to approved conferences.
+remuneration|noun|5|תגמול; שכר|payment, salary, compensation|The report criticized the high remuneration of executives at companies receiving public aid.
+squander|verb|5|לבזבז; לפזר לריק|waste, misuse, fritter away|Poor planning caused the city to squander funds on projects that were never completed.
+subsidiary|noun|5|חברת בת|branch, division, affiliate|The firm sold its overseas subsidiary to focus on its core business at home.
+supply|noun|4|היצע; אספקה; מלאי|stock, provision, reserve|A sudden drop in the supply of oil caused fuel prices to soar.
+sustainable|adjective|4|בר קיימא; מקיים|viable, renewable, lasting|Sustainable fishing practices allow fish populations to recover while still supporting local economies.
+sustainability|noun|4|קיימות; יכולת קיום לאורך זמן|viability, durability|The company publishes an annual report describing its efforts to improve sustainability.
+takeover|noun|5|השתלטות; רכישת שליטה|acquisition, buyout, purchase|Shareholders rejected the hostile takeover, fearing that the new owners would cut jobs.
+turnover|noun|5|מחזור כספי; תחלופת עובדים|revenue, sales, attrition|High staff turnover forces companies to spend heavily on hiring and training new employees.
+unemployed|adjective|4|מובטל; לא מועסק|jobless, out of work, idle|Retraining programs help unemployed workers acquire skills that local employers need.
+workforce|noun|4|כוח אדם; כוח עבודה|labor force, staff, personnel|Women now make up nearly half of the workforce in many developed countries.
+underpin|verb|5|לבסס; לתמוך; לשמש בסיס|support, reinforce, underlie|Several key assumptions underpin the economic model, and if they fail, so do its predictions.
+addictive|adjective|4|ממכר|habit-forming, compulsive|Nicotine is highly addictive, which makes quitting smoking extremely difficult for many people.
+affliction|noun|5|מחלה; סבל; פגע|ailment, disorder, suffering|Arthritis is a common affliction among older adults, causing pain and stiffness in the joints.
+ailment|noun|5|מחלה; מיחוש|illness, malady, disorder|Back pain was the most common ailment reported by office workers in the survey.
+allergic|adjective|4|אלרגי|hypersensitive, sensitive|People who are allergic to peanuts must read food labels carefully.
+ambulance|noun|4|אמבולנס|emergency vehicle, medical vehicle|The ambulance arrived within minutes and rushed the injured cyclist to the hospital.
+antibody|noun|5|נוגדן|immunoglobulin, antitoxin|Each antibody recognizes a specific foreign substance and helps the immune system neutralize it.
+artery|noun|5|עורק; עורק תחבורה ראשי|blood vessel, main road|A blocked artery can reduce blood flow to the heart and cause a heart attack.
+benign|adjective|5|שפיר; לא מזיק; נעים|harmless, mild, noncancerous|Fortunately, the tests showed that the tumor was benign and posed no serious threat.
+cardiac|adjective|5|לבבי; של הלב|heart, coronary|Regular exercise lowers the risk of cardiac disease in middle-aged adults.
+clinical|adjective|4|קליני; רפואי; קר ומנוכר|medical, therapeutic, detached|The new vaccine must pass several stages of clinical testing before it can be approved.
+dehydration|noun|5|התייבשות|fluid loss, dryness|Athletes who train in hot weather must drink often to avoid dehydration.
+diagnose|verb|4|לאבחן|identify, detect, determine|Doctors use blood tests and imaging to diagnose diseases at an early stage.
+disability|noun|4|מוגבלות; נכות|impairment, handicap, incapacity|The law requires public buildings to be accessible to people with a physical disability.
+dosage|noun|5|מינון|dose, amount, quantity|The doctor adjusted the dosage after the patient reported dizziness and nausea.
+exhale|verb|5|לנשוף; להוציא אוויר|breathe out, expel, blow|During the test, patients exhale into a tube that measures lung capacity.
+feeble|adjective|5|חלש; רפה; קלוש|weak, frail, flimsy|After weeks in bed, the patient was too feeble to walk without assistance.
+fracture|noun|5|שבר; סדק|break, crack, split|An X-ray revealed a small fracture in the bone of her left wrist.
+handicap|noun|4|מגבלה; נכות; חיסרון|disadvantage, impediment, disability|Lack of access to the internet is a serious handicap for students studying from home.
+hygiene|noun|4|היגיינה; ניקיון|cleanliness, sanitation|Simple hygiene practices, such as hand washing, can prevent the spread of many infections.
+impairment|noun|5|פגיעה; ליקוי; לקות|damage, disability, deficiency|Long exposure to loud noise can cause permanent hearing impairment.
+infectious|adjective|4|מדבק; זיהומי|contagious, communicable, catching|Measles is one of the most infectious diseases known, spreading easily through the air.
+inflammation|noun|5|דלקת|swelling, irritation, soreness|The medication reduces inflammation and relieves pain in swollen joints.
+inhale|verb|5|לשאוף; להכניס אוויר לריאות|breathe in, draw in, inspire|Workers in the mine were given masks so they would not inhale harmful dust.
+limb|noun|4|גפה; איבר; ענף|arm, leg, branch|Some lizards can regrow a lost tail, but humans cannot regenerate a missing limb.
+malignant|adjective|5|ממאיר; זדוני|cancerous, harmful, malicious|A biopsy is needed to determine whether a tumor is malignant or harmless.
+malnutrition|noun|5|תת-תזונה|undernourishment, starvation, hunger|Malnutrition in early childhood can impair both physical growth and brain development.
+nutrient|noun|4|חומר מזין; רכיב תזונתי|nourishment, vitamin, mineral|Iron is an essential nutrient that helps the blood carry oxygen throughout the body.
+organ|noun|4|איבר; עוגב|body part|The liver is the largest internal organ in the human body.
+pandemic|noun|4|מגפה עולמית; פנדמיה|epidemic, outbreak, plague|The pandemic forced schools around the world to move their classes online.
+paralysis|noun|5|שיתוק; קיפאון|immobility, deadlock|A serious spinal injury can cause paralysis in the legs and lower body.
+perspire|verb|5|להזיע|sweat, swelter|Humans perspire to cool the body when its temperature rises during exercise.
+placebo|noun|5|פלצבו; תרופת דמה|dummy pill, sugar pill|Patients in the control group received a placebo instead of the real medication.
+poison|noun|4|רעל|toxin, venom|Some frogs secrete a powerful poison through their skin to deter predators.
+prescription|noun|4|מרשם; הוראה|medical order, instruction|Antibiotics should be taken only with a prescription from a qualified doctor.
+pulse|noun|4|דופק; קצב|heartbeat, pulsation, rhythm|The nurse checked the patient's pulse and blood pressure every hour.
+recuperate|verb|5|להחלים; להתאושש|recover, heal, convalesce|Most patients need several weeks to recuperate fully after major surgery.
+rehabilitate|verb|5|לשקם|restore, rebuild, reform|Physical therapists help rehabilitate athletes after serious injuries to the knee or shoulder.
+relapse|noun|5|הישנות מחלה; נסיגה|recurrence, setback, regression|Patients who stop treatment too early face a higher risk of relapse.
+sanitation|noun|5|תברואה; ניקיון ציבורי|hygiene, sewage disposal, cleanliness|Improved sanitation and clean drinking water dramatically reduced deaths from cholera in nineteenth-century cities.
+scar|noun|4|צלקת|mark, blemish, trace|The surgery left a small scar on his chest that faded over time.
+spine|noun|4|עמוד שדרה; שדרת ספר|backbone, spinal column|Poor posture over many years can place extra stress on the spine.
+surgeon|noun|4|מנתח; כירורג|doctor, physician|The surgeon removed the damaged tissue during a four-hour operation.
+syndrome|noun|5|תסמונת|condition, disorder, complex|Chronic fatigue syndrome is a poorly understood illness marked by extreme, lasting exhaustion.
+terminal|adjective|4|סופני; סופי; חשוך מרפא|fatal, incurable, final|Hospice care provides comfort and support to patients with a terminal illness.
+trauma|noun|4|טראומה; פגיעה; הלם|shock, injury, distress|Survivors of natural disasters may experience emotional trauma for years afterward.
+withdrawal|noun|5|גמילה; נסיגה; משיכת כספים|retreat, removal, abstinence|Patients who stop the drug suddenly may suffer withdrawal symptoms such as headaches and anxiety.
+wound|noun|4|פצע; פגיעה|injury, cut, lesion|Doctors cleaned the wound carefully to reduce the risk of a serious infection.
+sturdy|adjective|4|חסון; יציב; עמיד|robust, strong, solid|The bridge was built with sturdy steel beams designed to survive powerful earthquakes.
+cripple|verb|5|לשתק; להנכות; לפגוע קשות|paralyze, disable, devastate|A major cyberattack could cripple the banking system for several days.
+amphibian|noun|5|דו-חי|amphibious animal|Every amphibian, from frogs to salamanders, depends on moist environments for at least part of its life.
+hazard|noun|4|סכנה; מפגע; סיכון|danger, risk, threat|Rising sea levels pose a serious hazard to low-lying coastal cities.
+archipelago|noun|5|ארכיפלג; קבוצת איים|island chain, island group|Indonesia is the world's largest archipelago, made up of thousands of islands.
+arid|adjective|5|צחיח; יבש|dry, parched, desert|In arid regions, farmers rely on careful irrigation to grow crops.
+avalanche|noun|5|מפולת שלגים; מבול של דברים|snowslide, flood, deluge|Heavy snowfall followed by warm weather increases the risk of an avalanche in the mountains.
+barren|adjective|5|עקר; שומם; צחיח|infertile, desolate, sterile|After years of overgrazing, the once fertile hills became barren and eroded.
+basin|noun|5|אגן; קערה|bowl, depression, watershed|The Amazon basin contains the largest tropical rainforest on Earth.
+biodiversity|noun|5|מגוון ביולוגי|biological diversity, variety of life|Coral reefs support remarkable biodiversity, providing habitats for thousands of marine species.
+blizzard|noun|5|סופת שלגים|snowstorm, whiteout|The blizzard closed roads and airports across the region for nearly two days.
+breeze|noun|4|בריזה; רוח קלה|light wind, draft, gust|A cool breeze from the sea makes summer evenings in the coastal town pleasant.
+canyon|noun|4|קניון; ערוץ עמוק|gorge, ravine, gully|Over millions of years, the river carved a deep canyon through layers of rock.
+carnivore|noun|5|טורף; אוכל בשר|predator, meat-eater|The lion is a carnivore that hunts large mammals such as zebras and buffalo.
+cliff|noun|4|צוק; מצוק|precipice, bluff, crag|Seabirds build their nests on narrow ledges along the steep cliff.
+coastline|noun|4|קו החוף|shoreline, coast, seaboard|Erosion is slowly reshaping the coastline, threatening homes built close to the water.
+conserve|verb|4|לשמר; לחסוך|preserve, save, protect|Farmers in dry regions use drip irrigation to conserve scarce water supplies.
+deforestation|noun|5|בירוא יערות; כריתת יערות|clearing, logging, forest loss|Deforestation reduces habitats for wildlife and contributes to the release of carbon dioxide.
+delta|noun|5|דלתא; שפך נהר|estuary, river mouth|The Nile delta is one of the most fertile agricultural regions in the world.
+drizzle|noun|5|טפטוף; גשם קל|light rain, mist, sprinkle|A light drizzle fell throughout the morning, but it did little to ease the drought.
+earthquake|noun|4|רעידת אדמה|quake, tremor, seismic event|The earthquake damaged thousands of buildings and prompted new construction safety rules.
+flock|noun|4|להקה; עדר צאן; המון|herd, group, crowd|A flock of migrating birds can travel thousands of kilometers each year.
+flood|noun|4|שיטפון; מבול; זרם גדול|deluge, inundation, torrent|The flood destroyed crops and forced thousands of families to leave their homes.
+foliage|noun|5|עלווה|leaves, greenery, vegetation|In autumn, the foliage of the maple trees turns bright red and orange.
+frost|noun|4|כפור|ice, freeze, hoarfrost|An early frost damaged the grape harvest across much of the valley.
+gale|noun|5|סערה; רוח סערה; פרץ צחוק|storm, strong wind, gust|A powerful gale prevented the fishing boats from leaving the harbor for three days.
+glacier|noun|4|קרחון|ice sheet, ice mass|The glacier has retreated more than a kilometer over the past fifty years, scientists report.
+hatch|verb|4|לבקוע מביצה; להגות תוכנית|emerge, incubate, devise|Sea turtle eggs hatch after about two months buried in warm sand.
+herbivore|noun|5|אוכל עשב; צמחוני|plant-eater, grazer|The giraffe is a herbivore that feeds mainly on the leaves of tall trees.
+herd|noun|4|עדר; המון|flock, drove, crowd|A herd of elephants can travel long distances each day in search of water.
+hibernate|verb|5|לחרוף; לשקוע בתרדמת חורף|winter, lie dormant, sleep|Some bears hibernate for months, surviving on fat stored during the summer and autumn.
+humidity|noun|4|לחות|moisture, dampness, mugginess|High humidity makes hot weather feel even more uncomfortable because sweat evaporates slowly.
+hurricane|noun|4|הוריקן; סופה טרופית|cyclone, typhoon, storm|The hurricane brought strong winds and heavy rain to the entire southern coast.
+iceberg|noun|4|קרחון צף|ice floe, floe|Only about one tenth of an iceberg is visible above the surface of the water.
+irrigation|noun|4|השקיה|watering, water supply|Modern irrigation systems allow farmers to grow crops in areas with little rainfall.
+landslide|noun|5|מפולת אדמה; ניצחון מוחץ|mudslide, rockfall, sweeping victory|Heavy rains triggered a landslide that blocked the only road into the village.
+marsh|noun|5|ביצה; אדמת ביצות|swamp, wetland, bog|The marsh provides shelter for many species of birds, fish, and insects.
+moisture|noun|4|לחות; רטיבות|humidity, dampness, wetness|Plants absorb moisture from the soil through their roots.
+nocturnal|adjective|4|לילי; פעיל בלילה|nighttime, night-active|Owls are nocturnal hunters that rely on excellent hearing to find prey in the dark.

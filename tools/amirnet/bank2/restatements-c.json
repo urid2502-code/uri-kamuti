@@ -1,0 +1,2702 @@
+[
+  {
+    "id": "r2c001",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Children who are read to regularly at home tend to develop larger vocabularies than children who rarely hear stories before starting school.",
+    "options": [
+      "Children with larger vocabularies tend to be read to more often at home, because parents prefer reading to children who already know many words.",
+      "Children who are read to regularly at home are guaranteed to develop larger vocabularies than children who rarely hear stories before school.",
+      "Children who are rarely read to at home tend to develop larger vocabularies than those who hear stories regularly before starting school.",
+      "Compared with children who are frequently read to at home, those who seldom hear stories before school generally end up with smaller vocabularies."
+    ],
+    "answer": 3,
+    "explanation": "המשפט המקורי טוען שילדים שמקריאים להם באופן קבוע בבית נוטים לפתח אוצר מילים גדול יותר מילדים שכמעט אינם שומעים סיפורים לפני תחילת הלימודים. רכיבי המפתח: השוואה בין שתי קבוצות ילדים, ההסתייגות 'נוטים' (tend to) ומסגרת הזמן 'לפני בית הספר'. תשובה (4) מציגה את ההשוואה מהכיוון ההפוך – לקבוצה ששומעת מעט סיפורים יש אוצר מילים קטן יותר – ושומרת על ההסתייגות (generally). תשובה (1) הופכת סיבה ותוצאה: אוצר המילים הוא שגורם להקראה; תשובה (2) הופכת נטייה לוודאות (guaranteed); תשובה (3) מחליפה בין שתי הקבוצות.",
+    "traps": [
+      "היפוך סיבה ותוצאה",
+      "שינוי תנאי או ודאות",
+      "החלפת נושא או תפקידים",
+      "—"
+    ],
+    "terms": [
+      "tend to",
+      "rarely",
+      "vocabularies"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c002",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Many sociologists argue that social media has changed the way young people form friendships, although face-to-face contact remains important to most of them.",
+    "options": [
+      "Many sociologists argue that social media will change the way young people form friendships, although face-to-face contact is still important to most of them.",
+      "According to a number of sociologists, the manner in which youngsters build friendships has been transformed by social media, yet the majority still value meeting in person.",
+      "Many sociologists argue that social media has changed the way young people form friendships, although face-to-face contact remains important to only a few of them.",
+      "Many sociologists deny that social media has changed the way young people form friendships, although face-to-face contact remains important to most of them."
+    ],
+    "answer": 1,
+    "explanation": "המשפט טוען שסוציולוגים רבים סבורים שהמדיה החברתית שינתה את האופן שבו צעירים יוצרים חברויות, אף שהמפגש פנים אל פנים עדיין חשוב לרובם. הרכיבים: שינוי שכבר התרחש (has changed), ניגוד (although) והכמות 'רובם'. תשובה (2) משתמשת בסביל (has been transformed) ובמילים נרדפות (the majority, in person) ושומרת על כל הרכיבים. תשובה (1) מעבירה את השינוי לעתיד (will change); תשובה (3) משנה את הכמות מ'רובם' ל'מעטים'; תשובה (4) הופכת את הטענה לשלילה (deny).",
+    "traps": [
+      "שינוי זמן",
+      "—",
+      "שינוי מידה או כמות",
+      "היפוך שלילה"
+    ],
+    "terms": [
+      "although",
+      "remains",
+      "form friendships"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c003",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Because the experiment was conducted with only thirty volunteers, the psychologists warned that its results should not be applied to the general population.",
+    "options": [
+      "The psychologists warned that the experiment included only thirty volunteers because its results could not be applied to the general population.",
+      "Because the experiment was conducted with only thirty psychologists, the volunteers warned that its results should not be applied to the general population.",
+      "The psychologists cautioned against generalising the study's findings to the wider public, since a mere thirty people had taken part in it.",
+      "The psychologists warned that the results of their experiment should not be applied to the general population."
+    ],
+    "answer": 2,
+    "explanation": "לפי המשפט, מאחר שבניסוי השתתפו רק שלושים מתנדבים, הפסיכולוגים הזהירו שאין להחיל את תוצאותיו על כלל האוכלוסייה. הרכיבים: הסיבה (מדגם קטן), הדוברים (הפסיכולוגים) והאזהרה. תשובה (3) מקדימה את האזהרה (cautioned against generalising) ומציגה את הסיבה בסוף (since a mere thirty people), בלי לשנות דבר. תשובה (1) הופכת סיבה ותוצאה; תשובה (2) מחליפה בין הפסיכולוגים למתנדבים; תשובה (4) משמיטה את הסיבה – גודל המדגם.",
+    "traps": [
+      "היפוך סיבה ותוצאה",
+      "החלפת נושא או תפקידים",
+      "—",
+      "השמטת מידע מרכזי"
+    ],
+    "terms": [
+      "warned",
+      "applied to",
+      "general population"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c004",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "In many traditional societies, older members of the community were responsible for passing on stories, songs and moral lessons to younger generations.",
+    "options": [
+      "In many traditional societies, younger members of the community were responsible for passing on stories, songs and moral lessons to their elders.",
+      "The task of transmitting tales, music and ethical teachings to the young was, in numerous traditional communities, entrusted to their elders.",
+      "In many traditional societies, older members of the community are now becoming responsible for passing on stories, songs and moral lessons to younger generations.",
+      "In many traditional societies, older members of the community were responsible for passing over stories, songs and moral lessons when teaching younger generations."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר שבחברות מסורתיות רבות, המבוגרים בקהילה היו אחראים להעביר סיפורים, שירים ולקחי מוסר לדורות הצעירים. הרכיבים: מי מעביר (המבוגרים), למי (הצעירים), מה, והזמן – עבר. תשובה (2) הופכת את המבנה לסביל (was entrusted to their elders) ומחליפה מילים במילים נרדפות (transmitting, tales, ethical teachings). תשובה (1) מחליפה בין המעבירים למקבלים; תשובה (3) מעבירה את התיאור להווה; תשובה (4) מחליפה את passing on ('להעביר הלאה') ב-passing over ('לדלג, להתעלם'), צירוף דומה במראה ושונה במשמעות.",
+    "traps": [
+      "החלפת נושא או תפקידים",
+      "—",
+      "שינוי זמן",
+      "מלכודת מילה דומה"
+    ],
+    "terms": [
+      "passing on",
+      "responsible for",
+      "generations"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c005",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Linguists have found that babies can distinguish between the sounds of all human languages, but this ability gradually declines during their first year.",
+    "options": [
+      "Linguists have found that babies can distinguish between the sounds of a few human languages, but this ability gradually declines during their first year.",
+      "According to linguistic research, infants are initially able to tell apart the sounds of every human language, a capacity that slowly weakens over the first twelve months of life.",
+      "Linguists have found that babies cannot distinguish between the sounds of human languages until this ability gradually develops during their first year.",
+      "Linguists have found that babies can distinguish between the sounds of all human languages, but this ability gradually declines once they reach school age."
+    ],
+    "answer": 1,
+    "explanation": "המשפט טוען שבלשנים מצאו שתינוקות מסוגלים להבחין בין הצלילים של כל השפות האנושיות, אך יכולת זו נחלשת בהדרגה במהלך שנתם הראשונה. הרכיבים: יכולת התחלתית רחבה (all), היחלשות הדרגתית (gradually declines) והזמן – השנה הראשונה. תשובה (2) מנסחת זאת במילים נרדפות (tell apart, slowly weakens, the first twelve months). תשובה (1) מצמצמת את הכמות ל'כמה שפות'; תשובה (3) שוללת את היכולת ההתחלתית והופכת את הכיוון; תשובה (4) מזיזה את ההיחלשות לגיל בית הספר.",
+    "traps": [
+      "שינוי מידה או כמות",
+      "—",
+      "היפוך שלילה",
+      "שינוי זמן"
+    ],
+    "terms": [
+      "distinguish between",
+      "gradually",
+      "declines"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c006",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Teachers who give students specific feedback on their mistakes usually see greater improvement than teachers who simply mark answers as right or wrong.",
+    "options": [
+      "Students generally make more progress when their teachers explain precisely what they got wrong than when answers are merely marked correct or incorrect.",
+      "Teachers who give students special feedback on their mistakes usually see greater improvement than teachers who simply mark answers as right or wrong.",
+      "Teachers who give students specific feedback on their mistakes always see greater improvement than teachers who simply mark answers as right or wrong.",
+      "Students who improve greatly usually receive specific feedback on their mistakes, since teachers prefer to explain errors to their strongest learners."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שמורים הנותנים לתלמידים משוב ממוקד על טעויותיהם רואים בדרך כלל שיפור גדול יותר ממורים שרק מסמנים תשובות כנכונות או שגויות. הרכיבים: סוג המשוב (specific), ההשוואה וההסתייגות usually. תשובה (1) מעבירה את המוקד לתלמידים (make more progress) ומחליפה מילים (precisely, merely), תוך שמירה על generally. תשובה (2) מחליפה את specific ('ממוקד, מפורט') ב-special ('מיוחד'), מילה דומה במראה; תשובה (3) הופכת 'בדרך כלל' ל'תמיד'; תשובה (4) הופכת סיבה ותוצאה – השיפור הוא שמוביל למשוב.",
+    "traps": [
+      "—",
+      "מלכודת מילה דומה",
+      "שינוי תנאי או ודאות",
+      "היפוך סיבה ותוצאה"
+    ],
+    "terms": [
+      "specific feedback",
+      "simply",
+      "usually"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c007",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "The anthropologist lived in the village for two years before she felt that the residents trusted her enough to discuss their private rituals.",
+    "options": [
+      "The anthropologist felt that the residents trusted her enough to discuss their private rituals two years before she moved to the village.",
+      "The anthropologist lived in the village for two years before the residents felt that she trusted them enough to discuss their private rituals.",
+      "Only after spending two years in the village did the anthropologist sense that the locals had enough confidence in her to talk about their personal ceremonies.",
+      "The anthropologist lived in the village for two months before she felt that the residents trusted her enough to discuss their private rituals."
+    ],
+    "answer": 2,
+    "explanation": "לפי המשפט, האנתרופולוגית גרה בכפר שנתיים לפני שהרגישה שהתושבים בוטחים בה מספיק כדי לדבר על הטקסים הפרטיים שלהם. הרכיבים: משך הזמן (שנתיים), הסדר הכרונולוגי (קודם מגורים, אחר כך אמון) ומי בוטח במי. תשובה (3) משתמשת בהיפוך Only after ... did ובמילים נרדפות (locals, confidence, ceremonies). תשובה (1) משבשת את סדר הזמנים – האמון קודם למגורים; תשובה (2) מחליפה את התפקידים – היא בוטחת בהם; תשובה (4) משנה את משך הזמן לחודשיים.",
+    "traps": [
+      "שינוי זמן",
+      "החלפת נושא או תפקידים",
+      "—",
+      "שינוי מידה או כמות"
+    ],
+    "terms": [
+      "before",
+      "trusted ... enough to",
+      "rituals"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c008",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Television news programmes often devote more time to dramatic events than to slow social changes, even when the latter affect far more people.",
+    "options": [
+      "Television news programmes often devote more time to dramatic events than to slow social changes, even when the former affect far more people.",
+      "Television news programmes rarely devote more time to dramatic events than to slow social changes, even when the latter affect far more people.",
+      "Gradual shifts in society frequently receive less airtime on TV news than sensational incidents do, despite having an impact on a much larger number of people.",
+      "Because audiences demand excitement, television news programmes often devote more time to dramatic events than to slow social changes, even when the latter affect far more people."
+    ],
+    "answer": 2,
+    "explanation": "המשפט טוען שמהדורות חדשות בטלוויזיה מקדישות לעתים קרובות יותר זמן לאירועים דרמטיים מאשר לשינויים חברתיים איטיים, גם כאשר האחרונים (the latter) משפיעים על הרבה יותר אנשים. הרכיבים: ההשוואה בזמן השידור, התדירות often והוויתור even when. תשובה (3) הופכת את נקודת המבט – השינויים האיטיים 'מקבלים פחות זמן' – ומבטאת את הוויתור ב-despite. תשובה (1) מחליפה את the latter ב-the former, וכך האירועים הדרמטיים הם שמשפיעים על יותר אנשים; תשובה (2) הופכת את often ל-rarely; תשובה (4) מוסיפה סיבה שאינה במקור (דרישת הקהל לריגוש).",
+    "traps": [
+      "החלפת נושא או תפקידים",
+      "היפוך שלילה",
+      "—",
+      "הוספת מידע"
+    ],
+    "terms": [
+      "devote ... to",
+      "the latter",
+      "even when"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c009",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Most researchers now agree that intelligence is shaped by both genetic factors and the environment in which a child grows up.",
+    "options": [
+      "Most researchers now agree that intelligence is shaped by the genetic factors that a child inherits.",
+      "There is currently broad consensus among scholars that a person's intelligence reflects the influence of heredity as well as of the conditions of his or her upbringing.",
+      "A few researchers now agree that intelligence is shaped by both genetic factors and the environment in which a child grows up.",
+      "Most researchers once agreed that intelligence was shaped by both genetic factors and the environment in which a child grows up."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר שרוב החוקרים מסכימים כיום שהאינטליגנציה מעוצבת הן על ידי גורמים גנטיים והן על ידי הסביבה שבה הילד גדל. הרכיבים: רוב החוקרים, הזמן now ושני הגורמים (both ... and). תשובה (2) מנסחת זאת כ'הסכמה רחבה' ומחליפה את הגורמים במילים נרדפות (heredity, upbringing). תשובה (1) משמיטה את גורם הסביבה; תשובה (3) הופכת את 'רוב החוקרים' ל'מעטים'; תשובה (4) מעבירה את ההסכמה לעבר (once agreed), כאילו אינה קיימת עוד.",
+    "traps": [
+      "השמטת מידע מרכזי",
+      "—",
+      "שינוי מידה או כמות",
+      "שינוי זמן"
+    ],
+    "terms": [
+      "shaped by",
+      "both ... and",
+      "grows up"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c010",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Students who study a second language from an early age are not necessarily better at it later than those who begin as teenagers.",
+    "options": [
+      "Starting to learn a foreign language in early childhood does not guarantee greater eventual proficiency than starting in adolescence.",
+      "Students who study a second language from an early age are never better at it later than those who begin as teenagers.",
+      "Students who study a second language from an early age are necessarily better at it later than those who begin as teenagers.",
+      "Students who begin a second language as teenagers are not necessarily better at it later than those who study it from an early age."
+    ],
+    "answer": 0,
+    "explanation": "המשפט טוען שתלמידים הלומדים שפה שנייה מגיל צעיר אינם בהכרח טובים בה יותר בהמשך ממי שמתחילים בגיל ההתבגרות. הרכיב המרכזי הוא ההסתייגות not necessarily: אין ודאות ליתרון, אך גם אין שלילה מוחלטת שלו. תשובה (1) מבטאת זאת באמצעות שם פעולה (Starting to learn) ו-does not guarantee. תשובה (2) הופכת 'לא בהכרח' ל'לעולם לא' – טענה ודאית; תשובה (3) מוחקת את השלילה וקובעת יתרון ודאי; תשובה (4) מחליפה את הקבוצות, ולכן טוענת טענה אחרת.",
+    "traps": [
+      "—",
+      "שינוי תנאי או ודאות",
+      "היפוך שלילה",
+      "החלפת נושא או תפקידים"
+    ],
+    "terms": [
+      "not necessarily",
+      "from an early age",
+      "those who"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c011",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "The survey revealed that rural residents rely on local radio stations for information far more than city dwellers do.",
+    "options": [
+      "The survey revealed that city dwellers rely on local radio stations for information far more than rural residents do.",
+      "The survey revealed that rural residents rely on local radio stations for information slightly more than city dwellers do.",
+      "According to the survey's findings, people living in the countryside depend much more heavily on local radio for news than urban inhabitants.",
+      "The survey revealed that rural residents rely on local radio stations for information far more than city dwellers do, mainly because they lack internet access."
+    ],
+    "answer": 2,
+    "explanation": "לפי המשפט, הסקר גילה שתושבי הכפר נשענים על תחנות רדיו מקומיות כמקור מידע הרבה יותר מתושבי העיר. הרכיבים: שתי הקבוצות, כיוון ההשוואה ועוצמתה (far more). תשובה (3) מחליפה מילים במילים נרדפות (depend much more heavily, countryside, urban inhabitants) ושומרת על הכול. תשובה (1) מחליפה בין הקבוצות; תשובה (2) מקטינה את הפער ל'מעט יותר'; תשובה (4) מוסיפה הסבר (היעדר אינטרנט) שאינו מופיע במקור.",
+    "traps": [
+      "החלפת נושא או תפקידים",
+      "שינוי מידה או כמות",
+      "—",
+      "הוספת מידע"
+    ],
+    "terms": [
+      "rely on",
+      "far more than",
+      "dwellers"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c012",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Philosophers of science have long debated whether a theory that cannot be tested should be considered scientific at all.",
+    "options": [
+      "Philosophers of science have recently begun to debate whether a theory that cannot be tested should be considered scientific at all.",
+      "The question of whether an untestable theory deserves to be regarded as science has been a subject of dispute among philosophers of science for a long time.",
+      "Philosophers of science have long agreed that a theory that cannot be tested should not be considered scientific at all.",
+      "Philosophers of science have long debated whether a theory that cannot be contested should be considered scientific at all."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר שפילוסופים של המדע מתווכחים זה מכבר האם תאוריה שאי אפשר לבחון אותה צריכה להיחשב מדעית בכלל. הרכיבים: ויכוח פתוח (debated whether), משכו הארוך (long) ונושאו – תאוריה שאינה ניתנת לבדיקה. תשובה (2) הופכת את הוויכוח לשם עצם (The question ... has been a subject of dispute) ומשתמשת ב-untestable. תשובה (1) הופכת ויכוח ממושך לוויכוח חדש; תשובה (3) הופכת שאלה פתוחה להסכמה ודאית; תשובה (4) מחליפה את tested ב-contested ('שנוי במחלוקת'), מילה דומה במראה.",
+    "traps": [
+      "שינוי זמן",
+      "—",
+      "שינוי תנאי או ודאות",
+      "מלכודת מילה דומה"
+    ],
+    "terms": [
+      "debated whether",
+      "at all",
+      "cannot be tested"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c013",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Although the new curriculum was designed to reduce pressure on pupils, many teachers report that their students feel more stressed than before.",
+    "options": [
+      "Many teachers report that their students feel more stressed than before, which is why the new curriculum was designed to reduce pressure on pupils.",
+      "Numerous teachers say their pupils are now under greater stress, even though the aim of the revised syllabus was to ease the burden on them.",
+      "Although the new curriculum was designed to reduce pressure on pupils, a few teachers report that their students feel more stressed than before.",
+      "Since the new curriculum was designed to reduce pressure on pupils, many teachers report that their students feel less stressed than before."
+    ],
+    "answer": 1,
+    "explanation": "המשפט טוען שאף שתוכנית הלימודים החדשה נועדה להפחית את הלחץ על התלמידים, מורים רבים מדווחים שתלמידיהם לחוצים יותר מבעבר. הרכיבים: מטרת התוכנית, הניגוד (although) והתוצאה ההפוכה מהמצופה. תשובה (2) מקדימה את התוצאה ומבטאת את הניגוד ב-even though, עם מילים נרדפות (syllabus, ease the burden). תשובה (1) הופכת סיבה ותוצאה – הלחץ הוא הסיבה לתוכנית; תשובה (3) משנה 'מורים רבים' ל'מורים מעטים'; תשובה (4) הופכת את התוצאה לחיובית – פחות לחץ.",
+    "traps": [
+      "היפוך סיבה ותוצאה",
+      "—",
+      "שינוי מידה או כמות",
+      "היפוך שלילה"
+    ],
+    "terms": [
+      "although",
+      "designed to",
+      "than before"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c014",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Some communication experts believe that emojis help readers interpret the tone of short messages, which might otherwise be misunderstood.",
+    "options": [
+      "In the view of certain communication specialists, emojis make it easier to grasp the intended tone of brief texts that could be misread without them.",
+      "Some communication experts believe that emojis help readers interpret short messages.",
+      "Some communication experts have proven that emojis help readers interpret the tone of short messages, which might otherwise be misunderstood.",
+      "Some communication experts believe that readers add emojis to short messages because they have misunderstood their tone."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שחלק ממומחי התקשורת סבורים שאמוג'ים עוזרים לקוראים לפרש את הטון של הודעות קצרות, שאחרת עלולות להתפרש לא נכון. הרכיבים: אמונה של חלק מהמומחים (believe), פירוש הטון, והסכנה לאי-הבנה בלעדיהם (otherwise). תשובה (1) מחליפה מילים (specialists, grasp, misread) ומפרשת את otherwise כ-without them. תשובה (2) משמיטה את הטון ואת הסכנה לאי-הבנה; תשובה (3) הופכת אמונה להוכחה; תשובה (4) הופכת סיבה ותוצאה – אי-ההבנה גורמת להוספת אמוג'ים.",
+    "traps": [
+      "—",
+      "השמטת מידע מרכזי",
+      "שינוי תנאי או ודאות",
+      "היפוך סיבה ותוצאה"
+    ],
+    "terms": [
+      "interpret",
+      "otherwise",
+      "tone"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c015",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "In the early twentieth century, few psychologists studied emotions directly, since they were considered too subjective to measure reliably.",
+    "options": [
+      "In the early twentieth century, many psychologists studied emotions directly, since they were considered too subjective to measure reliably.",
+      "In the late twentieth century, few psychologists studied emotions directly, since they were considered too subjective to measure reliably.",
+      "Emotions were seldom investigated directly by psychologists in the early 1900s because their subjective nature was thought to make dependable measurement impossible.",
+      "In the early twentieth century, emotions were considered too subjective to measure reliably because few psychologists studied them directly."
+    ],
+    "answer": 2,
+    "explanation": "לפי המשפט, בתחילת המאה העשרים מעטים מהפסיכולוגים חקרו רגשות באופן ישיר, משום שהם נחשבו סובייקטיביים מכדי למדוד אותם באופן מהימן. הרכיבים: הזמן, הכמות few, והסיבה (too subjective to measure). תשובה (3) הופכת את המשפט לסביל (were seldom investigated) ומנסחת את הסיבה בשם עצם (their subjective nature). תשובה (1) משנה 'מעטים' ל'רבים'; תשובה (2) מעבירה את התקופה לסוף המאה; תשובה (4) הופכת סיבה ותוצאה.",
+    "traps": [
+      "שינוי מידה או כמות",
+      "שינוי זמן",
+      "—",
+      "היפוך סיבה ותוצאה"
+    ],
+    "terms": [
+      "few",
+      "since",
+      "too ... to"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c016",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "The museum's new exhibition shows how ordinary families lived during the industrial revolution, rather than focusing on famous inventors and factory owners.",
+    "options": [
+      "The museum's new exhibition focuses on famous inventors and factory owners rather than showing how ordinary families lived during the industrial revolution.",
+      "The museum's new exhibition, which has attracted record crowds, shows how ordinary families lived during the industrial revolution, rather than focusing on famous inventors and factory owners.",
+      "Instead of concentrating on well-known industrialists and inventors, the museum's latest exhibition portrays the daily lives of common households during the industrial revolution.",
+      "The museum's new exhibition shows how ordinary families live today, rather than focusing on the famous inventors and factory owners of the industrial revolution."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שהתערוכה החדשה במוזיאון מראה כיצד חיו משפחות רגילות בתקופת המהפכה התעשייתית, במקום להתמקד בממציאים ובבעלי מפעלים מפורסמים. הרכיבים: מה מוצג, מה אינו במוקד (rather than) והתקופה. תשובה (3) מקדימה את Instead of ומחליפה מילים (portrays, common households). תשובה (1) מחליפה בין מה שבמוקד לבין מה שאינו במוקד; תשובה (2) מוסיפה מידע על קהל שיא שאינו במקור; תשובה (4) מעבירה את חיי המשפחות להווה.",
+    "traps": [
+      "החלפת נושא או תפקידים",
+      "הוספת מידע",
+      "—",
+      "שינוי זמן"
+    ],
+    "terms": [
+      "rather than",
+      "ordinary",
+      "focusing on"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c017",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Children are more likely to share toys with a peer when an adult has praised them for sharing on a previous occasion.",
+    "options": [
+      "Adults are more likely to praise children who share toys with a peer, since such children have already shared on a previous occasion.",
+      "Children are more likely to share toys with a peer when an adult promises to praise them for sharing on a future occasion.",
+      "Children will certainly share toys with a peer if an adult has praised them for sharing on a previous occasion.",
+      "Having been commended by a grown-up for sharing in the past increases the chances that a child will let another child play with his or her toys."
+    ],
+    "answer": 3,
+    "explanation": "המשפט טוען שילדים נוטים יותר לחלוק צעצועים עם בן גילם כאשר מבוגר שיבח אותם על שיתוף בהזדמנות קודמת. הרכיבים: הסבירות (more likely), הגורם (שבח של מבוגר) והזמן – בעבר. תשובה (4) הופכת את הגורם לנושא המשפט (Having been commended ... increases the chances) ושומרת על כל הרכיבים. תשובה (1) הופכת סיבה ותוצאה – השיתוף מוביל לשבח; תשובה (2) מעבירה את השבח לעתיד; תשובה (3) הופכת סבירות לוודאות (certainly).",
+    "traps": [
+      "היפוך סיבה ותוצאה",
+      "שינוי זמן",
+      "שינוי תנאי או ודאות",
+      "—"
+    ],
+    "terms": [
+      "more likely to",
+      "peer",
+      "previous occasion"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c018",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Dialects that are spoken by only a small number of elderly people are at serious risk of disappearing within a few decades.",
+    "options": [
+      "Dialects that are spoken by only a small number of elderly people disappeared within a few decades.",
+      "Dialects that are spoken by a large number of elderly people are at serious risk of disappearing within a few decades.",
+      "There is a real danger that dialects whose remaining speakers are few and old will vanish in the coming decades.",
+      "Dialects that are spoken by only a small number of elderly people are unlikely to disappear within a few decades."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שניבים שמדברים בהם רק מעט אנשים מבוגרים נמצאים בסכנה ממשית להיעלם בתוך עשורים ספורים. הרכיבים: מי הדוברים (מעטים ומבוגרים), הסכנה (at serious risk) והזמן העתידי. תשובה (3) פותחת ב-There is a real danger ומחליפה מילים (vanish, few and old). תשובה (1) מציגה את ההיעלמות כעובדה שכבר קרתה; תשובה (2) משנה את מספר הדוברים ל'רב'; תשובה (4) שוללת את הסכנה.",
+    "traps": [
+      "שינוי זמן",
+      "שינוי מידה או כמות",
+      "—",
+      "היפוך שלילה"
+    ],
+    "terms": [
+      "at risk of",
+      "within",
+      "only a small number"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c019",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "The study found that employees who work from home report higher job satisfaction, but they also feel more isolated from their colleagues.",
+    "options": [
+      "Although remote workers say they are more content with their jobs, the research shows that they experience a greater sense of distance from co-workers.",
+      "The study found that employees who work from home report higher job satisfaction.",
+      "The study found that employees who feel isolated from their colleagues choose to work from home, where they report higher job satisfaction.",
+      "The study found that employees who work from home report higher job satisfaction, but they also feel more insulated from their colleagues."
+    ],
+    "answer": 0,
+    "explanation": "לפי המחקר, עובדים מהבית מדווחים על שביעות רצון גבוהה יותר מעבודתם, אך גם חשים מבודדים יותר מעמיתיהם. הרכיבים: שני הממצאים – שביעות רצון ובידוד – והניגוד ביניהם. תשובה (1) מבטאת את הניגוד ב-Although ומחליפה מילים (remote workers, content, distance from co-workers). תשובה (2) משמיטה את ממצא הבידוד; תשובה (3) הופכת סיבה ותוצאה – הבידוד גורם לעבודה מהבית; תשובה (4) מחליפה את isolated ב-insulated ('מוגן, מבודד מפני'), מילה דומה במראה ושונה במשמעות.",
+    "traps": [
+      "—",
+      "השמטת מידע מרכזי",
+      "היפוך סיבה ותוצאה",
+      "מלכודת מילה דומה"
+    ],
+    "terms": [
+      "report",
+      "isolated from",
+      "but ... also"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c020",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Scientific progress depends not only on new experiments but also on the willingness of researchers to abandon theories that have failed.",
+    "options": [
+      "Scientific progress depends mainly on new experiments that are carried out by willing researchers.",
+      "For science to advance, fresh experimentation is necessary, as is scientists' readiness to give up unsuccessful theories.",
+      "Scientific progress depends not only on new experiments but also on the willingness of researchers to defend theories that have failed.",
+      "The willingness of researchers to abandon failed theories depends not only on new experiments but also on scientific progress."
+    ],
+    "answer": 1,
+    "explanation": "המשפט טוען שהתקדמות המדע תלויה לא רק בניסויים חדשים אלא גם בנכונות החוקרים לנטוש תאוריות שנכשלו. הרכיבים: שני תנאים להתקדמות (not only ... but also) והפעולה 'לנטוש'. תשובה (2) מנסחת זאת כתנאי (For science to advance) ומבטאת את התנאי השני ב-as is ... readiness to give up. תשובה (1) משמיטה את התנאי של נטישת תאוריות; תשובה (3) הופכת 'לנטוש' ל'להגן'; תשובה (4) מחליפה את התפקידים – ההתקדמות היא הגורם ולא התוצאה.",
+    "traps": [
+      "השמטת מידע מרכזי",
+      "—",
+      "היפוך שלילה",
+      "החלפת נושא או תפקידים"
+    ],
+    "terms": [
+      "not only ... but also",
+      "willingness",
+      "abandon"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c021",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Bilingual speakers sometimes switch between languages in the middle of a sentence, a habit that linguists regard as a sign of skill rather than confusion.",
+    "options": [
+      "Bilingual speakers sometimes switch between languages in the middle of a sentence, a habit that linguists regard as a sign of confusion rather than skill.",
+      "Bilingual speakers constantly switch between languages in the middle of a sentence, a habit that linguists regard as a sign of skill rather than confusion.",
+      "Linguists sometimes switch between languages in the middle of a sentence, a habit that bilingual speakers regard as a sign of skill rather than confusion.",
+      "Linguists see the occasional mid-sentence alternation between languages by bilinguals as evidence of competence, not of muddled thinking."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שדוברים דו-לשוניים עוברים לעתים בין שפות באמצע משפט, הרגל שבלשנים רואים בו סימן למיומנות ולא לבלבול. הרכיבים: התדירות sometimes, מי מחליף שפות (הדו-לשוניים), מי מפרש (הבלשנים) והפירוש. תשובה (4) משתמשת בשם פעולה (alternation) ובמילים נרדפות (competence, muddled thinking). תשובה (1) הופכת את הפירוש – בלבול ולא מיומנות; תשובה (2) משנה 'לפעמים' ל'כל הזמן'; תשובה (3) מחליפה בין הבלשנים לדוברים.",
+    "traps": [
+      "היפוך שלילה",
+      "שינוי מידה או כמות",
+      "החלפת נושא או תפקידים",
+      "—"
+    ],
+    "terms": [
+      "switch between",
+      "regard as",
+      "rather than"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c022",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Adolescents tend to take more risks when their friends are watching, even if they understand the dangers involved.",
+    "options": [
+      "Adolescents tend to take more risks when their friends are watching, because they do not understand the dangers involved.",
+      "Adolescents take more risks only when their friends are watching, even if they understand the dangers involved.",
+      "Being observed by friends generally makes teenagers act more recklessly, despite their awareness of the possible harm.",
+      "Adolescents tend to take more risks when their friends are watching, and girls do so more than boys, even if they understand the dangers involved."
+    ],
+    "answer": 2,
+    "explanation": "המשפט טוען שמתבגרים נוטים לקחת יותר סיכונים כשחבריהם צופים בהם, גם אם הם מבינים את הסכנות הכרוכות בכך. הרכיבים: הנטייה (tend to), התנאי (כשחברים צופים) והוויתור – הם מודעים לסכנה. תשובה (3) הופכת את התנאי לנושא (Being observed by friends) ומבטאת את הוויתור ב-despite their awareness. תשובה (1) שוללת את ההבנה והופכת אותה לסיבה; תשובה (2) מוסיפה תנאי בלעדי (only when); תשובה (4) מוסיפה השוואה בין בנות לבנים שאינה במקור.",
+    "traps": [
+      "היפוך שלילה",
+      "שינוי תנאי או ודאות",
+      "—",
+      "הוספת מידע"
+    ],
+    "terms": [
+      "tend to",
+      "even if",
+      "involved"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c023",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "The national campaign to promote reading among adults succeeded in rural areas but had little effect in large cities.",
+    "options": [
+      "The national campaign to promote reading among adults succeeded in rural areas but had no effect at all in large cities.",
+      "While the nationwide drive to encourage adult reading achieved its goals in the countryside, its impact on major urban centres was slight.",
+      "The national campaign to promote reading among adults succeeded in large cities but had little effect in rural areas.",
+      "The national campaign to promote reading among adults succeeded in rural areas."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר שהמבצע הארצי לעידוד קריאה בקרב מבוגרים הצליח באזורים הכפריים אך השפיע מעט בערים הגדולות. הרכיבים: הצלחה בכפר, השפעה מועטה (little) בערים הגדולות והניגוד ביניהם. תשובה (2) מבטאת את הניגוד ב-While ומחליפה מילים (drive, countryside, slight). תשובה (1) משנה 'השפעה מועטה' ל'אין השפעה כלל'; תשובה (3) מחליפה בין הכפר לעיר; תשובה (4) משמיטה את המידע על הערים.",
+    "traps": [
+      "שינוי מידה או כמות",
+      "—",
+      "החלפת נושא או תפקידים",
+      "השמטת מידע מרכזי"
+    ],
+    "terms": [
+      "promote",
+      "had little effect",
+      "but"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c024",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Memories of emotional events are often vivid, but research shows that they are not necessarily more accurate than memories of ordinary events.",
+    "options": [
+      "Memories of emotional events are often vivid, and research shows that they are therefore more accurate than memories of ordinary events.",
+      "Studies indicate that, despite their frequent clarity, recollections of emotionally charged experiences are not always more precise than those of everyday occurrences.",
+      "Memories of emotional events are rarely vivid, but research shows that they are not necessarily more accurate than memories of ordinary events.",
+      "Memories of ordinary events are often vivid, but research shows that they are not necessarily more accurate than memories of emotional events."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר שזיכרונות של אירועים רגשיים הם לעתים קרובות חיים וברורים, אך מחקרים מראים שהם אינם בהכרח מדויקים יותר מזיכרונות של אירועים רגילים. הרכיבים: התדירות often, הניגוד בין חיוּת לדיוק וההסתייגות not necessarily. תשובה (2) מבטאת את הניגוד ב-despite ומחליפה מילים (recollections, precise, everyday occurrences). תשובה (1) מבטלת את השלילה וקובעת שהם מדויקים יותר; תשובה (3) משנה 'לעתים קרובות' ל'לעתים רחוקות'; תשובה (4) מחליפה בין שני סוגי הזיכרונות.",
+    "traps": [
+      "היפוך שלילה",
+      "—",
+      "שינוי מידה או כמות",
+      "החלפת נושא או תפקידים"
+    ],
+    "terms": [
+      "vivid",
+      "not necessarily",
+      "accurate"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c025",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Journalists are expected to verify information from at least two independent sources before publishing a story that could damage someone's reputation.",
+    "options": [
+      "Journalists are expected to verify information from at most two independent sources before publishing a story that could damage someone's reputation.",
+      "Journalists are expected to verify information from at least two independent sources after publishing a story that could damage someone's reputation.",
+      "Before releasing a report that might harm a person's good name, a reporter is supposed to confirm the facts with a minimum of two separate sources.",
+      "Journalists are expected to verify information from at least two sources before publishing a story that could damage someone's reputation."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שמעיתונאים מצופה לאמת מידע מול שני מקורות בלתי תלויים לפחות לפני שהם מפרסמים כתבה העלולה לפגוע בשמו הטוב של אדם. הרכיבים: המספר המינימלי (at least two), עצמאות המקורות, והזמן – לפני הפרסום. תשובה (3) מקדימה את התנאי ומחליפה מילים (confirm, a minimum of, separate). תשובה (1) הופכת 'לפחות' ל'לכל היותר'; תשובה (2) מעבירה את האימות לאחר הפרסום; תשובה (4) משמיטה את הדרישה שהמקורות יהיו בלתי תלויים.",
+    "traps": [
+      "שינוי מידה או כמות",
+      "שינוי זמן",
+      "—",
+      "השמטת מידע מרכזי"
+    ],
+    "terms": [
+      "at least",
+      "verify",
+      "independent"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c026",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Although standardised tests are often criticised for measuring only a narrow range of abilities, many universities continue to rely on them because they offer a convenient way of comparing large numbers of applicants.",
+    "options": [
+      "Although standardised tests are often criticised for measuring only a narrow range of abilities, many universities continue to rely on them, though most have announced plans to abandon them, because they offer a convenient way of comparing large numbers of applicants.",
+      "Although standardised tests are often criticised for measuring only a narrow range of abilities, many universities continue to rely on them because they offer a convenient way of comparing small numbers of applicants.",
+      "Although standardised tests are often criticised for measuring only a narrow range of abilities, many universities continue to rely on them because they offer a conventional way of comparing large numbers of applicants.",
+      "Since they make it easy to compare vast pools of candidates, standardised exams are still widely used in university admissions, despite frequent complaints that they assess only a limited set of skills."
+    ],
+    "answer": 3,
+    "explanation": "המשפט טוען שאף שמבחנים סטנדרטיים זוכים לביקורת על כך שהם מודדים רק טווח צר של יכולות, אוניברסיטאות רבות ממשיכות להסתמך עליהם משום שהם מאפשרים להשוות בנוחות מספר גדול של מועמדים. הרכיבים: הביקורת, ההסתמכות המתמשכת והסיבה לה (נוחות בהשוואת מספרים גדולים). תשובה (4) מקדימה את הסיבה (Since they make it easy) ומבטאת את הוויתור ב-despite frequent complaints. תשובה (1) מוסיפה מידע על תוכניות לוותר על המבחנים; תשובה (2) משנה 'מספר גדול' ל'מספר קטן'; תשובה (3) מחליפה את convenient ('נוח') ב-conventional ('מקובל, שגרתי'), מילה דומה במראה.",
+    "traps": [
+      "הוספת מידע",
+      "שינוי מידה או כמות",
+      "מלכודת מילה דומה",
+      "—"
+    ],
+    "terms": [
+      "although",
+      "rely on",
+      "convenient"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c027",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "The researchers did not claim that watching fast-paced cartoons causes attention problems; they merely reported that the two tend to occur together among the children they studied.",
+    "options": [
+      "The researchers claimed that watching fast-paced cartoons causes attention problems, since the two tend to occur together among the children they studied.",
+      "The researchers reported that attention problems lead children to watch fast-paced cartoons, as the two tend to occur together among the children they studied.",
+      "Rather than asserting a causal link, the researchers simply noted that, in their sample of children, viewing rapidly paced cartoons and difficulties with attention were frequently found together.",
+      "The researchers did not claim that watching fast-paced cartoons causes attention problems; they merely reported that the two occasionally occur together among the children they studied."
+    ],
+    "answer": 2,
+    "explanation": "המשפט מבהיר שהחוקרים לא טענו שצפייה בסרטים מצוירים מהירי קצב גורמת לבעיות קשב, אלא רק דיווחו ששתי התופעות נוטות להופיע יחד בקרב הילדים שנחקרו. הרכיבים: שלילת הקשר הסיבתי, הדיווח על מתאם בלבד (merely), והנטייה (tend to). תשובה (3) מבטאת את שלילת הסיבתיות ב-Rather than asserting a causal link ואת הנטייה ב-frequently. תשובה (1) מבטלת את השלילה – החוקרים כן טענו לקשר סיבתי; תשובה (2) מייחסת לחוקרים קשר סיבתי הפוך; תשובה (4) משנה 'נוטות להופיע יחד' ל'מופיעות יחד לעתים רחוקות'.",
+    "traps": [
+      "היפוך שלילה",
+      "היפוך סיבה ותוצאה",
+      "—",
+      "שינוי מידה או כמות"
+    ],
+    "terms": [
+      "did not claim",
+      "merely",
+      "occur together"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c028",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "The conference was organised to address the growing gap between what linguists know about language acquisition and what is actually practised in many foreign-language classrooms.",
+    "options": [
+      "The conference was organised so that linguists could formally speak to the teachers in many foreign-language classrooms about what they know regarding language acquisition.",
+      "The purpose of the conference was to tackle the widening disparity between linguistic research on how languages are learnt and the actual teaching methods used in numerous foreign-language classes.",
+      "The conference was organised to address the narrowing gap between what linguists know about language acquisition and what is actually practised in many foreign-language classrooms.",
+      "The conference, which was funded by several publishers, was organised to address the growing gap between what linguists know about language acquisition and what is actually practised in many foreign-language classrooms."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר שהכנס אורגן כדי להתמודד עם הפער ההולך וגדל בין מה שהבלשנים יודעים על רכישת שפה לבין מה שנעשה בפועל בכיתות רבות ללימוד שפות זרות. הרכיבים: מטרת הכנס (address = לטפל, להתמודד), הפער ומגמת הגידול שלו. תשובה (2) מחליפה את address ב-tackle ואת growing gap ב-widening disparity. תשובה (1) מפרשת את address במשמעות האחרת שלה – 'לנאום בפני' – ומאבדת את הפער; תשובה (3) הופכת פער גדל לפער מצטמצם; תשובה (4) מוסיפה מידע על מימון הכנס.",
+    "traps": [
+      "משמעות אחרת למילה",
+      "—",
+      "שינוי מידה או כמות",
+      "הוספת מידע"
+    ],
+    "terms": [
+      "address",
+      "growing gap",
+      "acquisition"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c029",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Immigrant families often adopt some customs of their new country while preserving others, so their cultural identity is best described as a blend rather than a simple replacement.",
+    "options": [
+      "Immigrant families often adapt some customs of their new country while preserving others, so their cultural identity is best described as a blend rather than a simple replacement.",
+      "Because families who immigrate frequently take on certain practices of the host society yet retain others, their cultural identity is more accurately characterised as a mixture than as a straightforward substitution.",
+      "Immigrant families often adopt some customs of their new country while preserving others, so their cultural identity is best described as a simple replacement rather than a blend.",
+      "Immigrant families often adopt the customs of their new country, so their cultural identity is best described as a blend rather than a simple replacement."
+    ],
+    "answer": 1,
+    "explanation": "המשפט טוען שמשפחות מהגרים מאמצות לעתים קרובות חלק ממנהגי ארצן החדשה ומשמרות אחרים, ולכן זהותן התרבותית מתוארת בצורה הטובה ביותר כמיזוג ולא כהחלפה פשוטה. הרכיבים: אימוץ חלקי, שימור של מנהגים אחרים, והמסקנה (blend rather than replacement). תשובה (2) מקדימה את הסיבה ומחליפה מילים (take on, retain, mixture, substitution). תשובה (1) מחליפה את adopt ('לאמץ') ב-adapt ('להתאים, לשנות'), מילה דומה במראה; תשובה (3) הופכת את המסקנה; תשובה (4) משמיטה את שימור המנהגים הישנים.",
+    "traps": [
+      "מלכודת מילה דומה",
+      "—",
+      "היפוך שלילה",
+      "השמטת מידע מרכזי"
+    ],
+    "terms": [
+      "adopt",
+      "while preserving",
+      "rather than"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c030",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Not every child who struggles with reading in the first grade will continue to have difficulties later on, but early intervention significantly improves the chances of catching up.",
+    "options": [
+      "Reading problems in first grade do not persist in all cases, although prompt support makes it considerably more likely that a struggling child will reach the level of his or her peers.",
+      "Every child who struggles with reading in the first grade will continue to have difficulties later on, but early intervention significantly improves the chances of catching up.",
+      "Early intervention guarantees that children who struggle with reading in the first grade will catch up, although not every one of them would have continued to have difficulties.",
+      "Not every child who struggles with reading in the first grade will continue to have difficulties later on, but late intervention significantly improves the chances of catching up."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שלא כל ילד המתקשה בקריאה בכיתה א' ימשיך להתקשות בהמשך, אך התערבות מוקדמת משפרת במידה ניכרת את הסיכויים להדביק את הפער. הרכיבים: not every (חלק מהילדים יתגברו), ההתערבות המוקדמת והשיפור בסיכויים – לא ודאות. תשובה (1) מנסחת זאת כ-do not persist in all cases ו-makes it considerably more likely. תשובה (2) מבטלת את השלילה – כל ילד ימשיך להתקשות; תשובה (3) הופכת שיפור בסיכויים לערובה (guarantees); תשובה (4) משנה התערבות מוקדמת להתערבות מאוחרת.",
+    "traps": [
+      "—",
+      "היפוך שלילה",
+      "שינוי תנאי או ודאות",
+      "שינוי זמן"
+    ],
+    "terms": [
+      "not every",
+      "early intervention",
+      "catching up"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c031",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "In the original study, the subjects were not told the real purpose of the experiment, a practice that would be considered unacceptable by most ethics committees today.",
+    "options": [
+      "In the original study, the school subjects being taught were unrelated to the real purpose of the experiment, a practice that most ethics committees today would consider unacceptable.",
+      "In the original study, the subjects were not told the real purpose of the experiment, a practice that was considered unacceptable by most ethics committees at the time.",
+      "In the original study, the subjects were not told the real purpose of the experiment, a practice that would be considered unacceptable by a few ethics committees today.",
+      "Participants in the first experiment were kept unaware of its true aim, which is something that the majority of present-day ethics boards would not permit."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שבמחקר המקורי לא נאמרה לנבדקים המטרה האמיתית של הניסוי, נוהג שרוב ועדות האתיקה היום היו רואות בו פסול. הרכיבים: subjects במשמעות 'נבדקים', ההסתרה, והשיפוט של רוב הוועדות כיום. תשובה (4) מחליפה את subjects ב-Participants ומנסחת את השיפוט כ-would not permit. תשובה (1) מפרשת את subjects במשמעות 'מקצועות לימוד'; תשובה (2) מעבירה את הפסילה לתקופת המחקר עצמה; תשובה (3) משנה 'רוב הוועדות' ל'מעט ועדות'.",
+    "traps": [
+      "משמעות אחרת למילה",
+      "שינוי זמן",
+      "שינוי מידה או כמות",
+      "—"
+    ],
+    "terms": [
+      "subjects",
+      "would be considered",
+      "today"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c032",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Media scholars point out that the same news event can be framed in very different ways, depending on which details a reporter chooses to emphasise and which ones are left out.",
+    "options": [
+      "Media scholars point out that the same news event can be used to falsely incriminate very different people, depending on which details a reporter chooses to emphasise and which ones are left out.",
+      "According to researchers of the media, a journalist's decisions about what to highlight and what to omit can give a single news story markedly different presentations.",
+      "Media scholars point out that reporters choose which details to emphasise and which ones to leave out because a news event has already been framed in very different ways.",
+      "Media scholars point out that the same news event can be framed in very different ways only when a reporter deliberately chooses to leave out important details."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר שחוקרי תקשורת מציינים שאותו אירוע חדשותי יכול להיות ממוסגר (framed) בדרכים שונות מאוד, בהתאם לפרטים שהכתב בוחר להדגיש ולפרטים שהוא משמיט. הרכיבים: המסגור השונה, והתלות בהחלטות הכתב – גם בהדגשה וגם בהשמטה. תשובה (2) הופכת את החלטות הכתב לנושא המשפט ומחליפה מילים (highlight, omit, presentations). תשובה (1) מפרשת את frame במשמעות 'להפליל'; תשובה (3) הופכת סיבה ותוצאה – המסגור קודם לבחירת הפרטים; תשובה (4) הופכת את התלות לתנאי מגביל – רק כשמשמיטים פרטים חשובים.",
+    "traps": [
+      "משמעות אחרת למילה",
+      "—",
+      "היפוך סיבה ותוצאה",
+      "שינוי תנאי או ודאות"
+    ],
+    "terms": [
+      "framed",
+      "depending on",
+      "left out"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c033",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Psychologists have shown that people tend to remember the first and last items in a list better than those in the middle, a phenomenon known as the serial position effect.",
+    "options": [
+      "Research in psychology has demonstrated what is termed the serial position effect: items placed at the beginning and end of a list are usually recalled more successfully than ones in its centre.",
+      "Psychologists have shown that people tend to remember the first items in a list better than those in the middle, a phenomenon known as the serial position effect.",
+      "Psychologists have shown that people tend to remember the items in the middle of a list better than the first and last ones, a phenomenon known as the serial position effect.",
+      "Psychologists have speculated that people might remember the first and last items in a list better than those in the middle, a phenomenon known as the serial position effect."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שפסיכולוגים הראו שאנשים נוטים לזכור את הפריטים הראשונים והאחרונים ברשימה טוב יותר מאלה שבאמצע, תופעה המכונה 'אפקט המיקום הסדרתי'. הרכיבים: ממצא מוכח (have shown), שני הקצוות (ראשונים ואחרונים) מול האמצע, ושם התופעה. תשובה (1) מקדימה את שם התופעה ומשתמשת בסביל (are recalled) ובמילים נרדפות. תשובה (2) משמיטה את הפריטים האחרונים; תשובה (3) מחליפה בין הקצוות לאמצע; תשובה (4) הופכת ממצא מוכח להשערה.",
+    "traps": [
+      "—",
+      "השמטת מידע מרכזי",
+      "החלפת נושא או תפקידים",
+      "שינוי תנאי או ודאות"
+    ],
+    "terms": [
+      "tend to",
+      "known as",
+      "those in the middle"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c034",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Before the invention of writing, knowledge was preserved mainly through oral traditions, which required members of a community to memorise long narratives and recite them on special occasions.",
+    "options": [
+      "In the era preceding written language, communities kept their knowledge alive chiefly by means of spoken traditions, obliging their members to learn lengthy stories by heart and perform them at particular events.",
+      "After the invention of writing, knowledge was preserved mainly through oral traditions, which required members of a community to memorise long narratives and recite them on special occasions.",
+      "Before the invention of writing, knowledge was preserved only partly through oral traditions, which required members of a community to memorise long narratives and recite them on special occasions.",
+      "Before the invention of writing, knowledge was preserved mainly through moral traditions, which required members of a community to memorise long narratives and recite them on special occasions."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שלפני המצאת הכתב נשמר הידע בעיקר באמצעות מסורות שבעל פה, שחייבו את חברי הקהילה לשנן סיפורים ארוכים ולדקלם אותם במועדים מיוחדים. הרכיבים: הזמן (לפני הכתב), המידה mainly, אופי המסורת (oral = בעל פה) ומה נדרש מחברי הקהילה. תשובה (1) מחליפה מילים (preceding, chiefly, spoken, learn by heart) ושומרת על הכול. תשובה (2) מעבירה את התיאור לתקופה שאחרי המצאת הכתב; תשובה (3) משנה 'בעיקר' ל'רק באופן חלקי'; תשובה (4) מחליפה את oral ב-moral ('מוסרי'), מילה דומה במראה.",
+    "traps": [
+      "—",
+      "שינוי זמן",
+      "שינוי מידה או כמות",
+      "מלכודת מילה דומה"
+    ],
+    "terms": [
+      "mainly",
+      "oral",
+      "recite"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c035",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Teachers play a critical role in shaping how students view their own abilities, particularly during the early years of schooling, when self-perceptions are still being formed.",
+    "options": [
+      "Teachers are highly critical of the way students view their own abilities, particularly during the early years of schooling, when self-perceptions are still being formed.",
+      "Especially in the first years of school, while children's images of themselves are still developing, teachers have a crucial influence on the way pupils judge their own capabilities.",
+      "Teachers play a critical role in shaping how students view their own abilities, particularly during the final years of schooling, when self-perceptions are already fully formed.",
+      "Students play a critical role in shaping how teachers view their own abilities, particularly during the early years of schooling, when self-perceptions are still being formed."
+    ],
+    "answer": 1,
+    "explanation": "המשפט טוען שלמורים תפקיד מכריע (critical) בעיצוב האופן שבו תלמידים רואים את יכולותיהם, במיוחד בשנות הלימוד הראשונות, כשהדימוי העצמי עדיין מתגבש. הרכיבים: critical במשמעות 'מכריע', כיוון ההשפעה (מורים ← תלמידים) והתקופה. תשובה (2) מקדימה את התקופה ומחליפה את critical ב-crucial. תשובה (1) מפרשת את critical במשמעות 'ביקורתי'; תשובה (3) מעבירה את התקופה לשנים האחרונות; תשובה (4) הופכת את התפקידים – התלמידים משפיעים על המורים.",
+    "traps": [
+      "משמעות אחרת למילה",
+      "—",
+      "שינוי זמן",
+      "החלפת נושא או תפקידים"
+    ],
+    "terms": [
+      "critical role",
+      "particularly",
+      "self-perceptions"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c036",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Contrary to popular belief, the study found that heavy users of social networks did not have fewer close friends than people who rarely used such platforms.",
+    "options": [
+      "As many people believe, the study found that heavy users of social networks had fewer close friends than people who rarely used such platforms.",
+      "Contrary to popular belief, the study found that heavy users of social networks did not have fewer friends living near them than people who rarely used such platforms.",
+      "Contrary to popular belief, the study found that heavy users of social networks did not have fewer close friends than people who rarely used such platforms, and were in fact happier.",
+      "The research showed that, despite a widespread assumption, frequent users of social networking sites have at least as many intimate friends as those who seldom visit them."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שבניגוד לדעה הרווחת, המחקר מצא שמשתמשים כבדים ברשתות חברתיות לא היו בעלי פחות חברים קרובים ממי שכמעט אינם משתמשים בהן. הרכיבים: הניגוד לאמונה הרווחת, השלילה did not have fewer (כלומר לפחות אותו מספר) ו-close friends במשמעות 'חברים קרובים, אינטימיים'. תשובה (4) מנסחת את השלילה כ-at least as many ואת close כ-intimate. תשובה (1) מבטלת את השלילה ואת הניגוד לדעה הרווחת; תשובה (2) מפרשת את close במשמעות 'קרוב פיזית'; תשובה (3) מוסיפה ממצא על אושר שאינו במקור.",
+    "traps": [
+      "היפוך שלילה",
+      "משמעות אחרת למילה",
+      "הוספת מידע",
+      "—"
+    ],
+    "terms": [
+      "contrary to",
+      "did not have fewer",
+      "close friends"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c037",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "A hypothesis that has survived many attempts to disprove it is not thereby proven true, according to Karl Popper, but it may be regarded as well corroborated for the time being.",
+    "options": [
+      "According to Karl Popper, a hypothesis that has survived many attempts to disprove it has thereby been proven true for all time.",
+      "According to Karl Popper, a hypothesis that has survived many attempts to disprove it may be regarded as well corroborated.",
+      "A hypothesis that has survived many attempts by critics to disapprove of it is not thereby proven true, according to Karl Popper, but it may be regarded as well corroborated for the time being.",
+      "In Popper's view, repeated failure to refute a hypothesis does not establish its truth, although it does justify treating the hypothesis as strongly supported, at least provisionally."
+    ],
+    "answer": 3,
+    "explanation": "לפי פופר, השערה ששרדה ניסיונות רבים להפריך אותה אינה מוכחת בכך כנכונה, אך אפשר לראות בה השערה מאוששת היטב – לעת עתה. הרכיבים: אי-ההוכחה (not thereby proven), האישוש, והזמניות (for the time being). תשובה (4) משתמשת בשם פעולה (failure to refute) ומבטאת את הזמניות ב-provisionally. תשובה (1) הופכת אישוש זמני להוכחה ודאית ונצחית; תשובה (2) משמיטה את הקביעה שההשערה אינה מוכחת ואת הזמניות; תשובה (3) מחליפה את disprove ('להפריך') ב-disapprove ('להסתייג, לא לאשר'), מילה דומה במראה.",
+    "traps": [
+      "שינוי תנאי או ודאות",
+      "השמטת מידע מרכזי",
+      "מלכודת מילה דומה",
+      "—"
+    ],
+    "terms": [
+      "disprove",
+      "thereby",
+      "for the time being"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c038",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Differences in family income account for only a small part of the gap in test scores between the two groups of schools, according to the report.",
+    "options": [
+      "According to the report, differences in family income account for most of the gap in test scores between the two groups of schools.",
+      "The report indicates that the disparity in examination results between the two sets of schools is explained to a limited extent by variations in household earnings.",
+      "According to the report, differences in family income account for only a small part of the gap in test scores between the two groups of schools, while teacher quality accounts for most of it.",
+      "According to the report, the gap in test scores between the two groups of schools accounts for only a small part of the differences in family income."
+    ],
+    "answer": 1,
+    "explanation": "לפי הדוח, ההבדלים בהכנסת המשפחות מסבירים רק חלק קטן מהפער בציוני המבחנים בין שתי קבוצות בתי הספר. הרכיבים: הגורם המסביר (הכנסה), המוסבר (פער הציונים) והמידה (only a small part). תשובה (2) הופכת את המשפט לסביל (is explained ... by) ומבטאת את המידה ב-to a limited extent. תשובה (1) משנה 'חלק קטן' ל'רוב'; תשובה (3) מוסיפה גורם (איכות המורים) שאינו מוזכר; תשובה (4) הופכת את כיוון ההסבר – פער הציונים מסביר את פער ההכנסות.",
+    "traps": [
+      "שינוי מידה או כמות",
+      "—",
+      "הוספת מידע",
+      "היפוך סיבה ותוצאה"
+    ],
+    "terms": [
+      "account for",
+      "only a small part",
+      "gap"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c039",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Early anthropologists frequently described non-Western societies as primitive, a judgement that reflected their own cultural assumptions far more than any objective characteristics of the peoples they observed.",
+    "options": [
+      "When the first anthropologists often labelled societies outside the West as primitive, they were revealing their own culturally rooted preconceptions much more than real features of the groups they studied.",
+      "Early anthropologists frequently described non-Western societies as primitive, a judgement that reflected the cultural assumptions of the peoples they observed far more than their own.",
+      "Early anthropologists frequently described non-Western societies as primitive, and they later reflected at length on their own cultural assumptions rather than on the characteristics of the peoples they observed.",
+      "Early anthropologists occasionally described non-Western societies as primitive, a judgement that reflected their own cultural assumptions far more than any objective characteristics of the peoples they observed."
+    ],
+    "answer": 0,
+    "explanation": "המשפט טוען שאנתרופולוגים מוקדמים תיארו לעתים קרובות חברות לא-מערביות כפרימיטיביות, שיפוט ששיקף (reflected) את הנחות היסוד התרבותיות שלהם הרבה יותר מכל מאפיין אובייקטיבי של העמים שחקרו. הרכיבים: התדירות frequently, reflect במשמעות 'לשקף, להעיד על', ומקור השיפוט – התרבות של החוקרים עצמם. תשובה (1) מחליפה את reflected ב-were revealing ואת assumptions ב-preconceptions. תשובה (2) מייחסת את ההנחות לעמים הנחקרים; תשובה (3) מפרשת את reflect במשמעות 'להרהר'; תשובה (4) משנה 'לעתים קרובות' ל'לעתים רחוקות'.",
+    "traps": [
+      "—",
+      "החלפת נושא או תפקידים",
+      "משמעות אחרת למילה",
+      "שינוי מידה או כמות"
+    ],
+    "terms": [
+      "reflected",
+      "far more than",
+      "objective"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c040",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Students who explain a new concept to a classmate often understand it more deeply themselves, since teaching forces them to organise their knowledge and identify gaps in it.",
+    "options": [
+      "Because the act of teaching obliges learners to structure what they know and to notice what they are missing, pupils who explain an unfamiliar idea to a peer frequently gain a better grasp of it.",
+      "Students who listen to a classmate explain a new concept often understand it more deeply, since teaching forces them to organise their knowledge and identify gaps in it.",
+      "Students who already understand a new concept deeply often explain it to a classmate, since they have organised their knowledge and identified the gaps in it.",
+      "Students who explain a new concept to a classmate often understand it more deeply themselves."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שתלמידים המסבירים מושג חדש לחבר לכיתה מבינים אותו לעתים קרובות לעומק רב יותר בעצמם, משום שההוראה מאלצת אותם לארגן את ידיעותיהם ולזהות בהן פערים. הרכיבים: מי מסביר ומי מרוויח (המסביר), התוצאה (הבנה עמוקה) והסיבה. תשובה (1) מקדימה את הסיבה (Because the act of teaching obliges) ומחליפה מילים (structure, notice what they are missing, grasp). תשובה (2) מעבירה את התועלת לתלמיד המקשיב; תשובה (3) הופכת סיבה ותוצאה – ההבנה קודמת להסבר; תשובה (4) משמיטה את הסיבה.",
+    "traps": [
+      "—",
+      "החלפת נושא או תפקידים",
+      "היפוך סיבה ותוצאה",
+      "השמטת מידע מרכזי"
+    ],
+    "terms": [
+      "explain ... to",
+      "since",
+      "identify gaps"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c041",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "The linguist argued that the decline of the local language was not imminent, since a growing number of young parents had begun speaking it to their children at home.",
+    "options": [
+      "The linguist argued that the decline of the local language was imminent, even though a growing number of young parents had begun speaking it to their children at home.",
+      "According to the linguist, there was no immediate danger that the regional language would die out, given that more and more young parents were now using it with their children in the home.",
+      "The linguist argued that the decline of the local language was not imminent, since a growing number of young children had begun speaking it to their parents at home.",
+      "The linguist argued that the decline of the local language would be avoided only if young parents began speaking it to their children at home."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר שהבלשן טען שדעיכת השפה המקומית אינה צפויה בקרוב (not imminent), משום שמספר הולך וגדל של הורים צעירים החלו לדבר בה עם ילדיהם בבית. הרכיבים: שלילת הסכנה המיידית, הסיבה ומי מדבר אל מי (הורים אל ילדים). תשובה (2) מנסחת זאת כ-no immediate danger ו-more and more young parents. תשובה (1) מבטלת את השלילה – הדעיכה קרובה; תשובה (3) מחליפה את התפקידים בין ההורים לילדים; תשובה (4) הופכת עובדה שכבר קיימת לתנאי עתידי (only if).",
+    "traps": [
+      "היפוך שלילה",
+      "—",
+      "החלפת נושא או תפקידים",
+      "שינוי תנאי או ודאות"
+    ],
+    "terms": [
+      "imminent",
+      "since",
+      "a growing number of"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c042",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Teenagers who sleep fewer than seven hours a night are more likely to report symptoms of anxiety, though researchers caution that anxiety itself may also interfere with sleep.",
+    "options": [
+      "Adolescents who get less than seven hours of sleep nightly describe anxious symptoms more often; however, scientists warn that the relationship could run in both directions, with anxiety disrupting sleep as well.",
+      "Teenagers who sleep fewer than seven hours a night are more likely to report symptoms of anxiety, which proves that short sleep is the cause of their anxiety.",
+      "Teenagers who sleep fewer than seven hours a night are more likely to report symptoms of anxiety, though researchers caution that anxiety itself is unlikely to interfere with sleep.",
+      "Teenagers who sleep more than seven hours a night are more likely to report symptoms of anxiety, though researchers caution that anxiety itself may also interfere with sleep."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שבני נוער הישנים פחות משבע שעות בלילה מדווחים יותר על תסמיני חרדה, אם כי החוקרים מזהירים שייתכן שגם החרדה עצמה פוגעת בשינה. הרכיבים: הקשר בין מעט שינה לחרדה, ואזהרת החוקרים שהכיוון הסיבתי עשוי להיות הפוך (may also). תשובה (1) מבטאת זאת ב-the relationship could run in both directions. תשובה (2) הופכת קשר לא ודאי להוכחה סיבתית; תשובה (3) שוללת את האפשרות שהחרדה פוגעת בשינה; תשובה (4) משנה 'פחות משבע שעות' ל'יותר משבע שעות'.",
+    "traps": [
+      "—",
+      "שינוי תנאי או ודאות",
+      "היפוך שלילה",
+      "שינוי מידה או כמות"
+    ],
+    "terms": [
+      "more likely to",
+      "caution",
+      "interfere with"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c043",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "The school's code of conduct was revised last year after many parents complained that its rules were being applied inconsistently by different teachers and were rarely explained to students.",
+    "options": [
+      "Last year the school changed the way its teachers conduct their lessons, after many parents complained that rules were being applied inconsistently and rarely explained to students.",
+      "Many parents complained that the school's rules were being applied inconsistently by different teachers because the code of conduct had been revised last year.",
+      "Following numerous complaints from parents that teachers enforced the regulations unevenly and seldom clarified them to pupils, the school amended its behavioural guidelines last year.",
+      "The school's code of conduct was revised last year after many parents complained that its rules were being applied inconsistently by different teachers."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שתקנון ההתנהגות של בית הספר תוקן בשנה שעברה, לאחר שהורים רבים התלוננו שהמורים השונים מיישמים את כלליו באופן לא עקבי ושהם כמעט אינם מוסברים לתלמידים. הרכיבים: מה תוקן (code of conduct = תקנון התנהגות), מתי, והסיבה – שתי תלונות. תשובה (3) מקדימה את הסיבה ומחליפה מילים (unevenly, seldom clarified, behavioural guidelines). תשובה (1) מפרשת את conduct במשמעות 'לנהל, לערוך' (שיעורים); תשובה (2) הופכת סיבה ותוצאה – התיקון גרם לתלונות; תשובה (4) משמיטה את התלונה השנייה – שהכללים אינם מוסברים.",
+    "traps": [
+      "משמעות אחרת למילה",
+      "היפוך סיבה ותוצאה",
+      "—",
+      "השמטת מידע מרכזי"
+    ],
+    "terms": [
+      "code of conduct",
+      "inconsistently",
+      "rarely"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c044",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Compared with printed newspapers, online news sites can correct errors almost instantly, yet corrections are frequently seen by far fewer readers than the original mistaken report.",
+    "options": [
+      "Compared with online news sites, printed newspapers can correct errors almost instantly, yet corrections are frequently seen by far fewer readers than the original mistaken report.",
+      "Compared with printed newspapers, online news sites can correct errors almost instantly, yet corrections are frequently seen by slightly more readers than the original mistaken report.",
+      "Compared with printed newspapers, online news sites can correct errors almost instantly, yet corrections, which are legally required, are frequently seen by far fewer readers than the original mistaken report.",
+      "Although websites that publish news are able to fix inaccuracies much faster than print papers, the amended version often reaches a much smaller audience than the initial erroneous story did."
+    ],
+    "answer": 3,
+    "explanation": "המשפט טוען שבהשוואה לעיתונים מודפסים, אתרי חדשות מקוונים יכולים לתקן טעויות כמעט מיד, אך התיקונים נצפים לעתים קרובות על ידי הרבה פחות קוראים מהדיווח השגוי המקורי. הרכיבים: יתרון המהירות של האתרים, הניגוד (yet) והפער הגדול בחשיפה (far fewer). תשובה (4) מבטאת את הניגוד ב-Although ומחליפה מילים (fix inaccuracies, amended version, much smaller audience). תשובה (1) מחליפה בין העיתונים המודפסים לאתרים; תשובה (2) הופכת 'הרבה פחות' ל'מעט יותר'; תשובה (3) מוסיפה מידע על חובה חוקית לתקן.",
+    "traps": [
+      "החלפת נושא או תפקידים",
+      "שינוי מידה או כמות",
+      "הוספת מידע",
+      "—"
+    ],
+    "terms": [
+      "compared with",
+      "yet",
+      "far fewer"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c045",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Personality researchers have found that conscientious students, who plan carefully and meet deadlines, tend to achieve higher grades than their equally intelligent but less organised classmates.",
+    "options": [
+      "Studies of personality show that, among pupils of similar intellectual ability, those who are diligent, organise their work and submit it on time generally obtain better marks.",
+      "Personality researchers have found that conscious students, who are alert and fully aware of their surroundings, tend to achieve higher grades than their equally intelligent but less organised classmates.",
+      "Personality researchers have found that conscientious students, who plan carefully and meet deadlines, tend to achieve higher grades than their more intelligent but less organised classmates.",
+      "Personality researchers have found that students who achieve higher grades become conscientious, planning carefully and meeting deadlines more than their equally intelligent classmates."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שחוקרי אישיות מצאו שתלמידים מצפוניים וחרוצים (conscientious), המתכננים בקפידה ועומדים בלוחות זמנים, נוטים להשיג ציונים גבוהים יותר מחבריהם האינטליגנטים באותה מידה אך המאורגנים פחות. הרכיבים: התכונה, הנטייה, ותנאי ההשוואה – אינטליגנציה שווה. תשובה (1) מקדימה את תנאי ההשוואה (among pupils of similar intellectual ability) ומחליפה את conscientious ב-diligent. תשובה (2) מחליפה את conscientious ב-conscious ('ער, מודע'), מילה דומה במראה; תשובה (3) משנה 'אינטליגנטים באותה מידה' ל'אינטליגנטים יותר'; תשובה (4) הופכת סיבה ותוצאה – הציונים הם שגורמים לחריצות.",
+    "traps": [
+      "—",
+      "מלכודת מילה דומה",
+      "שינוי מידה או כמות",
+      "היפוך סיבה ותוצאה"
+    ],
+    "terms": [
+      "conscientious",
+      "tend to",
+      "equally intelligent"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c046",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "It is now widely accepted that the meaning of a word cannot be fully understood in isolation, but only in relation to the context in which it is used.",
+    "options": [
+      "It was once widely accepted that the meaning of a word cannot be fully understood in isolation, but only in relation to the context in which it is used.",
+      "It is now widely accepted that the meaning of a word can be fully understood in isolation, without reference to the context in which it is used.",
+      "It is now widely accepted that the meaning of a word cannot be fully understood in isolation but only in context, and that dictionaries are therefore of little use.",
+      "Most scholars today agree that grasping a word's full sense requires considering the setting in which it appears, rather than examining it on its own."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שכיום מקובל על רבים שאי אפשר להבין את משמעותה של מילה במלואה כשהיא מבודדת, אלא רק ביחס להקשר שבו היא משמשת. הרכיבים: הסכמה רחבה בהווה (now widely accepted), השלילה (cannot ... in isolation) והתנאי – ההקשר. תשובה (4) הופכת את המבנה: הבנה מלאה 'דורשת' התחשבות בהקשר, rather than examining it on its own. תשובה (1) מעבירה את ההסכמה לעבר; תשובה (2) מבטלת את השלילה – אפשר להבין מילה בלי הקשר; תשובה (3) מוסיפה מסקנה על מילונים שאינה במקור.",
+    "traps": [
+      "שינוי זמן",
+      "היפוך שלילה",
+      "הוספת מידע",
+      "—"
+    ],
+    "terms": [
+      "in isolation",
+      "in relation to",
+      "widely accepted"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c047",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Mentoring programmes aim to help talented students from disadvantaged backgrounds realise their potential, which might otherwise remain undeveloped because of limited opportunities at school and at home.",
+    "options": [
+      "Mentoring programmes aim to help talented students from disadvantaged backgrounds become aware of their potential, which they might otherwise never notice because of limited opportunities at school and at home.",
+      "Mentoring programmes ensure that talented students from disadvantaged backgrounds realise their potential, which would otherwise remain undeveloped because of limited opportunities at school and at home.",
+      "Mentoring programmes aim to help talented students realise their potential, which might otherwise remain undeveloped because of limited opportunities at school and at home.",
+      "The goal of mentoring schemes is to enable gifted pupils from underprivileged families to fulfil their abilities, which a lack of chances at school and at home could otherwise leave unexploited."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שתוכניות חונכות שואפות לעזור לתלמידים מוכשרים מרקע מוחלש לממש את הפוטנציאל שלהם, שאחרת עלול להישאר לא מפותח בגלל הזדמנויות מוגבלות בבית הספר ובבית. הרכיבים: המטרה (aim), realise במשמעות 'לממש', קהל היעד (מוכשרים מרקע מוחלש) והסכנה. תשובה (4) מחליפה את realise ב-fulfil ואת disadvantaged ב-underprivileged. תשובה (1) מפרשת את realise במשמעות 'להבין, להיות מודע'; תשובה (2) הופכת שאיפה לערובה (ensure); תשובה (3) משמיטה את הרקע המוחלש של התלמידים.",
+    "traps": [
+      "משמעות אחרת למילה",
+      "שינוי תנאי או ודאות",
+      "השמטת מידע מרכזי",
+      "—"
+    ],
+    "terms": [
+      "realise their potential",
+      "otherwise",
+      "disadvantaged"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c048",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Rarely do children under the age of four understand that other people can hold beliefs that differ from their own, a capacity psychologists refer to as theory of mind.",
+    "options": [
+      "Children under the age of four usually understand that other people can hold beliefs that differ from their own, a capacity psychologists refer to as theory of mind.",
+      "Psychologists use the term theory of mind for the ability to recognise that others may have beliefs unlike one's own, an ability that is seldom found in children younger than four.",
+      "Rarely do children under the age of fourteen understand that other people can hold beliefs that differ from their own, a capacity psychologists refer to as theory of mind.",
+      "Rarely do adults understand that children under the age of four can hold beliefs that differ from their own, a capacity psychologists refer to as theory of mind."
+    ],
+    "answer": 1,
+    "explanation": "המשפט, הפותח בהיפוך Rarely do, אומר שילדים מתחת לגיל ארבע מבינים רק לעתים רחוקות שלאנשים אחרים יכולות להיות אמונות שונות משלהם – יכולת שפסיכולוגים מכנים 'תאוריית התודעה'. הרכיבים: הנדירות, הגיל, תוכן ההבנה ושם המושג. תשובה (2) מקדימה את שם המושג ומבטאת את הנדירות ב-seldom found. תשובה (1) הופכת 'לעתים רחוקות' ל'בדרך כלל'; תשובה (3) משנה את הגיל מארבע לארבע-עשרה; תשובה (4) מחליפה את התפקידים – המבוגרים הם שאינם מבינים את הילדים.",
+    "traps": [
+      "היפוך שלילה",
+      "—",
+      "שינוי מידה או כמות",
+      "החלפת נושא או תפקידים"
+    ],
+    "terms": [
+      "rarely do",
+      "differ from",
+      "refer to as"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c049",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "The decision to publish the study's raw data online allowed independent researchers to check the original analysis, and several of them discovered errors that the authors had overlooked.",
+    "options": [
+      "The decision to publish the study's raw data online allowed independent researchers to check the original analysis, and several of them discovered errors that the authors had knowingly chosen to excuse.",
+      "The decision to publish the study's raw data online allowed independent researchers to check the original analysis, and one of them discovered errors that the authors had overlooked.",
+      "The decision to publish the independent researchers' raw data online allowed the authors to check their analysis, and they discovered errors that the researchers had overlooked.",
+      "Because the unprocessed data from the study were made available on the internet, outside scholars were able to verify the initial analysis, with a number of them finding mistakes the authors had missed."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שההחלטה לפרסם ברשת את הנתונים הגולמיים של המחקר אפשרה לחוקרים בלתי תלויים לבדוק את הניתוח המקורי, וכמה מהם גילו טעויות שהמחברים לא הבחינו בהן (overlooked). הרכיבים: הפרסום, הבדיקה החיצונית, מספר המגלים (several) ו-overlook במשמעות 'לא לשים לב'. תשובה (4) מקדימה את הסיבה ומחליפה מילים (unprocessed, verify, missed). תשובה (1) מפרשת את overlook במשמעות 'להעלים עין במכוון, למחול'; תשובה (2) משנה 'כמה מהם' ל'אחד מהם'; תשובה (3) מחליפה בין המחברים לחוקרים הבלתי תלויים.",
+    "traps": [
+      "משמעות אחרת למילה",
+      "שינוי מידה או כמות",
+      "החלפת נושא או תפקידים",
+      "—"
+    ],
+    "terms": [
+      "raw data",
+      "check",
+      "overlooked"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c050",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Although the theory of multiple intelligences has been popular among teachers, there is little empirical evidence that tailoring lessons to students' supposed intelligence types improves learning.",
+    "options": [
+      "Despite the appeal that the idea of multiple intelligences holds for educators, research has produced scant data showing that adapting instruction to learners' presumed kinds of intelligence leads to better learning.",
+      "Although the theory of multiple intelligences has been popular among teachers, there is strong empirical evidence that tailoring lessons to students' supposed intelligence types improves learning.",
+      "Although the theory of multiple intelligences has been popular among teachers, there is little empirical evidence that tailoring lessons to students' supposed intelligence types improves learning, and many schools have therefore stopped using it.",
+      "There is little empirical evidence that tailoring lessons to students' intelligence types improves learning."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שאף שתאוריית האינטליגנציות המרובות פופולרית בקרב מורים, יש מעט ראיות אמפיריות לכך שהתאמת שיעורים ל'סוגי האינטליגנציה' המשוערים של התלמידים משפרת את הלמידה. הרכיבים: הפופולריות, הניגוד (although), המעט (little) והמילה supposed, המטילה ספק בקיומם של הסוגים. תשובה (1) מבטאת את הניגוד ב-Despite ואת little ב-scant, ואת supposed ב-presumed. תשובה (2) הופכת 'ראיות מעטות' ל'ראיות חזקות'; תשובה (3) מוסיפה מידע על בתי ספר שהפסיקו להשתמש בתאוריה; תשובה (4) משמיטה את הפופולריות בקרב המורים ואת ההסתייגות supposed.",
+    "traps": [
+      "—",
+      "היפוך שלילה",
+      "הוספת מידע",
+      "השמטת מידע מרכזי"
+    ],
+    "terms": [
+      "although",
+      "little empirical evidence",
+      "supposed"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c051",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Interviewers in qualitative research are trained to elicit detailed accounts from participants without suggesting, even indirectly, the particular answers that they themselves hope to hear.",
+    "options": [
+      "Interviewers in qualitative research are trained to obtain detailed financial records from participants without suggesting, even indirectly, the particular answers that they themselves hope to hear.",
+      "Interviewers in qualitative research are trained to elicit detailed accounts from participants by suggesting, even indirectly, the particular answers that they themselves hope to hear.",
+      "Participants in qualitative research are trained to give detailed accounts to interviewers without suggesting, even indirectly, the particular answers that they themselves hope to hear.",
+      "People who conduct interviews for qualitative studies learn to draw rich descriptions out of their interviewees while avoiding any hint, however subtle, of the responses they would like to receive."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שמראיינים במחקר איכותני מאומנים להפיק מהמשתתפים תיאורים (accounts) מפורטים, בלי לרמוז, אפילו בעקיפין, על התשובות שהם עצמם מקווים לשמוע. הרכיבים: מי מאומן (המראיינים), elicit = לחלץ, להפיק, accounts במשמעות 'תיאורים, סיפורים', והאיסור לרמוז. תשובה (4) מחליפה את elicit ב-draw ... out of ואת even indirectly ב-however subtle. תשובה (1) מפרשת את accounts במשמעות 'חשבונות כספיים'; תשובה (2) הופכת 'בלי לרמוז' ל'באמצעות רמיזה'; תשובה (3) מחליפה את התפקידים – המשתתפים הם המאומנים.",
+    "traps": [
+      "משמעות אחרת למילה",
+      "היפוך שלילה",
+      "החלפת נושא או תפקידים",
+      "—"
+    ],
+    "terms": [
+      "elicit",
+      "accounts",
+      "even indirectly"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c052",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "The spread of literacy in early modern Europe was accelerated by the printing press, which made books cheaper and therefore available to a much wider public.",
+    "options": [
+      "By lowering the price of books and thus putting them within reach of far more people, the printing press sped up the growth of reading ability in early modern Europe.",
+      "The printing press was developed in early modern Europe because the spread of literacy had created a much wider public for cheaper books.",
+      "The spread of literature in early modern Europe was accelerated by the printing press, which made books cheaper and therefore available to a much wider public.",
+      "The spread of literacy in early modern Europe was accelerated by the printing press, which made books cheaper and therefore available to a much wider public, especially in rural villages."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שהתפשטות האוריינות (literacy – היכולת לקרוא ולכתוב) באירופה בראשית העת החדשה הואצה בזכות הדפוס, שהוזיל את הספרים ולכן הנגיש אותם לציבור רחב בהרבה. הרכיבים: הגורם (הדפוס), המנגנון (הוזלה ← נגישות) והתוצאה (האצת האוריינות). תשובה (1) הופכת את הסביל לפעיל ומקדימה את המנגנון (By lowering the price ...). תשובה (2) הופכת סיבה ותוצאה – האוריינות גרמה לפיתוח הדפוס; תשובה (3) מחליפה את literacy ב-literature ('ספרות'), מילה דומה במראה; תשובה (4) מוסיפה מידע על כפרים שאינו במקור.",
+    "traps": [
+      "—",
+      "היפוך סיבה ותוצאה",
+      "מלכודת מילה דומה",
+      "הוספת מידע"
+    ],
+    "terms": [
+      "literacy",
+      "accelerated",
+      "therefore"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c053",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Unless participants are randomly assigned to groups, researchers cannot be sure that differences in outcomes are caused by the treatment rather than by pre-existing differences between the participants.",
+    "options": [
+      "Without random allocation of subjects to groups, it is impossible for investigators to rule out the possibility that varying results stem from initial dissimilarities among the subjects instead of from the intervention.",
+      "Even when participants are randomly assigned to groups, researchers cannot be sure that differences in outcomes are caused by the treatment rather than by pre-existing differences between the participants.",
+      "Unless participants are randomly assigned to groups, researchers can be sure that differences in outcomes are caused by the treatment rather than by pre-existing differences between the participants.",
+      "Unless participants are randomly assigned to groups and the researchers are unaware of who received the treatment, they cannot be sure that differences in outcomes are caused by the treatment rather than by pre-existing differences."
+    ],
+    "answer": 0,
+    "explanation": "המשפט קובע שאם המשתתפים אינם מחולקים לקבוצות באופן אקראי, החוקרים אינם יכולים להיות בטוחים שההבדלים בתוצאות נובעים מהטיפול ולא מהבדלים שהיו קיימים מראש בין המשתתפים. הרכיבים: התנאי (unless), חוסר הוודאות, ושני ההסברים האפשריים. תשובה (1) מבטאת את התנאי ב-Without random allocation ואת חוסר הוודאות ב-impossible ... to rule out. תשובה (2) משנה את התנאי ל'גם כאשר' ומבטלת את חשיבות האקראיות; תשובה (3) הופכת חוסר ודאות לוודאות; תשובה (4) מוסיפה תנאי נוסף – אי-ידיעת החוקרים.",
+    "traps": [
+      "—",
+      "שינוי תנאי או ודאות",
+      "היפוך שלילה",
+      "הוספת מידע"
+    ],
+    "terms": [
+      "unless",
+      "randomly assigned",
+      "rather than"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c054",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "The survey included a fair number of respondents from minority communities, but the researchers admitted that some smaller groups were still not adequately represented in it.",
+    "options": [
+      "The survey treated its respondents from minority communities in a just and impartial manner, but the researchers admitted that some smaller groups were still not adequately represented in it.",
+      "Although quite a few of those who answered the survey belonged to minority communities, its authors conceded that certain less populous groups remained under-represented.",
+      "The survey included a fair number of respondents from minority communities, and the researchers insisted that even the smaller groups were adequately represented in it.",
+      "The researchers admitted that some smaller minority groups were not adequately represented in the survey."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר שהסקר כלל מספר לא מבוטל (a fair number) של משיבים מקהילות מיעוט, אך החוקרים הודו שכמה קבוצות קטנות יותר עדיין לא יוצגו בו כראוי. הרכיבים: fair במשמעות 'ניכר, לא מבוטל', ההודאה והניגוד (but). תשובה (2) מחליפה את a fair number ב-quite a few ואת admitted ב-conceded. תשובה (1) מפרשת את fair במשמעות 'הוגן'; תשובה (3) הופכת את ההודאה בייצוג חסר לטענה שהייצוג מלא; תשובה (4) משמיטה את המידע על המספר הניכר של משיבים מקהילות מיעוט.",
+    "traps": [
+      "משמעות אחרת למילה",
+      "—",
+      "היפוך שלילה",
+      "השמטת מידע מרכזי"
+    ],
+    "terms": [
+      "a fair number of",
+      "admitted",
+      "adequately represented"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c055",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Only in the last few decades have sociologists begun to study online communities seriously, having long dismissed them as too trivial to merit academic attention.",
+    "options": [
+      "Sociologists studied online communities seriously in the early decades of the internet, but they have recently dismissed them as too trivial to merit academic attention.",
+      "Only in the last few decades have sociologists begun to study online commodities seriously, having long dismissed them as too trivial to merit academic attention.",
+      "For a long time sociologists regarded virtual communities as unworthy of scholarly investigation, and it is only fairly recently that they have started to examine them in earnest.",
+      "Sociologists have long dismissed online communities as too trivial to merit academic attention because they began to study them seriously only in the last few decades."
+    ],
+    "answer": 2,
+    "explanation": "המשפט, הפותח בהיפוך Only in ... have, אומר שרק בעשורים האחרונים החלו סוציולוגים לחקור ברצינות קהילות מקוונות, לאחר שבמשך זמן רב פסלו אותן כשוליות מכדי להצדיק עיסוק אקדמי. הרכיבים: הסדר הכרונולוגי (קודם זלזול, אחר כך מחקר רציני) והסיבה לזלזול. תשובה (3) מציגה את האירועים לפי סדרם ומחליפה מילים (unworthy of scholarly investigation, in earnest). תשובה (1) הופכת את סדר הזמנים; תשובה (2) מחליפה את communities ב-commodities ('מוצרים, סחורות'), מילה דומה במראה; תשובה (4) הופכת את המחקר המאוחר לסיבה לזלזול.",
+    "traps": [
+      "שינוי זמן",
+      "מלכודת מילה דומה",
+      "—",
+      "היפוך סיבה ותוצאה"
+    ],
+    "terms": [
+      "only in ... have",
+      "dismissed",
+      "merit"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c056",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Children raised in multilingual households may initially mix vocabulary from different languages, but this is a normal stage of development and does not indicate a language disorder.",
+    "options": [
+      "Mixing words from several languages in the early stages is typical for children brought up in homes where more than one language is spoken, and it should not be taken as a sign of a linguistic impairment.",
+      "Children raised in multilingual households may initially mix vocabulary from different languages, but this is a normal stage of development that usually ends by the age of three and does not indicate a language disorder.",
+      "Children raised in multilingual households may initially mix vocabulary from different languages, and this often indicates a language disorder rather than a normal stage of development.",
+      "Children raised in multilingual households inevitably mix vocabulary from different languages at first, but this is a normal stage of development and does not indicate a language disorder."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שילדים הגדלים בבתים רב-לשוניים עשויים בתחילה לערבב אוצר מילים משפות שונות, אך זהו שלב התפתחותי תקין ואין בו כדי להעיד על הפרעה לשונית. הרכיבים: האפשרות (may), השלב ההתחלתי, היותו תקין ושלילת ההפרעה. תשובה (1) הופכת את הערבוב לנושא המשפט (Mixing words ...) ומחליפה מילים (typical, impairment). תשובה (2) מוסיפה מידע על גיל שלושה; תשובה (3) הופכת את השלילה – הערבוב מעיד על הפרעה; תשובה (4) הופכת אפשרות (may) לוודאות (inevitably).",
+    "traps": [
+      "—",
+      "הוספת מידע",
+      "היפוך שלילה",
+      "שינוי תנאי או ודאות"
+    ],
+    "terms": [
+      "initially",
+      "indicate",
+      "disorder"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c057",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Cognitive science emerged as a distinct discipline in the 1950s, drawing on psychology, linguistics, computer science and philosophy to study how the mind processes information.",
+    "options": [
+      "In the 1950s cognitive science introduced a strict new form of discipline, drawing on psychology, linguistics, computer science and philosophy to control how the mind processes information.",
+      "Cognitive science emerged as a distinct discipline in the 1990s, drawing on psychology, linguistics, computer science and philosophy to study how the mind processes information.",
+      "In the 1950s a separate field of study, cognitive science, came into being; it combines insights from psychology, linguistics, computing and philosophy in order to investigate the mind's handling of information.",
+      "Cognitive science emerged as a distinct discipline in the 1950s, drawing on psychology to study how the mind processes information."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שמדעי הקוגניציה צמחו כתחום מחקר (discipline) נפרד בשנות החמישים, בהישענות על פסיכולוגיה, בלשנות, מדעי המחשב ופילוסופיה, כדי לחקור כיצד התודעה מעבדת מידע. הרכיבים: discipline במשמעות 'תחום דעת', הזמן, ארבעת התחומים והמטרה. תשובה (3) מחליפה את emerged ב-came into being ואת discipline ב-field of study. תשובה (1) מפרשת את discipline במשמעות 'משמעת'; תשובה (2) משנה את העשור לשנות התשעים; תשובה (4) משמיטה שלושה מארבעת התחומים.",
+    "traps": [
+      "משמעות אחרת למילה",
+      "שינוי זמן",
+      "—",
+      "השמטת מידע מרכזי"
+    ],
+    "terms": [
+      "emerged",
+      "discipline",
+      "drawing on"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c058",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "In both schools studied, girls and boys scored highest in reading and mathematics respectively, although the gap between them in each subject was too small to be considered meaningful.",
+    "options": [
+      "In both schools studied, boys scored highest in reading and girls scored highest in mathematics, although the gap between them in each subject was too small to be considered meaningful.",
+      "In each of the two schools examined, girls achieved the top results in reading and boys in mathematics, but in neither subject was the difference between the sexes large enough to be regarded as significant.",
+      "In both schools studied, girls and boys scored highest in reading and mathematics respectively, and the gap between them in each subject was large enough to be considered meaningful.",
+      "In both schools studied, girls scored highest in reading, although the gap between them and the boys was too small to be considered meaningful."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר שבשני בתי הספר שנבדקו בנות ובנים השיגו את הציונים הגבוהים ביותר בקריאה ובמתמטיקה בהתאמה (respectively) – הבנות בקריאה והבנים במתמטיקה – אף שהפער בכל מקצוע היה קטן מכדי להיחשב משמעותי. הרכיבים: ההתאמה בין הקבוצות למקצועות, והקביעה שהפער אינו משמעותי. תשובה (2) מפרקת את respectively לשני חלקים מפורשים ומנסחת את הפער כ-in neither subject ... large enough. תשובה (1) מחליפה בין הבנים לבנות; תשובה (3) הופכת את הפער למשמעותי; תשובה (4) משמיטה את תוצאות המתמטיקה.",
+    "traps": [
+      "החלפת נושא או תפקידים",
+      "—",
+      "היפוך שלילה",
+      "השמטת מידע מרכזי"
+    ],
+    "terms": [
+      "respectively",
+      "although",
+      "too small to"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c059",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Viewers who are told in advance that a documentary was produced by a respected institution tend to judge its claims as more credible, regardless of the evidence presented.",
+    "options": [
+      "Viewers who are told in advance that a documentary was produced by a respected institution tend to judge its claims as more creditable, regardless of the evidence presented.",
+      "Viewers who are told after watching that a documentary was produced by a respected institution tend to judge its claims as more credible, regardless of the evidence presented.",
+      "Irrespective of the proof it offers, a documentary's assertions are generally considered more believable by audiences who learn beforehand that it was made by a reputable organisation.",
+      "Viewers who are told in advance that a documentary was produced by a respected institution tend to judge its claims as more credible, but only when the evidence presented is convincing."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שצופים שנאמר להם מראש שסרט תיעודי הופק על ידי מוסד מכובד נוטים לשפוט את טענותיו כאמינות יותר, בלי קשר לראיות המוצגות בו. הרכיבים: התזמון (in advance), credible = אמין, והאי-תלות בראיות (regardless of). תשובה (3) מקדימה את Irrespective of the proof ומחליפה מילים (believable, beforehand, reputable). תשובה (1) מחליפה את credible ב-creditable ('ראוי לשבח'), מילה דומה במראה; תשובה (2) מעבירה את המידע לאחר הצפייה; תשובה (4) מוסיפה תנאי – רק כשהראיות משכנעות – בניגוד ל-regardless of.",
+    "traps": [
+      "מלכודת מילה דומה",
+      "שינוי זמן",
+      "—",
+      "שינוי תנאי או ודאות"
+    ],
+    "terms": [
+      "in advance",
+      "credible",
+      "regardless of"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c060",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Because many endangered languages have never been written down, linguists often have to rely on recordings of the last fluent speakers to document their grammar and vocabulary.",
+    "options": [
+      "Many endangered languages have never been written down because linguists have relied on recordings of the last fluent speakers to document their grammar and vocabulary.",
+      "Because many endangered languages have never been written down, linguists often have to rely on recordings of the last affluent speakers to document their grammar and vocabulary.",
+      "Because many endangered languages have never been written down, linguists often have to rely on recordings of the last fluent speakers to document their grammar and vocabulary, a task funded mainly by universities.",
+      "Since numerous threatened languages lack any written form, their grammatical structure and lexicon must frequently be documented by linguists from recordings of their final remaining fluent speakers."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שמאחר ששפות רבות הנמצאות בסכנת הכחדה מעולם לא הועלו על הכתב, בלשנים נאלצים לעתים קרובות להסתמך על הקלטות של הדוברים השוטפים האחרונים כדי לתעד את הדקדוק ואוצר המילים שלהן. הרכיבים: הסיבה (היעדר כתב), ההסתמכות על הקלטות והמטרה (תיעוד). תשובה (4) משתמשת בסביל (must ... be documented by linguists) ובמילים נרדפות (threatened, lexicon). תשובה (1) הופכת סיבה ותוצאה – ההקלטות הן הסיבה להיעדר הכתב; תשובה (2) מחליפה את fluent ('שוטף') ב-affluent ('אמיד'), מילה דומה במראה; תשובה (3) מוסיפה מידע על מימון.",
+    "traps": [
+      "היפוך סיבה ותוצאה",
+      "מלכודת מילה דומה",
+      "הוספת מידע",
+      "—"
+    ],
+    "terms": [
+      "because",
+      "rely on",
+      "fluent"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c061",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "The authors present their findings with considerable caution, noting that the sample consisted entirely of university students and may therefore not reflect the wider population.",
+    "options": [
+      "Pointing out that all of their participants were students at a university, and that the results might consequently not be representative of society at large, the authors offer their conclusions very tentatively.",
+      "The authors present their findings with considerable caution, noting that the sample consisted entirely of university students, who therefore may not have reflected carefully on the wider population.",
+      "The authors present their findings with considerable caution, noting that the sample consisted partly of university students and may therefore not reflect the wider population.",
+      "The authors note that the sample consisted entirely of university students because they had decided to present their findings with considerable caution."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שהמחברים מציגים את ממצאיהם בזהירות רבה, ומציינים שהמדגם כלל סטודנטים בלבד ולכן ייתכן שאינו משקף (reflect) את האוכלוסייה הרחבה. הרכיבים: הזהירות, הסיבה לה (מדגם של סטודנטים בלבד) ו-reflect במשמעות 'לייצג, לשקף'. תשובה (1) מקדימה את הסיבה ומחליפה את reflect ב-be representative of. תשובה (2) מפרשת את reflect במשמעות 'להרהר'; תשובה (3) משנה 'בלבד' ל'בחלקו'; תשובה (4) הופכת סיבה ותוצאה – הזהירות היא שקבעה את הרכב המדגם.",
+    "traps": [
+      "—",
+      "משמעות אחרת למילה",
+      "שינוי מידה או כמות",
+      "היפוך סיבה ותוצאה"
+    ],
+    "terms": [
+      "with considerable caution",
+      "entirely",
+      "reflect"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c062",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Whereas earlier generations of researchers relied on questionnaires, many contemporary sociologists analyse large volumes of online data, which offer greater scale but raise new concerns about privacy.",
+    "options": [
+      "Whereas earlier generations of researchers relied on questionnaires, many contemporary sociologists analyse large volumes of online data, which offer greater scale.",
+      "Whereas contemporary sociologists rely on questionnaires, many earlier generations of researchers analysed large volumes of online data, which offered greater scale but raised new concerns about privacy.",
+      "Whereas earlier generations of researchers relied on questionnaires, many contemporary sociologists analyse large volumes of online data, which offer greater scale but raise new concerns about piracy.",
+      "Numerous present-day sociologists examine vast quantities of internet data instead of using the questionnaires their predecessors depended on, an approach that allows broader coverage while creating fresh privacy worries."
+    ],
+    "answer": 3,
+    "explanation": "המשפט מנגיד בין דורות קודמים של חוקרים, שהסתמכו על שאלונים, לבין סוציולוגים רבים כיום, המנתחים כמויות גדולות של נתונים מקוונים – נתונים המאפשרים היקף רחב יותר אך מעוררים חששות חדשים בנוגע לפרטיות. הרכיבים: הניגוד בין העבר להווה, היתרון והחיסרון. תשובה (4) מבטאת את הניגוד ב-instead of ומחליפה מילים (vast quantities, broader coverage, privacy worries). תשובה (1) משמיטה את החשש לפרטיות; תשובה (2) הופכת את סדר הזמנים בין השיטות; תשובה (3) מחליפה את privacy ב-piracy ('פיראטיות'), מילה דומה במראה.",
+    "traps": [
+      "השמטת מידע מרכזי",
+      "שינוי זמן",
+      "מלכודת מילה דומה",
+      "—"
+    ],
+    "terms": [
+      "whereas",
+      "volumes",
+      "raise concerns"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c063",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Good scientists, according to many philosophers of science, are willing to entertain hypotheses that contradict their own views, provided that those hypotheses can be tested against reliable evidence.",
+    "options": [
+      "Many philosophers of science hold that a good scientist is prepared to consider ideas at odds with his or her own opinions, as long as such ideas are open to examination using trustworthy data.",
+      "Good scientists, according to many philosophers of science, are willing to amuse audiences with hypotheses that contradict their own views, provided that those hypotheses can be tested against reliable evidence.",
+      "Good scientists, according to many philosophers of science, are willing to entertain hypotheses that contradict their own views, even if those hypotheses cannot be tested against reliable evidence.",
+      "Good philosophers of science, according to many scientists, are willing to entertain hypotheses that contradict their own views, provided that those hypotheses can be tested against reliable evidence."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שלפי פילוסופים רבים של המדע, מדענים טובים מוכנים לשקול (entertain) השערות הסותרות את השקפותיהם, בתנאי שאפשר לבחון אותן מול ראיות מהימנות. הרכיבים: entertain במשמעות 'לשקול, להעלות בדעת', התנאי (provided that) ומי טוען ועל מי. תשובה (1) מחליפה את entertain ב-consider ואת provided that ב-as long as. תשובה (2) מפרשת את entertain במשמעות 'לבדר'; תשובה (3) מבטלת את התנאי (even if ... cannot); תשובה (4) מחליפה בין המדענים לפילוסופים.",
+    "traps": [
+      "—",
+      "משמעות אחרת למילה",
+      "שינוי תנאי או ודאות",
+      "החלפת נושא או תפקידים"
+    ],
+    "terms": [
+      "entertain",
+      "provided that",
+      "contradict"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c064",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Roughly half of the teachers surveyed said they felt unprepared to support students with learning disabilities, a figure that was considerably higher among those with less than five years of experience.",
+    "options": [
+      "Roughly half of the teachers surveyed said they felt unprepared to support students with learning disabilities, a figure that was considerably higher among those with more than five years of experience.",
+      "About fifty per cent of the surveyed teachers reported lacking the preparation needed to help pupils with learning disabilities, and this proportion was markedly greater among teachers who had been working for under five years.",
+      "Roughly half of the teachers surveyed said they felt unprepared to support students with learning disabilities.",
+      "Roughly half of the teachers surveyed said they felt unprepared to support students with learning disabilities, a figure that was considerably higher among those with less than five years of experience and among those working in rural schools."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר שכמחצית מהמורים שנסקרו אמרו שאינם מרגישים מוכנים לתמוך בתלמידים עם לקויות למידה, ושיעור זה היה גבוה בהרבה בקרב מורים בעלי ותק של פחות מחמש שנים. הרכיבים: השיעור הכללי (roughly half), השיעור הגבוה יותר והקבוצה שבה הוא נמצא. תשובה (2) מחליפה מילים (About fifty per cent, proportion, markedly greater, under five years). תשובה (1) משנה את הקבוצה ל'יותר מחמש שנים'; תשובה (3) משמיטה את הממצא על המורים החדשים; תשובה (4) מוסיפה קבוצה נוספת (מורים באזורים כפריים).",
+    "traps": [
+      "שינוי מידה או כמות",
+      "—",
+      "השמטת מידע מרכזי",
+      "הוספת מידע"
+    ],
+    "terms": [
+      "roughly",
+      "a figure",
+      "considerably higher"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c065",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "The fact that a belief is held by the majority of people does not make it true, a point that is often ignored in public debates about scientific issues.",
+    "options": [
+      "The fact that a belief is held by the majority of people makes it true, a point that is often ignored in public debates about scientific issues.",
+      "The fact that a belief is held by the majority of people does not make it true, a point that is often ignored in public debates about new issues of scientific journals.",
+      "Public discussions of science frequently overlook the principle that widespread acceptance of an idea is no guarantee of its truth.",
+      "A belief comes to be held by the majority of people because public debates about scientific issues often ignore the question of whether it is true."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שהעובדה שרוב האנשים מחזיקים באמונה מסוימת אינה הופכת אותה לנכונה – נקודה שלעתים קרובות מתעלמים ממנה בדיונים ציבוריים בסוגיות (issues) מדעיות. הרכיבים: השלילה (does not make it true), ההתעלמות התכופה והקשר – דיונים בסוגיות מדעיות. תשובה (3) מקדימה את הדיונים הציבוריים ומחליפה מילים (overlook, widespread acceptance, no guarantee). תשובה (1) מבטלת את השלילה; תשובה (2) מפרשת את issues במשמעות 'גיליונות' של כתבי עת; תשובה (4) יוצרת קשר סיבתי חדש שבו ההתעלמות היא הגורם לאמונת הרוב.",
+    "traps": [
+      "היפוך שלילה",
+      "משמעות אחרת למילה",
+      "—",
+      "היפוך סיבה ותוצאה"
+    ],
+    "terms": [
+      "does not make it",
+      "often ignored",
+      "issues"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c066",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Not until the second half of the twentieth century did linguists begin to treat sign languages as fully fledged natural languages, possessing their own grammar, rather than as mere systems of gestures derived from spoken language.",
+    "options": [
+      "Linguists came to regard sign languages as complete natural languages with grammars of their own, and not simply as gestural codes based on speech, only in the latter half of the 1900s.",
+      "As early as the beginning of the twentieth century, linguists treated sign languages as fully fledged natural languages, possessing their own grammar, rather than as mere systems of gestures derived from spoken language.",
+      "Not until the second half of the twentieth century did linguists begin to treat sign languages as mere systems of gestures derived from spoken language rather than as fully fledged natural languages possessing their own grammar.",
+      "Not until the second half of the twentieth century did linguists begin to treat sign languages as fully fledged national languages, possessing their own grammar, rather than as mere systems of gestures derived from spoken language."
+    ],
+    "answer": 0,
+    "explanation": "המשפט, הפותח בהיפוך Not until ... did, אומר שרק במחצית השנייה של המאה העשרים החלו בלשנים להתייחס לשפות הסימנים כשפות טבעיות מלאות בעלות דקדוק משלהן, ולא כמערכות מחוות בלבד שנגזרו מהשפה המדוברת. הרכיבים: הזמן המאוחר (רק אז), ההכרה כשפה טבעית מלאה, והדחייה של התפיסה הקודמת (rather than). תשובה (1) מפרקת את ההיפוך ומציבה את only in the latter half of the 1900s בסוף המשפט, עם מילים נרדפות (complete, gestural codes). תשובה (2) מקדימה את ההכרה לתחילת המאה; תשובה (3) הופכת את ההכרה – שפות הסימנים נתפסות כמחוות בלבד; תשובה (4) מחליפה את natural ('טבעית') ב-national ('לאומית'), מילה דומה במראה.",
+    "traps": [
+      "—",
+      "שינוי זמן",
+      "היפוך שלילה",
+      "מלכודת מילה דומה"
+    ],
+    "terms": [
+      "not until ... did",
+      "fully fledged",
+      "rather than"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c067",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "While it is by no means certain that the internet has made people less capable of sustained concentration, several studies suggest that frequent switching between tasks may at least partly impair the ability to read long texts attentively.",
+    "options": [
+      "It is now certain that the internet has made people less capable of sustained concentration, and several studies suggest that frequent switching between tasks may at least partly impair the ability to read long texts attentively.",
+      "While it is by no means certain that the internet has made people less capable of sustained concentration, several studies suggest that frequent switching between tasks may completely destroy the ability to read long texts attentively.",
+      "Although there is no firm proof that the internet has weakened people's capacity for prolonged focus, some research indicates that habitually moving from one activity to another could be partially responsible for a reduced ability to read lengthy material carefully.",
+      "While it is by no means certain that the internet has made people less capable of sustained concentration, several studies suggest that difficulty in reading long texts attentively may at least partly cause people to switch frequently between tasks."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שאף שכלל לא ודאי (by no means certain) שהאינטרנט פגע ביכולת הריכוז המתמשך של אנשים, כמה מחקרים מרמזים שמעבר תכוף בין משימות עשוי לפגוע, לפחות בחלקו, ביכולת לקרוא טקסטים ארוכים בקשב. הרכיבים: אי-הוודאות לגבי האינטרנט, ההסתייגויות (may, at least partly) וכיוון הקשר (מעבר בין משימות ← פגיעה בקריאה). תשובה (3) מבטאת את אי-הוודאות ב-no firm proof ואת ההסתייגות ב-could be partially responsible. תשובה (1) הופכת את אי-הוודאות לוודאות; תשובה (2) הופכת פגיעה חלקית להרס מוחלט; תשובה (4) הופכת את כיוון הסיבה והתוצאה.",
+    "traps": [
+      "שינוי תנאי או ודאות",
+      "שינוי מידה או כמות",
+      "—",
+      "היפוך סיבה ותוצאה"
+    ],
+    "terms": [
+      "by no means",
+      "at least partly",
+      "impair"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c068",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "It was in the work of the sociologist Max Weber that the idea of an iron cage was developed: modern bureaucracy, though remarkably efficient, was seen as gradually trapping individuals within a web of impersonal rules.",
+    "options": [
+      "It was in the work of the sociologist Max Weber that the idea of an iron cage was developed: modern bureaucracy, though remarkably inefficient, was seen as gradually trapping individuals within a web of impersonal rules.",
+      "It was in the work of the sociologist Max Weber that the idea of an iron cage was developed: individuals were seen as gradually trapping modern bureaucracy within a web of impersonal rules.",
+      "It was in the work of the sociologist Max Weber that the idea of an iron cage was developed, an idea he later abandoned: modern bureaucracy, though remarkably efficient, was seen as gradually trapping individuals within a web of impersonal rules.",
+      "Max Weber, the sociologist, put forward the notion of an iron cage, according to which the bureaucratic organisation of modern life, despite its considerable efficiency, slowly imprisons people in a network of rules that ignore personal considerations."
+    ],
+    "answer": 3,
+    "explanation": "משפט הייחוד (It was ... that) מציין שרעיון 'כלוב הברזל' פותח בכתביו של הסוציולוג מקס ובר: הבירוקרטיה המודרנית, אף שהיא יעילה במיוחד, נתפסה כמי שלוכדת בהדרגה את היחידים ברשת של כללים לא-אישיים. הרכיבים: מקור הרעיון, הוויתור (though remarkably efficient), ומי לוכד את מי. תשובה (4) מפרקת את משפט הייחוד ומבטאת את הוויתור ב-despite its considerable efficiency. תשובה (1) הופכת 'יעילה' ל'לא יעילה'; תשובה (2) מחליפה את התפקידים – היחידים לוכדים את הבירוקרטיה; תשובה (3) מוסיפה שוובר נטש את הרעיון.",
+    "traps": [
+      "היפוך שלילה",
+      "החלפת נושא או תפקידים",
+      "הוספת מידע",
+      "—"
+    ],
+    "terms": [
+      "it was ... that",
+      "though",
+      "impersonal"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c069",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Scarcely had the new reading programme been introduced when teachers began reporting that pupils who had previously avoided books were now borrowing them voluntarily, although no formal evaluation of the programme has yet been carried out.",
+    "options": [
+      "Almost immediately after the launch of the new reading scheme, teachers started to say that children who used to shun books were choosing to take them out of their own accord; the scheme, however, has not so far been formally assessed.",
+      "Long after the new reading programme had been introduced, teachers began reporting that pupils who had previously avoided books were now borrowing them voluntarily, although no formal evaluation of the programme has yet been carried out.",
+      "Scarcely had the new reading programme been introduced when teachers began reporting that pupils who had previously avoided books were now borrowing them voluntarily, and a formal evaluation of the programme has since confirmed these reports.",
+      "Scarcely had the new reading programme been introduced when teachers began reporting that pupils who had previously avoided books were now burrowing into them voluntarily, although no formal evaluation of the programme has yet been carried out."
+    ],
+    "answer": 0,
+    "explanation": "המשפט, הפותח בהיפוך Scarcely had ... when, אומר שמיד לאחר שהונהגה תוכנית הקריאה החדשה החלו מורים לדווח שתלמידים שנמנעו בעבר מספרים שואלים אותם כעת מרצונם, אף שטרם נערכה הערכה רשמית של התוכנית. הרכיבים: המיידיות, השינוי בהתנהגות, ואופי הראיות – דיווחים בלבד, ללא הערכה רשמית. תשובה (1) מבטאת את ההיפוך ב-Almost immediately after ואת היעדר ההערכה ב-has not so far been formally assessed. תשובה (2) הופכת את המיידיות ל'זמן רב לאחר מכן'; תשובה (3) הופכת דיווחים לא בדוקים לממצא מאושר; תשובה (4) מחליפה את borrowing ('שואלים') ב-burrowing ('חופרים, שוקעים'), מילה דומה במראה.",
+    "traps": [
+      "—",
+      "שינוי זמן",
+      "שינוי תנאי או ודאות",
+      "מלכודת מילה דומה"
+    ],
+    "terms": [
+      "scarcely had ... when",
+      "voluntarily",
+      "has yet been"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c070",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Field researchers are expected to observe the customs of the communities they study, such as rules about dress and greeting, even when those customs conflict with the norms of their own culture.",
+    "options": [
+      "Field researchers are expected to watch and record the customs of the communities they study, such as rules about dress and greeting, even when those customs conflict with the norms of their own culture.",
+      "Field researchers are expected to observe the customs of the communities they study, such as rules about dress and greeting, but only when those customs do not conflict with the norms of their own culture.",
+      "Even if it clashes with the conventions of their native society, researchers working in the field are supposed to comply with local practices, including those governing clothing and salutations, in the communities they investigate.",
+      "Field researchers are expected to observe the customs of the communities they study, such as rules about dress and greeting, even when those customs conflict with the norms of their own culture, and must report any violations to their universities."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שמחוקרי שדה מצופה לכבד ולקיים (observe) את מנהגי הקהילות שהם חוקרים, כגון כללי לבוש וברכה, גם כאשר מנהגים אלה מתנגשים בנורמות של תרבותם שלהם. הרכיבים: observe במשמעות 'לקיים, לציית', הדוגמאות, והוויתור (even when). תשובה (3) מחליפה את observe ב-comply with ומקדימה את הוויתור (Even if it clashes). תשובה (1) מפרשת את observe במשמעות 'לצפות ולתעד'; תשובה (2) הופכת את הוויתור לתנאי מגביל (only when ... do not); תשובה (4) מוסיפה חובת דיווח שאינה במקור.",
+    "traps": [
+      "משמעות אחרת למילה",
+      "שינוי תנאי או ודאות",
+      "—",
+      "הוספת מידע"
+    ],
+    "terms": [
+      "observe",
+      "such as",
+      "even when"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c071",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Listeners frequently infer more from a speaker's words than is literally stated, drawing on shared background knowledge to fill in what has been left unsaid, a process that pragmatics seeks to explain.",
+    "options": [
+      "Listeners frequently imply more with their own words than they literally state, drawing on shared background knowledge to leave things unsaid, a process that pragmatics seeks to explain.",
+      "Listeners frequently infer more from a speaker's words than is literally stated, a process that pragmatics seeks to explain.",
+      "Listeners frequently infer more from a speaker's words than is literally stated, drawing on shared background knowledge to fill in what has been left unsaid, a process that pragmatics seeks to explain and that varies greatly between cultures.",
+      "Pragmatics aims to account for the way in which those who hear an utterance often derive from it more than its literal content, using knowledge they share with the speaker to supply the unspoken parts of the message."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שמאזינים מסיקים (infer) לעתים קרובות מדברי הדובר יותר ממה שנאמר במפורש, תוך הסתמכות על ידע רקע משותף כדי להשלים את מה שלא נאמר – תהליך שהפרגמטיקה מבקשת להסביר. הרכיבים: מי מסיק (המאזין), המנגנון (ידע משותף) והתחום המסביר. תשובה (4) הופכת את הפרגמטיקה לנושא המשפט ומחליפה את infer ב-derive ואת fill in ב-supply. תשובה (1) מחליפה את infer ('להסיק') ב-imply ('לרמוז'), מילה דומה במראה, וכך המאזינים הופכים לרומזים; תשובה (2) משמיטה את מנגנון הידע המשותף; תשובה (3) מוסיפה טענה על הבדלים בין תרבויות.",
+    "traps": [
+      "מלכודת מילה דומה",
+      "השמטת מידע מרכזי",
+      "הוספת מידע",
+      "—"
+    ],
+    "terms": [
+      "infer",
+      "literally",
+      "fill in"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c072",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Although the Hawthorne studies have often been cited as proof that workers become more productive simply because they are being observed, later re-analyses of the original data suggest that the effect was considerably weaker than was once believed.",
+    "options": [
+      "Subsequent re-examinations of the data from the Hawthorne studies indicate that the impact of being watched on employees' output was far smaller than had been thought, even though these studies are frequently invoked as evidence of that impact.",
+      "Although the Hawthorne studies have often been cited as proof that workers become more productive simply because they are being observed, later re-analyses of the original data suggest that the effect was slightly stronger than was once believed.",
+      "Although the Hawthorne studies have often been cited as proof that workers are observed more closely simply because they have become more productive, later re-analyses of the original data suggest that the effect was considerably weaker than was once believed.",
+      "Although the Hawthorne studies have often been cited as proof that workers become more productive simply because they obey the rules, later re-analyses of the original data suggest that the effect was considerably weaker than was once believed."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שאף שמחקרי הות'ורן מצוטטים לעתים קרובות כהוכחה לכך שעובדים נעשים יעילים יותר רק משום שמתבוננים בהם, ניתוחים מאוחרים של הנתונים המקוריים מרמזים שהאפקט היה חלש בהרבה ממה שסברו בעבר. הרכיבים: הטענה הרווחת, הוויתור (although), observe במשמעות 'להתבונן', והממצא – אפקט חלש בהרבה. תשובה (1) מקדימה את הניתוחים המאוחרים ומבטאת את הוויתור ב-even though. תשובה (2) הופכת 'חלש בהרבה' ל'חזק מעט'; תשובה (3) הופכת סיבה ותוצאה – הפריון גורם לתצפית; תשובה (4) מפרשת את observe במשמעות 'לציית' (לכללים).",
+    "traps": [
+      "—",
+      "שינוי מידה או כמות",
+      "היפוך סיבה ותוצאה",
+      "משמעות אחרת למילה"
+    ],
+    "terms": [
+      "cited as proof",
+      "simply because",
+      "considerably weaker"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c073",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Only after a theory has generated novel predictions that are subsequently confirmed by independent observation of the natural world, many philosophers of science maintain, should it be accepted as more than a speculative hypothesis.",
+    "options": [
+      "According to many philosophers of science, a theory deserves to be regarded as something beyond mere conjecture only once new predictions derived from it have later been borne out by separate observations of nature.",
+      "Many philosophers of science maintain that a theory should be accepted as more than a speculative hypothesis even before its novel predictions have been confirmed by independent observation of the natural world.",
+      "Many philosophers of science maintain that a theory whose novel predictions are confirmed by independent observation of the natural world must be accepted as absolutely and permanently true.",
+      "Only after a theory has generated novel predictions, many philosophers of science maintain, should it be accepted as more than a speculative hypothesis."
+    ],
+    "answer": 0,
+    "explanation": "המשפט, הבנוי על ההיפוך Only after ... should, אומר שלדעת פילוסופים רבים של המדע, רק לאחר שתאוריה הניבה תחזיות חדשות שאוששו לאחר מכן בתצפית בלתי תלויה בטבע, יש לקבל אותה כמשהו יותר מהשערה ספקולטיבית. הרכיבים: התנאי הכפול (תחזיות + אישוש), סדר הזמנים, ומה מתקבל – 'יותר מהשערה', לא אמת מוחלטת. תשובה (1) מבטאת את התנאי ב-only once ... have later been borne out ומחליפה מילים (conjecture, separate). תשובה (2) הופכת את סדר הזמנים – הקבלה קודמת לאישוש; תשובה (3) הופכת קבלה זהירה לאמת ודאית ונצחית; תשובה (4) משמיטה את דרישת האישוש.",
+    "traps": [
+      "—",
+      "שינוי זמן",
+      "שינוי תנאי או ודאות",
+      "השמטת מידע מרכזי"
+    ],
+    "terms": [
+      "only after ... should",
+      "subsequently",
+      "speculative"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c074",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Not without reason have educators grown wary of educational technologies that promise to revolutionise learning, since many earlier innovations, from radio lessons to classroom television, failed to deliver the dramatic improvements their advocates had predicted.",
+    "options": [
+      "Educators have grown wary, without any real justification, of educational technologies that promise to revolutionise learning, even though many earlier innovations, from radio lessons to classroom television, failed to deliver the dramatic improvements their advocates had predicted.",
+      "Teachers have good grounds for being suspicious of new technologies that claim they will transform education: numerous previous inventions, such as instruction by radio and television in schools, did not produce the striking gains that their supporters had foreseen.",
+      "Educators' wariness of educational technologies is the reason that many earlier innovations, from radio lessons to classroom television, failed to deliver the dramatic improvements their advocates had predicted.",
+      "Not without reason have educators grown weary of educational technologies that promise to revolutionise learning, since many earlier innovations, from radio lessons to classroom television, failed to deliver the dramatic improvements their advocates had predicted."
+    ],
+    "answer": 1,
+    "explanation": "המשפט, הפותח בשלילה הכפולה Not without reason, אומר שלא בכדי נעשו אנשי חינוך חשדניים (wary) כלפי טכנולוגיות חינוכיות המבטיחות לחולל מהפכה בלמידה, שכן חידושים קודמים רבים, משיעורי רדיו ועד טלוויזיה בכיתה, לא הביאו לשיפור הדרמטי שחזו תומכיהם. הרכיבים: החשדנות המוצדקת, הסיבה לה והדוגמאות. תשובה (2) מתרגמת את השלילה הכפולה ל-have good grounds ומחליפה מילים (suspicious, striking gains, supporters). תשובה (1) הופכת את החשדנות ללא מוצדקת; תשובה (3) הופכת סיבה ותוצאה – החשדנות גרמה לכישלון החידושים; תשובה (4) מחליפה את wary ('חשדן') ב-weary ('עייף, נלאה'), מילה דומה במראה.",
+    "traps": [
+      "היפוך שלילה",
+      "—",
+      "היפוך סיבה ותוצאה",
+      "מלכודת מילה דומה"
+    ],
+    "terms": [
+      "not without reason",
+      "wary of",
+      "advocates"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c075",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "As sociologists point out, relative poverty, which is measured against the typical living standards of a particular society, can coexist with rising average incomes, so economic growth alone does not necessarily reduce it.",
+    "options": [
+      "Sociologists observe that since relative poverty is defined by comparison with the usual standard of living in a given society, it may persist even when mean incomes are increasing, which means that a growing economy is not in itself a guaranteed remedy for it.",
+      "As sociologists point out, poverty among one's relatives, which is measured against the typical living standards of a particular society, can coexist with rising average incomes, so economic growth alone does not necessarily reduce it.",
+      "As sociologists point out, relative poverty, which is measured against the typical living standards of a particular society, can coexist with rising average incomes, but economic growth alone will inevitably reduce it.",
+      "As sociologists point out, relative poverty can coexist with rising average incomes, so economic growth alone does not necessarily reduce it."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר, בשם סוציולוגים, שעוני יחסי (relative poverty), הנמדד ביחס לרמת החיים המקובלת בחברה מסוימת, יכול להתקיים לצד עלייה בהכנסה הממוצעת, ולכן צמיחה כלכלית לבדה אינה מצמצמת אותו בהכרח. הרכיבים: relative במשמעות 'יחסי, השוואתי', ההגדרה (measured against), האפשרות (can) וההסתייגות not necessarily. תשובה (1) מנסחת את ההגדרה כסיבה (since ... is defined by comparison) ואת ההסתייגות כ-not in itself a guaranteed remedy. תשובה (2) מפרשת את relative במשמעות 'קרוב משפחה'; תשובה (3) הופכת 'לא בהכרח' ל'בהכרח' (inevitably); תשובה (4) משמיטה את הגדרת העוני היחסי, שהיא הבסיס לטענה.",
+    "traps": [
+      "—",
+      "משמעות אחרת למילה",
+      "שינוי תנאי או ודאות",
+      "השמטת מידע מרכזי"
+    ],
+    "terms": [
+      "relative",
+      "coexist with",
+      "not necessarily"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c076",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "It is not the amount of time students spend on homework but the quality of the tasks they are given that, according to a large body of research, best predicts how much they will learn.",
+    "options": [
+      "It is not the quality of the tasks students are given but the amount of time they spend on homework that, according to a large body of research, best predicts how much they will learn.",
+      "Many studies indicate that the strongest predictor of students' learning is how well designed their assignments are, rather than how many hours they devote to homework.",
+      "It is not the amount of time students spend on homework but the quality of the tasks they are given that, according to a large body of research, best predicts how much they will learn and how well they will behave in class.",
+      "It is not the amount of time students spend on homework but the quality of the tasks they are given that, according to a large body of research, determines with complete certainty how much they will learn."
+    ],
+    "answer": 1,
+    "explanation": "משפט הייחוד It is not X but Y that אומר שלפי גוף מחקר רחב, לא כמות הזמן שתלמידים מקדישים לשיעורי בית אלא איכות המשימות שהם מקבלים היא המנבאת הטובה ביותר של היקף הלמידה. הרכיבים: הניגוד בין כמות לאיכות, מקור הטענה ו-best predicts – ניבוי, לא ודאות. תשובה (2) מפרקת את משפט הייחוד ל-the strongest predictor ... is ... rather than. תשובה (1) מחליפה בין שני הגורמים; תשובה (3) מוסיפה ניבוי של התנהגות בכיתה; תשובה (4) הופכת ניבוי לקביעה ודאית.",
+    "traps": [
+      "החלפת נושא או תפקידים",
+      "—",
+      "הוספת מידע",
+      "שינוי תנאי או ודאות"
+    ],
+    "terms": [
+      "it is not ... but ... that",
+      "a large body of research",
+      "best predicts"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c077",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Anthropologists working with indigenous communities increasingly regard informed consent not as a single signature obtained at the outset but as an ongoing ethical process that must be renegotiated as the research develops.",
+    "options": [
+      "Anthropologists working with indigenous communities increasingly regard informed consent not as a single signature obtained at the outset but as an ongoing ethnic process that must be renegotiated as the research develops.",
+      "Anthropologists working with indigenous communities used to regard informed consent not as a single signature obtained at the outset but as an ongoing ethical process that had to be renegotiated as the research developed.",
+      "More and more, anthropologists who conduct research among indigenous peoples view the agreement of participants as a continuing moral matter requiring repeated renegotiation throughout the project, rather than as something secured once with a signature at its start.",
+      "Anthropologists working with indigenous communities increasingly regard informed consent not as a single signature obtained at the outset but as an ongoing ethical process that must be renegotiated as the research develops and approved by a government committee."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שאנתרופולוגים העובדים עם קהילות ילידיות רואים יותר ויותר בהסכמה מדעת לא חתימה חד-פעמית בתחילת המחקר, אלא תהליך אתי מתמשך שיש לחזור ולשאת ולתת עליו ככל שהמחקר מתקדם. הרכיבים: המגמה (increasingly), הניגוד not as ... but as, ואופי התהליך – אתי ומתמשך. תשובה (3) מחליפה מילים (More and more, moral matter, at its start) ומעבירה את החלק השלילי לסוף (rather than). תשובה (1) מחליפה את ethical ('אתי') ב-ethnic ('אתני'), מילה דומה במראה; תשובה (2) מעבירה את התפיסה לעבר (used to); תשובה (4) מוסיפה דרישה לאישור ועדה ממשלתית.",
+    "traps": [
+      "מלכודת מילה דומה",
+      "שינוי זמן",
+      "—",
+      "הוספת מידע"
+    ],
+    "terms": [
+      "increasingly",
+      "not as ... but as",
+      "at the outset"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c078",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "The tendency of people to seek out information that confirms what they already believe, known as confirmation bias, has been documented in contexts ranging from medical diagnosis to political judgement and scientific research.",
+    "options": [
+      "The tendency of people to seek out information that contradicts what they already believe, known as confirmation bias, has been documented in contexts ranging from medical diagnosis to political judgement and scientific research.",
+      "The tendency of people to seek out information that confirms what they already believe, known as confirmation bias, has been documented in medical diagnosis.",
+      "The tendency of people to seek out information that confirms what they already believe, known as confirmation bias, has been documented in contexts ranging from medical diagnosis to political judgement and scientific research, and is especially strong among experts.",
+      "Researchers have recorded confirmation bias, people's inclination to look for evidence supporting their existing views, in fields as diverse as the diagnosis of illness, political decision-making and scientific inquiry."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שהנטייה של אנשים לחפש מידע המאשש את מה שהם כבר מאמינים בו, המכונה 'הטיית אישוש', תועדה בהקשרים מגוונים – מאבחון רפואי ועד שיפוט פוליטי ומחקר מדעי. הרכיבים: הגדרת ההטיה, שמה, והמגוון הרחב של ההקשרים (ranging from ... to). תשובה (4) הופכת את הסביל לפעיל (Researchers have recorded) ומחליפה מילים (inclination, fields as diverse as). תשובה (1) הופכת 'מאשש' ל'סותר'; תשובה (2) משמיטה את רוב ההקשרים ומצמצמת לאבחון רפואי; תשובה (3) מוסיפה טענה על מומחים שאינה במקור.",
+    "traps": [
+      "היפוך שלילה",
+      "השמטת מידע מרכזי",
+      "הוספת מידע",
+      "—"
+    ],
+    "terms": [
+      "seek out",
+      "known as",
+      "ranging from ... to"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c079",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "No sooner had radio become a fixture in ordinary homes than critics began warning that it would erode family conversation, a pattern of anxiety that has accompanied virtually every new medium since.",
+    "options": [
+      "Long before radio became a fixture in ordinary homes, critics had warned that it would erode family conversation, a pattern of anxiety that has accompanied virtually every new medium since.",
+      "As soon as the radio became a standard feature of the average household, there were critics who cautioned that it would undermine talk within families, a kind of concern that has arisen with almost all subsequent media.",
+      "No sooner had radio become a fixture in ordinary homes than critics began warning that it would erode family conversation, a pattern of anxiety that has accompanied only a few new media since.",
+      "No sooner had radio begun broadcasting sports fixtures in ordinary homes than critics began warning that it would erode family conversation, a pattern of anxiety that has accompanied virtually every new medium since."
+    ],
+    "answer": 1,
+    "explanation": "המשפט, הבנוי על No sooner ... than, אומר שמיד לאחר שהרדיו הפך לפריט קבוע (fixture) בבתים רגילים, החלו מבקרים להזהיר שהוא ישחק את השיחה המשפחתית – דפוס של חרדה שליווה מאז כמעט כל אמצעי תקשורת חדש. הרכיבים: המיידיות, fixture במשמעות 'מתקן, דבר קבוע', תוכן האזהרה, והכמות virtually every. תשובה (2) מבטאת את המיידיות ב-As soon as ואת virtually ב-almost. תשובה (1) מקדימה את האזהרות לתקופה שלפני הרדיו; תשובה (3) משנה 'כמעט כל' ל'מעטים'; תשובה (4) מפרשת את fixture במשמעות 'משחק, אירוע ספורט'.",
+    "traps": [
+      "שינוי זמן",
+      "—",
+      "שינוי מידה או כמות",
+      "משמעות אחרת למילה"
+    ],
+    "terms": [
+      "no sooner ... than",
+      "fixture",
+      "virtually every"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c080",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "It is not uncommon for children who have been labelled as poor learners early in their schooling to internalise that label, which may in turn lower their effort and confirm the original, possibly mistaken, judgement.",
+    "options": [
+      "It is rare for children who have been labelled as poor learners early in their schooling to internalise that label, which may in turn lower their effort and confirm the original, possibly mistaken, judgement.",
+      "Children who make little effort are often labelled as poor learners early in their schooling, and they then internalise that label, which confirms the original, possibly mistaken, judgement.",
+      "Pupils who are classified as weak at an early stage of their education quite often come to see themselves in that way, and this self-image can then reduce how hard they try, thereby appearing to validate an assessment that might have been wrong in the first place.",
+      "It is not uncommon for children who have been labelled as poor learners early in their schooling to internalise that label, which may in turn lower their effort and confirm the original judgement, which was certainly correct."
+    ],
+    "answer": 2,
+    "explanation": "המשפט, הפותח בשלילה הכפולה not uncommon, אומר שלא נדיר שילדים שתויגו כלומדים חלשים בתחילת לימודיהם מפנימים את התווית, דבר שעשוי בתורו להפחית את מאמציהם ולאשש את השיפוט המקורי, שאולי היה שגוי. הרכיבים: השכיחות, שרשרת הסיבות (תיוג ← הפנמה ← ירידה במאמץ ← אישוש), והספק לגבי נכונות השיפוט. תשובה (3) מתרגמת את not uncommon ל-quite often ושומרת על possibly mistaken ב-might have been wrong. תשובה (1) הופכת את השכיחות לנדירות; תשובה (2) הופכת סיבה ותוצאה – המאמץ המועט הוא שגורם לתיוג; תשובה (4) הופכת שיפוט 'אולי שגוי' לשיפוט 'נכון בוודאות'.",
+    "traps": [
+      "היפוך שלילה",
+      "היפוך סיבה ותוצאה",
+      "—",
+      "שינוי תנאי או ודאות"
+    ],
+    "terms": [
+      "not uncommon",
+      "internalise",
+      "in turn"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c081",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "In logic, an argument may be logically valid without being sound, since validity concerns only whether the conclusion follows from the premises, whereas soundness also requires that the premises themselves be true.",
+    "options": [
+      "In logic, an argument may be logically valid without being sound, since soundness concerns only whether the conclusion follows from the premises, whereas validity also requires that the premises themselves be true.",
+      "In logic, an argument cannot be logically valid without being sound, since validity concerns only whether the conclusion follows from the premises, whereas soundness also requires that the premises themselves be true.",
+      "In logic, an argument may be logically valid without being sound, since validity concerns only whether the conclusion follows from the premises.",
+      "In logic, a valid argument is not necessarily a sound one: validity depends solely on the conclusion's following from the premises, while soundness additionally demands that those premises be true."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שבלוגיקה טיעון יכול להיות תקף (valid) בלי להיות נאות (sound), משום שהתקפות עוסקת רק בשאלה אם המסקנה נובעת מההנחות, ואילו הנאותות דורשת גם שההנחות עצמן יהיו אמיתיות. הרכיבים: האפשרות (may), ההגדרות של שני המושגים והניגוד ביניהם (whereas). תשובה (4) מנסחת זאת כ-a valid argument is not necessarily a sound one ומחליפה מילים (solely, additionally demands). תשובה (1) מחליפה בין ההגדרות של תקפות ונאותות; תשובה (2) שוללת את האפשרות שטיעון תקף לא יהיה נאות; תשובה (3) משמיטה את הגדרת הנאותות, שהיא עיקר ההסבר.",
+    "traps": [
+      "החלפת נושא או תפקידים",
+      "היפוך שלילה",
+      "השמטת מידע מרכזי",
+      "—"
+    ],
+    "terms": [
+      "valid",
+      "sound",
+      "whereas"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c082",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Without independent and well-funded journalism to keep the powerful in check, scholars of communication argue, abuses of authority are far more likely to go unnoticed and therefore to continue unchallenged for years.",
+    "options": [
+      "Without independent and well-funded journalism to verify the written statements of the powerful, scholars of communication argue, abuses of authority are far more likely to go unnoticed and therefore to continue unchallenged for years.",
+      "Scholars of communication argue that abuses of authority that go unnoticed for years are the main reason why independent journalism is not well funded and cannot keep the powerful in check.",
+      "Communication scholars contend that when there is no independent, adequately financed press restraining those in power, misuse of authority is much more apt to escape notice and consequently to persist without opposition for long periods.",
+      "Without independent and well-funded journalism to keep the powerful in check, scholars of communication argue, abuses of authority are slightly more likely to go unnoticed and therefore to continue unchallenged for years."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שלטענת חוקרי תקשורת, ללא עיתונות עצמאית וממומנת היטב שתרסן (keep in check) את בעלי הכוח, יש סיכוי גבוה בהרבה שניצול לרעה של סמכות לא ייחשף, ולכן יימשך שנים בלי שיערערו עליו. הרכיבים: התנאי (Without), keep in check במשמעות 'לרסן, לפקח', המידה far more likely ושרשרת התוצאות. תשובה (3) מבטאת את התנאי ב-when there is no ואת הריסון ב-restraining. תשובה (1) מפרשת את check במשמעות 'לבדוק, לאמת' (הצהרות); תשובה (2) הופכת סיבה ותוצאה – הניצול לרעה של הסמכות הוא הגורם לחולשת העיתונות; תשובה (4) משנה 'סיכוי גבוה בהרבה' ל'סיכוי גבוה מעט'.",
+    "traps": [
+      "משמעות אחרת למילה",
+      "היפוך סיבה ותוצאה",
+      "—",
+      "שינוי מידה או כמות"
+    ],
+    "terms": [
+      "keep ... in check",
+      "far more likely",
+      "unchallenged"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c083",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Despite having long been regarded as a mere nuisance in clinical trials, the placebo effect has been shown by researchers to reflect the genuine power of patients' expectations to influence, at least partly, how they experience pain.",
+    "options": [
+      "Despite having long been regarded as a mere nuisance in clinical trials, the placebo effect has been shown by researchers to reflect the genuine power of patients' expectations to determine completely how they experience pain.",
+      "Despite having long been regarded as a mere nuisance in clinical trials, the placebo effect has been shown by researchers to reflect the genuine power of pain to shape patients' expectations.",
+      "Although for a long time it was seen simply as an annoyance in medical testing, the placebo effect has been found to show that what patients expect can really affect, to some degree, their perception of pain.",
+      "Despite having long been regarded as a mere nuisance in clinical trials, the placebo effect has been shown by researchers to reflect the genuine power of patients' expectations to influence, at least partly, how they experience pain, which is why placebos are now routinely prescribed by doctors."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שאף שאפקט הפלצבו נחשב זמן רב למטרד בלבד בניסויים קליניים, חוקרים הראו שהוא משקף את הכוח האמיתי של ציפיות המטופלים להשפיע, לפחות בחלקו, על האופן שבו הם חווים כאב. הרכיבים: הוויתור (Despite), כיוון ההשפעה (ציפיות ← חוויית כאב) וההסתייגות at least partly. תשובה (3) מבטאת את הוויתור ב-Although ואת ההסתייגות ב-to some degree. תשובה (1) הופכת השפעה חלקית לקביעה מוחלטת (determine completely); תשובה (2) הופכת את כיוון ההשפעה – הכאב מעצב את הציפיות; תשובה (4) מוסיפה טענה שרופאים רושמים פלצבו באופן שגרתי.",
+    "traps": [
+      "שינוי מידה או כמות",
+      "היפוך סיבה ותוצאה",
+      "—",
+      "הוספת מידע"
+    ],
+    "terms": [
+      "despite",
+      "a mere nuisance",
+      "at least partly"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c084",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Nonverbal cues such as facial expression and tone of voice are no less important than the words themselves in conveying a speaker's attitude, and in some situations they may even outweigh them.",
+    "options": [
+      "Nonverbal cues such as facial expression and tone of voice are somewhat less important than the words themselves in conveying a speaker's attitude, though in a few situations they may equal them.",
+      "Nonverbal cues such as facial expression and tone of voice are no less important than the words themselves in conveying a speaker's attitude, and in every situation they outweigh them.",
+      "Nonverbal cues such as facial expression and tone of voice are no less important than the words themselves in conveying a speaker's aptitude, and in some situations they may even outweigh them.",
+      "When it comes to expressing how a speaker feels, signals that are not verbal, like the look on one's face or the way one sounds, matter at least as much as the actual words and can occasionally carry greater weight."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שרמזים לא מילוליים, כמו הבעת פנים וטון דיבור, חשובים לא פחות מהמילים עצמן בהעברת עמדתו של הדובר, ובמצבים מסוימים הם עשויים אף לגבור עליהן. הרכיבים: ההשוואה no less ... than (לפחות באותה מידה), האפשרות (may) והמגבלה in some situations. תשובה (4) מתרגמת את no less ל-at least as much ואת in some situations ל-occasionally. תשובה (1) הופכת את ההשוואה – הרמזים חשובים פחות; תשובה (2) הופכת אפשרות במצבים מסוימים לוודאות בכל מצב; תשובה (3) מחליפה את attitude ('עמדה, יחס') ב-aptitude ('כישרון'), מילה דומה במראה.",
+    "traps": [
+      "היפוך שלילה",
+      "שינוי תנאי או ודאות",
+      "מלכודת מילה דומה",
+      "—"
+    ],
+    "terms": [
+      "no less ... than",
+      "outweigh",
+      "attitude"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c085",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Theories proposed to explain why some languages change faster than others have pointed to factors such as population size, contact with neighbouring groups and the presence or absence of a written standard.",
+    "options": [
+      "Theories proposed to explain why some languages change faster than others have conclusively proven that population size, contact with neighbouring groups and the presence or absence of a written standard determine the rate of change.",
+      "Theories proposed to explain why some populations grow faster than others have pointed to factors such as the rate of language change, contact with neighbouring groups and the presence or absence of a written standard.",
+      "Theories proposed to explain why languages change at all have pointed to factors such as population size, contact with neighbouring groups and the presence or absence of a written standard.",
+      "Among the variables identified by theories that seek to account for differing rates of linguistic change are the number of speakers, interaction with nearby communities and whether or not a standard written form exists."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שתאוריות שהוצעו כדי להסביר מדוע שפות מסוימות משתנות מהר יותר מאחרות הצביעו על גורמים כמו גודל האוכלוסייה, מגע עם קבוצות שכנות וקיומו או היעדרו של תקן כתוב. הרכיבים: מה מוסבר (ההבדל בקצב השינוי), אופי הטענה (pointed to – הצבעה, לא הוכחה) ושלושת הגורמים. תשובה (4) הופכת את סדר המשפט (Among the variables ... are) ומחליפה מילים (differing rates, interaction, whether or not). תשובה (1) הופכת הצבעה על גורמים להוכחה חד-משמעית; תשובה (2) מחליפה את תפקידי המוסבר והמסביר – קצב שינוי השפה הופך לגורם; תשובה (3) משמיטה את ההשוואה בין קצבי השינוי (faster than others).",
+    "traps": [
+      "שינוי תנאי או ודאות",
+      "החלפת נושא או תפקידים",
+      "השמטת מידע מרכזי",
+      "—"
+    ],
+    "terms": [
+      "proposed to explain",
+      "pointed to",
+      "presence or absence"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c086",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "The view that adolescence is inevitably a period of storm and stress, once widely held by psychologists, is by no means supported by contemporary research, which finds that most teenagers navigate these years without serious turmoil.",
+    "options": [
+      "Current studies show that the majority of adolescents pass through this stage of life without severe upheaval, thereby failing to confirm a belief that psychologists commonly held in the past: that adolescence necessarily involves emotional turbulence.",
+      "The view that adolescence is inevitably a period of storm and stress, which psychologists have only recently proposed, is by no means supported by contemporary research, which finds that most teenagers navigate these years without serious turmoil.",
+      "The view that adolescence is inevitably a period of storm and stress, once widely held by psychologists, is by no means supported by contemporary research, which finds that only a minority of teenagers navigate these years without serious turmoil.",
+      "The view that adolescence is inevitably a period of storm and stress is by no means supported by contemporary research."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שהתפיסה שלפיה גיל ההתבגרות הוא בהכרח תקופה של 'סערה ולחץ', שהייתה מקובלת בעבר על פסיכולוגים רבים, אינה נתמכת כלל (by no means) במחקר העכשווי, המוצא שרוב בני הנוער עוברים שנים אלה בלי טלטלה רצינית. הרכיבים: התפיסה הישנה, היותה מקובלת בעבר (once), הדחייה המוחלטת והממצא על רוב בני הנוער. תשובה (1) מקדימה את הממצא ומחליפה מילים (pass through, upheaval, necessarily). תשובה (2) הופכת תפיסה ישנה לתפיסה חדשה; תשובה (3) משנה 'רוב בני הנוער' ל'מיעוט'; תשובה (4) משמיטה את ההיסטוריה של התפיסה ואת הממצא שמפריך אותה.",
+    "traps": [
+      "—",
+      "שינוי זמן",
+      "שינוי מידה או כמות",
+      "השמטת מידע מרכזי"
+    ],
+    "terms": [
+      "by no means",
+      "once widely held",
+      "navigate"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c087",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Implicit attitudes, which people may be unaware of holding, do not always match the explicit views they express when asked directly, a discrepancy that has made such attitudes notoriously difficult to measure reliably.",
+    "options": [
+      "Implicit attitudes, which people may be unaware of holding, always match the explicit views they express when asked directly, a fact that has made such attitudes notoriously difficult to measure reliably.",
+      "Implicit attitudes, which people may be unaware of holding, do not always match the explicit views they express when asked directly, a discrepancy caused by the difficulty of measuring such attitudes reliably.",
+      "Because the attitudes that people hold without necessarily being conscious of them are sometimes inconsistent with the opinions they state openly when questioned, assessing those hidden attitudes dependably has proved famously hard.",
+      "Explicit views, which people may be unaware of holding, do not always match the implicit attitudes they express when asked directly, a discrepancy that has made such views notoriously difficult to measure reliably."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שעמדות סמויות (implicit), שאנשים עשויים לא להיות מודעים להן, אינן תמיד תואמות את ההשקפות המפורשות (explicit) שהם מביעים כששואלים אותם ישירות – פער שהפך את מדידתן המהימנה לקשה במיוחד. הרכיבים: ההבחנה בין סמוי למפורש, ההסתייגות not always וכיוון הסיבה (הפער ← קושי המדידה). תשובה (3) מקדימה את הסיבה (Because ...) ומחליפה מילים (inconsistent, hidden, famously hard). תשובה (1) מבטלת את השלילה – העמדות תמיד תואמות; תשובה (2) הופכת סיבה ותוצאה – קושי המדידה גורם לפער; תשובה (4) מחליפה בין העמדות הסמויות להשקפות המפורשות.",
+    "traps": [
+      "היפוך שלילה",
+      "היפוך סיבה ותוצאה",
+      "—",
+      "החלפת נושא או תפקידים"
+    ],
+    "terms": [
+      "implicit",
+      "explicit",
+      "notoriously"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c088",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Language, many cognitive scientists argue, is not a faculty unique to humans in every respect, since certain of its components, such as the ability to learn sequences of sounds, have been observed in other species.",
+    "options": [
+      "Language, many cognitive scientists argue, is a faculty unique to humans in every respect, although certain of its components, such as the ability to learn sequences of sounds, have been observed in other species.",
+      "According to many cognitive scientists, the human capacity for language is not entirely exclusive to our species, because some of its elements, the learning of sound sequences for instance, are also found in animals.",
+      "Language, many cognitive scientists argue, is not a faculty unique to humans in any respect, since all of its components, such as the ability to learn sequences of sounds, have been observed in other species.",
+      "Language, cognitive scientists have conclusively proven, is not a faculty unique to humans in every respect, since certain of its components, such as the ability to learn sequences of sounds, have been observed in other species."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר שלטענת מדעני קוגניציה רבים, השפה אינה כושר (faculty) ייחודי לבני האדם מכל הבחינות, משום שחלק ממרכיביה, כמו היכולת ללמוד רצפים של צלילים, נצפו גם במינים אחרים. הרכיבים: השלילה החלקית (not ... in every respect), הנימוק (certain of its components), ואופי הטענה – עמדה של חוקרים רבים. תשובה (2) מתרגמת זאת ל-not entirely exclusive ול-some of its elements. תשובה (1) מבטלת את השלילה – השפה ייחודית לחלוטין; תשובה (3) הופכת 'חלק מהמרכיבים' ל'כל המרכיבים'; תשובה (4) הופכת טענה של חוקרים להוכחה חד-משמעית.",
+    "traps": [
+      "היפוך שלילה",
+      "—",
+      "שינוי מידה או כמות",
+      "שינוי תנאי או ודאות"
+    ],
+    "terms": [
+      "faculty",
+      "in every respect",
+      "certain of"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c089",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Families with limited means are often unable to afford private tutoring, so the growing reliance of wealthier households on such services threatens, many sociologists warn, to widen existing educational inequalities rather than narrow them.",
+    "options": [
+      "Families who know few methods of helping their children study are often unable to provide private tutoring, so the growing reliance of wealthier households on such services threatens, many sociologists warn, to widen existing educational inequalities rather than narrow them.",
+      "Many sociologists caution that, because poorer families frequently cannot pay for private lessons, the increasing use of such lessons by affluent households is likely to deepen, not reduce, current disparities in education.",
+      "Many sociologists warn that existing educational inequalities are causing wealthier households to rely more and more on private tutoring, which families with limited means are often unable to afford.",
+      "Families with limited means are often unable to afford private tutoring, many sociologists warn."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר שמשפחות בעלות אמצעים (means) מוגבלים אינן יכולות לעתים קרובות לממן שיעורים פרטיים, ולכן ההסתמכות הגוברת של משקי בית אמידים על שירותים אלה מאיימת, כך מזהירים סוציולוגים רבים, להרחיב את אי-השוויון בחינוך במקום לצמצם אותו. הרכיבים: means במשמעות 'אמצעים כספיים', שרשרת הסיבה והתוצאה והאזהרה. תשובה (2) מקדימה את האזהרה ומחליפה מילים (poorer families, affluent, deepen, not reduce). תשובה (1) מפרשת את means במשמעות 'שיטות, דרכים'; תשובה (3) הופכת סיבה ותוצאה – אי-השוויון גורם להסתמכות על שיעורים פרטיים; תשובה (4) משמיטה את עיקר האזהרה – הרחבת אי-השוויון.",
+    "traps": [
+      "משמעות אחרת למילה",
+      "—",
+      "היפוך סיבה ותוצאה",
+      "השמטת מידע מרכזי"
+    ],
+    "terms": [
+      "limited means",
+      "reliance on",
+      "rather than"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c090",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Researchers studying language use have found that speakers tend to be economical in their choice of words, shortening frequently used expressions over time while preserving in their full form those that occur only rarely.",
+    "options": [
+      "Researchers studying language use have found that speakers tend to favour economic vocabulary, shortening frequently used financial expressions over time while preserving in their full form those that occur only rarely.",
+      "Researchers studying language use have found that speakers tend to be economical in their choice of words, shortening rarely used expressions over time while preserving in their full form those that occur frequently.",
+      "Researchers studying language use have found that speakers tend to be economical in their choice of words, shortening frequently used expressions immediately while preserving in their full form those that occur only rarely.",
+      "Studies of language usage show that people generally avoid unnecessary verbal effort: expressions that are used often become shorter with time, whereas infrequent ones are retained in their complete form."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שחוקרי שימוש בשפה מצאו שדוברים נוטים לחסכנות (economical) בבחירת מילים: הם מקצרים עם הזמן ביטויים שכיחים, ומשמרים במלואם ביטויים נדירים. הרכיבים: economical במשמעות 'חסכוני', ההבחנה בין ביטויים שכיחים לנדירים, והתהליך ההדרגתי (over time). תשובה (4) מבטאת את החסכנות ב-avoid unnecessary verbal effort ומחליפה מילים (infrequent, retained). תשובה (1) מחליפה את economical ב-economic ('כלכלי'), מילה דומה במראה, וכך הנושא הופך לביטויים פיננסיים; תשובה (2) מחליפה בין הביטויים השכיחים לנדירים; תשובה (3) הופכת תהליך הדרגתי לקיצור מיידי.",
+    "traps": [
+      "מלכודת מילה דומה",
+      "החלפת נושא או תפקידים",
+      "שינוי זמן",
+      "—"
+    ],
+    "terms": [
+      "economical",
+      "over time",
+      "while preserving"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c091",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Although millions of messages are posted online every day, only a minute proportion of them ever reach a wide audience, the vast majority being seen by a handful of people at most.",
+    "options": [
+      "Although millions of messages are posted online every day, only those that are a minute long ever reach a wide audience, the vast majority being seen by a handful of people at most.",
+      "Although millions of messages are posted online every day, a large proportion of them reach a wide audience, while the rest are seen by a handful of people at most.",
+      "Of the millions of messages put on the internet daily, a tiny fraction ever gain broad exposure; nearly all of them are viewed by no more than a few people.",
+      "Because only a minute proportion of online messages ever reach a wide audience, millions of them are posted every day in the hope of success, the vast majority being seen by a handful of people at most."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שאף שמיליוני הודעות מתפרסמות ברשת מדי יום, רק חלק זעיר (minute) מהן מגיע אי פעם לקהל רחב, ורובן המכריע נצפות לכל היותר בידי קומץ אנשים. הרכיבים: minute במשמעות 'זעיר', הניגוד בין הכמות הגדולה לחשיפה המועטה, ו-at most. תשובה (3) מחליפה את minute ב-tiny ואת a handful ... at most ב-no more than a few. תשובה (1) מפרשת את minute במשמעות 'דקה' (יחידת זמן); תשובה (2) הופכת חלק זעיר לחלק גדול; תשובה (4) יוצרת קשר סיבתי שאינו במקור – החשיפה המועטה היא הסיבה לפרסום.",
+    "traps": [
+      "משמעות אחרת למילה",
+      "שינוי מידה או כמות",
+      "—",
+      "היפוך סיבה ותוצאה"
+    ],
+    "terms": [
+      "minute",
+      "the vast majority",
+      "at most"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c092",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Rarely do students fully appreciate the value of a broad general education while they are still at university; it is often only years later, in the course of their careers, that its benefits become apparent.",
+    "options": [
+      "Students seldom recognise the full worth of a wide-ranging general education during their university years; frequently, its advantages become evident only long afterwards, as their professional lives unfold.",
+      "Rarely does a broad general education rise in value while students are still at university; it is often only years later, in the course of their careers, that its benefits increase.",
+      "Rarely do students fully appreciate the value of a broad general education while they are still at university; it is often only in their first weeks there that its benefits become apparent.",
+      "Rarely do students fully appreciate the value of a broad general education while they are still at university."
+    ],
+    "answer": 0,
+    "explanation": "המשפט, הפותח בהיפוך Rarely do, אומר שסטודנטים מעריכים (appreciate) לעתים רחוקות את מלוא ערכו של חינוך כללי רחב בעודם באוניברסיטה; לעתים קרובות רק שנים אחר כך, במהלך הקריירה, מתבררות תועלותיו. הרכיבים: appreciate במשמעות 'להכיר בערך', הנדירות, וסדר הזמנים – ההכרה מגיעה מאוחר. תשובה (1) מחליפה את appreciate ב-recognise the full worth ואת המבנה it is only ... that ב-only long afterwards. תשובה (2) מפרשת את appreciate במשמעות 'לעלות בערכו'; תשובה (3) מעבירה את ההכרה לשבועות הראשונים בלימודים; תשובה (4) משמיטה את החלק השני – שהתועלת מתבררת שנים לאחר מכן.",
+    "traps": [
+      "—",
+      "משמעות אחרת למילה",
+      "שינוי זמן",
+      "השמטת מידע מרכזי"
+    ],
+    "terms": [
+      "rarely do",
+      "appreciate",
+      "it is ... that"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c093",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Quantitative and qualitative methods are increasingly viewed by social scientists as complementary rather than competing, with each compensating for the limitations of the other when the two are combined within a single study.",
+    "options": [
+      "Social scientists more and more often regard numerical and interpretive approaches as mutually supportive, not as rivals, since in research that integrates them, the weaknesses of one are offset by the other.",
+      "Quantitative and qualitative methods are increasingly viewed by social scientists as complimentary rather than competing, with each praising the strengths of the other when the two are combined within a single study.",
+      "Quantitative and qualitative methods were once viewed by social scientists as complementary but are now increasingly seen as competing, with each exposing the limitations of the other when the two are combined within a single study.",
+      "Quantitative and qualitative methods are increasingly viewed by social scientists as complementary rather than competing, with each compensating for the limitations of the other even when the two are used in separate studies."
+    ],
+    "answer": 0,
+    "explanation": "המשפט אומר שמדעני חברה רואים יותר ויותר בשיטות כמותיות ואיכותניות שיטות משלימות (complementary) ולא מתחרות, כאשר כל אחת מפצה על מגבלות רעותה כששתיהן משולבות במחקר אחד. הרכיבים: המגמה (increasingly), היחס המשלים, והתנאי – שילוב במחקר יחיד. תשובה (1) מחליפה את complementary ב-mutually supportive ואת compensating ב-offset. תשובה (2) מחליפה את complementary ב-complimentary ('מחמיא'), מילה דומה במראה, וכך השיטות 'משבחות' זו את זו; תשובה (3) הופכת את המגמה בזמן – בעבר משלימות וכיום מתחרות; תשובה (4) מבטלת את התנאי של שילוב במחקר אחד.",
+    "traps": [
+      "—",
+      "מלכודת מילה דומה",
+      "שינוי זמן",
+      "שינוי תנאי או ודאות"
+    ],
+    "terms": [
+      "complementary",
+      "compensating for",
+      "within a single study"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c094",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Because children acquire the norms of their culture largely through imitation rather than explicit instruction, anthropologists argue, much of what people consider natural behaviour is in fact learned without their being aware of it.",
+    "options": [
+      "Anthropologists argue that children acquire the norms of their culture through imitation rather than explicit instruction because much of what people consider natural behaviour is learned without their being aware of it.",
+      "Anthropologists contend that, since cultural norms are mostly picked up in childhood by copying others rather than through direct teaching, a great deal of behaviour that seems innate is actually acquired unconsciously.",
+      "Because children acquire the norms of their culture largely through explicit instruction rather than imitation, anthropologists argue, much of what people consider natural behaviour is in fact learned without their being aware of it.",
+      "Because children acquire the norms of their culture largely through imitation rather than explicit instruction, anthropologists argue, much of what people consider neutral behaviour is in fact learned without their being aware of it."
+    ],
+    "answer": 1,
+    "explanation": "המשפט אומר, בשם אנתרופולוגים, שמאחר שילדים רוכשים את נורמות תרבותם בעיקר באמצעות חיקוי ולא באמצעות הוראה מפורשת, חלק ניכר ממה שאנשים רואים כהתנהגות טבעית נלמד למעשה בלי שהם מודעים לכך. הרכיבים: הסיבה (חיקוי ולא הוראה), המידה largely, והתוצאה – התנהגות 'טבעית' שנלמדה בלי מודעות. תשובה (2) מחליפה מילים (picked up, copying, innate, unconsciously) ושומרת על כיוון הסיבה. תשובה (1) הופכת סיבה ותוצאה; תשובה (3) מחליפה בין חיקוי להוראה מפורשת; תשובה (4) מחליפה את natural ('טבעי') ב-neutral ('ניטרלי'), מילה דומה במראה.",
+    "traps": [
+      "היפוך סיבה ותוצאה",
+      "—",
+      "החלפת נושא או תפקידים",
+      "מלכודת מילה דומה"
+    ],
+    "terms": [
+      "largely",
+      "rather than",
+      "without their being aware"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c095",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Before an article is issued, most reputable academic journals require it to undergo peer review, a process that, while far from infallible, substantially reduces the likelihood that flawed research will reach print.",
+    "options": [
+      "Before an article is issued, most reputable academic journals require it to undergo peer review, a process that is infallible and therefore ensures that flawed research never reaches print.",
+      "After an article is issued, most reputable academic journals require it to undergo peer review, a process that, while far from infallible, substantially reduces the likelihood that flawed research will reach print.",
+      "Before an article is issued, most reputable academic journals require it to undergo peer review, a process that is far from infallible.",
+      "The majority of respected scholarly journals insist that articles be evaluated by experts in the field prior to publication; although this procedure can fail, it considerably lowers the chance of defective studies being published."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שלפני שמאמר מתפרסם (issued), רוב כתבי העת האקדמיים המכובדים דורשים שיעבור ביקורת עמיתים – תהליך שאף שהוא רחוק מלהיות חסין טעויות, מפחית במידה ניכרת את הסיכוי שמחקר פגום יגיע לדפוס. הרכיבים: התזמון (לפני הפרסום), ההסתייגות far from infallible והתועלת – הפחתת סיכוי, לא מניעה מוחלטת. תשובה (4) מחליפה את issued ב-publication ואת ההסתייגות ב-although this procedure can fail. תשובה (1) הופכת תהליך לא מושלם לתהליך המבטיח הצלחה; תשובה (2) מעבירה את הביקורת לאחר הפרסום; תשובה (3) משמיטה את התועלת – הפחתת הסיכוי לפרסום מחקר פגום.",
+    "traps": [
+      "שינוי תנאי או ודאות",
+      "שינוי זמן",
+      "השמטת מידע מרכזי",
+      "—"
+    ],
+    "terms": [
+      "issued",
+      "far from infallible",
+      "likelihood"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c096",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Evidence gathered in laboratory settings does not always bear directly on behaviour in everyday life, since participants who know they are being studied may act quite differently from how they would act otherwise.",
+    "options": [
+      "Participants in laboratory studies cannot always bear the evidence gathered about their everyday behaviour, since those who know they are being studied may act quite differently from how they would act otherwise.",
+      "Evidence gathered in laboratory settings never bears on behaviour in everyday life, since participants who know they are being studied always act quite differently from how they would act otherwise.",
+      "Evidence gathered in laboratory settings does not always bear directly on behaviour in everyday life, since participants who know they are being studied, especially children, may act quite differently from how they would act otherwise.",
+      "Findings from laboratory experiments are not invariably relevant to people's conduct in daily situations, because those aware that they are under observation might behave in a manner quite unlike their usual one."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שראיות שנאספו בתנאי מעבדה אינן תמיד רלוונטיות ישירות (bear on) להתנהגות בחיי היומיום, משום שמשתתפים היודעים שהם נחקרים עשויים לנהוג אחרת מאוד מכפי שהיו נוהגים בלי כך. הרכיבים: bear on במשמעות 'להיות רלוונטי ל-', ההסתייגויות not always ו-may, והסיבה. תשובה (4) מחליפה את bear on ב-relevant to ואת not always ב-not invariably. תשובה (1) מפרשת את bear במשמעות 'לשאת, לסבול'; תשובה (2) הופכת 'לא תמיד' ו'עשויים' לקביעות מוחלטות (never, always); תשובה (3) מוסיפה התייחסות מיוחדת לילדים.",
+    "traps": [
+      "משמעות אחרת למילה",
+      "שינוי תנאי או ודאות",
+      "הוספת מידע",
+      "—"
+    ],
+    "terms": [
+      "bear on",
+      "not always",
+      "otherwise"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c097",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "The replication crisis in psychology, triggered by the failure of numerous well-known findings to be reproduced, has prompted many journals to encourage the pre-registration of studies, in which hypotheses and methods are declared before data are collected.",
+    "options": [
+      "The replication crisis in psychology, triggered by the failure of numerous well-known findings to be reproduced, has prompted many journals to encourage the pre-registration of studies, in which hypotheses and methods are declared after data are collected.",
+      "The pre-registration of studies, encouraged by many journals, has triggered the failure of numerous well-known findings to be reproduced, causing the replication crisis in psychology.",
+      "Since many famous psychological results could not be replicated, a crisis arose in the field, leading a number of journals to promote the practice of registering research in advance, that is, stating the hypotheses and procedures prior to gathering any data.",
+      "The replication crisis in psychology, triggered by the failure of a single well-known finding to be reproduced, has prompted many journals to encourage the pre-registration of studies, in which hypotheses and methods are declared before data are collected."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שמשבר השחזור בפסיכולוגיה, שפרץ בעקבות כישלון הניסיונות לשחזר ממצאים ידועים רבים, הביא כתבי עת רבים לעודד רישום מוקדם של מחקרים, שבו ההשערות והשיטות מוצהרות לפני איסוף הנתונים. הרכיבים: שרשרת הסיבות (כישלון שחזור ← משבר ← עידוד רישום מוקדם), הכמות numerous וסדר הזמנים ברישום המוקדם. תשובה (3) הופכת את שם העצם triggered by לפסוקית סיבה (Since many famous ... could not be replicated). תשובה (1) מעבירה את הצהרת ההשערות לאחר איסוף הנתונים; תשובה (2) הופכת את שרשרת הסיבה והתוצאה; תשובה (4) משנה 'ממצאים רבים' ל'ממצא יחיד'.",
+    "traps": [
+      "שינוי זמן",
+      "היפוך סיבה ותוצאה",
+      "—",
+      "שינוי מידה או כמות"
+    ],
+    "terms": [
+      "triggered by",
+      "prompted",
+      "pre-registration"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c098",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Educational researchers increasingly stress that a classroom's emotional climate matters as much as its curriculum, since pupils who feel anxious or unwelcome are unlikely to engage fully with even the most carefully designed lessons.",
+    "options": [
+      "Educational researchers increasingly stress that a classroom's physical temperature matters as much as its curriculum, since pupils who feel anxious or unwelcome are unlikely to engage fully with even the most carefully designed lessons.",
+      "Educational researchers increasingly stress that a classroom's emotional climate matters as much as its curriculum, since pupils who feel anxious or unwell are unlikely to engage fully with even the most carefully designed lessons.",
+      "More and more, those who study education emphasise that the atmosphere in a class is no less significant than what is taught, because children who are nervous or feel excluded will probably not participate wholeheartedly in lessons, however well planned.",
+      "Educational researchers increasingly stress that a classroom's emotional climate matters as much as its curriculum."
+    ],
+    "answer": 2,
+    "explanation": "המשפט אומר שחוקרי חינוך מדגישים יותר ויותר שהאקלים (climate) הרגשי בכיתה חשוב לא פחות מתוכנית הלימודים, משום שתלמידים החשים חרדה או חוסר רצייה לא צפויים להשתתף באופן מלא אפילו בשיעורים המתוכננים ביותר. הרכיבים: climate במשמעות 'אווירה', ההשוואה as much as, והנימוק. תשובה (3) מחליפה את climate ב-atmosphere ואת as much as ב-no less significant than. תשובה (1) מפרשת את climate במשמעות מילולית – טמפרטורה; תשובה (2) מחליפה את unwelcome ('לא רצוי') ב-unwell ('חולה'), מילה דומה במראה; תשובה (4) משמיטה את הנימוק.",
+    "traps": [
+      "משמעות אחרת למילה",
+      "מלכודת מילה דומה",
+      "—",
+      "השמטת מידע מרכזי"
+    ],
+    "terms": [
+      "climate",
+      "as much as",
+      "even the most"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c099",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Media literacy programmes aim to teach young people to evaluate the sources of the information they encounter rather than simply to avoid certain websites, on the assumption that critical judgement will serve them longer than any list of prohibitions.",
+    "options": [
+      "Media literacy programmes aim to teach young people to evaluate the sources of the information they encounter rather than simply to avoid certain websites, which are blocked in most schools anyway, on the assumption that critical judgement will serve them longer than any list of prohibitions.",
+      "Media literacy programmes aim to teach young people to evaluate the sources of the information they encounter rather than simply to avoid certain websites, on the assumption that a fault-finding attitude towards others will serve them longer than any list of prohibitions.",
+      "Media literacy programmes aim to teach young people to evaluate the sources of the information they encounter, because lists of prohibitions have caused young people to lose their critical judgement.",
+      "Programmes in media literacy are designed to equip the young with the ability to assess where information comes from, instead of merely instructing them to stay away from particular sites, because it is assumed that a capacity for critical thinking will prove more durable than a set of bans."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שתוכניות לאוריינות תקשורתית שואפות ללמד צעירים להעריך את מקורות המידע שהם נתקלים בו, ולא רק להימנע מאתרים מסוימים, מתוך הנחה ששיקול דעת ביקורתי (critical judgement) ישרת אותם זמן רב יותר מכל רשימת איסורים. הרכיבים: המטרה, הניגוד rather than, והנחת היסוד – critical במשמעות 'בוחן, מעמיק'. תשובה (4) מחליפה מילים (assess, stay away from, more durable than a set of bans) ומבטאת את ההנחה ב-it is assumed that. תשובה (1) מוסיפה שהאתרים חסומים ממילא ברוב בתי הספר; תשובה (2) מפרשת את critical במשמעות 'שיפוטי, מחפש פגמים'; תשובה (3) מחליפה את ההנחה בקשר סיבתי חדש – האיסורים גרמו לאובדן שיקול הדעת.",
+    "traps": [
+      "הוספת מידע",
+      "משמעות אחרת למילה",
+      "היפוך סיבה ותוצאה",
+      "—"
+    ],
+    "terms": [
+      "rather than",
+      "on the assumption that",
+      "critical judgement"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2c100",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "While virtually all human societies, anthropologists have found, possess some form of music, the functions it serves vary considerably, ranging from religious ritual and collective labour to courtship and the transmission of historical knowledge.",
+    "options": [
+      "While only some human societies, anthropologists have found, possess some form of music, the functions it serves vary considerably, ranging from religious ritual and collective labour to courtship and the transmission of historical knowledge.",
+      "While virtually all human societies, anthropologists have found, possess some form of music, the functions it serves are virtually identical everywhere, centring on religious ritual, collective labour, courtship and the transmission of historical knowledge.",
+      "While virtually all human societies, anthropologists have found, possess some form of music, the functions it serves vary considerably, ranging from religious ritual and collective labour to courtroom procedure and the transmission of historical knowledge.",
+      "Anthropologists have discovered that although music of one kind or another exists in nearly every human society, the roles it plays differ widely, from worship and communal work to romance and the passing on of knowledge about the past."
+    ],
+    "answer": 3,
+    "explanation": "המשפט אומר שלפי ממצאי אנתרופולוגים, אף שכמעט בכל החברות האנושיות קיימת צורה כלשהי של מוזיקה, התפקידים שהיא ממלאת שונים מאוד – מטקס דתי ועבודה משותפת ועד חיזור והעברת ידע היסטורי. הרכיבים: הכמות virtually all, הוויתור (While), השונות הרבה (vary considerably) והדוגמאות. תשובה (4) מבטאת את הוויתור ב-although ומחליפה מילים (nearly every, differ widely, worship, romance). תשובה (1) משנה 'כמעט כל החברות' ל'רק חלק מהן'; תשובה (2) הופכת שונות רבה לזהות כמעט מלאה; תשובה (3) מחליפה את courtship ('חיזור') ב-courtroom ('אולם בית משפט'), מילה דומה במראה.",
+    "traps": [
+      "שינוי מידה או כמות",
+      "היפוך שלילה",
+      "מלכודת מילה דומה",
+      "—"
+    ],
+    "terms": [
+      "virtually all",
+      "vary considerably",
+      "ranging from ... to"
+    ],
+    "source": "URI Learning original practice content"
+  }
+]

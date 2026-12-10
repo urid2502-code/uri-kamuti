@@ -1,0 +1,471 @@
+# Exam-core words from the official NITE corpus, part C
+warrior|noun|3|לוחם|fighter, soldier, combatant|In many ancient societies, the warrior enjoyed high status and was celebrated in songs and legends.
+wartime|noun|4|ימי מלחמה; תקופת מלחמה|war period, hostilities|During wartime, governments often take control of industries that are considered essential to national survival.
+wren|noun|5|גדרון (ציפור שיר קטנה)|songbird, small bird|The tiny wren is known for producing a song that is surprisingly loud for its size.
+abbreviate|verb|5|לקצר; לכתוב בראשי תיבות|shorten, condense, truncate|Scientists often abbreviate long chemical names to make their research papers easier to read.
+abound|verb|4|לשפוע; להימצא בשפע|proliferate, teem, flourish|Theories about the origin of the ancient monument abound, but none has been conclusively proven.
+abrasive|adjective|4|שוחק; מחוספס; (אדם) בוטה ופוגע|harsh, rough, grating|His abrasive manner offended many colleagues, although few questioned the quality of his research.
+academy|noun|3|אקדמיה; מכון להשכלה|institute, college, school|The national academy of sciences was founded to advise the government on technical matters.
+accent|noun|3|מבטא; הטעמה|pronunciation, intonation, emphasis|Linguists can often identify the region a speaker comes from simply by listening to his accent.
+accessibility|noun|4|נגישות|availability, reachability, approachability|Improving the accessibility of public buildings has become a major goal of urban planners.
+ache|verb|4|לכאוב; לכמוה|hurt, throb, long|After hours of repetitive work, the laborers' muscles began to ache, reducing their productivity.
+administer|verb|4|לנהל; לתת (תרופה); להפעיל|manage, dispense, give|Nurses were trained to administer the vaccine quickly and safely to thousands of patients.
+admonish|verb|5|לנזוף; להתרות|reprimand, scold, warn|The committee chose to admonish the researchers rather than dismiss them for their careless errors.
+agate|noun|5|אכטה (אבן חן)|gemstone, quartz|Ancient craftsmen carved agate into beads and seals that were traded across vast distances.
+alcoholic|adjective|4|אלכוהולי; כוהלי|intoxicating, spirituous|The study compared the health effects of alcoholic and non-alcoholic beverages over a decade.
+alertness|noun|5|ערנות; דריכות|vigilance, attentiveness, wakefulness|Researchers found that a short afternoon nap significantly improved alertness among night-shift workers.
+alpaca|noun|5|אלפקה|camelid, llama-like animal|The alpaca was domesticated in the Andes thousands of years ago for its soft and valuable wool.
+alternate|adjective|3|חלופי; לסירוגין|alternative, substitute, rotating|When the main road was flooded, travelers were forced to use an alternate route through the mountains.
+amuse|verb|4|לשעשע; לבדר|entertain, delight, divert|Court jesters were employed to amuse the king, but they sometimes also delivered sharp political criticism.
+ancestral|adjective|4|של אבות קדמונים; מורשתי|hereditary, inherited, ancient|Many indigenous groups continue to fight for the right to return to their ancestral lands.
+annex|verb|4|לספח|seize, incorporate, appropriate|The empire attempted to annex neighboring territories in order to control valuable trade routes.
+antioxidant|noun|5|נוגד חמצון|free-radical scavenger, preservative|Some fruits contain an antioxidant that may protect cells from damage associated with aging.
+appointment|noun|3|פגישה (קבועה מראש); מינוי|meeting, engagement, nomination|Her appointment as head of the department made her the first woman to hold that position.
+aptitude|noun|4|כישרון; נטייה טבעית|talent, ability, flair|Early tests were designed to measure a child's aptitude for mathematics and language.
+arrangement|noun|3|סידור; הסדר; הסכם|organization, agreement, layout|The arrangement of the stones suggests that the site was used to track the movement of the sun.
+aspiration|noun|4|שאיפה; משאת נפש|ambition, goal, desire|The aspiration to own a home has shaped the economic decisions of generations of families.
+assassination|noun|4|התנקשות; רצח פוליטי|murder, killing, execution|The assassination of the archduke triggered a chain of events that led to the First World War.
+astronomical|adjective|4|אסטרונומי; עצום|cosmic, enormous, huge|The cost of building the new particle accelerator was described by critics as astronomical.
+attire|noun|4|לבוש; תלבושת|clothing, dress, garments|Formal attire was required at the royal court, and strict rules governed every detail of dress.
+autobiographical|adjective|4|אוטוביוגרפי|memoir-like, personal, self-descriptive|Many of the author's novels contain autobiographical elements drawn from her difficult childhood.
+aviation|noun|3|תעופה|flight, aeronautics, flying|The development of aviation in the early twentieth century transformed both warfare and international travel.
+awe|noun|4|יראה; התפעמות|wonder, amazement, reverence|Visitors often stand in awe before the massive walls of the ancient temple.
+backward|adverb|4|אחורה; לאחור|rearward, in reverse, behind|Some historians argue that the reform moved the country backward rather than forward.
+bald|adjective|4|קירח|hairless, bare, smooth|Genetic factors largely determine whether a man will become bald as he grows older.
+bare|adjective|3|חשוף; עירום; מינימלי|naked, exposed, minimal|Early settlers survived the harsh winter with only the bare necessities of food and shelter.
+bask|verb|5|להתחמם (בשמש); להתבשם (בהצלחה)|sunbathe, wallow, revel|Lizards bask on warm rocks in the morning to raise their body temperature before hunting.
+beaver|noun|4|בונה (מכרסם)|rodent, dam-builder|By building dams, the beaver dramatically alters the flow of rivers and creates new wetland habitats.
+bedroom|noun|1|חדר שינה|bedchamber, sleeping room|Experts recommend keeping electronic devices out of the bedroom to improve the quality of sleep.
+behalf|noun|3|בשם; למען (on behalf of)|in the name of, for, representing|The lawyer spoke on behalf of the villagers who had lost their land to the new dam.
+birthplace|noun|4|מקום הולדת; ערש|origin, homeland, cradle|Ancient Greece is often described as the birthplace of Western democracy and philosophy.
+blade|noun|3|להב; עלה (של צמח)|edge, knife, leaf|Each blade of grass contains cells that convert sunlight into chemical energy.
+bleed|verb|4|לדמם|hemorrhage, lose blood, seep|Patients who take certain medications may bleed more easily after minor injuries.
+botanical|adjective|4|בוטני; של צמחים|plant-related, herbal, floral|The botanical garden houses thousands of rare species collected from around the world.
+botanist|noun|5|בוטנאי|plant scientist, plant biologist|The botanist spent years cataloguing the wild flowers of the remote island.
+bowel|noun|4|מעי|intestine, gut, colon|A diet rich in fiber is believed to reduce the risk of several bowel diseases.
+bravery|noun|4|אומץ; גבורה|courage, valor, heroism|The soldiers were awarded medals for their bravery during the long siege of the city.
+bulb|noun|4|נורה; פקעת|lamp, light, tuber|The invention of the electric light bulb extended the working day far beyond sunset.
+burial|noun|4|קבורה|interment, entombment, funeral|Archaeologists discovered tools and jewelry at the burial site, suggesting a belief in an afterlife.
+butter|noun|2|חמאה|spread, dairy fat|In medieval Europe, butter was often heavily salted so that it could be stored through the winter.
+cake|noun|1|עוגה|pastry, dessert, baked good|Researchers offered participants a slice of cake to test whether stress affects food choices.
+calm|adjective|2|רגוע; שקט|peaceful, tranquil, composed|Studies show that people who remain calm under pressure tend to make more rational decisions.
+captivity|noun|4|שבי; כליאה|confinement, imprisonment, detention|Many animals that are born in captivity cannot survive if they are released into the wild.
+caravan|noun|4|שיירה; קרוואן|convoy, procession, train|A caravan of camels could carry silk and spices across hundreds of miles of desert.
+cargo|noun|3|מטען; משא|freight, load, shipment|The ship sank with its entire cargo of porcelain, which divers recovered centuries later.
+carriage|noun|4|כרכרה; קרון|coach, wagon, vehicle|Before the automobile, a horse-drawn carriage was a symbol of wealth and social status.
+castle|noun|3|טירה; מבצר|fortress, citadel, stronghold|The castle was built on a hill to give its defenders a clear view of approaching enemies.
+catalogue|verb|4|לקטלג; לרשום ברשימה|list, classify, record|Volunteers helped the museum catalogue thousands of objects that had been stored in its basement.
+charity|noun|3|צדקה; ארגון צדקה|philanthropy, aid, benevolence|The charity provides clean water and basic medical care to isolated rural communities.
+cheerful|adjective|4|עליז; שמח|happy, upbeat, optimistic|Patients with a cheerful outlook sometimes recover faster than those who feel hopeless.
+cheese|noun|1|גבינה|dairy product, curd|The ability to make cheese allowed early farmers to preserve milk for long periods.
+cheetah|noun|4|ברדלס|big cat, feline|The cheetah can reach remarkable speeds, but it can sustain them only for short distances.
+cherry|noun|2|דובדבן|fruit, berry|Japanese culture celebrates the brief blooming of the cherry tree each spring.
+chop|verb|4|לקצוץ; לחטוב|cut, hack, slice|Early farmers had to chop down large areas of forest to create fields for their crops.
+clasp|verb|4|לאחוז בחוזקה; להדק|grip, grasp, clutch|In the painting, the two figures clasp hands as a symbol of friendship and alliance.
+clinic|noun|3|מרפאה|medical center, health center, infirmary|The free clinic serves thousands of patients who cannot afford private medical care.
+closeness|noun|4|קרבה; אינטימיות|intimacy, proximity, nearness|The study examined how emotional closeness between siblings changes as they grow older.
+closure|noun|3|סגירה; סגר; סיום|shutdown, closing, resolution|The closure of the factory left hundreds of workers in the small town without jobs.
+clue|noun|3|רמז; מפתח לפתרון|hint, indication, sign|The shape of the fossil teeth provided an important clue about the animal's diet.
+clutter|verb|4|לגדוש; לבלגן|litter, crowd, jumble|Unnecessary details can clutter a scientific report and obscure its main findings.
+colour|noun|1|צבע|hue, shade, tint|The colour of a flower often serves to attract specific insects that pollinate it.
+companion|noun|3|בן לוויה; חבר|partner, comrade, associate|Dogs have served as a loyal companion to humans for at least fifteen thousand years.
+concrete|noun|3|בטון|cement, building material|The Romans developed a type of concrete that has survived for two thousand years.
+confrontation|noun|4|עימות|conflict, clash, encounter|The confrontation between the strikers and the police lasted for several days.
+congestion|noun|4|עומס; גודש (תנועה); גודש (באף)|overcrowding, traffic jam, blockage|Many cities charge drivers a fee to enter the center in order to reduce congestion.
+consecutive|adjective|3|רצוף; עוקב|successive, sequential, continuous|The region suffered from drought for three consecutive years, causing widespread famine.
+consonant|noun|4|עיצור|non-vowel sound, letter|Some languages allow a word to begin with a cluster of more than one consonant.
+consultation|noun|3|התייעצות; ייעוץ|discussion, advice, conference|The new policy was introduced without any consultation with local residents.
+container|noun|3|מכל; מכולה|receptacle, vessel, box|The invention of the standard shipping container dramatically lowered the cost of global trade.
+contemplation|noun|4|הרהור; התבוננות|reflection, meditation, thought|Monks spend many hours each day in silent contemplation and prayer.
+contradictory|adjective|4|סותר; מנוגד|conflicting, inconsistent, opposing|The witnesses gave contradictory accounts of what happened on the night of the fire.
+conversion|noun|3|המרה; הסבה; המרת דת|transformation, change, adaptation|The conversion of sunlight into electricity has become increasingly efficient in recent years.
+cooperative|adjective|4|שיתופי; משתף פעולה|collaborative, joint, helpful|Children who play cooperative games tend to show more empathy toward their peers.
+coordination|noun|4|תיאום; קואורדינציה|organization, cooperation, synchronization|Effective coordination between government agencies is essential during a natural disaster.
+cord|noun|4|חבל דק; כבל; מיתר|string, rope, cable|Damage to the spinal cord can result in partial or complete paralysis.
+countryside|noun|4|כפר; אזור כפרי|rural area, country, farmland|During the industrial revolution, millions of people left the countryside to work in factories.
+courage|noun|3|אומץ|bravery, valor, boldness|It took great courage for the scientist to publicly challenge the accepted theory.
+covet|verb|5|לחמוד|desire, crave, envy|Many collectors covet the rare coins, which can sell for enormous sums at auction.
+crease|verb|4|לקמט|wrinkle, fold, crumple|Paper made from cotton fibers does not crease as easily as paper made from wood pulp.
+credibility|noun|4|אמינות|reliability, trustworthiness, believability|The scandal seriously damaged the credibility of the newspaper among its loyal readers.
+crocodile|noun|4|תנין|reptile, alligator|The crocodile has changed remarkably little over millions of years of evolution.
+cruel|adjective|2|אכזרי|brutal, harsh, merciless|Reformers campaigned against the cruel treatment of prisoners in nineteenth-century jails.
+customary|adjective|4|מקובל; נהוג|usual, traditional, habitual|In many cultures, it is customary to remove one's shoes before entering a home.
+cyclical|adjective|4|מחזורי|periodic, recurrent, repeating|Economists have long debated whether recessions are cyclical or caused by unique events.
+dash|verb|3|לזנק; לרוץ במהירות; לנפץ (תקוות)|rush, sprint, shatter|The sudden economic crisis threatened to dash the hopes of an entire generation.
+defender|noun|3|מגן; מגונן; שחקן הגנה|protector, guardian, advocate|She became a passionate defender of women's right to education.
+defiance|noun|4|התרסה; מרי|resistance, rebellion, disobedience|In an act of defiance, the students refused to leave the university building.
+delegation|noun|4|משלחת; האצלת סמכויות|deputation, mission, delegating|A delegation of scientists traveled abroad to share information about the epidemic.
+deliberation|noun|4|דיון; שיקול דעת; התלבטות|consideration, discussion, reflection|After lengthy deliberation, the jury finally reached a unanimous verdict in the case.
+delve|verb|4|להתעמק; לחקור לעומק|explore, probe, investigate|The book does not delve into the causes of the war but focuses on its consequences.
+demonstrator|noun|5|מפגין; מדגים|protester, marcher, presenter|Each demonstrator carried a sign demanding higher wages and better working conditions.
+depletion|noun|4|דלדול; התרוקנות|exhaustion, reduction, draining|The depletion of the ozone layer increases the amount of harmful radiation reaching the earth.
+descent|noun|4|ירידה; מוצא|decline, drop, ancestry|Many residents of the region are of Italian descent, as their family names clearly reveal.
+designer|noun|3|מעצב; מתכנן|creator, planner, architect|The designer of the bridge used innovative materials to reduce its weight.
+destine|verb|5|לייעד; לגזור גורל (בעיקר destined)|fate, intend, predetermine|Some philosophers believed that people are destined to follow a path they cannot change.
+detour|noun|4|עקיפה; מעקף; דרך עוקפת|diversion, bypass, deviation|Because the bridge had collapsed, the army was forced to make a long detour through the hills.
+devastation|noun|4|הרס; חורבן|destruction, ruin, desolation|The earthquake caused devastation across the entire region and left thousands homeless.
+devour|verb|4|לטרוף; לבלוע בתאווה|consume, gobble, eat up|Locust swarms can devour entire fields of crops in a matter of hours.
+dirty|adjective|1|מלוכלך|filthy, unclean, soiled|Dirty water remains a leading cause of disease in many developing countries.
+disastrous|adjective|4|הרסני; הרה אסון|catastrophic, devastating, calamitous|The decision to invade during the winter proved disastrous for the army.
+discriminatory|adjective|4|מפלה|biased, unfair, prejudiced|The court ruled that the hiring policy was discriminatory against older workers.
+disfluency|noun|5|שטף דיבור לקוי; גמגום; היסוס בדיבור|hesitation, stammering, faltering|Psychologists study disfluency, such as pauses and repetitions, to understand how speech is planned.
+disgrace|verb|4|לבייש; להביא קלון|shame, dishonor, discredit|The minister was forced to resign after the scandal threatened to disgrace the entire government.
+disintegration|noun|4|התפוררות; התפרקות|collapse, breakdown, fragmentation|The disintegration of the empire led to the creation of several independent states.
+displease|verb|5|להרגיז; לא למצוא חן|annoy, irritate, dissatisfy|The artist's bold style was likely to displease conservative critics.
+disproportionate|adjective|4|לא פרופורציונלי; מופרז|excessive, unequal, unbalanced|Poor communities suffer a disproportionate share of the harm caused by pollution.
+disregard|verb|4|להתעלם; לזלזל|ignore, neglect, overlook|Drivers who disregard safety rules are far more likely to be involved in accidents.
+disruption|noun|4|שיבוש; הפרעה|disturbance, interruption, upheaval|The strike caused major disruption to public transportation across the country.
+dissemination|noun|4|הפצה|spread, distribution, circulation|The printing press allowed the rapid dissemination of new scientific ideas.
+distant|adjective|3|רחוק; מרוחק|remote, far, faraway|Astronomers detected light from a distant galaxy that formed billions of years ago.
+distraction|noun|4|הסחת דעת|diversion, interruption, disturbance|Mobile phones are a major distraction for students during lectures.
+distress|noun|4|מצוקה; סבל|suffering, anguish, anxiety|The study measured the emotional distress experienced by families of hospital patients.
+donation|noun|3|תרומה|contribution, gift, grant|A generous donation allowed the university to build a new research laboratory.
+dough|noun|4|בצק|paste, batter|Yeast causes bread dough to rise by producing bubbles of carbon dioxide.
+drum|noun|2|תוף|percussion instrument, cylinder|In many traditional societies, the drum was used to send messages between villages.
+educator|noun|4|מחנך; איש חינוך|teacher, instructor, tutor|The educator argued that children learn best through play and hands-on experience.
+elegant|adjective|4|אלגנטי; מהודר; (פתרון) פשוט ומבריק|graceful, refined, neat|Mathematicians praised the proof as an elegant solution to a centuries-old problem.
+elephant|noun|1|פיל|pachyderm, large mammal|The elephant has a remarkable memory and can recognize individuals after years of separation.
+embellish|verb|5|לקשט; לייפות; להגזים|decorate, adorn, exaggerate|Medieval monks used gold leaf to embellish the pages of sacred manuscripts.
+emblematic|adjective|5|סמלי; מייצג|symbolic, representative, typical|The ruined factory became emblematic of the decline of the city's industry.
+embody|verb|4|לגלם; להוות התגלמות|represent, personify, symbolize|The constitution was meant to embody the ideals of liberty and equality.
+enclose|verb|5|להקיף; לגדר; לצרף (למכתב)|surround, fence, include|Landowners began to enclose common fields, forcing many peasants to leave the land.
+enclosure|noun|4|מתחם מגודר; גידור|pen, compound, fenced area|The zoo built a larger enclosure to give the animals more room to roam.
+endanger|verb|4|לסכן|threaten, jeopardize, imperil|Overfishing continues to endanger many species of marine life around the world.
+endurance|noun|4|סיבולת; עמידות|stamina, persistence, resilience|Marathon runners develop great endurance through years of careful training.
+enlighten|verb|4|להאיר עיניים; להשכיל|inform, educate, illuminate|The aim of the exhibition was to enlighten visitors about the history of the region.
+enthusiast|noun|4|חובב; נלהב|fan, devotee, admirer|An amateur enthusiast discovered the comet while observing the sky from his backyard.
+entirety|noun|4|שלמות; מלוא (in its entirety)|whole, totality, completeness|The original manuscript has survived in its entirety and is now kept in the national library.
+entrance|noun|2|כניסה; פתח|entry, doorway, admission|The entrance to the tomb was hidden beneath a pile of stones and sand.
+entrust|verb|5|להפקיד בידי; לסמוך על|assign, delegate, commit|Patients entrust their personal information to doctors with the expectation of privacy.
+enumerate|verb|5|למנות; לפרט אחד אחד|list, itemize, count|The report goes on to enumerate the many risks associated with the new technology.
+equalize|verb|5|להשוות; לאזן|balance, even out, level|The new tax was intended to equalize the distribution of wealth across the population.
+erect|verb|4|להקים; לבנות; להציב|build, construct, raise|The city decided to erect a monument in memory of the victims of the flood.
+ethos|noun|4|אתוס; רוח; מערכת ערכים|spirit, values, ethic|The ethos of the early kibbutz emphasized equality and collective labor.
+eventual|adjective|4|סופי; שבסופו של דבר|final, ultimate, resulting|The financial scandal led to the eventual collapse of the government and early elections.
+excel|verb|4|להצטיין|surpass, shine, outdo|Students who receive regular feedback tend to excel in subjects that require practice.
+exertion|noun|5|מאמץ; הפעלת כוח|effort, strain, exercise|Heavy physical exertion in hot weather can quickly lead to dehydration.
+expanse|noun|4|מרחב; שטח נרחב|stretch, area, extent|The explorers spent months crossing a vast expanse of frozen tundra.
+expectations|noun|3|ציפיות|hopes, anticipations, assumptions|Parents' expectations can strongly influence a child's academic performance and long-term self-esteem.
+exploitation|noun|4|ניצול|abuse, misuse, utilization|Reformers protested the exploitation of children in mines and factories.
+eyesight|noun|4|ראייה; כושר ראייה|vision, sight|Birds of prey have extraordinary eyesight that allows them to spot small animals from great heights.
+falcon|noun|4|בז|hawk, bird of prey, raptor|The falcon was trained by medieval nobles to hunt small birds and rabbits.
+familiarity|noun|4|היכרות; מוכרות|acquaintance, knowledge, awareness|Familiarity with a product makes consumers more likely to trust it.
+farmland|noun|4|אדמה חקלאית|cropland, fields, arable land|Rapid urban growth has turned large areas of farmland into suburbs.
+fascination|noun|4|קסם; ריתוק; משיכה עזה|attraction, interest, captivation|The public's fascination with dinosaurs began in the nineteenth century.
+fashionable|adjective|4|אופנתי|stylish, trendy, popular|Certain theories become fashionable in academic circles and then quickly fall out of favor.
+fearful|adjective|4|מפוחד; חושש|afraid, anxious, frightened|Fearful of another invasion, the citizens built a massive wall around the city.
+feign|verb|5|להעמיד פנים; לזייף|pretend, fake, simulate|Some birds feign injury in order to lead predators away from their nests.
+fend|verb|4|להדוף (fend off); לדאוג לעצמו (fend for oneself)|ward off, repel, manage|Young animals must quickly learn to fend for themselves after leaving their parents.
+feudal|adjective|4|פיאודלי|medieval, manorial|Under the feudal system, peasants worked the land in exchange for protection from their lord.
+fiber|noun|3|סיב; סיבים תזונתיים|thread, strand, filament|Doctors recommend a diet high in fiber to support healthy digestion.
+filmmaker|noun|4|במאי סרטים; יוצר קולנוע|director, moviemaker|The documentary filmmaker spent two years living with a remote tribe.
+fin|noun|4|סנפיר|flipper, fin-like limb|A fish uses its tail fin to propel itself forward through the water.
+firewood|noun|4|עצי הסקה|fuel wood, kindling, logs|In many rural areas, women spend hours each day gathering firewood for cooking.
+flexibility|noun|3|גמישות|adaptability, pliability, versatility|Flexibility in working hours has been shown to improve employee satisfaction.
+flip|verb|3|להפוך; להעיף|turn over, toss, reverse|A single unexpected finding can flip the conclusions of an entire field of research.
+flipper|noun|5|סנפיר (של יונק ימי)|fin, paddle|The seal uses each front flipper to steer as it swims through the water.
+flour|noun|2|קמח|meal, powder|The invention of the mechanical mill made flour much cheaper to produce.
+fold|verb|3|לקפל|crease, bend, double over|Proteins must fold into precise shapes in order to function properly.
+footage|noun|3|צילומים; קטעי וידאו|film, recording, video|Rare footage of the ceremony was discovered in an old archive.
+forceful|adjective|4|נחרץ; תקיף; רב עוצמה|powerful, assertive, vigorous|The senator delivered a forceful speech against the proposed law.
+foreigner|noun|4|זר; נוכרי|outsider, alien, stranger|For centuries, a foreigner was not allowed to own land in the kingdom.
+fragment|noun|4|רסיס; שבר; קטע|piece, part, shard|Archaeologists found a fragment of pottery bearing an ancient inscription.
+generous|adjective|3|נדיב|charitable, giving, liberal|The museum was built thanks to a generous gift from a local merchant.
+glance|verb|4|להעיף מבט|glimpse, peek, look briefly|Most readers only glance at the headlines rather than reading the entire article.
+glimmer|verb|4|להבהב; לנצנץ|flicker, twinkle, shimmer|Distant stars glimmer faintly because their light is distorted by the atmosphere.
+grandmother|noun|1|סבתא|grandma, granny|Researchers suggest that the presence of a grandmother increased children's chances of survival in early societies.
+gray|adjective|1|אפור|grey, ashen, silver|Gray hair results from a gradual decline in pigment-producing cells.
+greatness|noun|4|גדולה; הדר|eminence, distinction, magnificence|Historians still debate what made the reign of the emperor a period of greatness.
+grimace|verb|5|לעוות פנים (מכאב או מגועל)|scowl, frown, wince|Infants grimace when they taste something bitter, suggesting the reaction is innate.
+grocery|noun|2|מכולת; מצרכים|food store, groceries, provisions|The local grocery store was the center of social life in the small town.
+groundbreaking|adjective|4|פורץ דרך; חלוצי|pioneering, innovative, revolutionary|Her groundbreaking research changed the way doctors treat heart disease.
+guesthouse|noun|5|בית הארחה|inn, lodge, hostel|Travelers along the trade route could rest at a guesthouse run by local families.
+gunpowder|noun|4|אבק שריפה|black powder, explosive|The invention of gunpowder in China eventually transformed warfare around the world.
+harvest|verb|3|לקצור; לאסוף יבול|gather, reap, collect|Farmers harvest the grapes in late summer when their sugar content is highest.
+haul|verb|4|לגרור; להוביל; למשוך|drag, pull, transport|Workers used ropes and wooden sledges to haul the massive stones to the building site.
+heedless|adjective|5|חסר זהירות; שאינו שם לב|careless, reckless, oblivious|Heedless of the warnings, the settlers built their homes on the riverbank.
+herald|verb|4|לבשר; להכריז על בואו|announce, signal, usher in|The invention of the steam engine would herald a new era of industrial production.
+herbal|adjective|4|צמחי; של צמחי מרפא|plant-based, botanical|Many people use herbal remedies, although their effectiveness is rarely tested scientifically.
+hike|verb|4|לטייל ברגל; להעלות (מחירים)|trek, walk, raise|The central bank decided to hike interest rates in order to slow inflation.
+hilarious|adjective|3|מצחיק מאוד|hysterical, very funny, comical|The audience found the play hilarious, though critics considered it shallow.
+historic|adjective|3|היסטורי (בעל חשיבות)|momentous, significant, landmark|The signing of the treaty was a historic moment for both nations.
+homeland|noun|4|מולדת|native land, motherland, fatherland|Millions of refugees dream of one day returning to their homeland.
+hub|noun|3|מרכז; צומת|center, focal point, core|The city became a hub of trade between Europe and Asia.
+humor|noun|3|הומור|wit, comedy, amusement|Psychologists believe that humor can help people cope with stress and anxiety.
+hungry|adjective|1|רעב|starving, famished, ravenous|Hungry children often struggle to concentrate in the classroom, which harms their academic progress.
+hybrid|noun|3|הכלאה; בן כלאיים; שילוב|cross, mixture, blend|The mule is a hybrid of a horse and a donkey and is usually unable to reproduce.
+hypnosis|noun|4|היפנוזה|trance, mesmerism|Some therapists use hypnosis to help patients overcome phobias and other persistent anxieties.
+hypothesize|verb|5|לשער; להעלות השערה|theorize, speculate, propose|Researchers hypothesize that the disease is caused by a combination of genetic and environmental factors.
+illicit|adjective|4|לא חוקי; אסור|illegal, unlawful, forbidden|The illicit trade in ivory has led to a sharp decline in elephant populations.
+imaginary|adjective|4|דמיוני|fictional, invented, unreal|Young children often create imaginary friends, which psychologists consider a normal stage of development.
+immoral|adjective|4|לא מוסרי|unethical, wrong, corrupt|Many philosophers argued that slavery was immoral long before it was abolished.
+immortal|adjective|4|בן אלמוות; נצחי|eternal, undying, everlasting|In ancient myths, the gods were immortal while humans were destined to die.
+impoverish|verb|5|לרושש; לדלדל|bankrupt, ruin, deplete|Repeated droughts threatened to impoverish farming communities across the region.
+incident|noun|3|תקרית; אירוע|event, occurrence, episode|The diplomatic incident caused relations between the two countries to deteriorate.
+indicator|noun|4|מדד; מחוון; סימן|sign, measure, signal|Infant mortality is often used as an indicator of a country's overall health.
+indoor|adjective|3|פנימי; בתוך מבנה|inside, interior, sheltered|Indoor air pollution can be as harmful to health as pollution outside.
+infiltration|noun|4|הסתננות; חלחול|penetration, seepage, intrusion|The infiltration of rainwater into the soil replenishes underground aquifers.
+inhospitable|adjective|5|לא מסביר פנים; קשה למחיה|hostile, harsh, unwelcoming|Few plants can survive in the inhospitable conditions of the polar desert.
+inimitable|adjective|5|שאין לחקותו; יחיד במינו|unique, matchless, incomparable|The poet wrote in an inimitable style that later writers tried in vain to copy.
+inscribe|verb|5|לחרות; לחקוק; לרשום|engrave, carve, write|Ancient kings would inscribe their military victories on stone monuments for all to see.
+inscription|noun|4|כתובת (חקוקה); הקדשה|engraving, carving, epigraph|The inscription on the tomb identified the person buried there as a wealthy merchant.
+insult|verb|4|להעליב|offend, affront, humiliate|The ambassador's remarks seemed to insult the host country and caused a diplomatic crisis.
+interrogate|verb|5|לחקור (חשוד)|question, examine, cross-examine|Police were not allowed to interrogate suspects without a lawyer present.
+interruption|noun|4|הפרעה; הפסקה|disruption, break, pause|Frequent interruption of sleep can seriously impair memory, mood, and concentration.
+intervention|noun|3|התערבות|involvement, interference, treatment|Early intervention can greatly improve outcomes for children with learning disabilities.
+intruder|noun|4|פולש; מסתנן|trespasser, invader, burglar|The guard dogs were trained to bark loudly to warn their owners of an intruder.
+invasive|adjective|4|פולשני; מתפשט|intrusive, spreading, aggressive|Invasive species can quickly take over an ecosystem and drive native species to extinction.
+ironic|adjective|4|אירוני|paradoxical, sarcastic, contradictory|It is ironic that the inventor of the safety device was killed in an accident.
+irrespective|adverb|4|בלי קשר ל-; ללא תלות ב-|regardless, notwithstanding, independently|The law applies to all citizens irrespective of their religion or ethnic origin.
+janitor|noun|4|שרת; אב בית|caretaker, custodian, cleaner|The school janitor was responsible for heating the building during the winter.
+jewel|noun|4|תכשיט; אבן חן|gem, precious stone, treasure|The ancient crown was decorated with a single enormous jewel from India.
+kernel|noun|4|גרעין; גלעין; עיקר|core, seed, essence|Historians suspect that there may be a kernel of truth in the old legend.
+knowledgeable|adjective|4|בקיא; מלומד|informed, learned, expert|Visitors were guided by a knowledgeable expert on medieval architecture.
+koala|noun|4|קואלה|marsupial, tree-dwelling mammal|The koala feeds almost exclusively on eucalyptus leaves, which provide little energy.
+landmass|noun|5|יבשה; גוש יבשתי|continent, land area|Scientists believe that the continents once formed a single landmass.
+lapse|verb|4|לפקוע; לשקוע (בחזרה); לחלוף|expire, decline, revert|If the fee is not paid, the patent will lapse and the invention will become public property.
+laziness|noun|4|עצלות|idleness, sloth, inactivity|Teachers once explained poor performance as laziness rather than a learning disability.
+legislative|adjective|3|מחוקק; חקיקתי|lawmaking, parliamentary, congressional|The legislative branch is responsible for passing laws and approving the national budget.
+lift|verb|3|להרים; לבטל (איסור)|raise, hoist, remove|The government decided to lift the ban on imports after the epidemic ended.
+lip|noun|2|שפה (בפה); שפה (של כלי)|edge, rim, brim|The shape of the upper lip is partly determined by genetic factors.
+lock|verb|2|לנעול|secure, fasten, bolt|Some economists warn that short-term thinking may lock countries into dependence on fossil fuels.
+lodge|verb|3|להגיש (תלונה); להתאכסן; להיתקע|file, submit, stay|Citizens may lodge a complaint with the ombudsman if they believe they were treated unfairly.
+lurk|verb|4|לארוב; להסתתר|hide, lie in wait, skulk|Predators often lurk in tall grass, waiting patiently for unsuspecting prey.
+mainland|noun|4|יבשה ראשית; היבשת|continent, mainland territory|The island remained isolated from the mainland until a bridge was built in the 1960s.
+mainstay|noun|4|עמוד תווך; משענת עיקרית|pillar, backbone, foundation|Agriculture remains the mainstay of the local economy despite recent industrial growth.
+majesty|noun|3|הוד; הוד מלכותו|grandeur, splendor, magnificence|Travelers have long been struck by the majesty of the snow-covered mountains.
+mammoth|adjective|4|עצום; ענקי|enormous, gigantic, massive|Mapping the human genome was a mammoth task that took more than a decade.
+manipulation|noun|4|מניפולציה; תמרון; הפעלה|influence, exploitation, handling|Critics accused the company of manipulation of public opinion through misleading advertisements.
+memorable|adjective|4|בלתי נשכח; ראוי לזכירה|unforgettable, notable, remarkable|Stories with vivid characters are more memorable than lists of abstract facts.
+memorize|verb|4|לשנן; ללמוד בעל פה|learn by heart, commit to memory, retain|Medieval students were expected to memorize long passages of classical texts.
+miraculous|adjective|4|ניסי; מופלא|extraordinary, amazing, supernatural|The patient's miraculous recovery puzzled the doctors who had treated him.
+mock|verb|4|ללעוג; לחקות בלעג|ridicule, tease, mimic|Satirists mock powerful figures in order to expose their hypocrisy.
+nationwide|adjective|3|ארצי; בכל רחבי המדינה|national, countrywide, widespread|A nationwide survey revealed that most citizens supported the reform.
+naval|adjective|3|ימי; של חיל הים|maritime, nautical, marine|Naval power allowed Britain to build and maintain a global empire.
+nervous|adjective|2|עצבני; לחוץ; של מערכת העצבים|anxious, tense, uneasy|The nervous system transmits signals between the brain and the rest of the body.
+nest|noun|2|קן|den, lair, burrow|The female bird builds a nest from twigs, grass, and mud.
+nestle|verb|5|להתרפק; להתמקם בנוחות|snuggle, settle, huddle|Small villages nestle in the valleys between the steep mountain ridges.
+neurological|adjective|4|נוירולוגי|neural, nervous-system related|Parkinson's disease is a neurological disorder that gradually affects movement and speech.
+nickname|verb|4|לכנות; להעניק כינוי|dub, call, label|Journalists began to nickname the region the Silicon Valley of Europe.
+northwestern|adjective|4|צפון-מערבי|north-west, northwest|The northwestern coast of the country receives heavy rainfall throughout the year.
+obedience|noun|4|ציות; צייתנות|compliance, submission, conformity|The famous experiment examined ordinary people's obedience to authority figures.
+obituary|noun|4|הספד (בעיתון); מודעת אבל|death notice, eulogy, memorial|His obituary described him as one of the greatest scientists of his generation.
+observer|noun|4|צופה; משקיף|witness, onlooker, spectator|To an outside observer, the ritual might seem strange, but it has deep meaning for the community.
+odd|adjective|2|מוזר; אי-זוגי|strange, unusual, peculiar|Researchers noticed an odd pattern in the data that they could not explain.
+oddly|adverb|4|באופן מוזר|strangely, curiously, peculiarly|Oddly, the patients who received the placebo improved more than those given the drug.
+odyssey|noun|4|אודיסאה; מסע ארוך ומפרך|journey, voyage, quest|The refugees' odyssey across the continent lasted nearly two years.
+offense|noun|3|עבירה; עלבון; התקפה|crime, violation, insult|Stealing bread was once a serious offense punishable by death.
+omniscient|adjective|5|יודע כל|all-knowing, all-seeing, wise|The novel is narrated by an omniscient voice that reveals the thoughts of every character.
+oppressive|adjective|4|מדכא; מעיק; מחניק|tyrannical, harsh, stifling|The oppressive regime imprisoned anyone who openly criticized the government or its leaders.
+opt|verb|4|לבחור; להעדיף|choose, select, decide|Many young couples opt to delay having children until they are financially secure.
+orient|verb|4|לכוון; להתמצא|direct, align, position|Migrating birds use the earth's magnetic field to orient themselves during long journeys.
+ornament|verb|4|לקשט; לעטר|decorate, adorn, embellish|Wealthy families would ornament their homes with imported silk and porcelain.
+outgo|noun|5|הוצאה; תשלום יוצא|expenditure, outlay, expense|When the monthly outgo exceeded income, the family was forced to borrow money.
+outline|verb|4|לשרטט קווים כלליים; לתאר בקצרה|summarize, sketch, describe|The government report outlines several practical strategies for reducing traffic in major cities.
+outnumber|verb|5|לעלות במספרם על|exceed, surpass, outweigh|In some developed countries, the elderly now outnumber children for the first time in history.
+outpost|noun|4|מוצב; מאחז|settlement, station, base|The fort was a remote outpost on the edge of the empire.
+overnight|adverb|3|במשך הלילה; בן לילה|suddenly, instantly, during the night|The company did not become successful overnight but grew slowly over many years.
+overrule|verb|5|לבטל (החלטה); לדחות|overturn, reject, override|The higher court can overrule decisions made by local judges.
+oversight|noun|4|פיקוח; השמטה (בטעות)|supervision, monitoring, omission|Critics argued that the banks needed stronger government oversight after the financial crisis.
+painstaking|adjective|5|קפדני; מדוקדק|meticulous, thorough, careful|The restoration of the painting required painstaking work over several years.
+pan|noun|3|מחבת; סיר; כף מאזניים|pot, skillet, dish|Gold miners used a shallow pan to separate gold from river gravel.
+parcel|noun|4|חבילה; חלקת אדמה|package, plot, packet|Each family received a small parcel of land to cultivate.
+pardon|verb|4|לחון; לסלוח|forgive, excuse, release|The president has the power to pardon people convicted of federal crimes.
+parsley|noun|4|פטרוזיליה|herb, garnish|Parsley was used in ancient Greece as a decoration rather than as food.
+participation|noun|3|השתתפות|involvement, engagement, contribution|Voter participation tends to be considerably lower among young people than among older citizens.
+pave|verb|4|לסלול; לרצף|surface, cover, prepare the way|These early experiments helped to pave the way for the development of antibiotics.
+pavement|noun|4|מדרכה; ריצוף|sidewalk, paving, road surface|Dark pavement absorbs heat and makes cities warmer than the surrounding countryside.
+peregrine|noun|5|בז נודד|falcon, bird of prey|The peregrine is considered the fastest animal on earth when diving for prey.
+perish|verb|4|לגווע; לאבד; למות|die, expire, vanish|Thousands of sailors would perish at sea before reliable navigation tools were invented.
+pharmacist|noun|4|רוקח|chemist, druggist|The pharmacist must check that a new prescription will not interact with other medications.
+philanthropist|noun|4|נדבן; פילנתרופ|benefactor, donor, patron|The library was funded by a wealthy philanthropist who believed in free education.
+piano|noun|1|פסנתר|keyboard instrument|Children who learn to play the piano may develop better motor coordination.
+pillar|noun|4|עמוד; עמוד תווך|column, support, mainstay|Freedom of the press is considered a pillar of democracy.
+plaque|noun|4|לוח זיכרון; רובד (בעורקים או בשיניים)|tablet, plate, deposit|A buildup of plaque in the arteries increases the risk of heart attack.
+playful|adjective|4|שובב; משחקי|frisky, lively, fun-loving|Playful behavior in young animals helps them develop skills needed for survival.
+plow|verb|4|לחרוש|till, cultivate, furrow|Farmers used oxen to plow their fields before tractors became common.
+pole|noun|3|קוטב; מוט|rod, post, extremity|The explorers raced to be the first to reach the South Pole.
+popularize|verb|5|להפוך לפופולרי; להנגיש לציבור|promote, spread, simplify|Several authors tried to popularize scientific ideas for a general audience.
+portfolio|noun|3|תיק (השקעות; עבודות); תיק משרד|collection, dossier, holdings|Financial advisors recommend a diverse portfolio to reduce investment risk.
+portrayal|noun|4|תיאור; גילום; הצגה|depiction, representation, characterization|The film's portrayal of the war was criticized as historically inaccurate.
+posit|verb|5|להניח; לטעון כהנחת יסוד|propose, suggest, postulate|Some physicists posit the existence of many parallel universes that we can never observe.
+precision|noun|3|דיוק|accuracy, exactness, rigor|Modern atomic clocks measure time with astonishing precision, losing less than a second in millions of years.
+predictable|adjective|4|צפוי; ניתן לחיזוי|foreseeable, expected, anticipated|The tides follow a predictable pattern determined by the moon.
+preservation|noun|3|שימור; שמירה|conservation, protection, maintenance|The preservation of historic buildings often conflicts with the need for new housing.
+pretend|verb|3|להעמיד פנים; להתחזות|feign, fake, simulate|Children pretend to be adults as a way of exploring social roles.
+problematic|adjective|4|בעייתי|difficult, troublesome, questionable|The use of a small sample made the study's conclusions problematic.
+producer|noun|3|יצרן; מפיק|manufacturer, maker, creator|Brazil has long been the world's largest producer of coffee, exporting it to every continent.
+prohibitive|adjective|5|גבוה מדי (מחיר); אוסר; מונע|excessive, exorbitant, restrictive|The prohibitive cost of the treatment made it unavailable to most patients.
+prolific|adjective|4|פורה; יצרני|productive, fertile, abundant|The prolific author published more than seventy novels during her lifetime.
+promotional|adjective|4|קידומי; פרסומי|advertising, publicity, marketing|The company spent millions on a promotional campaign for its new product.
+proposition|noun|4|הצעה; טענה; הנחה|proposal, statement, claim|The philosopher argued that the proposition could be neither proven nor disproven.
+protagonist|noun|4|גיבור (של סיפור); דמות ראשית|hero, main character, leading figure|The protagonist of the novel is a young woman struggling against social conventions.
+protective|adjective|3|מגן; מגונן|defensive, shielding, caring|Workers in the laboratory must wear protective clothing at all times.
+protrude|verb|5|לבלוט; לזדקר|stick out, project, jut|Some rocks protrude from the sea only at low tide.
+pseudonym|noun|4|שם עט; כינוי בדוי|pen name, alias, assumed name|Many female writers in the nineteenth century published under a male pseudonym.
+pyramid|noun|4|פירמידה|monument, triangular structure|The Great Pyramid was the tallest structure built by humans for nearly four thousand years.
+quantum|noun|3|קוונט; כמות (בפיזיקה)|quantity, unit, amount|Quantum theory describes the behavior of particles at the smallest scales.
+quit|verb|2|לעזוב; להפסיק|leave, stop, give up|Smokers who quit before the age of forty greatly reduce their risk of disease.
+rage|noun|3|זעם; חמה|fury, anger, wrath|Public rage over rising food prices led to riots in several cities.
+raid|verb|3|לפשוט; לבצע פשיטה|attack, invade, storm|Vikings would raid coastal monasteries in search of gold and silver.
+recline|verb|5|להישען לאחור; לשכב|lean back, lie down, rest|Ancient Romans would recline on couches while eating their meals.
+recollect|verb|5|להיזכר|remember, recall, reminisce|Older witnesses often struggle to recollect the exact details of events from their youth.
+recollection|noun|4|זיכרון; היזכרות|memory, remembrance, recall|Her recollection of the events differed from that of other witnesses.
+rehearse|verb|5|לעשות חזרות; לתרגל|practice, prepare, run through|Actors rehearse for weeks before the opening night of a play.
+reinstate|verb|4|להחזיר לתפקיד; להשיב על כנו|restore, return, reestablish|The court ordered the company to reinstate the workers it had dismissed.
+rejection|noun|4|דחייה|refusal, denial, dismissal|Fear of rejection prevents many people from expressing their opinions.
+relation|noun|3|יחס; קשר; קרוב משפחה|connection, relationship, link|Researchers examined the relation between hours of sleep and academic achievement among teenagers.
+relief|noun|3|הקלה; סיוע; תבליט|aid, comfort, assistance|International organizations sent relief to the victims of the earthquake.
+renovation|noun|4|שיפוץ; חידוש|restoration, refurbishment, repair|The renovation of the old theater took more than five years.
+reopen|verb|4|לפתוח מחדש|resume, restart, relaunch|The discovery of new evidence led police to reopen the investigation.
+reproductive|adjective|4|רבייתי; של מערכת הרבייה|procreative, generative|The study examined how pollution affects the reproductive success of fish.
+restitution|noun|4|השבה; פיצוי|compensation, reparation, restoration|The government agreed to pay restitution to families whose property had been seized.
+retroactive|adjective|5|רטרואקטיבי; למפרע|retrospective, backdated|The new law was made retroactive, applying to contracts signed the previous year.
+revile|verb|5|לגדף; להשמיץ|denounce, condemn, vilify|Critics who once used to revile the painter later praised him as a genius.
+richness|noun|4|עושר; שפע; גיוון|abundance, wealth, diversity|The richness of the rainforest's biodiversity is unmatched anywhere else on earth.
+riddle|verb|4|לנקב; למלא (riddled with)|pierce, perforate, fill|Scholars found the old translation to be riddled with errors.
+rift|noun|4|קרע; פער; בקע|split, division, gap|The dispute created a deep rift between the two branches of the church.
+rightful|adjective|4|חוקי; צודק; לגיטימי|legitimate, lawful, proper|The museum returned the stolen paintings to their rightful owners.
+rod|noun|3|מוט; מקל|bar, stick, pole|Rod cells in the eye allow us to see in dim light.
+roof|noun|2|גג|cover, top, canopy|Installing solar panels on the roof can significantly reduce household energy costs.
+runner|noun|3|רץ|athlete, racer, jogger|A long-distance runner relies mainly on slow-twitch muscle fibers that resist fatigue.
+sake|noun|3|למען; לשם (for the sake of)|benefit, purpose, interest|Some scientists pursue knowledge for its own sake, without any practical goal.
+seeker|noun|4|מבקש; מחפש|searcher, pursuer, hunter|Every asylum seeker must prove that he faces persecution in his home country.
+separation|noun|3|הפרדה; פרידה|division, detachment, parting|The separation of powers prevents any single branch of government from becoming too powerful.
+sew|verb|4|לתפור|stitch, tack, embroider|Women in the village would sew clothing for the entire family by hand.
+shatter|verb|4|לנפץ; להתנפץ|smash, break, destroy|The discovery would shatter long-held assumptions about the origins of agriculture.
+sheep|noun|2|כבש; כבשים|lamb, ewe, ram|Sheep were among the first animals to be domesticated by humans.
+shelf|noun|2|מדף|ledge, rack, shelving|The continental shelf is a shallow area of seabed surrounding the continents.
+shell|noun|2|קליפה; קונכייה; פגז|casing, husk, exterior|The turtle's hard shell protects it from most predators, though not from human hunters.
+shield|noun|3|מגן; מחסה|protection, guard, defense|The earth's magnetic field acts as a shield against harmful solar radiation.
+showcase|noun|4|חלון ראווה; במה להצגה|display, exhibition, platform|The world's fair served as a showcase for the latest technological inventions.
+shrill|adjective|5|צווחני; צורמני; חד|piercing, high-pitched, strident|The shrill cry of the bird warns others of approaching danger.
+shuffle|verb|4|לגרור רגליים; לערבב (קלפים); לסדר מחדש|shamble, mix, reorganize|The prime minister decided to shuffle his cabinet after the election defeat.
+sibling|noun|4|אח או אחות|brother, sister|The birth of a younger sibling can change a child's behavior significantly.
+signature|noun|3|חתימה|autograph, signing, mark|Each petition required the signature of at least one thousand citizens.
+silence|noun|2|שתיקה; שקט|quiet, stillness, hush|The government's silence on the issue angered many voters and weakened public trust.
+sink|verb|2|לשקוע; לטבוע|submerge, descend, fall|Heavy objects sink because they are denser than the water around them.
+skull|noun|3|גולגולת|cranium, head|The size of the fossil skull suggests that the species had a relatively large brain.
+somehow|adverb|3|איכשהו; בדרך כלשהי|in some way, by some means, someway|The ancient builders somehow moved huge stones without the help of modern machines.
+sore|adjective|4|כואב; רגיש|painful, aching, tender|Many people wake up with sore muscles after their first day of intense exercise.
+souvenir|noun|3|מזכרת|memento, keepsake, token|Tourists often buy a souvenir to remember the places they have visited.
+specialize|verb|4|להתמחות|focus, concentrate, major|Some doctors specialize in rare diseases that affect only young children and infants.
+splendid|adjective|4|נהדר; מפואר|magnificent, superb, grand|The royal palace was decorated with splendid paintings and tapestries imported from Italy.
+stair|noun|4|מדרגה|step, staircase|The ancient tower contained a narrow stone stair that spiraled to the top.
+stalk|verb|4|לעקוב בהתגנבות; לארוב (לטרף)|track, hunt, pursue|Lions stalk their prey silently before launching a sudden attack.
+standstill|noun|4|קיפאון; עצירה מוחלטת|halt, stop, deadlock|The heavy snowfall brought traffic in the capital to a standstill.
+statesman|noun|4|מדינאי|politician, leader, diplomat|He was remembered as a wise statesman who guided his country through difficult times.
+stature|noun|4|קומה; מעמד; יוקרה|height, status, reputation|Her stature as a scientist grew after she won the international prize.
+sting|verb|4|לעקוץ|prick, bite, hurt|Bees sting only when they feel that the hive is threatened.
+storey|noun|4|קומה (בבניין)|floor, level|The building was the first ten-storey structure in the city.
+streak|noun|3|פס; רצף; נטייה|stripe, run, tendency|The team's winning streak finally ended after twelve consecutive victories in the national league.
+stun|verb|4|להמם; להדהים|astonish, shock, daze|The results of the election were expected to stun political analysts.
+successive|adjective|4|רצוף; עוקב|consecutive, sequential, following|Successive governments have failed to solve the housing crisis despite repeated promises.
+supermarket|noun|2|סופרמרקט; מרכול|grocery store, market|The rise of the supermarket changed the way families shopped for food.
+supporter|noun|3|תומך|advocate, backer, champion|He was a strong supporter of free universal education for both boys and girls.
+swallow|verb|4|לבלוע|gulp, consume, ingest|Some snakes can swallow prey much larger than their own heads.
+swear|verb|3|להישבע; לקלל|vow, pledge, curse|New citizens must swear loyalty to the state during a formal ceremony.
+sword|noun|3|חרב|blade, saber|The samurai sword was considered both a weapon and a work of art.
+thickness|noun|4|עובי|width, depth, density|Scientists measured the thickness of the ice to estimate how quickly it was melting.
+thinker|noun|4|הוגה; חושב|philosopher, intellectual, scholar|Aristotle was perhaps the most influential thinker of the ancient world.
+throne|noun|3|כס מלכות|seat of power, crown, sovereignty|The young prince inherited the throne after his father's sudden death.
+tight|adjective|3|הדוק; צמוד; מחמיר|firm, close, strict|The government maintained tight control over the press during the war.
+tinker|verb|4|לשפץ; להתעסק (בניסוי וטעייה)|fiddle, tamper, adjust|Many early inventors liked to tinker with machines in their own workshops.
+tip|noun|2|קצה; עצה; טיפ|end, hint, gratuity|The southern tip of the continent is known for its violent storms.
+tireless|adjective|4|בלתי נלאה|untiring, indefatigable, energetic|She was a tireless advocate for the rights of refugees.
+toll|noun|3|אגרה; מחיר (בנפש); מספר נפגעים|fee, cost, casualties|The death toll from the epidemic rose sharply during the winter months.
+tone|noun|3|טון; נימה; גוון|pitch, manner, mood|The tone of the letter suggested that the author was deeply disappointed.
+trader|noun|4|סוחר|merchant, dealer, businessperson|Each trader along the Silk Road carried goods only part of the way.
+trail|verb|3|לפגר; לגרור; להתחקות|lag, follow, drag|Girls once trailed boys in mathematics scores, but the gap has largely disappeared.
+trance|noun|4|טראנס; מצב של ניתוק|daze, stupor, hypnotic state|During the ritual, the shaman entered a trance in order to communicate with spirits.
+transaction|noun|3|עסקה; פעולה (כספית)|deal, exchange, transfer|Each financial transaction is recorded permanently in a public digital ledger.
+transcribe|verb|5|לתעתק; להעתיק (בכתב)|record, write out, copy|Researchers had to transcribe hundreds of hours of recorded interviews.
+transmitter|noun|4|משדר|broadcaster, sender, emitter|The scientists attached a small radio transmitter to each bird to track its migration.
+treacherous|adjective|4|בוגדני; מסוכן; חתרני|dangerous, hazardous, disloyal|The mountain pass was treacherous in winter, and many travelers died there.
+tribal|adjective|3|שבטי|clan, ethnic, communal|Tribal elders traditionally resolved disputes within the community through discussion and compromise.
+trunk|noun|3|גזע; חדק; תא מטען|stem, proboscis, chest|An elephant uses its trunk to drink, smell, and lift heavy objects.
+tuberculosis|noun|4|שחפת|TB, consumption|Tuberculosis was one of the leading causes of death in nineteenth-century cities.
+twig|noun|4|זרד; ענף קטן|stick, sprig, branch|Some chimpanzees use a twig as a tool to extract termites from their nests.
+twist|verb|3|לסובב; לעקם; לעוות|turn, bend, distort|Critics accused the politician of trying to twist the facts to suit his argument.
+unclear|adjective|4|לא ברור|uncertain, ambiguous, vague|It remains unclear why some people develop the disease while others do not.
+underneath|adverb|3|מתחת; מלמטה|below, beneath, under|Archaeologists found the remains of older buildings lying underneath the medieval city.
+undeveloped|adjective|4|לא מפותח|underdeveloped, primitive, unbuilt|Large areas of the island remain undeveloped and covered by forest.
+unfair|adjective|2|לא הוגן|unjust, biased, inequitable|Many workers considered the new tax system unfair to the poor.
+unfavorable|adjective|4|שלילי; לא נוח|adverse, negative, disadvantageous|Unfavorable weather conditions delayed the launch of the satellite by several weeks.
+unicorn|noun|4|חד-קרן|mythical creature, legendary beast|The unicorn appears in medieval art as a symbol of purity.
+uninhabited|adjective|4|לא מיושב; שומם|deserted, empty, unpopulated|The island remained uninhabited until sailors arrived in the sixteenth century.
+unlock|verb|4|לפתוח (מנעול); לפענח|open, release, reveal|Scientists hope that the new technique will unlock the secrets of the human brain.
+unmatched|adjective|4|שאין כמותו; ללא תחרות|unrivaled, unequaled, incomparable|The empire enjoyed military power unmatched by any of its neighbors.
+unrelated|adjective|4|לא קשור; לא קרוב (משפחה)|unconnected, irrelevant, independent|The two diseases were once thought to be unrelated, but they share a common cause.
+unworthy|adjective|4|לא ראוי|undeserving, unfit, inadequate|The critics dismissed the novel as unworthy of serious attention.
+usefulness|noun|4|תועלת; שימושיות|utility, value, practicality|The usefulness of the new drug is limited by its serious side effects.
+venue|noun|3|מקום (אירוע); זירה|location, site, place|The ancient amphitheater was used as a venue for concerts and political meetings.
+violin|noun|2|כינור|fiddle, string instrument|The finest violin makers of the seventeenth century worked in a small Italian town.
+walrus|noun|5|ניבתן; סוס ים|marine mammal, pinniped|The walrus uses its long tusks to pull itself out of the water onto the ice.
+wardrobe|noun|4|ארון בגדים; מלתחה|closet, clothing, attire|The queen's wardrobe included hundreds of dresses made from imported silk.
+wheel|noun|2|גלגל|disk, ring, circle|The invention of the wheel revolutionized transportation in ancient societies.
+whistle|verb|4|לשרוק|pipe, hoot, signal|Some communities use a language in which people whistle to communicate across valleys.
+widen|verb|4|להרחיב; להתרחב|broaden, expand, enlarge|The gap between rich and poor continued to widen throughout the decade.
+wit|noun|4|שנינות; חוכמה|humor, cleverness, intelligence|The author was admired for her sharp wit and keen observations of society.
+worthless|adjective|4|חסר ערך|valueless, useless, insignificant|During the economic crisis, the national currency became almost worthless within a few months.
+wreck|verb|4|להרוס; לנפץ|destroy, ruin, devastate|A single severe storm can wreck years of careful agricultural work.
+wrist|noun|2|פרק כף היד; שורש כף היד|carpus, joint|Repetitive typing can cause painful inflammation in the wrist and the fingers.
+diffraction|noun|4|עקיפה (של גלים)|bending, scattering, spreading|The diffraction of light as it passes through a narrow slit produces a pattern of bright and dark bands.
+automate|verb|4|למכן; להפוך לאוטומטי|mechanize, computerize, robotize|Many factories automate repetitive tasks in order to reduce labor costs.
+trigonometric|adjective|5|טריגונומטרי|angular, mathematical|Ancient astronomers used trigonometric calculations to predict the positions of the planets.
+contestant|noun|4|מתחרה|competitor, participant, candidate|Each contestant was given the same amount of time to solve the puzzle.
+suction|noun|4|יניקה; שאיבה|vacuum, pull, sucking|Octopuses use suction to grip rocks and capture their prey.
+biodegradable|adjective|5|מתכלה; מתפרק ביולוגית|decomposable, compostable, eco-friendly|Researchers are developing biodegradable plastics that break down within months.
+degeneration|noun|4|ניוון; התנוונות; הידרדרות|deterioration, decline, decay|The degeneration of nerve cells is a key feature of Alzheimer's disease.
+denomination|noun|4|זרם דתי; ערך נקוב (של מטבע)|sect, value, category|Coins of every denomination were minted with the emperor's portrait.
+electromagnetic|adjective|4|אלקטרומגנטי|electric-magnetic, radiative|Visible light is only a small part of the electromagnetic spectrum.
+environmentalist|noun|5|פעיל סביבה|conservationist, ecologist, green activist|The environmentalist warned that the new dam would destroy the river's ecosystem.
+inaugural|adjective|4|ראשון; פותח; של השבעה|first, opening, initial|In his inaugural address, the president promised to unite the divided nation.
+infrared|adjective|4|אינפרא-אדום|thermal, heat-detecting|Infrared cameras allow researchers to observe nocturnal animals without disturbing them at night.
+instantaneous|adjective|4|מיידי; רגעי|immediate, instant, sudden|The telegraph made almost instantaneous communication across continents possible for the first time.
+meteorologist|noun|5|מטאורולוג; חזאי|weather forecaster, climatologist|The meteorologist predicted that the storm would reach the coast within two days.
+remembrance|noun|4|זיכרון; הנצחה|commemoration, memory, memorial|A ceremony of remembrance is held every year for the victims of the war.
+unprofitable|adjective|5|לא רווחי|loss-making, uneconomic, unproductive|The railway line was closed because it had become unprofitable.
+narcotic|adjective|4|נרקוטי; משכר; מרדים|drug-related, sedative, soporific|Opium has been used for its narcotic effects for thousands of years.
+piezoelectric|adjective|5|פיאזואלקטרי|pressure-electric, electromechanical|Piezoelectric materials generate an electric charge when they are squeezed or bent.
+precipitation|noun|4|משקעים; שיקוע (כימי)|rainfall, snowfall, rain|Annual precipitation in the desert is often less than fifty millimeters.
+undersea|adjective|5|תת-ימי|underwater, submarine, subsea|The first undersea telegraph cable connected Europe and North America in 1858.
+autoimmune|adjective|4|אוטואימוני|self-immune, immune-mediated|In an autoimmune disease, the body's defenses attack its own healthy tissues.
+colonialism|noun|4|קולוניאליזם|imperialism, colonization, domination|Many historians link current economic inequality to the legacy of colonialism.
+extraterrestrial|adjective|4|חוצני; מחוץ לכדור הארץ|alien, otherworldly, cosmic|Astronomers continue to search the distant universe for signs of extraterrestrial life.
+federalism|noun|5|פדרליזם|decentralization, federal system|Federalism divides power between the national government and the individual states.
+individualism|noun|4|אינדיבידואליזם|independence, self-reliance, autonomy|Western cultures tend to emphasize individualism, while many Asian cultures stress the group.
+nanotechnology|noun|4|ננוטכנולוגיה|molecular engineering, nanoscience|Nanotechnology may allow doctors to deliver drugs directly to cancer cells.
+navigational|adjective|5|ניווטי; של ניווט|nautical, directional|The compass was one of the most important navigational tools of the medieval period.
+octagonal|adjective|5|מתומן|eight-sided, eight-angled|The medieval church was built on an unusual octagonal plan that symbolized spiritual renewal.
+prognosis|noun|4|פרוגנוזה; תחזית (מחלה)|forecast, outlook, prediction|Early diagnosis greatly improves the prognosis for patients with cancer.
+psychopathic|adjective|5|פסיכופתי|antisocial, sociopathic, disturbed|Researchers studied patterns of brain activity in individuals with strong psychopathic traits.
+reconciliation|noun|4|פיוס; השלמה|reunion, peacemaking, resolution|After the civil war, the government established a commission to promote national reconciliation.
+audacity|noun|4|חוצפה; תעוזה|boldness, daring, nerve|The general's audacity surprised the enemy and won him an unexpected victory.
+brainwash|verb|5|לשטוף מוח|indoctrinate, condition, manipulate|Totalitarian regimes try to brainwash citizens through constant propaganda and strict censorship.
+carbohydrate|noun|4|פחמימה|sugar, starch|Rice is a carbohydrate that provides energy to billions of people.
+charismatic|adjective|4|כריזמטי|magnetic, charming, inspiring|The charismatic leader attracted thousands of followers to his movement.
+chronological|adjective|4|כרונולוגי|sequential, consecutive, ordered|The exhibition presents the artist's works in chronological order, from early sketches to late masterpieces.
+coexistence|noun|5|דו-קיום|harmony, cohabitation, tolerance|The treaty was meant to ensure peaceful coexistence between the two nations.
+colonize|verb|5|ליישב; להפוך למושבה|settle, occupy, populate|Plants were the first organisms to colonize the land, followed by insects.
+comparative|adjective|4|השוואתי; יחסי|relative, comparable, analogous|Comparative studies of different cultures reveal both similarities and differences in child rearing.
+crumble|verb|4|להתפורר; לקרוס|disintegrate, collapse, decay|Ancient monuments begin to crumble when exposed to acid rain.
+decrypt|verb|5|לפענח (צופן)|decode, decipher, unscramble|Mathematicians worked secretly to decrypt enemy messages during the war.
+directive|noun|4|הנחיה; הוראה|instruction, order, command|The ministry issued a directive requiring all schools to teach computer science.
+disparage|verb|5|לזלזל; להמעיט בערך|belittle, criticize, denigrate|It is common for rival scholars to disparage each other's theories.
+disposable|adjective|4|חד-פעמי; פנוי (הכנסה)|throwaway, single-use, available|Disposable plastic products are a major source of ocean pollution.
+disunity|noun|5|פילוג; חוסר אחדות|division, discord, disagreement|Political disunity weakened the kingdom and made it vulnerable to invasion.
+elongate|verb|5|להאריך; להתארך|lengthen, extend, stretch|The cells elongate rapidly as the plant grows toward the light.
+enslavement|noun|5|שעבוד; עבדות|slavery, bondage, subjugation|The enslavement of millions of Africans is one of the darkest chapters in history.
+evocation|noun|5|העלאה (בזיכרון); הנכחה; תיאור מעורר|suggestion, depiction, summoning|The novel is a powerful evocation of life in a small village before the war.
+federalist|noun|4|פדרליסט; תומך בפדרליזם|supporter of federation, centralist|Each federalist argued that a strong central government was necessary to unite the states.
+ferment|verb|5|לתסוס; להתסיס|brew, sour, leaven|Early humans learned to ferment fruit and grain to produce alcoholic drinks.
+gastronomic|adjective|5|קולינרי; גסטרונומי|culinary, dietary, epicurean|The city is famous for its gastronomic traditions, which attract food lovers from around the world.
+glamorous|adjective|4|זוהר; מרהיב|glittering, alluring, dazzling|Despite its glamorous image, the film industry often involves long hours and low pay.
+glutamate|noun|5|גלוטמט|amino acid, neurotransmitter|Glutamate is the most common chemical messenger in the human brain.
+grandparent|noun|2|סב או סבתא|grandfather, grandmother|Children who live with a grandparent often benefit from additional emotional support.
+harmonic|adjective|4|הרמוני|harmonious, melodic, resonant|The harmonic structure of the music was based on ancient Greek theory.
+humorous|adjective|4|הומוריסטי; מבדח|funny, witty, amusing|The author used humorous anecdotes to make complex scientific ideas accessible.
+imprecise|adjective|5|לא מדויק|inexact, vague, approximate|Early maps were imprecise and often exaggerated the size of familiar regions.
+malnourished|adjective|5|סובל מתת-תזונה|underfed, starving, undernourished|Malnourished children are far more vulnerable to infectious diseases such as measles and malaria.
+marital|adjective|4|של נישואין; זוגי|marriage, conjugal, matrimonial|The study examined how marital status affects life expectancy among men and women.

@@ -1,0 +1,2968 @@
+{
+  "grammar": [
+    {
+      "id": "g2001",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 3,
+      "prompt": "The results of the survey ______ until all the data have been checked.",
+      "options": [
+        "will not be published",
+        "are not publishing",
+        "will not publish",
+        "have not been publishing"
+      ],
+      "answer": 0,
+      "explanation": "התשובה הנכונה: (1). נדרש סביל (passive): התוצאות אינן מפרסמות את עצמן – מישהו מפרסם אותן, ולכן be + V3: will not be published. פירוש המשפט: \"תוצאות הסקר לא יפורסמו עד שכל הנתונים ייבדקו.\" (3), (4) ו-(2) הן צורות פעילות, שמשמעותן שהתוצאות עצמן מפרסמות משהו – חסר היגיון, ונוסף על כך הפועל publish דורש כאן מושא שאינו קיים.",
+      "terms": [
+        "passive"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2002",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 4,
+      "prompt": "Many of the manuscripts are so fragile that they ______ only by trained staff wearing gloves.",
+      "options": [
+        "may be handling",
+        "may handle",
+        "may have handled",
+        "may be handled"
+      ],
+      "answer": 3,
+      "explanation": "התשובה הנכונה: (4). מודאל + סביל: modal + be + V3. כתבי היד הם מושא הפעולה, ו-by מציין את מבצעי הפעולה (הצוות). פירוש: \"רבים מכתבי היד שבריריים כל כך שמותר לטפל בהם רק בידי צוות מיומן העוטה כפפות.\" (2) ו-(1) פעילות – כתבי היד \"מטפלים\" במשהו; (3) פעילה ומתייחסת לעבר, ואינה מתאימה ל-by ולהקשר הכללי בהווה.",
+      "terms": [
+        "modal passive"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2003",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 4,
+      "prompt": "By the end of the decade, most of the old railway lines ______ with modern electric tracks.",
+      "options": [
+        "have been replacing",
+        "will have been replaced",
+        "will be replacing",
+        "will have replaced"
+      ],
+      "answer": 1,
+      "explanation": "התשובה הנכונה: (2). By the end of + זמן עתידי מחייב Future Perfect, והקווים הם מושא הפעולה – לכן סביל מושלם: will have been + V3. פירוש: \"עד סוף העשור רוב קווי הרכבת הישנים יוחלפו במסילות חשמליות מודרניות.\" (4) פעילה – הקווים \"יחליפו\" משהו; (3) פעילה ואינה מבטאת השלמה עד נקודת זמן; (1) בהווה מושלם ופעילה – אינה מתאימה לנקודת זמן בעתיד.",
+      "terms": [
+        "perfect passive",
+        "future perfect"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2004",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 5,
+      "prompt": "The new vaccine is believed ______ far fewer side effects than the one it replaced.",
+      "options": [
+        "having",
+        "that it has",
+        "to have",
+        "to be had"
+      ],
+      "answer": 2,
+      "explanation": "התשובה הנכונה: (3). מבנה סביל של פעלי דיווח: subject + is believed + to + V (\"מאמינים ש...\"). פירוש: \"מאמינים שלחיסון החדש יש הרבה פחות תופעות לוואי מאשר לזה שהוא החליף.\" (1): אחרי is believed לא בא gerund; (2): פסוקית that אפשרית רק במבנה It is believed that…, ולא אחרי נושא מלא; (4): to be had הוא סביל – תופעות הלוואי אינן \"מוחזקות\" בידי החיסון, וזה חסר משמעות.",
+      "terms": [
+        "passive",
+        "reporting verbs"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2005",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 2,
+      "prompt": "The bridge, which ______ in 1932, is still used by thousands of commuters every day.",
+      "options": [
+        "built",
+        "was building",
+        "was built",
+        "has built"
+      ],
+      "answer": 2,
+      "explanation": "התשובה הנכונה: (3). הגשר הוא מושא הבנייה, ולכן נדרש סביל בעבר פשוט (שנה מוגדרת – 1932): was built. פירוש: \"הגשר, שנבנה ב-1932, משמש עדיין אלפי נוסעים מדי יום.\" (1), (4) ו-(2) פעילות – הגשר \"בנה\" משהו, וזה חסר היגיון; בנוסף (4) (Present Perfect) אינה מתאימה לשנה מוגדרת בעבר.",
+      "terms": [
+        "passive"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2006",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 4,
+      "prompt": "If the committee ______ the proposal last year, the project would already be finished.",
+      "options": [
+        "approved",
+        "has approved",
+        "would approve",
+        "had approved"
+      ],
+      "answer": 3,
+      "explanation": "התשובה הנכונה: (4). תנאי מעורב (mixed conditional): תנאי שלא התקיים בעבר (last year ← had + V3) ותוצאה בהווה (would already be). פירוש: \"אילו הוועדה הייתה מאשרת את ההצעה בשנה שעברה, הפרויקט כבר היה גמור.\" (1) (Past Simple) מתאימה לתנאי דמיוני בהווה ולא לתנאי שמתייחס לשנה שעברה; (3): אין would בחלק של if; (2): Present Perfect אינו משמש בתנאי לא-ממשי ואינו מתיישב עם last year.",
+      "terms": [
+        "mixed conditional"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2007",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 4,
+      "prompt": "______ the warning signs earlier, they could have prevented the collapse of the bridge.",
+      "options": [
+        "If the engineers noticed",
+        "Had the engineers noticed",
+        "Did the engineers notice",
+        "Have the engineers noticed"
+      ],
+      "answer": 1,
+      "explanation": "התשובה הנכונה: (2). תנאי שלישי בהיפוך (inversion): Had + subject + V3 במקום If + subject + had + V3. התוצאה could have prevented מעידה על עבר לא-ממשי. פירוש: \"אילו המהנדסים היו מבחינים בסימני האזהרה מוקדם יותר, הם היו יכולים למנוע את קריסת הגשר.\" (1) (Past Simple) מתאימה לתנאי שני ולא ל-could have + V3; (3) ו-(4) הן צורות שאלה ואינן יוצרות פסוקית תנאי.",
+      "terms": [
+        "inverted conditional",
+        "third conditional"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2008",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 5,
+      "prompt": "______ any further delays, passengers will be offered a full refund.",
+      "options": [
+        "Were there",
+        "If there were",
+        "Had there been",
+        "Should there be"
+      ],
+      "answer": 3,
+      "explanation": "התשובה הנכונה: (4). Should + subject בהיפוך = If there are – תנאי ראשון (אפשרי בעתיד) בסגנון רשמי, ולכן הוא מתאים לתוצאה will be offered. פירוש: \"אם יהיו עיכובים נוספים, יוצע לנוסעים החזר כספי מלא.\" (1) ו-(2) הן מבנים של תנאי שני (were) ומחייבות would בתוצאה; (3) היא תנאי שלישי (had been) ומחייבת would have + V3.",
+      "terms": [
+        "inverted conditional",
+        "should"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2009",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 2,
+      "prompt": "Unless the temperature ______, the roads will remain open.",
+      "options": [
+        "had dropped sharply",
+        "will drop sharply",
+        "would drop sharply",
+        "drops sharply"
+      ],
+      "answer": 3,
+      "explanation": "התשובה הנכונה: (4). בפסוקית תנאי עם unless (= אלא אם כן) לתוצאה בעתיד (will remain) משתמשים בהווה פשוט ולא ב-will. פירוש: \"הכבישים יישארו פתוחים אלא אם הטמפרטורה תרד בחדות.\" (2): אין will בפסוקית התנאי; (3) ו-(1) מתאימות לתנאי שני ושלישי ואינן מתיישבות עם will remain.",
+      "terms": [
+        "first conditional",
+        "unless"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2010",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 4,
+      "prompt": "If the ancient city ______ by volcanic ash, historians would know far less about daily life in Roman times.",
+      "options": [
+        "would not be buried",
+        "has not been buried",
+        "had not been buried",
+        "was not buried"
+      ],
+      "answer": 2,
+      "explanation": "התשובה הנכונה: (3). תנאי מעורב: האירוע (קבורת העיר באפר) קרה בעבר, ולכן התנאי ההפוך נכתב ב-had not been + V3 (סביל, כי העיר נקברה), והתוצאה מתייחסת להווה (would know). פירוש: \"אילו העיר העתיקה לא הייתה נקברת באפר געשי, היסטוריונים היו יודעים כיום הרבה פחות על חיי היומיום בתקופה הרומית.\" (4) מציגה תנאי בהווה, אף שהקבורה אירעה בעבר; (1): אין would בחלק של if; (2): Present Perfect אינו משמש בתנאי דמיוני.",
+      "terms": [
+        "mixed conditional",
+        "passive"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2011",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 5,
+      "prompt": "Were the government ______ the tax on fuel, many small businesses would be forced to close.",
+      "options": [
+        "raise",
+        "to raise",
+        "raised",
+        "would raise"
+      ],
+      "answer": 1,
+      "explanation": "התשובה הנכונה: (2). היפוך בתנאי שני: Were + subject + to + V (= If the government were to raise) – מבנה רשמי לאפשרות היפותטית בעתיד. פירוש: \"אם הממשלה תעלה את המס על הדלק, עסקים קטנים רבים ייאלצו להיסגר.\" אחרי Were + נושא חייבת לבוא כאן צורת to + V, ולכן (1), (3) ו-(4) אינן דקדוקיות.",
+      "terms": [
+        "inverted conditional",
+        "were to"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2012",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 3,
+      "prompt": "Not only ______ the deadline, but they also went far over budget.",
+      "options": [
+        "they missed",
+        "they did miss",
+        "did they miss",
+        "missed they"
+      ],
+      "answer": 2,
+      "explanation": "התשובה הנכונה: (3). כשמשפט פותח בביטוי שלילי או מגביל כמו Not only, חייבים היפוך כמו בשאלה: עזר + נושא + פועל (did they miss). פירוש: \"לא רק שהם החמיצו את המועד האחרון, הם גם חרגו בהרבה מהתקציב.\" (1) ו-(2) שומרות על סדר רגיל (נושא לפני העזר); (4) מבצעת היפוך ללא פועל עזר, ובאנגלית מודרנית זה אינו תקין.",
+      "terms": [
+        "inversion",
+        "not only"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2013",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 4,
+      "prompt": "Rarely ______ in this region, which is why the discovery made headlines.",
+      "options": [
+        "has been found such a complete skeleton",
+        "such a complete skeleton been found",
+        "has such a complete skeleton been found",
+        "such a complete skeleton has been found"
+      ],
+      "answer": 2,
+      "explanation": "התשובה הנכונה: (3). Rarely בתחילת משפט מחייב היפוך: עזר ראשון (has) + נושא (such a complete skeleton) + המשך הפועל (been found). פירוש: \"רק לעיתים רחוקות נמצא באזור זה שלד שלם כל כך, ולכן התגלית עלתה לכותרות.\" (4): סדר רגיל ללא היפוך; (1): הנושא הועבר לסוף ואינו בא בין העזר לפועל; (2): חסר פועל העזר has.",
+      "terms": [
+        "inversion",
+        "rarely"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2014",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 4,
+      "prompt": "Only after the results were published ______ how serious the problem was.",
+      "options": [
+        "the public realized",
+        "did the public realize",
+        "realized the public",
+        "the public did realize"
+      ],
+      "answer": 1,
+      "explanation": "התשובה הנכונה: (2). Only after + פסוקית בתחילת המשפט גורם להיפוך בפסוקית הראשית (did + subject + V). פירוש: \"רק אחרי שהתוצאות פורסמו הבין הציבור עד כמה הבעיה חמורה.\" (1) ו-(4) בסדר רגיל; (3) הופכת את הפועל והנושא ללא did, וזה אינו תקין.",
+      "terms": [
+        "inversion",
+        "only after"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2015",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 5,
+      "prompt": "Under no circumstances ______ to leave the laboratory without signing out.",
+      "options": [
+        "visitors permitted",
+        "are visitors permitted",
+        "visitors are permitted",
+        "are permitting visitors"
+      ],
+      "answer": 1,
+      "explanation": "התשובה הנכונה: (2). Under no circumstances (בשום מקרה) הוא ביטוי שלילי, ובתחילת משפט הוא מחייב היפוך: are + visitors + permitted (סביל). פירוש: \"בשום מקרה אין המבקרים רשאים לעזוב את המעבדה בלי לחתום ביציאה.\" (3): אין היפוך; (1): אין היפוך וחסר פועל עזר לסביל; (4): מבנה פעיל – משמעותו שמישהו שאינו מוזכר מתיר למבקרים, והמשפט נשאר ללא נושא.",
+      "terms": [
+        "inversion",
+        "negative adverbial"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2016",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 5,
+      "prompt": "Little ______ that their small experiment would change the field of genetics forever.",
+      "options": [
+        "did the researchers suspect",
+        "suspected the researchers",
+        "had suspected the researchers",
+        "the researchers suspected"
+      ],
+      "answer": 0,
+      "explanation": "התשובה הנכונה: (1). Little בתחילת משפט במשמעות \"כלל לא\" הוא ביטוי שלילי ומחייב היפוך: did + subject + V. פירוש: \"החוקרים כלל לא חשדו שהניסוי הקטן שלהם ישנה את תחום הגנטיקה לעד.\" (4): סדר רגיל; (2) ו-(3): הנושא בא אחרי הפועל הראשי (ולא אחרי פועל עזר בלבד), וזה אינו תקין.",
+      "terms": [
+        "inversion",
+        "little"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2017",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 5,
+      "prompt": "No sooner ______ the hall than the lights went out.",
+      "options": [
+        "the speaker had entered",
+        "had entered the speaker",
+        "has the speaker entered",
+        "had the speaker entered"
+      ],
+      "answer": 3,
+      "explanation": "התשובה הנכונה: (4). No sooner … than (מיד לאחר ש...) בתחילת משפט מחייב היפוך, ובדרך כלל בא עם Past Perfect: had + subject + V3. פירוש: \"אך נכנס הנואם לאולם – והאורות כבו.\" (1): אין היפוך; (3): Present Perfect אינו מתאים לאירוע בעבר (went out); (2): הנושא הועבר אל אחרי הפועל הראשי.",
+      "terms": [
+        "inversion",
+        "no sooner"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2018",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 2,
+      "prompt": "The scientist ______ will give the opening lecture.",
+      "options": [
+        "she won the prize last year",
+        "which won the prize last year",
+        "whose won the prize last year",
+        "who won the prize last year"
+      ],
+      "answer": 3,
+      "explanation": "התשובה הנכונה: (4). לבני אדם משתמשים בכינוי הזיקה who. פירוש: \"המדענית שזכתה בפרס בשנה שעברה תיתן את הרצאת הפתיחה.\" (2): which משמש לדברים ולא לאנשים; (3): whose מציין שייכות (\"ש...שלו\") וחייב לבוא אחריו שם עצם; (1): נוצרים שני נושאים ושני פעלים ללא מילת קישור.",
+      "terms": [
+        "relative clause"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2019",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 3,
+      "prompt": "Most of the paintings ______ in the exhibition were borrowed from private collections.",
+      "options": [
+        "displayed",
+        "displaying",
+        "which displayed",
+        "were displayed"
+      ],
+      "answer": 0,
+      "explanation": "התשובה הנכונה: (1). פסוקית זיקה מקוצרת בסביל: displayed = which are displayed. הציורים מוצגים (בידי מישהו), ולכן V3. פירוש: \"רוב הציורים המוצגים בתערוכה הושאלו מאוספים פרטיים.\" (2): צורת -ing פעילה – הציורים \"מציגים\" משהו; (4): נוצרים שני פעלים עיקריים (were displayed … were borrowed) ללא מילת קישור; (3): פעיל – הציורים הציגו משהו, וחסר מושא.",
+      "terms": [
+        "reduced relative clause",
+        "passive"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2020",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 4,
+      "prompt": "The village, ______ only by a narrow mountain road, receives few visitors in winter.",
+      "options": [
+        "reaching",
+        "it is reached",
+        "reached",
+        "which reaches"
+      ],
+      "answer": 2,
+      "explanation": "התשובה הנכונה: (3). פסוקית זיקה מקוצרת בסביל: reached = which is reached. אל הכפר מגיעים – הכפר עצמו אינו מגיע לשום מקום. פירוש: \"הכפר, שאפשר להגיע אליו רק בדרך הררית צרה, מקבל מעט מבקרים בחורף.\" (1) ו-(4) פעילות – הכפר \"מגיע\" למשהו; (2): נוצר משפט עצמאי נוסף בתוך המשפט ללא מילת קישור.",
+      "terms": [
+        "reduced relative clause"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2021",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 4,
+      "prompt": "The committee interviewed fifty candidates, ______ had any real experience in the field.",
+      "options": [
+        "few whom",
+        "few of whom",
+        "few of who",
+        "few of them"
+      ],
+      "answer": 1,
+      "explanation": "התשובה הנכונה: (2). כשמחברים משפטים בפסוקית זיקה שמתחילה בכמות (few/some/most of), משתמשים ב-whom אחרי מילת היחס: few of whom. פירוש: \"הוועדה ראיינה חמישים מועמדים, ורק למעטים מהם היה ניסיון ממשי בתחום.\" (4): them אינו מילת קישור, ולכן נוצרים שני משפטים המחוברים בפסיק בלבד; (3): אחרי מילת יחס בא whom ולא who; (1): חסרה מילת היחס of.",
+      "terms": [
+        "relative clause",
+        "of whom"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2022",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 5,
+      "prompt": "The theory ______ has since been challenged by several researchers.",
+      "options": [
+        "on which the study was based",
+        "on that the study was based",
+        "which the study was based",
+        "that the study was based"
+      ],
+      "answer": 0,
+      "explanation": "התשובה הנכונה: (1). הצירוף be based on דורש את מילת היחס on. בפסוקית זיקה אפשר להקדים את מילת היחס לכינוי which (on which), אך לא לכינוי that. פירוש: \"התאוריה שעליה התבסס המחקר הותקפה מאז בידי כמה חוקרים.\" (3) ו-(4): חסרה מילת היחס on; (2): לא ניתן להציב מילת יחס לפני that.",
+      "terms": [
+        "relative clause",
+        "preposition + which"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2023",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 3,
+      "prompt": "Anyone ______ to apply for the grant must submit a proposal by March.",
+      "options": [
+        "who wishing",
+        "wishing",
+        "wished",
+        "wishes"
+      ],
+      "answer": 1,
+      "explanation": "התשובה הנכונה: (2). פסוקית זיקה מקוצרת בפעיל: wishing = who wishes. פירוש: \"כל מי שמעוניין להגיש בקשה למענק חייב להגיש הצעה עד מרץ.\" (4): נוצרים שני פעלים עיקריים (wishes … must submit) ללא מילת קישור; (3): V3 מציין כאן סביל (\"מי שנרצה\") – חסר היגיון; (1): אחרי who חייב לבוא פועל נטוי (who wishes) ולא -ing.",
+      "terms": [
+        "reduced relative clause"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2024",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 3,
+      "prompt": "Having lived in London for years, she is now used to ______ on the left side of the road.",
+      "options": [
+        "be driven",
+        "have driven",
+        "driving",
+        "drive"
+      ],
+      "answer": 2,
+      "explanation": "התשובה הנכונה: (3). be used to (להיות רגיל ל-): ה-to כאן היא מילת יחס, ולכן אחריה gerund (V-ing). פירוש: \"לאחר שחיה בלונדון שנים, היא רגילה עכשיו לנהוג בצד השמאלי של הכביש.\" (4): צורת המקור מתאימה ל-used to (נהג בעבר) ולא ל-is used to; (2) ו-(1) אינן אפשריות אחרי מילת יחס, ו-(1) גם סבילה – \"להיות מוסעת\".",
+      "terms": [
+        "be used to",
+        "gerund"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2025",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 4,
+      "prompt": "As a child, he ______ for hours in the local library, but now he rarely has time to read.",
+      "options": [
+        "used to sit",
+        "was used to sit",
+        "used to sitting",
+        "is used to sitting"
+      ],
+      "answer": 0,
+      "explanation": "התשובה הנכונה: (1). used to + V מציין הרגל בעבר שאינו קיים עוד (\"נהג ל...\"). פירוש: \"בילדותו הוא נהג לשבת שעות בספרייה המקומית, אבל עכשיו כמעט אין לו זמן לקרוא.\" (3): אחרי used to (הרגל) בא מקור ולא -ing; (2): be used to מחייב -ing; (4): בהווה, ואינו מתאים ל-As a child.",
+      "terms": [
+        "used to",
+        "be used to"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2026",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 4,
+      "prompt": "The manager denied ______ the confidential report to the press.",
+      "options": [
+        "to have leaked",
+        "to leak",
+        "having leaked",
+        "leak"
+      ],
+      "answer": 2,
+      "explanation": "התשובה הנכונה: (3). הפועל deny (להכחיש) מקבל gerund ולא infinitive; having + V3 מדגיש שהפעולה קדמה להכחשה. פירוש: \"המנהל הכחיש שהדליף את הדוח החסוי לעיתונות.\" (1) ו-(2): deny אינו מקבל to + V; (4): אחרי deny לא בא פועל בצורת מקור.",
+      "terms": [
+        "gerund",
+        "deny"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2027",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 2,
+      "prompt": "The museum has decided ______ its opening hours during the summer months.",
+      "options": [
+        "extend",
+        "to extend",
+        "to extending",
+        "extending"
+      ],
+      "answer": 1,
+      "explanation": "התשובה הנכונה: (2). הפועל decide מקבל infinitive (to + V). פירוש: \"המוזיאון החליט להאריך את שעות הפתיחה שלו בחודשי הקיץ.\" (4): decide אינו מקבל gerund; (1): חסר to; (3): כאן to היא חלק מצורת המקור ולא מילת יחס, ולכן אחריה בא V ולא V-ing.",
+      "terms": [
+        "infinitive",
+        "decide"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2028",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 5,
+      "prompt": "The scientists stopped ______ the samples once they realized the equipment was faulty.",
+      "options": [
+        "to analyze",
+        "analyze",
+        "analyzing",
+        "to analyzing"
+      ],
+      "answer": 2,
+      "explanation": "התשובה הנכונה: (3). stop + V-ing = להפסיק לעשות משהו; stop + to + V = לעצור (פעולה אחרת) כדי לעשות משהו. ההיגיון מחייב הפסקה: \"המדענים הפסיקו לנתח את הדגימות ברגע שהבינו שהציוד תקול.\" (1) דקדוקית, אך משמעה \"עצרו כדי לנתח\" – לא הגיוני כשהציוד תקול; (2): אחרי stop לא בא מקור ללא to; (4): לא בא -ing אחרי to של מקור.",
+      "terms": [
+        "gerund vs infinitive",
+        "stop"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2029",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 4,
+      "prompt": "Despite ______ for the position, she was not invited to an interview.",
+      "options": [
+        "she was highly qualified",
+        "being highly qualified",
+        "be highly qualified",
+        "to be highly qualified"
+      ],
+      "answer": 1,
+      "explanation": "התשובה הנכונה: (2). despite היא מילת יחס, ולכן אחריה בא שם עצם או gerund (being…), ולא משפט שלם. פירוש: \"למרות שהייתה מתאימה מאוד לתפקיד, היא לא הוזמנה לראיון.\" (1): משפט שלם אחרי despite – אפשרי רק אחרי although; (4) ו-(3): אחרי מילת יחס לא בא מקור.",
+      "terms": [
+        "gerund after preposition",
+        "despite"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2030",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 3,
+      "prompt": "The number of students applying to medical schools ______ steadily over the past decade.",
+      "options": [
+        "have rose",
+        "have risen",
+        "has risen",
+        "has rose"
+      ],
+      "answer": 2,
+      "explanation": "התשובה הנכונה: (3). The number of (מספר ה...) הוא נושא ביחיד, ולכן הפועל ביחיד: has. over the past decade מחייב Present Perfect, ו-V3 של rise הוא risen. פירוש: \"מספר הסטודנטים המבקשים להתקבל ללימודי רפואה עלה בהתמדה בעשור האחרון.\" (2): ברבים – מתאים ל-a number of ולא ל-the number of; (1) ו-(4): rose היא צורת העבר הפשוט ולא V3.",
+      "terms": [
+        "subject-verb agreement",
+        "the number of"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2031",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 3,
+      "prompt": "A number of experts ______ that the new policy will have little effect.",
+      "options": [
+        "have argued",
+        "has argued",
+        "argues",
+        "is arguing"
+      ],
+      "answer": 0,
+      "explanation": "התשובה הנכונה: (1). A number of (כמה, מספר לא מבוטל של) משמעו \"רבים\", והנושא בפועל הוא experts ברבים, ולכן הפועל ברבים: have argued. פירוש: \"כמה מומחים טענו שלמדיניות החדשה תהיה השפעה מועטה.\" (2), (4) ו-(3) ביחיד – מתאימות ל-The number of ולא ל-A number of.",
+      "terms": [
+        "subject-verb agreement",
+        "a number of"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2032",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 4,
+      "prompt": "Neither the director nor the board members ______ aware of the financial problems.",
+      "options": [
+        "is fully",
+        "was fully",
+        "has been fully",
+        "were fully"
+      ],
+      "answer": 3,
+      "explanation": "התשובה הנכונה: (4). במבנה neither … nor הפועל מתאים לנושא הקרוב אליו (the board members – רבים), ולכן were. פירוש: \"לא המנהל ולא חברי הדירקטוריון היו מודעים במלואם לבעיות הכספיות.\" (2), (3) ו-(1) ביחיד – מתאימות ל-the director, אבל הוא אינו הנושא הקרוב לפועל.",
+      "terms": [
+        "subject-verb agreement",
+        "neither nor"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2033",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 4,
+      "prompt": "Each of the proposals submitted to the committee ______ carefully before a decision is made.",
+      "options": [
+        "are reviewed",
+        "is reviewed",
+        "review",
+        "are reviewing"
+      ],
+      "answer": 1,
+      "explanation": "התשובה הנכונה: (2). Each of + רבים הוא נושא ביחיד (כל אחת), ולכן is. ההצעות נבדקות – סביל. פירוש: \"כל אחת מההצעות שהוגשו לוועדה נבדקת בקפידה לפני שמתקבלת החלטה.\" (1): ברבים – מטעה בגלל proposals הקרוב; (3) ו-(4): צורות פעילות ברבים – ההצעות אינן בודקות דבר.",
+      "terms": [
+        "subject-verb agreement",
+        "each"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2034",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 5,
+      "prompt": "The quality of the samples collected at the three sites ______ much lower than expected.",
+      "options": [
+        "was found to be",
+        "have found to be",
+        "were found to be",
+        "were finding to be"
+      ],
+      "answer": 0,
+      "explanation": "התשובה הנכונה: (1). הנושא הוא The quality (ביחיד), ולא samples או sites הסמוכים לפועל, ולכן was. האיכות \"נמצאה\" – סביל. פירוש: \"איכות הדגימות שנאספו בשלושת האתרים נמצאה נמוכה בהרבה מהצפוי.\" (3): ברבים – התאמה שגויה ל-sites; (4): צורה פעילה ברבים שאינה דקדוקית; (2): פעיל ברבים – האיכות אינה \"מצאה\" דבר.",
+      "terms": [
+        "subject-verb agreement"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2035",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 3,
+      "prompt": "The new model uses ______ the old one.",
+      "options": [
+        "half as much energy as",
+        "as much half energy than",
+        "half energy as much as",
+        "as half energy as"
+      ],
+      "answer": 0,
+      "explanation": "התשובה הנכונה: (1). מבנה הכפולות: שבר או מכפיל + as much/many + שם עצם + as. energy אינו ספיר, ולכן much. פירוש: \"הדגם החדש צורך מחצית מהאנרגיה שצורך הדגם הישן.\" (4), (3) ו-(2) שוברות את סדר המילים; ב-(2) גם than אינו מתאים למבנה as … as.",
+      "terms": [
+        "multiples",
+        "as much as"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2036",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 4,
+      "prompt": "This year the region received ______ last year.",
+      "options": [
+        "three times as many rain as",
+        "as three times much rain as",
+        "three times as much rain as",
+        "three times much rain than"
+      ],
+      "answer": 2,
+      "explanation": "התשובה הנכונה: (3). מכפיל + as much + שם לא ספיר + as. rain אינו ספיר, ולכן much ולא many. פירוש: \"השנה ירד באזור פי שלושה גשם מאשר בשנה שעברה.\" (1): many משמש לשמות ספירים; (4): חסר as הראשון, ו-than אינו מתאים; (2): המכפיל three times חייב לבוא לפני as.",
+      "terms": [
+        "multiples",
+        "countability"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2037",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 4,
+      "prompt": "______ a language is studied, the easier it becomes to notice its patterns.",
+      "options": [
+        "The longer",
+        "Longer",
+        "The longest",
+        "As long as"
+      ],
+      "answer": 0,
+      "explanation": "התשובה הנכונה: (1). מבנה ההשוואה הכפולה: The + comparative …, the + comparative … (\"ככל ש..., כך...\"). פירוש: \"ככל שלומדים שפה זמן רב יותר, כך קל יותר להבחין בדפוסים שלה.\" (2): חסר the; (3): צורת הפלגה (superlative) ולא צורת השוואה; (4): as long as (כל עוד) אינו מתחבר לחלק השני the easier.",
+      "terms": [
+        "the more the more",
+        "comparatives"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2038",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 5,
+      "prompt": "The more data the system receives, ______ its predictions become.",
+      "options": [
+        "the more accurately",
+        "more accurate",
+        "the more accurate",
+        "the most accurate"
+      ],
+      "answer": 2,
+      "explanation": "התשובה הנכונה: (3). גם החלק השני של The more …, the more … חייב להתחיל ב-the + צורת השוואה. אחרי become בא שם תואר ולא תואר פועל. פירוש: \"ככל שהמערכת מקבלת יותר נתונים, כך התחזיות שלה נעשות מדויקות יותר.\" (2): חסר the; (4): צורת הפלגה; (1): accurately הוא תואר פועל ואינו יכול לבוא אחרי become.",
+      "terms": [
+        "the more the more",
+        "comparatives"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2039",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 5,
+      "prompt": "There were ______ in the second experiment as in the first.",
+      "options": [
+        "twice as much participants",
+        "twice as many participants",
+        "twice more participants",
+        "as twice many participants"
+      ],
+      "answer": 1,
+      "explanation": "התשובה הנכונה: (2). participants הוא שם ספיר ברבים, ולכן twice as many … as. פירוש: \"בניסוי השני השתתפו פי שניים משתתפים מאשר בראשון.\" (1): much משמש לשמות לא ספירים; (3): twice more אינו מתחבר ל-as שבהמשך המשפט; (4): המכפיל twice חייב לבוא לפני as.",
+      "terms": [
+        "multiples",
+        "as many as"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2040",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 2,
+      "prompt": "By the time the firefighters arrived, the fire ______ most of the building.",
+      "options": [
+        "already destroys",
+        "has already destroyed",
+        "will have destroyed",
+        "had already destroyed"
+      ],
+      "answer": 3,
+      "explanation": "התשובה הנכונה: (4). By the time + עבר פשוט (arrived) מחייב Past Perfect בחלק השני: הפעולה הושלמה לפני נקודה בעבר. פירוש: \"עד שהכבאים הגיעו, האש כבר הרסה את רוב הבניין.\" (2): Present Perfect קשור להווה; (1): הווה פשוט; (3): עתיד מושלם – מתאים ל-By the time + הווה (בעתיד).",
+      "terms": [
+        "past perfect",
+        "by the time"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2041",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 3,
+      "prompt": "She ______ at the university since she completed her doctorate in 2015.",
+      "options": [
+        "has taught",
+        "taught",
+        "teaches",
+        "is teaching"
+      ],
+      "answer": 0,
+      "explanation": "התשובה הנכונה: (1). since + נקודת התחלה בעבר מחייב Present Perfect בפסוקית הראשית: פעולה שהחלה בעבר ונמשכת עד היום. פירוש: \"היא מלמדת באוניברסיטה מאז שסיימה את הדוקטורט ב-2015.\" (3) ו-(4): זמני הווה אינם מתחברים ל-since; (2): עבר פשוט מציין פעולה שהסתיימה, ואינו מתאים ל-since.",
+      "terms": [
+        "present perfect",
+        "since"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2042",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 4,
+      "prompt": "By the time the new law takes effect, most companies ______ their policies.",
+      "options": [
+        "have changed",
+        "changed",
+        "had changed",
+        "will have changed"
+      ],
+      "answer": 3,
+      "explanation": "התשובה הנכונה: (4). By the time + הווה פשוט (takes effect) מציין נקודה בעתיד, ולכן בחלק הראשי Future Perfect: will have + V3. פירוש: \"עד שהחוק החדש ייכנס לתוקף, רוב החברות כבר ישנו את המדיניות שלהן.\" (3): Past Perfect מתאים לנקודה בעבר; (1) ו-(2): הווה מושלם ועבר פשוט אינם מבטאים השלמה עד נקודה בעתיד.",
+      "terms": [
+        "future perfect",
+        "by the time"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2043",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 3,
+      "prompt": "The researchers ______ the data for nearly two years when they discovered the error.",
+      "options": [
+        "are analyzing",
+        "had been analyzing",
+        "analyze",
+        "have been analyzing"
+      ],
+      "answer": 1,
+      "explanation": "התשובה הנכונה: (2). פעולה מתמשכת שהחלה לפני נקודה בעבר (when they discovered) ונמשכה עד אליה – Past Perfect Continuous. פירוש: \"החוקרים ניתחו את הנתונים כמעט שנתיים כשגילו את הטעות.\" (4): Present Perfect Continuous קשור להווה ואינו מתאים לנקודת זמן בעבר; (1) ו-(3): זמני הווה אינם מתאימים להקשר בעבר.",
+      "terms": [
+        "past perfect continuous"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2044",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 4,
+      "prompt": "Before the printing press was invented, books ______ by hand, which made them extremely expensive.",
+      "options": [
+        "had to copy",
+        "must be copied",
+        "have to be copied",
+        "had to be copied"
+      ],
+      "answer": 3,
+      "explanation": "התשובה הנכונה: (4). נדרש עבר (Before … was invented) + חובה + סביל (הספרים הועתקו בידי אנשים): had to be + V3. פירוש: \"לפני שהומצא הדפוס, היה צריך להעתיק ספרים בכתב יד, דבר שהפך אותם ליקרים מאוד.\" (3) ו-(2): זמן הווה; (1): פעיל – הספרים \"העתיקו\" משהו.",
+      "terms": [
+        "past tense",
+        "passive"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2045",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 5,
+      "prompt": "It was the first time the two leaders ______ in person.",
+      "options": [
+        "had met",
+        "have met",
+        "are meeting",
+        "meet"
+      ],
+      "answer": 0,
+      "explanation": "התשובה הנכונה: (1). אחרי It was the first time (that) משתמשים ב-Past Perfect (ואחרי It is the first time – ב-Present Perfect). פירוש: \"זו הייתה הפעם הראשונה ששני המנהיגים נפגשו פנים אל פנים.\" (2): Present Perfect מתאים ל-It is the first time; (4) ו-(3): זמני הווה אינם מתיישבים עם was.",
+      "terms": [
+        "past perfect",
+        "the first time"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2046",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 3,
+      "prompt": "The interviewer asked the candidate where ______.",
+      "options": [
+        "did she work before",
+        "had she worked before",
+        "she had worked before",
+        "has she worked before"
+      ],
+      "answer": 2,
+      "explanation": "התשובה הנכונה: (3). בשאלה עקיפה (indirect question) סדר המילים הוא כמו במשפט חיווי – נושא ואחריו פועל – ובדיבור עקיף בעבר מבצעים הסטת זמן (Past Perfect). פירוש: \"המראיין שאל את המועמדת היכן עבדה קודם לכן.\" (2), (1) ו-(4) שומרות על סדר של שאלה ישירה (עזר לפני הנושא), ולכן אינן תקינות.",
+      "terms": [
+        "indirect question",
+        "reported speech"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2047",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 4,
+      "prompt": "Nobody could explain ______ in such a remote area.",
+      "options": [
+        "the reason why had the ancient city been built",
+        "why had the ancient city been built",
+        "why the ancient city had been built",
+        "why was the ancient city built"
+      ],
+      "answer": 2,
+      "explanation": "התשובה הנכונה: (3). שאלה עקיפה אחרי explain – סדר חיווי: why + נושא + פועל. פירוש: \"איש לא יכול היה להסביר מדוע נבנתה העיר העתיקה באזור מרוחק כל כך.\" (2), (4) ו-(1) משתמשות בהיפוך של שאלה ישירה (had/was לפני הנושא), שאינו אפשרי בשאלה עקיפה.",
+      "terms": [
+        "indirect question"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2048",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 4,
+      "prompt": "Last year, the spokesperson told reporters that the factory ______ within a month, but it is still operating today.",
+      "options": [
+        "will close",
+        "closes",
+        "has closed",
+        "would close"
+      ],
+      "answer": 3,
+      "explanation": "התשובה הנכונה: (4). בדיבור עקיף אחרי פועל בעבר (told) will הופך ל-would; כאן התחזית כבר לא התממשה (it is still operating), ולכן חייבים would. פירוש: \"בשנה שעברה אמר הדובר לעיתונאים שהמפעל ייסגר בתוך חודש, אבל הוא עדיין פועל היום.\" (1) ו-(2): אינן מתאימות לדיווח בעבר על תחזית שזמנה חלף; (3): has closed סותר את החלק השני – המפעל עדיין פועל.",
+      "terms": [
+        "reported speech",
+        "backshift"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2049",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 5,
+      "prompt": "I wonder ______ the original data to the review committee.",
+      "options": [
+        "whether the authors would be willing to submit",
+        "that the authors would be willing to submitting",
+        "if will the authors be willing to submit",
+        "whether would the authors be willing to submit"
+      ],
+      "answer": 0,
+      "explanation": "התשובה הנכונה: (1). אחרי wonder באה שאלה עקיפה (whether/if) בסדר חיווי: נושא ואחריו פועל. פירוש: \"אני תוהה אם המחברים יהיו מוכנים להגיש את הנתונים המקוריים לוועדת הביקורת.\" (4) ו-(3): היפוך של שאלה ישירה (would/will לפני הנושא); (2): wonder that אינו מבנה מתאים כאן, ואחרי willing to בא V ולא V-ing.",
+      "terms": [
+        "indirect question",
+        "whether"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2050",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 3,
+      "prompt": "The teacher wanted to know ______.",
+      "options": [
+        "how many books had the students read",
+        "how many books the students had read",
+        "how many books the students had read them",
+        "how many books did the students read"
+      ],
+      "answer": 1,
+      "explanation": "התשובה הנכונה: (2). שאלה עקיפה – סדר חיווי (the students had read) ללא עזר לפני הנושא, והסטת זמן לעבר. פירוש: \"המורה רצה לדעת כמה ספרים קראו התלמידים.\" (1) ו-(4): סדר של שאלה ישירה; (3): המושא how many books כבר מופיע, ולכן them מיותר.",
+      "terms": [
+        "indirect question"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2051",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 3,
+      "prompt": "The program aims to improve reading skills, increase motivation, and ______.",
+      "options": [
+        "to reducing dropout rates",
+        "reducing dropout rates",
+        "the reduction of dropout rates",
+        "reduce dropout rates"
+      ],
+      "answer": 3,
+      "explanation": "התשובה הנכונה: (4). מבנה מקביל: שלושה פעלים בצורת מקור אחרי aims to – improve, increase, reduce. פירוש: \"התוכנית שואפת לשפר את כישורי הקריאה, להגביר את המוטיבציה ולהפחית את שיעורי הנשירה.\" (2): צורת -ing שוברת את ההקבלה; (3): צירוף שמני שאינו מקביל לפעלים; (1): to reducing אינה צורה תקינה כאן.",
+      "terms": [
+        "parallel structure"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2052",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 4,
+      "prompt": "The job requires not only technical knowledge but also ______.",
+      "options": [
+        "that one works under pressure",
+        "able to work under pressure",
+        "the ability to work under pressure",
+        "can work under pressure"
+      ],
+      "answer": 2,
+      "explanation": "התשובה הנכונה: (3). ב-not only X but also Y שני החלקים צריכים להיות מאותו סוג; X הוא צירוף שמני (technical knowledge), ולכן גם Y: the ability to…. פירוש: \"התפקיד דורש לא רק ידע טכני אלא גם יכולת לעבוד תחת לחץ.\" (2): שם תואר ולא שם עצם; (4): פועל מודאלי ללא נושא; (1): פסוקית שאינה מקבילה לשם העצם.",
+      "terms": [
+        "parallel structure",
+        "not only but also"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2053",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 4,
+      "prompt": "Volunteers were asked either to donate money or ______.",
+      "options": [
+        "helping organize the event",
+        "to help organize the event",
+        "they could help organize the event",
+        "help organizing the event"
+      ],
+      "answer": 1,
+      "explanation": "התשובה הנכונה: (2). ב-either X or Y שני החלקים מקבילים: to donate … / to help …. פירוש: \"המתנדבים התבקשו לתרום כסף או לעזור בארגון האירוע.\" (1): צורת -ing שוברת את ההקבלה; (3): משפט שלם שאינו מקביל ל-to donate; (4): help organizing אינו צירוף תקין (help + V).",
+      "terms": [
+        "parallel structure",
+        "either or"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2054",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 5,
+      "prompt": "The report criticized the agency for ignoring early warnings, delaying its response, and ______.",
+      "options": [
+        "failing to inform the public",
+        "failure informing the public",
+        "to fail informing the public",
+        "it failed to inform the public"
+      ],
+      "answer": 0,
+      "explanation": "התשובה הנכונה: (1). אחרי for באה רשימה מקבילה של gerunds: ignoring, delaying, failing. פירוש: \"הדוח מתח ביקורת על הסוכנות על כך שהתעלמה מאזהרות מוקדמות, עיכבה את תגובתה ולא יידעה את הציבור.\" (4): משפט שלם שאינו מקביל; (3): צורת מקור שאינה מקבילה, וגם fail informing אינו תקין; (2): שם עצם שאינו מקביל, וחסר to לפני informing.",
+      "terms": [
+        "parallel structure",
+        "gerund"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2055",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 2,
+      "prompt": "Learning to listen carefully is as important as ______ clearly.",
+      "options": [
+        "you learn to speak",
+        "learn to speak",
+        "learning to speak",
+        "to learn speaking"
+      ],
+      "answer": 2,
+      "explanation": "התשובה הנכונה: (3). מבנה מקביל בהשוואה as … as: Learning (gerund) מקביל ל-learning. פירוש: \"ללמוד להקשיב בקשב רב חשוב בדיוק כמו ללמוד לדבר בבהירות.\" (4): אינו מקביל, ו-learn speaking אינו תקין; (2): צורת מקור ללא to שאינה מקבילה לנושא; (1): פסוקית שלמה שאינה מקבילה ל-Learning to listen.",
+      "terms": [
+        "parallel structure",
+        "as as"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2056",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 4,
+      "prompt": "The negotiations collapsed as a result of ______ any of the proposed changes.",
+      "options": [
+        "the union's refusal to accept",
+        "the union refusing accept",
+        "refusal the union to accept",
+        "the union refused to accept"
+      ],
+      "answer": 0,
+      "explanation": "התשובה הנכונה: (1). as a result of היא מילת יחס מורכבת, ואחריה בא צירוף שמני ולא משפט. the union's refusal to accept = \"סירובו של האיגוד לקבל\". פירוש: \"המשא ומתן קרס כתוצאה מסירובו של האיגוד לקבל אף אחד מהשינויים המוצעים.\" (4): משפט שלם אחרי מילת יחס; (2): refusing accept – חסר to; (3): סדר מילים שגוי וחסרה צורת הקניין.",
+      "terms": [
+        "noun phrase after preposition",
+        "as a result of"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2057",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 2,
+      "prompt": "Because of ______, the flight was delayed by three hours.",
+      "options": [
+        "the fog was heavy over the airport",
+        "it was foggy over the airport",
+        "the airport was foggy",
+        "the heavy fog over the airport"
+      ],
+      "answer": 3,
+      "explanation": "התשובה הנכונה: (4). because of היא מילת יחס, ולכן אחריה בא צירוף שמני ולא משפט (משפט בא אחרי because). פירוש: \"בגלל הערפל הכבד מעל שדה התעופה, הטיסה התעכבה בשלוש שעות.\" (1), (2) ו-(3) הן משפטים שלמים (עם was), ואינן יכולות לבוא אחרי because of.",
+      "terms": [
+        "noun phrase after preposition",
+        "because of"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2058",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 5,
+      "prompt": "In spite of ______ of the risks, many investors continued to buy the shares.",
+      "options": [
+        "their full awareness",
+        "being full aware",
+        "fully aware",
+        "they were fully aware"
+      ],
+      "answer": 0,
+      "explanation": "התשובה הנכונה: (1). In spite of + צירוף שמני. awareness of = מודעות ל-, ולכן their full awareness of. פירוש: \"למרות מודעותם המלאה לסיכונים, משקיעים רבים המשיכו לקנות את המניות.\" (4): משפט שלם – אפשרי רק אחרי although; (2): full הוא שם תואר, ולפני aware נדרש תואר פועל (fully); (3): שם תואר לבדו אינו יכול לבוא אחרי in spite of.",
+      "terms": [
+        "noun phrase after preposition",
+        "in spite of"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2059",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 3,
+      "prompt": "The project was postponed due to ______ funding.",
+      "options": [
+        "severely short of",
+        "a severe shortage",
+        "it was severely short of",
+        "a severe shortage of"
+      ],
+      "answer": 3,
+      "explanation": "התשובה הנכונה: (4). due to + צירוף שמני: a severe shortage of funding = מחסור חמור במימון. פירוש: \"הפרויקט נדחה בשל מחסור חמור במימון.\" (2): חסרה מילת היחס of לחיבור שני שמות העצם; (1): צירוף של שם תואר ולא של שם עצם; (3): משפט שלם אחרי due to.",
+      "terms": [
+        "noun phrase after preposition",
+        "due to"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2060",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 5,
+      "prompt": "Owing to ______ the submission deadline, the paper could not be included in this issue.",
+      "options": [
+        "the authors' failure to meet",
+        "the authors failed to meet",
+        "fail of the authors to meet",
+        "the authors' failure meeting"
+      ],
+      "answer": 0,
+      "explanation": "התשובה הנכונה: (1). owing to (בשל) היא מילת יחס ודורשת צירוף שמני: failure to + V. פירוש: \"מכיוון שהמחברים לא עמדו במועד ההגשה, לא ניתן היה לכלול את המאמר בגיליון זה.\" (2): משפט שלם אחרי מילת יחס; (4): failure מקבל to + V ולא -ing; (3): fail הוא פועל ולא שם עצם.",
+      "terms": [
+        "noun phrase after preposition",
+        "owing to"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2061",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 4,
+      "prompt": "If the species ______, its natural habitat must be protected immediately.",
+      "options": [
+        "is to survive",
+        "would survive",
+        "is surviving",
+        "will survive"
+      ],
+      "answer": 0,
+      "explanation": "התשובה הנכונה: (1). If + subject + be to + V = \"אם רוצים ש... / כדי ש...\" – החלק הראשי מציג תנאי הכרחי להשגת המטרה. פירוש: \"אם המין אמור לשרוד, יש להגן מיד על בית הגידול הטבעי שלו.\" (4) ו-(2): אין will/would בפסוקית תנאי, ו-(4) גם הופכת את ההיגיון (ההגנה היא תנאי להישרדות, לא תוצאה שלה); (3): הווה מתמשך אינו מבטא מטרה עתידית.",
+      "terms": [
+        "be to",
+        "if + be to"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2062",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 3,
+      "prompt": "The new rules ______ into effect at the beginning of next month.",
+      "options": [
+        "are come",
+        "is to come",
+        "are to come",
+        "are to coming"
+      ],
+      "answer": 2,
+      "explanation": "התשובה הנכונה: (3). be to + V מציין אירוע מתוכנן או רשמי בעתיד (\"עתיד ל-\", \"אמור ל-\"). פירוש: \"הכללים החדשים אמורים להיכנס לתוקף בתחילת החודש הבא.\" (4): אחרי to של מקור בא V ולא V-ing; (2): is ביחיד אינו מתאים לנושא ברבים (rules); (1): are come אינו מבנה תקין.",
+      "terms": [
+        "be to",
+        "future arrangement"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2063",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 5,
+      "prompt": "The president ______ the conference, but she cancelled at the last minute.",
+      "options": [
+        "is to have opened",
+        "was to opening",
+        "was opened",
+        "was to have opened"
+      ],
+      "answer": 3,
+      "explanation": "התשובה הנכונה: (4). was/were to have + V3 מציין תוכנית בעבר שלא התממשה (\"הייתה אמורה ל...\", אך לא). פירוש: \"הנשיאה הייתה אמורה לפתוח את הכנס, אך היא ביטלה ברגע האחרון.\" (1): is בהווה אינו מתאים לאירוע שעבר; (2): אחרי to בא V; (3): סביל – \"הנשיאה נפתחה\", חסר היגיון וגם המושא the conference נותר ללא פועל מתאים.",
+      "terms": [
+        "be to",
+        "unfulfilled plan"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2064",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 3,
+      "prompt": "Visitors ______ behind the yellow line at all times.",
+      "options": [
+        "is to remain",
+        "are remain",
+        "are to remaining",
+        "are to remain"
+      ],
+      "answer": 3,
+      "explanation": "התשובה הנכונה: (4). be to + V משמש גם להוראה רשמית (\"על ... ל-\"). פירוש: \"על המבקרים להישאר מאחורי הקו הצהוב בכל עת.\" (3): אחרי to בא V ולא V-ing; (1): is ביחיד אינו מתאים ל-Visitors; (2): are remain – שני פעלים ללא to.",
+      "terms": [
+        "be to",
+        "instructions"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2065",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 5,
+      "prompt": "If we ______ the target by 2030, emissions will have to fall much faster than they are falling now.",
+      "options": [
+        "are to meet",
+        "would meet",
+        "are meeting",
+        "will meet"
+      ],
+      "answer": 0,
+      "explanation": "התשובה הנכונה: (1). If + subject + be to + V = \"אם ברצוננו ל-\": החלק הראשי מציג את התנאי ההכרחי להשגת המטרה. פירוש: \"אם ברצוננו לעמוד ביעד עד 2030, הפליטות יצטרכו לרדת הרבה יותר מהר מכפי שהן יורדות עכשיו.\" (4) ו-(2): אין will/would בפסוקית התנאי, ו-(4) גם הופכת את ההיגיון; (3): הווה מתמשך מתאר פעולה שכבר מתרחשת ולא מטרה.",
+      "terms": [
+        "be to",
+        "if + be to"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2066",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 2,
+      "prompt": "We ______ last week, so the heating works perfectly now.",
+      "options": [
+        "had repair the boiler",
+        "had the boiler repaired",
+        "had the boiler to repair",
+        "had the boiler repair"
+      ],
+      "answer": 1,
+      "explanation": "התשובה הנכונה: (2). מבנה סיבתי (causative): have + object + V3 = לדאוג שמישהו אחר יעשה משהו עבורנו. פירוש: \"דאגנו לתיקון הדוד בשבוע שעבר, ולכן החימום עובד עכשיו מצוין.\" (4): הדוד אינו מתקן דבר – נדרש V3; (1): סדר מילים שגוי; (3): אחרי have + object לא בא to + V.",
+      "terms": [
+        "causative",
+        "have something done"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2067",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 3,
+      "prompt": "You should ______ by a specialist before the trip.",
+      "options": [
+        "have checking your eyes",
+        "have your eyes to check",
+        "get your eyes check",
+        "have your eyes checked"
+      ],
+      "answer": 3,
+      "explanation": "התשובה הנכונה: (4). have/get + object + V3 – מישהו אחר מבצע את הפעולה (by a specialist). פירוש: \"כדאי שתיבדק לך הראייה אצל מומחה לפני הטיול.\" (2): אין to + V במבנה זה; (1): צורת -ing אינה תקינה אחרי have כאן; (3): אחרי get + object נדרש V3 (checked) ולא צורת מקור.",
+      "terms": [
+        "causative",
+        "have something done"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2068",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 4,
+      "prompt": "The company ______ by an independent firm every year.",
+      "options": [
+        "gets its accounts to audit",
+        "has its accounts audited",
+        "has its accounts audit",
+        "has audited its accounts"
+      ],
+      "answer": 1,
+      "explanation": "התשובה הנכונה: (2). have + object + V3 + by + מבצע – החברה מזמינה ביקורת מגוף חיצוני. פירוש: \"החברה מעבירה את חשבונותיה לביקורת של משרד עצמאי מדי שנה.\" (4): Present Perfect פעיל – החברה עצמה ביקרה, ואז by an independent firm חסר היגיון; (3): נדרש V3; (1): get + object + to + V משמעו לגרום לחשבונות עצמם לבקר – חסר היגיון.",
+      "terms": [
+        "causative",
+        "have something done"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2069",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 4,
+      "prompt": "The teacher ______ the essay again because it was full of errors.",
+      "options": [
+        "got the student rewrite",
+        "had the student rewritten",
+        "made the student rewrite",
+        "made the student to rewrite"
+      ],
+      "answer": 2,
+      "explanation": "התשובה הנכונה: (3). make + object + V (ללא to) = לחייב מישהו לעשות. פירוש: \"המורה חייב את התלמיד לכתוב שוב את החיבור, כי הוא היה מלא טעויות.\" (4): אחרי make (בפעיל) לא בא to; (2): have + אדם + V3 – התלמיד \"נכתב מחדש\", חסר היגיון; (1): get + object מחייב to + V.",
+      "terms": [
+        "causative",
+        "make someone do"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2070",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 3,
+      "prompt": "After weeks of complaints, she finally got the landlord ______ the broken window.",
+      "options": [
+        "replaced",
+        "to replace",
+        "replace",
+        "to replacing"
+      ],
+      "answer": 1,
+      "explanation": "התשובה הנכונה: (2). get + אדם + to + V = לשכנע מישהו / לגרום לו לעשות (בניגוד ל-have + אדם + V). פירוש: \"אחרי שבועות של תלונות, היא הצליחה סוף סוף לגרום לבעל הבית להחליף את החלון השבור.\" (3): get מחייב to; (1): V3 משמעו שבעל הבית \"הוחלף\" – חסר היגיון; (4): אחרי to של מקור בא V.",
+      "terms": [
+        "causative",
+        "get someone to do"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2071",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 2,
+      "prompt": "Because the test was so difficult, ______ students managed to finish it on time.",
+      "options": [
+        "very little",
+        "a little",
+        "much",
+        "very few"
+      ],
+      "answer": 3,
+      "explanation": "התשובה הנכונה: (4). students הוא שם ספיר ברבים, ולכן few (מעט, כמעט לא). פירוש: \"מכיוון שהמבחן היה קשה כל כך, מעט מאוד תלמידים הצליחו לסיים אותו בזמן.\" (1) ו-(2): little משמש לשמות לא ספירים; (3): much משמש לשמות לא ספירים, וגם סותר את ההיגיון (מבחן קשה).",
+      "terms": [
+        "quantifiers",
+        "few"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2072",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 3,
+      "prompt": "The new engine produces ______ pollution than the previous model.",
+      "options": [
+        "far little",
+        "far less",
+        "far fewer",
+        "many less"
+      ],
+      "answer": 1,
+      "explanation": "התשובה הנכונה: (2). pollution אינו שם ספיר, ולכן less (ולא fewer), ובהשוואה עם than נדרשת צורת השוואה. פירוש: \"המנוע החדש מייצר הרבה פחות זיהום מהדגם הקודם.\" (3): fewer משמש לשמות ספירים; (1): little אינה צורת השוואה ואינה מתחברת ל-than; (4): many אינו משמש לחיזוק less.",
+      "terms": [
+        "quantifiers",
+        "less"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2073",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 4,
+      "prompt": "There were ______ errors in the second draft than in the first, but the editor still rejected it.",
+      "options": [
+        "a considerable few",
+        "considerably less",
+        "considerably few",
+        "considerably fewer"
+      ],
+      "answer": 3,
+      "explanation": "התשובה הנכונה: (4). errors הוא שם ספיר ברבים, ולכן בהשוואה (than) נדרש fewer. פירוש: \"בטיוטה השנייה היו הרבה פחות טעויות מאשר בראשונה, אבל העורך דחה אותה בכל זאת.\" (2): לפי הכללים התקניים less בא עם שמות לא ספירים; (3) ו-(1): אינן צורות השוואה ואינן מתחברות ל-than.",
+      "terms": [
+        "quantifiers",
+        "fewer"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2074",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 3,
+      "prompt": "Although the plan had ______ supporters at first, it eventually gained wide acceptance.",
+      "options": [
+        "relatively little",
+        "relatively few",
+        "relatively much",
+        "a relative few"
+      ],
+      "answer": 1,
+      "explanation": "התשובה הנכונה: (2). supporters הוא שם ספיר ברבים, ולכן few; Although מחייב ניגוד: בהתחלה מעט תומכים, ובסוף הכרה רחבה. פירוש: \"אף שבתחילה היו לתוכנית תומכים מעטים יחסית, בסופו של דבר היא זכתה להכרה רחבה.\" (1) ו-(3): little ו-much משמשים לשמות לא ספירים; (4): צירוף לא תקין.",
+      "terms": [
+        "quantifiers",
+        "few"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2075",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 5,
+      "prompt": "______ of the information in the report could be verified, which raised serious doubts about its reliability.",
+      "options": [
+        "Very few",
+        "Very little",
+        "A great many",
+        "Only a few"
+      ],
+      "answer": 1,
+      "explanation": "התשובה הנכונה: (2). information אינו שם ספיר, ולכן little; ההיגיון (ספקות לגבי המהימנות) מחייב משמעות שלילית – \"מעט מאוד\". פירוש: \"רק מעט מאוד מהמידע שבדוח ניתן היה לאמת, דבר שעורר ספקות רציניים לגבי מהימנותו.\" (1), (4) ו-(3) משמשות לשמות ספירים ברבים, ו-(3) גם הופכת את ההיגיון.",
+      "terms": [
+        "quantifiers",
+        "little"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2076",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 2,
+      "prompt": "The professor gave us ______ on how to structure the thesis.",
+      "options": [
+        "some useful advices",
+        "an useful advice",
+        "some useful advice",
+        "a useful advice"
+      ],
+      "answer": 2,
+      "explanation": "התשובה הנכונה: (3). advice הוא שם לא ספיר באנגלית: אין לו צורת רבים ואין לפניו a/an. פירוש: \"הפרופסור נתן לנו כמה עצות מועילות לגבי האופן שבו יש לבנות את התזה.\" (4) ו-(2): a/an אינו בא לפני שם לא ספיר (וב-(2) גם an לפני צליל עיצורי); (1): advices אינה צורה תקינה.",
+      "terms": [
+        "countability",
+        "advice"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2077",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 3,
+      "prompt": "Researchers have made ______ in understanding how memory works.",
+      "options": [
+        "considerable progress",
+        "considerable progresses",
+        "a considerable progress",
+        "considerable a progress"
+      ],
+      "answer": 0,
+      "explanation": "התשובה הנכונה: (1). progress הוא שם לא ספיר, ובצירוף make progress (להתקדם) אין לפניו a ואין לו רבים. פירוש: \"חוקרים התקדמו במידה ניכרת בהבנת אופן פעולתו של הזיכרון.\" (3): a לפני שם לא ספיר; (2): אין לו צורת רבים; (4): סדר מילים שגוי.",
+      "terms": [
+        "countability",
+        "make progress"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2078",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 4,
+      "prompt": "______ is expected to rise sharply over the next twenty years.",
+      "options": [
+        "The number of elderly people",
+        "Number of the elderly people",
+        "The number of elderly person",
+        "A number of elderly people"
+      ],
+      "answer": 0,
+      "explanation": "התשובה הנכונה: (1). The number of + רבים = \"מספר ה...\" – נושא ביחיד, ולכן is expected. פירוש: \"מספר הקשישים צפוי לעלות בחדות בעשרים השנים הבאות.\" (4): A number of (כמה) מתנהג כרבים ומחייב are, וגם המשמעות אינה מתאימה ל-rise; (3): אחרי the number of בא שם ברבים; (2): חסר the לפני number.",
+      "terms": [
+        "articles",
+        "the number of"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2079",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 3,
+      "prompt": "The library received ______ for the restoration of its rare book collection.",
+      "options": [
+        "a large number of money",
+        "large amount of money",
+        "a large amount of money",
+        "a large amount of moneys"
+      ],
+      "answer": 2,
+      "explanation": "התשובה הנכונה: (3). money אינו שם ספיר, ולכן a large amount of (ולא a large number of, המשמש לשמות ספירים). פירוש: \"הספרייה קיבלה סכום כסף גדול לשיקום אוסף הספרים הנדירים שלה.\" (1): number משמש לשמות ספירים; (4): moneys אינה צורה מתאימה כאן; (2): חסר a לפני large amount, שהוא שם ספיר ביחיד.",
+      "terms": [
+        "countability",
+        "amount of"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "g2080",
+      "skill": "grammar",
+      "type": "grammar",
+      "difficulty": 5,
+      "prompt": "The museum's new wing is ______ in the city.",
+      "options": [
+        "the by far most impressive building",
+        "by far most impressive building",
+        "by far a most impressive building",
+        "by far the most impressive building"
+      ],
+      "answer": 3,
+      "explanation": "התשובה הנכונה: (4). בצורת ההפלגה (superlative) נדרש the: the most impressive, ו-by far (ללא ספק, בהרבה) בא לפני the. פירוש: \"האגף החדש של המוזיאון הוא ללא ספק הבניין המרשים ביותר בעיר.\" (2): חסר the; (1): by far חייב לבוא לפני the; (3): a most impressive משמעו \"מרשים מאוד\", ואינו מתחבר ל-by far ול-in the city.",
+      "terms": [
+        "articles",
+        "superlative"
+      ],
+      "source": "URI Learning original practice content"
+    }
+  ],
+  "wordFormation": [
+    {
+      "id": "wf2001",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 2,
+      "prompt": "Lessons ______ from the earlier crisis helped the government respond quickly this time.",
+      "base": "learn",
+      "accepted": [
+        "learned",
+        "learnt"
+      ],
+      "explanation": "נדרש V3 (בינוני סביל) של learn בתפקיד תואר: lessons learned = לקחים שנלמדו. שתי הצורות תקינות: learned (אמריקאית) ו-learnt (בריטית). פירוש: \"הלקחים שנלמדו מהמשבר הקודם עזרו לממשלה להגיב במהירות הפעם.\"",
+      "terms": [
+        "learn"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2002",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 3,
+      "prompt": "Experienced engineers are highly ______ after in the technology sector.",
+      "base": "seek",
+      "accepted": [
+        "sought"
+      ],
+      "explanation": "be sought after = להיות מבוקש. נדרש V3 בסביל; seek הוא פועל לא סדיר: seek–sought–sought. פירוש: \"מהנדסים מנוסים מבוקשים מאוד בענף הטכנולוגיה.\"",
+      "terms": [
+        "seek"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2003",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 3,
+      "prompt": "Smoking is strictly ______ in all university buildings.",
+      "base": "forbid",
+      "accepted": [
+        "forbidden"
+      ],
+      "explanation": "סביל: is + V3. forbid הוא פועל לא סדיר: forbid–forbade–forbidden. פירוש: \"העישון אסור בהחלט בכל בנייני האוניברסיטה.\"",
+      "terms": [
+        "forbid"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2004",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 4,
+      "prompt": "The consequences of the decision could not have been ______ by anyone at the time.",
+      "base": "foresee",
+      "accepted": [
+        "foreseen"
+      ],
+      "explanation": "could not have been + V3 (סביל מודאלי בעבר). foresee–foresaw–foreseen, כמו see–saw–seen. פירוש: \"איש לא יכול היה לצפות מראש את השלכות ההחלטה באותה עת.\"",
+      "terms": [
+        "foresee"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2005",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 5,
+      "prompt": "Several key details were deliberately ______ from the official report.",
+      "base": "withhold",
+      "accepted": [
+        "withheld"
+      ],
+      "explanation": "סביל בעבר: were + V3. withhold (לעכב, להסתיר) – withheld–withheld, כמו hold–held. פירוש: \"כמה פרטים מרכזיים הושמטו בכוונה מהדוח הרשמי.\"",
+      "terms": [
+        "withhold"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2006",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 3,
+      "prompt": "Several independent ______ of the data reached the same conclusion.",
+      "base": "analysis",
+      "accepted": [
+        "analyses"
+      ],
+      "explanation": "Several מחייב רבים. analysis הוא שם עצם שמקורו ביוונית, והרבים שלו analyses (‎-is ← ‎-es). פירוש: \"כמה ניתוחים בלתי תלויים של הנתונים הגיעו לאותה מסקנה.\"",
+      "terms": [
+        "analysis"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2007",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 4,
+      "prompt": "Natural ______ such as auroras and rainbows have fascinated observers for centuries.",
+      "base": "phenomenon",
+      "accepted": [
+        "phenomena"
+      ],
+      "explanation": "הפועל have והדוגמאות הרבות מחייבים רבים: phenomenon ← phenomena (רבים יווני, ‎-on ← ‎-a). פירוש: \"תופעות טבע כמו זוהר הקוטב וקשת בענן ריתקו צופים במשך מאות שנים.\"",
+      "terms": [
+        "phenomenon"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2008",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 4,
+      "prompt": "The committee used three main ______ to evaluate the applications.",
+      "base": "criterion",
+      "accepted": [
+        "criteria"
+      ],
+      "explanation": "three מחייב רבים: criterion ← criteria (‎-on ← ‎-a). פירוש: \"הוועדה השתמשה בשלושה קריטריונים עיקריים כדי להעריך את הבקשות.\"",
+      "terms": [
+        "criterion"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2009",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 5,
+      "prompt": "Detailed tables are provided in the two ______ at the end of the book.",
+      "base": "appendix",
+      "accepted": [
+        "appendices",
+        "appendixes"
+      ],
+      "explanation": "two מחייב רבים. לשם appendix שתי צורות רבים תקינות: appendices (לטינית, נפוצה בכתיבה אקדמית) ו-appendixes. פירוש: \"טבלאות מפורטות מופיעות בשני הנספחים שבסוף הספר.\"",
+      "terms": [
+        "appendix"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2010",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 5,
+      "prompt": "Many universities have revised their ______ to include courses on climate science.",
+      "base": "curriculum",
+      "accepted": [
+        "curricula",
+        "curriculums"
+      ],
+      "explanation": "נדרש רבים (Many universities … their). לשם curriculum שתי צורות רבים: curricula (לטינית) ו-curriculums. פירוש: \"אוניברסיטאות רבות עדכנו את תוכניות הלימודים שלהן כך שיכללו קורסים במדעי האקלים.\"",
+      "terms": [
+        "curriculum"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2011",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 2,
+      "prompt": "The final ______ will be announced next week.",
+      "base": "decide",
+      "accepted": [
+        "decision"
+      ],
+      "explanation": "אחרי The final נדרש שם עצם: decide ← decision (‎-de ← ‎-sion). פירוש: \"ההחלטה הסופית תפורסם בשבוע הבא.\"",
+      "terms": [
+        "decide"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2012",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 3,
+      "prompt": "Fierce ______ between the two companies has led to lower prices for consumers.",
+      "base": "compete",
+      "accepted": [
+        "competition"
+      ],
+      "explanation": "נדרש שם עצם (נושא המשפט): compete ← competition – ה-e האחרונה הופכת ל-i ומוסיפים ‎-tion. פירוש: \"תחרות עזה בין שתי החברות הובילה להורדת מחירים לצרכנים.\"",
+      "terms": [
+        "compete"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2013",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 4,
+      "prompt": "______ to the museum is free on Mondays.",
+      "base": "admit",
+      "accepted": [
+        "Admission",
+        "Admittance"
+      ],
+      "explanation": "נדרש שם עצם בתחילת המשפט, ולכן הוא נכתב באות גדולה. admit ← admission (‎-t ← ‎-ssion); גם admittance (רשות כניסה) נגזר מאותו בסיס ומתאים. פירוש: \"הכניסה למוזיאון חינם בימי שני.\"",
+      "terms": [
+        "admit"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2014",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 4,
+      "prompt": "It took a great deal of ______ to convince the board to approve the plan.",
+      "base": "persuade",
+      "accepted": [
+        "persuasion",
+        "persuasiveness"
+      ],
+      "explanation": "אחרי a great deal of נדרש שם עצם לא ספיר: persuade ← persuasion (‎-de ← ‎-sion). גם persuasiveness (כוח שכנוע) היא נגזרת תקינה. פירוש: \"נדרש מאמץ שכנוע רב כדי לגרום להנהלה לאשר את התוכנית.\"",
+      "terms": [
+        "persuade"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2015",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 4,
+      "prompt": "The ______ that natural resources are limited has changed the company's strategy.",
+      "base": "realize",
+      "accepted": [
+        "realization",
+        "realisation"
+      ],
+      "explanation": "אחרי The נדרש שם עצם: realize ← realization (‎-e ← ‎-ation). מתקבל גם האיות הבריטי realisation. פירוש: \"ההבנה שמשאבי הטבע מוגבלים שינתה את האסטרטגיה של החברה.\"",
+      "terms": [
+        "realize"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2016",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 2,
+      "prompt": "Winning the award was a remarkable ______ for such a young scientist.",
+      "base": "achieve",
+      "accepted": [
+        "achievement"
+      ],
+      "explanation": "אחרי a remarkable נדרש שם עצם: achieve + ment. פירוש: \"הזכייה בפרס הייתה הישג מרשים למדענית צעירה כל כך.\"",
+      "terms": [
+        "achieve"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2017",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 2,
+      "prompt": "The ______ announced new measures to support small businesses.",
+      "base": "govern",
+      "accepted": [
+        "government",
+        "governor"
+      ],
+      "explanation": "אחרי The נדרש שם עצם שיכול להכריז: government (הממשלה) או governor (המושל) – שתיהן נגזרות תקינות. פירוש: \"הממשלה הכריזה על צעדים חדשים לתמיכה בעסקים קטנים.\"",
+      "terms": [
+        "govern"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2018",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 3,
+      "prompt": "They had a heated ______ about the budget that lasted for hours.",
+      "base": "argue",
+      "accepted": [
+        "argument"
+      ],
+      "explanation": "אחרי a heated נדרש שם עצם: argue ← argument – שימו לב שה-e נשמטת (argument ולא arguement). פירוש: \"היה ביניהם ויכוח סוער על התקציב שנמשך שעות.\"",
+      "terms": [
+        "argue"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2019",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 4,
+      "prompt": "In my ______, the proposal needs significant further work.",
+      "base": "judge",
+      "accepted": [
+        "judgment",
+        "judgement"
+      ],
+      "explanation": "אחרי In my נדרש שם עצם: judge + ment. שני האיותים תקינים: judgment (נפוץ באמריקאית) ו-judgement (בריטית). פירוש: \"לפי שיקול דעתי, ההצעה דורשת עוד עבודה משמעותית.\"",
+      "terms": [
+        "judge"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2020",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 5,
+      "prompt": "Teaching gives her a deep sense of ______.",
+      "base": "fulfill",
+      "accepted": [
+        "fulfillment",
+        "fulfilment"
+      ],
+      "explanation": "אחרי a deep sense of נדרש שם עצם: fulfill + ment. באמריקאית fulfillment ובבריטית fulfilment – שתיהן מתקבלות. פירוש: \"ההוראה מעניקה לה תחושת סיפוק עמוקה.\"",
+      "terms": [
+        "fulfill"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2021",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 2,
+      "prompt": "Money alone does not guarantee ______.",
+      "base": "happy",
+      "accepted": [
+        "happiness"
+      ],
+      "explanation": "אחרי guarantee נדרש שם עצם (מושא): happy + ness, וה-y הופכת ל-i. פירוש: \"כסף לבדו אינו מבטיח אושר.\"",
+      "terms": [
+        "happy"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2022",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 3,
+      "prompt": "Public ______ of the risks of smoking has grown considerably.",
+      "base": "aware",
+      "accepted": [
+        "awareness"
+      ],
+      "explanation": "אחרי Public (שם תואר) נדרש שם עצם, נושא המשפט: aware + ness. פירוש: \"המודעות הציבורית לסיכוני העישון גדלה במידה ניכרת.\"",
+      "terms": [
+        "aware"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2023",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 3,
+      "prompt": "The main ______ of the study is its small sample size.",
+      "base": "weak",
+      "accepted": [
+        "weakness"
+      ],
+      "explanation": "אחרי The main נדרש שם עצם: weak + ness. פירוש: \"החולשה העיקרית של המחקר היא גודל המדגם הקטן.\"",
+      "terms": [
+        "weak"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2024",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 4,
+      "prompt": "Critics questioned the ______ of the new treatment.",
+      "base": "effective",
+      "accepted": [
+        "effectiveness"
+      ],
+      "explanation": "אחרי the … of נדרש שם עצם: effective + ness. פירוש: \"מבקרים הטילו ספק ביעילותו של הטיפול החדש.\"",
+      "terms": [
+        "effective"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2025",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 4,
+      "prompt": "After the accident, the patient lost ______ for several minutes.",
+      "base": "conscious",
+      "accepted": [
+        "consciousness"
+      ],
+      "explanation": "lose consciousness = לאבד את ההכרה. נדרש שם עצם: conscious + ness (שימו לב ל-ss כפולה). פירוש: \"אחרי התאונה איבד המטופל את הכרתו לכמה דקות.\"",
+      "terms": [
+        "conscious"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2026",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 3,
+      "prompt": "Her ______ to remain calm under pressure impressed everyone.",
+      "base": "able",
+      "accepted": [
+        "ability"
+      ],
+      "explanation": "אחרי Her נדרש שם עצם: able ← ability (שינוי איות: ‎-ble ← ‎-bility). פירוש: \"היכולת שלה לשמור על קור רוח תחת לחץ הרשימה את כולם.\"",
+      "terms": [
+        "able"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2027",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 3,
+      "prompt": "Parents bear legal ______ for their children's safety.",
+      "base": "responsible",
+      "accepted": [
+        "responsibility"
+      ],
+      "explanation": "bear responsibility = לשאת באחריות. נדרש שם עצם: responsible ← responsibility (‎-ble ← ‎-bility). פירוש: \"ההורים נושאים באחריות חוקית לביטחון ילדיהם.\"",
+      "terms": [
+        "responsible"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2028",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 4,
+      "prompt": "______ is what drives most young children to explore the world around them.",
+      "base": "curious",
+      "accepted": [
+        "Curiosity"
+      ],
+      "explanation": "נדרש שם עצם בתחילת המשפט, ולכן באות גדולה. curious ← curiosity – ה-u שלפני ה-s נשמטת (curiosity ולא curiousity). פירוש: \"הסקרנות היא שמניעה את רוב הילדים הצעירים לחקור את העולם שסביבם.\"",
+      "terms": [
+        "curious"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2029",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 4,
+      "prompt": "The museum thanked its donors for their ______.",
+      "base": "generous",
+      "accepted": [
+        "generosity"
+      ],
+      "explanation": "אחרי their נדרש שם עצם: generous ← generosity (‎-ous ← ‎-osity). פירוש: \"המוזיאון הודה לתורמיו על נדיבותם.\"",
+      "terms": [
+        "generous"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2030",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 5,
+      "prompt": "There is a high ______ that the experiment will have to be repeated.",
+      "base": "probable",
+      "accepted": [
+        "probability"
+      ],
+      "explanation": "אחרי a high נדרש שם עצם: probable ← probability (‎-ble ← ‎-bility). פירוש: \"יש סבירות גבוהה שיהיה צורך לחזור על הניסוי.\"",
+      "terms": [
+        "probable"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2031",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 2,
+      "prompt": "She was nervous about her first ______ on live television.",
+      "base": "appear",
+      "accepted": [
+        "appearance"
+      ],
+      "explanation": "אחרי her first נדרש שם עצם: appear + ance. פירוש: \"היא הייתה לחוצה לקראת הופעתה הראשונה בטלוויזיה בשידור חי.\"",
+      "terms": [
+        "appear"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2032",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 3,
+      "prompt": "The ______ of liquid water on the planet has not yet been confirmed.",
+      "base": "exist",
+      "accepted": [
+        "existence"
+      ],
+      "explanation": "אחרי The … of נדרש שם עצם: exist + ence (ולא ‎-ance). פירוש: \"קיומם של מים נוזליים על כוכב הלכת טרם אושר.\"",
+      "terms": [
+        "exist"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2033",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 3,
+      "prompt": "______ on foreign aid has weakened the local economy.",
+      "base": "depend",
+      "accepted": [
+        "Dependence",
+        "Dependency"
+      ],
+      "explanation": "נדרש שם עצם בתחילת המשפט, ולכן באות גדולה. depend ← dependence או dependency – שתיהן תקינות. פירוש: \"התלות בסיוע זר החלישה את הכלכלה המקומית.\"",
+      "terms": [
+        "depend"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2034",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 4,
+      "prompt": "The plan met with strong ______ from local residents.",
+      "base": "resist",
+      "accepted": [
+        "resistance"
+      ],
+      "explanation": "אחרי strong נדרש שם עצם: resist + ance (ולא ‎-ence). פירוש: \"התוכנית נתקלה בהתנגדות עזה של התושבים המקומיים.\"",
+      "terms": [
+        "resist"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2035",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 5,
+      "prompt": "The judge ruled that there had been no political ______ in the investigation.",
+      "base": "interfere",
+      "accepted": [
+        "interference"
+      ],
+      "explanation": "אחרי no political נדרש שם עצם: interfere ← interference (‎-e ← ‎-ence). פירוש: \"השופט פסק שלא הייתה התערבות פוליטית בחקירה.\"",
+      "terms": [
+        "interfere"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2036",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 3,
+      "prompt": "Foreign ______ have shown great interest in the new company.",
+      "base": "invest",
+      "accepted": [
+        "investors"
+      ],
+      "explanation": "נדרש שם עצם המציין אנשים (agent noun) ברבים, כי הפועל have: invest + or + s. פירוש: \"משקיעים זרים גילו עניין רב בחברה החדשה.\"",
+      "terms": [
+        "invest"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2037",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 3,
+      "prompt": "Rescue teams searched the rubble for ______.",
+      "base": "survive",
+      "accepted": [
+        "survivors"
+      ],
+      "explanation": "נדרש שם עצם המציין אנשים: survive ← survivor, וברבים survivors. פירוש: \"צוותי חילוץ חיפשו ניצולים בין ההריסות.\"",
+      "terms": [
+        "survive"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2038",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 3,
+      "prompt": "Each of the ______ in the study was paid a small fee.",
+      "base": "participate",
+      "accepted": [
+        "participants"
+      ],
+      "explanation": "Each of + רבים: participate ← participant (‎-ate ← ‎-ant), וברבים participants. פירוש: \"כל אחד מהמשתתפים במחקר קיבל תשלום קטן.\"",
+      "terms": [
+        "participate"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2039",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 4,
+      "prompt": "All ______ to this volume are leading experts in their fields.",
+      "base": "contribute",
+      "accepted": [
+        "contributors"
+      ],
+      "explanation": "All + are מחייבים שם עצם המציין אנשים ברבים: contribute ← contributor ← contributors. פירוש: \"כל הכותבים שתרמו לכרך זה הם מומחים מובילים בתחומם.\"",
+      "terms": [
+        "contribute"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2040",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 5,
+      "prompt": "One of the minister's senior ______ resigned yesterday.",
+      "base": "advise",
+      "accepted": [
+        "advisers",
+        "advisors"
+      ],
+      "explanation": "One of + רבים, שם עצם המציין אנשים: advise ← adviser/advisor – שני האיותים תקינים, וברבים advisers/advisors. פירוש: \"אחד היועצים הבכירים של השר התפטר אתמול.\"",
+      "terms": [
+        "advise"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2041",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 3,
+      "prompt": "The company is facing serious ______ difficulties.",
+      "base": "finance",
+      "accepted": [
+        "financial"
+      ],
+      "explanation": "לפני שם העצם difficulties נדרש שם תואר: finance ← financial (‎-e ← ‎-ial). פירוש: \"החברה מתמודדת עם קשיים כלכליים חמורים.\"",
+      "terms": [
+        "finance"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2042",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 3,
+      "prompt": "The region's ______ output has doubled since 2010.",
+      "base": "industry",
+      "accepted": [
+        "industrial"
+      ],
+      "explanation": "לפני output נדרש שם תואר: industry ← industrial (‎-y ← ‎-ial). שימו לב: industrious פירושו \"חרוץ\" ואינו מתאים כאן. פירוש: \"התפוקה התעשייתית של האזור הוכפלה מאז 2010.\"",
+      "terms": [
+        "industry"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2043",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 4,
+      "prompt": "The ______ results did not support the original hypothesis.",
+      "base": "experiment",
+      "accepted": [
+        "experimental"
+      ],
+      "explanation": "לפני results נדרש שם תואר: experiment + al. פירוש: \"תוצאות הניסוי לא תמכו בהשערה המקורית.\"",
+      "terms": [
+        "experiment"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2044",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 4,
+      "prompt": "The ______ decision sparked protests across the country.",
+      "base": "controversy",
+      "accepted": [
+        "controversial"
+      ],
+      "explanation": "לפני decision נדרש שם תואר: controversy ← controversial (‎-y ← ‎-ial). פירוש: \"ההחלטה השנויה במחלוקת עוררה מחאות ברחבי המדינה.\"",
+      "terms": [
+        "controversy"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2045",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 5,
+      "prompt": "The new policy led to a ______ increase in the number of applicants.",
+      "base": "substance",
+      "accepted": [
+        "substantial"
+      ],
+      "explanation": "לפני increase נדרש שם תואר: substance ← substantial (‎-ce ← ‎-tial). פירוש: \"המדיניות החדשה הובילה לעלייה ניכרת במספר המועמדים.\"",
+      "terms": [
+        "substance"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2046",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 2,
+      "prompt": "Climbing the mountain without proper equipment is extremely ______.",
+      "base": "danger",
+      "accepted": [
+        "dangerous"
+      ],
+      "explanation": "אחרי is extremely נדרש שם תואר: danger + ous. פירוש: \"טיפוס על ההר בלי ציוד מתאים מסוכן ביותר.\"",
+      "terms": [
+        "danger"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2047",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 3,
+      "prompt": "Investors have become more ______ since the crisis.",
+      "base": "caution",
+      "accepted": [
+        "cautious"
+      ],
+      "explanation": "אחרי become more נדרש שם תואר: caution ← cautious (‎-ion ← ‎-ious). פירוש: \"המשקיעים נעשו זהירים יותר מאז המשבר.\"",
+      "terms": [
+        "caution"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2048",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 4,
+      "prompt": "The government launched an ______ plan to plant a million trees.",
+      "base": "ambition",
+      "accepted": [
+        "ambitious"
+      ],
+      "explanation": "לפני plan נדרש שם תואר (המתחיל בתנועה, ולכן an): ambition ← ambitious (‎-ion ← ‎-ious). פירוש: \"הממשלה השיקה תוכנית שאפתנית לנטוע מיליון עצים.\"",
+      "terms": [
+        "ambition"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2049",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 4,
+      "prompt": "The ______ disappearance of the ship has never been fully explained.",
+      "base": "mystery",
+      "accepted": [
+        "mysterious"
+      ],
+      "explanation": "לפני disappearance נדרש שם תואר: mystery ← mysterious (‎-y ← ‎-ious). פירוש: \"ההיעלמות המסתורית של הספינה מעולם לא הוסברה עד תום.\"",
+      "terms": [
+        "mystery"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2050",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 5,
+      "prompt": "The new library is bright and ______, with room for over five hundred readers.",
+      "base": "space",
+      "accepted": [
+        "spacious"
+      ],
+      "explanation": "אחרי bright and נדרש שם תואר מקביל: space ← spacious (‎-ce ← ‎-cious). פירוש: \"הספרייה החדשה מוארת ומרווחת, ויש בה מקום ליותר מחמש מאות קוראים.\"",
+      "terms": [
+        "space"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2051",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 2,
+      "prompt": "She is known as a highly ______ designer.",
+      "base": "create",
+      "accepted": [
+        "creative"
+      ],
+      "explanation": "לפני designer נדרש שם תואר: create ← creative (‎-e ← ‎-ive). פירוש: \"היא ידועה כמעצבת יצירתית מאוד.\"",
+      "terms": [
+        "create"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2052",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 3,
+      "prompt": "The lecture was both entertaining and ______.",
+      "base": "inform",
+      "accepted": [
+        "informative"
+      ],
+      "explanation": "אחרי both entertaining and נדרש שם תואר מקביל: inform + ative. פירוש: \"ההרצאה הייתה גם מבדרת וגם מעשירה בידע (אינפורמטיבית).\"",
+      "terms": [
+        "inform"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2053",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 4,
+      "prompt": "The survey was based on a ______ sample of the population.",
+      "base": "represent",
+      "accepted": [
+        "representative"
+      ],
+      "explanation": "לפני sample נדרש שם תואר: represent + ative. פירוש: \"הסקר התבסס על מדגם מייצג של האוכלוסייה.\"",
+      "terms": [
+        "represent"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2054",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 4,
+      "prompt": "Hurricanes are among the most ______ natural forces on Earth.",
+      "base": "destroy",
+      "accepted": [
+        "destructive"
+      ],
+      "explanation": "אחרי the most נדרש שם תואר: destroy ← destructive – שינוי איות בגזע (destroy ← destruct-) ותוספת ‎-ive. פירוש: \"הוריקנים הם מן הכוחות ההרסניים ביותר בטבע.\"",
+      "terms": [
+        "destroy"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2055",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 5,
+      "prompt": "The researchers conducted a ______ analysis of the two languages, focusing on their similarities and differences.",
+      "base": "compare",
+      "accepted": [
+        "comparative"
+      ],
+      "explanation": "לפני analysis נדרש שם תואר במשמעות \"השוואתי\": compare ← comparative (‎-e ← ‎-ative). comparable (בר-השוואה) אינו מתאים למשמעות. פירוש: \"החוקרים ערכו ניתוח השוואתי של שתי השפות, תוך התמקדות בדמיון ובשוני ביניהן.\"",
+      "terms": [
+        "compare"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2056",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 3,
+      "prompt": "The results are not ______ because the sample was too small.",
+      "base": "rely",
+      "accepted": [
+        "reliable"
+      ],
+      "explanation": "אחרי are not נדרש שם תואר: rely ← reliable (‎-y ← ‎-iable). פירוש: \"התוצאות אינן מהימנות כי המדגם היה קטן מדי.\"",
+      "terms": [
+        "rely"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2057",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 3,
+      "prompt": "The building is fully ______ to wheelchair users.",
+      "base": "access",
+      "accepted": [
+        "accessible"
+      ],
+      "explanation": "אחרי is fully נדרש שם תואר: access + ible (ולא ‎-able). פירוש: \"הבניין נגיש לחלוטין למשתמשי כיסאות גלגלים.\"",
+      "terms": [
+        "access"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2058",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 4,
+      "prompt": "Experts agree that many of these accidents were entirely ______; basic safety rules would have prevented them.",
+      "base": "avoid",
+      "accepted": [
+        "avoidable"
+      ],
+      "explanation": "אחרי were entirely נדרש שם תואר: avoid + able. ההמשך (כללי בטיחות היו מונעים אותן) מחייב משמעות חיובית – \"ניתנות למניעה\", ולא unavoidable. פירוש: \"מומחים מסכימים שרבות מהתאונות האלה היו ניתנות למניעה לחלוטין; כללי בטיחות בסיסיים היו מונעים אותן.\"",
+      "terms": [
+        "avoid"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2059",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 5,
+      "prompt": "The instructions were barely ______ to anyone without technical training.",
+      "base": "comprehend",
+      "accepted": [
+        "comprehensible"
+      ],
+      "explanation": "אחרי were barely נדרש שם תואר: comprehend ← comprehensible (‎-d ← ‎-sible). פירוש: \"ההוראות היו מובנות בקושי למי שאין לו הכשרה טכנית.\"",
+      "terms": [
+        "comprehend"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2060",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 5,
+      "prompt": "The level of pollutants in the river exceeded the maximum ______ limit.",
+      "base": "permit",
+      "accepted": [
+        "permissible",
+        "permitted"
+      ],
+      "explanation": "לפני limit נדרש שם תואר: permit ← permissible (‎-t ← ‎-ssible, \"מותר\"). גם permitted (בינוני עבר המשמש כתואר) תקין. פירוש: \"רמת המזהמים בנהר חרגה מהגבול המרבי המותר.\"",
+      "terms": [
+        "permit"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2061",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 2,
+      "prompt": "She solved the difficult problem surprisingly ______.",
+      "base": "easy",
+      "accepted": [
+        "easily"
+      ],
+      "explanation": "לתיאור הפועל solved נדרש תואר פועל: easy ← easily (‎-y ← ‎-ily). פירוש: \"היא פתרה את הבעיה הקשה בקלות מפתיעה.\"",
+      "terms": [
+        "easy"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2062",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 3,
+      "prompt": "Although they use different terms, the two theories are ______ the same.",
+      "base": "basic",
+      "accepted": [
+        "basically"
+      ],
+      "explanation": "נדרש תואר פועל: ל-basic מוסיפים ‎-ally ולא ‎-ly. פירוש: \"אף שהן משתמשות במונחים שונים, שתי התאוריות זהות ביסודן.\"",
+      "terms": [
+        "basic"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2063",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 3,
+      "prompt": "Higher prices do not ______ mean better quality.",
+      "base": "necessary",
+      "accepted": [
+        "necessarily"
+      ],
+      "explanation": "לפני הפועל mean נדרש תואר פועל: necessary ← necessarily (‎-y ← ‎-ily). פירוש: \"מחירים גבוהים יותר אינם מעידים בהכרח על איכות טובה יותר.\"",
+      "terms": [
+        "necessary"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2064",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 4,
+      "prompt": "Housing prices have risen ______ over the past year.",
+      "base": "dramatic",
+      "accepted": [
+        "dramatically"
+      ],
+      "explanation": "לתיאור הפועל have risen נדרש תואר פועל: dramatic + ally. פירוש: \"מחירי הדיור עלו באופן דרמטי בשנה האחרונה.\"",
+      "terms": [
+        "dramatic"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2065",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 4,
+      "prompt": "The factory closed last spring. ______, hundreds of workers lost their jobs.",
+      "base": "consequent",
+      "accepted": [
+        "Consequently"
+      ],
+      "explanation": "נדרש תואר פועל המשמש מילת קישור של תוצאה, בתחילת המשפט ולכן באות גדולה: consequent + ly. פירוש: \"המפעל נסגר באביב שעבר. כתוצאה מכך, מאות עובדים איבדו את מקום עבודתם.\"",
+      "terms": [
+        "consequent"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2066",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 2,
+      "prompt": "Without additional funding, completing the project on time is simply ______.",
+      "base": "possible",
+      "accepted": [
+        "impossible"
+      ],
+      "explanation": "ההקשר (בלי מימון נוסף) מחייב שלילה; לפני p משתמשים בתחילית im-: impossible. פירוש: \"בלי מימון נוסף פשוט בלתי אפשרי להשלים את הפרויקט בזמן.\"",
+      "terms": [
+        "possible"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2067",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 2,
+      "prompt": "In most countries it is ______ to drive without a license.",
+      "base": "legal",
+      "accepted": [
+        "illegal"
+      ],
+      "explanation": "ההקשר מחייב שלילה; לפני l משתמשים בתחילית il-: illegal (עם l כפולה). פירוש: \"ברוב המדינות אסור על פי חוק לנהוג ללא רישיון.\"",
+      "terms": [
+        "legal"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2068",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 3,
+      "prompt": "The patient's heartbeat was ______, so the doctors ordered further tests.",
+      "base": "regular",
+      "accepted": [
+        "irregular"
+      ],
+      "explanation": "ההקשר (נדרשו בדיקות נוספות) מחייב שלילה; לפני r משתמשים בתחילית ir-: irregular. פירוש: \"הדופק של המטופל היה לא סדיר, ולכן הרופאים הורו על בדיקות נוספות.\"",
+      "terms": [
+        "regular"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2069",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 4,
+      "prompt": "The instructions were so vague that many students ______ them.",
+      "base": "understand",
+      "accepted": [
+        "misunderstood"
+      ],
+      "explanation": "נדרש פועל בעבר (were) עם התחילית mis- (= באופן שגוי): misunderstand ← misunderstood (פועל לא סדיר). פירוש: \"ההוראות היו מעורפלות כל כך, שתלמידים רבים הבינו אותן לא נכון.\"",
+      "terms": [
+        "understand"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2070",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 5,
+      "prompt": "The movement relied on ______ protest rather than force.",
+      "base": "violent",
+      "accepted": [
+        "nonviolent"
+      ],
+      "explanation": "ההקשר (rather than force) מחייב שלילה: non + violent. בתשובה מוקלדת אין להשתמש במקף. פירוש: \"התנועה הסתמכה על מחאה לא אלימה במקום על כוח.\"",
+      "terms": [
+        "violent"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2071",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 3,
+      "prompt": "______, the funding ran out and the experiment had to be stopped after only two weeks.",
+      "base": "fortune",
+      "accepted": [
+        "Unfortunately"
+      ],
+      "explanation": "נדרש תואר פועל בתחילת המשפט (ולכן באות גדולה) במשמעות שלילית: un + fortunate + ly. פירוש: \"לרוע המזל, המימון אזל והיה צורך להפסיק את הניסוי אחרי שבועיים בלבד.\"",
+      "terms": [
+        "fortune"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2072",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 4,
+      "prompt": "The weather in the mountains is notoriously ______, so hikers should always carry warm clothing.",
+      "base": "predict",
+      "accepted": [
+        "unpredictable"
+      ],
+      "explanation": "נדרש שם תואר במשמעות שלילית: un + predict + able. פירוש: \"מזג האוויר בהרים ידוע כבלתי צפוי, ולכן על מטיילים לשאת תמיד בגדים חמים.\"",
+      "terms": [
+        "predict"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2073",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 4,
+      "prompt": "His ______ remarks offended many members of the audience.",
+      "base": "respect",
+      "accepted": [
+        "disrespectful"
+      ],
+      "explanation": "לפני remarks נדרש שם תואר שלילי (ההערות העליבו): dis + respect + ful. פירוש: \"הערותיו חסרות הכבוד פגעו ברבים מהקהל.\"",
+      "terms": [
+        "respect"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2074",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 5,
+      "prompt": "The evidence is so strong that its significance is now ______.",
+      "base": "deny",
+      "accepted": [
+        "undeniable"
+      ],
+      "explanation": "נדרש שם תואר שלילי (= שאי אפשר להכחיש): un + deny + able, וה-y הופכת ל-i. פירוש: \"הראיות חזקות כל כך, שחשיבותן כעת אינה ניתנת להכחשה.\"",
+      "terms": [
+        "deny"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2075",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 5,
+      "prompt": "Scientists warn that some of the damage to the reef may already be ______.",
+      "base": "reverse",
+      "accepted": [
+        "irreversible"
+      ],
+      "explanation": "נדרש שם תואר שלילי (אזהרה): ir + revers(e) + ible – ה-e נשמטת ומוסיפים ‎-ible. פירוש: \"מדענים מזהירים שחלק מהנזק לשונית עשוי להיות כבר בלתי הפיך.\"",
+      "terms": [
+        "reverse"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2076",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 3,
+      "prompt": "The city plans to ______ the main road to reduce traffic jams.",
+      "base": "wide",
+      "accepted": [
+        "widen"
+      ],
+      "explanation": "אחרי to נדרש פועל: wide ← widen (הסופית ‎-en = \"לעשות ל...\"). פירוש: \"העירייה מתכננת להרחיב את הכביש הראשי כדי לצמצם פקקים.\"",
+      "terms": [
+        "wide"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2077",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 3,
+      "prompt": "The government plans to ______ the country's railway system.",
+      "base": "modern",
+      "accepted": [
+        "modernize",
+        "modernise"
+      ],
+      "explanation": "אחרי to נדרש פועל: modern + ize (אמריקאית) או ‎-ise (בריטית). פירוש: \"הממשלה מתכננת לחדש (למודרן) את מערכת הרכבות של המדינה.\"",
+      "terms": [
+        "modern"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2078",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 2,
+      "prompt": "The new online form aims to ______ the application process.",
+      "base": "simple",
+      "accepted": [
+        "simplify"
+      ],
+      "explanation": "אחרי to נדרש פועל: simple ← simplify (‎-le ← ‎-lify). פירוש: \"הטופס המקוון החדש נועד לפשט את תהליך הגשת הבקשה.\"",
+      "terms": [
+        "simple"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2079",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 4,
+      "prompt": "The agreement is expected to ______ ties between the two countries.",
+      "base": "strength",
+      "accepted": [
+        "strengthen"
+      ],
+      "explanation": "אחרי to נדרש פועל: strength + en. פירוש: \"ההסכם צפוי לחזק את הקשרים בין שתי המדינות.\"",
+      "terms": [
+        "strength"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "wf2080",
+      "skill": "wordFormation",
+      "type": "wordFormation",
+      "input": "text",
+      "difficulty": 5,
+      "prompt": "During an emergency, hospital staff must ______ patients according to the severity of their condition.",
+      "base": "priority",
+      "accepted": [
+        "prioritize",
+        "prioritise"
+      ],
+      "explanation": "אחרי must נדרש פועל: priority ← prioritize/prioritise (‎-y ← ‎-ize/‎-ise). פירוש: \"בשעת חירום על צוות בית החולים לתעדף מטופלים לפי חומרת מצבם.\"",
+      "terms": [
+        "priority"
+      ],
+      "source": "URI Learning original practice content"
+    }
+  ]
+}

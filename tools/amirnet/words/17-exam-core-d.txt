@@ -1,0 +1,470 @@
+# Exam-core words from the official NITE corpus, part D
+multifaceted|adjective|5|רב-פנים; רב-ממדי; מורכב|complex, many-sided, varied|Identity is a multifaceted concept that includes language, religion, family history, and personal choices.
+nationality|noun|3|לאום; אזרחות; לאומיות|citizenship, national identity|Participants of twelve different nationalities took part in the survey on attitudes toward climate policy.
+nonstop|adjective|4|ללא הפסקה; רצוף; ללא עצירות|continuous, uninterrupted, constant|The nonstop flow of digital notifications may reduce our ability to concentrate on demanding tasks.
+orbital|adjective|4|מסלולי; הקשור למסלול של גוף בחלל|circling, rotational|The satellite's orbital path was adjusted to avoid collisions with debris left by earlier missions.
+outward|adjective|4|חיצוני; כלפי חוץ|external, exterior, visible|Despite his calm outward appearance, the patient reported feeling intense anxiety before every examination.
+physiological|adjective|4|פיזיולוגי; הקשור לתפקודי הגוף|bodily, biological, physical|Stress triggers several physiological changes, including a faster heartbeat and higher blood pressure.
+preside|verb|5|לעמוד בראש; לנהל (ישיבה או דיון); לכהן כיושב ראש|chair, lead, oversee|The senior judge was chosen to preside over the committee investigating the collapse of the bridge.
+purport|verb|5|להתיימר; לטעון (לעיתים בלי בסיס)|claim, profess, allege|The ancient letter purports to describe the king's final days, but historians doubt its authenticity.
+redesign|verb|4|לעצב מחדש; לתכנן מחדש|rework, remodel, revise|Engineers had to redesign the engine after tests revealed that it overheated at high altitudes.
+relevance|noun|4|רלוונטיות; נוגעות לעניין; חשיבות|pertinence, significance, applicability|Critics questioned the relevance of the old study to the lives of modern urban populations.
+respectable|adjective|4|מכובד; הגון; ראוי להערכה|reputable, decent, honorable|In the nineteenth century, many writers published under false names to appear more respectable to readers.
+seismic|adjective|4|סייסמי; הקשור לרעידות אדמה|tectonic, earthquake-related|Seismic activity in the region has increased since engineers began injecting water deep underground.
+skeletal|adjective|4|שלדי; של השלד|bony, structural|Skeletal remains found in the cave suggest that early humans buried their dead with care.
+soloist|noun|4|סולן; נגן סולו|solo performer, lead performer|The young soloist performed the difficult concerto with remarkable confidence and technical precision.
+subtitle|verb|4|להוסיף כתוביות; לתרגם בכתוביות|caption, translate|The documentary was subtitled in six languages so that it could reach audiences across Europe.
+symbiosis|noun|5|סימביוזה; קיום הדדי; שיתוף פעולה הדדי|mutualism, interdependence, cooperation|The symbiosis between certain fungi and tree roots allows both organisms to obtain essential nutrients.
+symbolism|noun|4|סמליות; סימבוליזם|imagery, allegory, metaphor|The novel's heavy use of religious symbolism has inspired many competing interpretations among scholars.
+treatise|noun|4|חיבור (מדעי או עיוני); מסה; מחקר מקיף|essay, dissertation, study|In his famous treatise on government, the philosopher argued that power must rest on the consent of citizens.
+unanimity|noun|5|תמימות דעים; הסכמה כללית|consensus, agreement, accord|The council rarely achieved unanimity, since each member represented very different local interests.
+undetectable|adjective|5|בלתי ניתן לגילוי; בלתי מורגש|imperceptible, invisible, unnoticeable|In its early stages, the disease is often undetectable without specialized blood tests.
+unobstructed|adjective|5|לא חסום; פתוח; ללא מכשולים|clear, open, unblocked|The observatory was built on a high mountain to provide an unobstructed view of the night sky.
+unreliable|adjective|4|לא אמין; שאין לסמוך עליו|undependable, untrustworthy, inconsistent|Memories of childhood events are often unreliable because they are reconstructed each time we recall them.
+unwanted|adjective|4|לא רצוי|undesired, unwelcome|Farmers sometimes use natural predators to control unwanted insects instead of relying on chemical pesticides.
+vaccination|noun|4|חיסון; מתן חיסון|immunization, inoculation|Widespread vaccination programs dramatically reduced the number of children who died from measles.
+abolition|noun|4|ביטול (של חוק או מוסד); חיסול|elimination, termination, repeal|The abolition of slavery in the British Empire was the result of decades of public campaigning.
+aboriginal|adjective|4|ילידי; קדום; של התושבים המקוריים|indigenous, native, original|Aboriginal communities have lived on the Australian continent for at least fifty thousand years.
+absorbent|adjective|4|סופג; בעל כושר ספיגה|porous, spongy, permeable|The new bandage is made of a highly absorbent material that keeps wounds dry and clean.
+abstention|noun|5|הימנעות (בעיקר בהצבעה)|refraining, nonparticipation, nonvoting|The resolution passed with forty votes in favor, ten against, and a single abstention.
+abstinence|noun|4|התנזרות; הימנעות|self-denial, avoidance, restraint|Some religious traditions require periods of abstinence from food, drink, or other worldly pleasures.
+abstraction|noun|4|הפשטה; מושג מופשט|concept, generalization, idea|Mathematics relies on abstraction, allowing a single formula to describe countless real situations.
+acceleration|noun|4|האצה; תאוצה; הגברת קצב|speeding up, quickening, increase|Researchers observed a sharp acceleration in the melting of glaciers over the past two decades.
+acknowledgement|noun|4|הכרה; אישור; הודאה|recognition, admission, acceptance|The report included an acknowledgement that earlier estimates of the damage had been far too low.
+acquaintance|noun|3|מכר; היכרות|associate, contact, familiarity|Many people find jobs through casual acquaintances rather than through close friends or family members.
+actionable|adjective|5|מעשי; שניתן לפעול לפיו; (משפטי) שמקים עילת תביעה|practical, usable, implementable|The consultants were asked to turn their findings into actionable recommendations for local schools.
+activate|verb|4|להפעיל; לגרום לפעולה|trigger, start, initiate|Certain smells can activate vivid memories by stimulating areas of the brain linked to emotion.
+adamant|adjective|4|נחוש; עקשן; שאינו מוכן לוותר|determined, firm, unyielding|The scientist was adamant that her results were accurate, despite strong criticism from her colleagues.
+adjourn|verb|5|לדחות (ישיבה או משפט); להפסיק זמנית|suspend, postpone, recess|The trial was adjourned for a week so that both sides could examine the new evidence.
+aerodynamic|adjective|4|אווירודינמי|streamlined, sleek|The aerodynamic shape of modern trains allows them to travel faster while using less energy.
+affectionate|adjective|4|חיבתי; אוהב; מלא חיבה|loving, tender, warm|Children raised by affectionate caregivers tend to develop stronger social skills later in life.
+afflict|verb|5|לפקוד (מחלה או צרה); לייסר; להכות|trouble, plague, burden|Malaria continues to afflict millions of people in tropical regions every year.
+alteration|noun|4|שינוי; תיקון|change, modification, adjustment|Even a minor alteration in the gene can affect how the body processes certain medications.
+amicable|adjective|5|ידידותי; בדרכי שלום|friendly, cordial, peaceful|The two countries reached an amicable agreement over the disputed border after years of negotiations.
+amorous|adjective|5|רומנטי; מאוהב; של אהבה|romantic, passionate, loving|The poet's amorous letters reveal a side of his personality that his public works carefully conceal.
+amusement|noun|3|שעשוע; הנאה; בידור|entertainment, enjoyment, delight|Early cinema was viewed mainly as a form of amusement rather than as a serious art.
+annoyance|noun|4|מטרד; רוגז; עצבנות|irritation, nuisance, displeasure|To the annoyance of local residents, the airport expanded its night flights without public consultation.
+anthropology|noun|4|אנתרופולוגיה; חקר האדם ותרבותו|ethnology, social science|Anthropology examines how human societies develop customs, beliefs, and systems of kinship.
+antibacterial|adjective|5|אנטיבקטריאלי; קוטל חיידקים|antiseptic, germicidal, disinfectant|Overuse of antibacterial soaps may contribute to the rise of resistant strains of bacteria.
+antiquity|noun|4|העת העתיקה; קדמוניות; עתיקות|ancient times, the distant past, ancientness|Glass was produced in antiquity, but it became common in ordinary homes only much later.
+antiseptic|adjective|5|אנטיספטי; מחטא|disinfectant, sterile, germ-free|Before antiseptic methods were introduced, many patients died from infections after surgery.
+appliance|noun|3|מכשיר (בעיקר מכשיר חשמלי ביתי)|device, machine, apparatus|The spread of household appliances such as washing machines changed the daily routine of women.
+archeological|adjective|5|ארכאולוגי|archaeological, excavational|Archeological evidence shows that the city was inhabited continuously for more than three thousand years.
+archeologist|noun|4|ארכאולוג|excavator, antiquarian|The archeologist carefully cleaned each piece of pottery before recording where it had been found.
+argumentative|adjective|5|אוהב להתווכח; וכחני|quarrelsome, combative, contentious|Teenagers often become more argumentative as they develop their own opinions and independence.
+aristocratic|adjective|4|אריסטוקרטי; אצילי|noble, upper-class, patrician|Many famous scientists of the eighteenth century came from aristocratic families with private wealth.
+ascension|noun|4|עלייה (לשלטון או לכס המלוכה); התעלות|rise, accession, ascent|Her ascension to the throne at the age of eighteen surprised many members of the court.
+assassinate|verb|4|להתנקש בחיי; לרצוח (אישיות פוליטית)|murder, kill, eliminate|The decision to assassinate the archduke set off a chain of events that led to world war.
+assertion|noun|4|טענה; קביעה|claim, statement, declaration|The author's assertion that diet alone can cure the disease is not supported by evidence.
+assimilation|noun|4|התבוללות; הטמעה; קליטה|integration, absorption, incorporation|The assimilation of immigrants into a new culture often takes more than one generation.
+astrophysicist|noun|5|אסטרופיזיקאי|astronomer, space scientist|The astrophysicist used data from distant galaxies to estimate the rate at which the universe expands.
+audible|adjective|4|נשמע; שניתן לשמוע|perceptible, detectable, hearable|Some animals produce sounds that are not audible to the human ear but are clear to their own species.
+austerity|noun|4|צנע; קיצוצים; פשטות חמורה|frugality, economy, belt-tightening|Austerity measures introduced after the financial crisis led to large cuts in public services.
+authoritarian|adjective|4|סמכותני; רודני; אוטוריטרי|dictatorial, autocratic, repressive|Authoritarian governments often restrict the press in order to control public opinion.
+authorization|noun|4|הרשאה; אישור; היתר|permission, approval, consent|Researchers must receive official authorization before conducting experiments on human subjects.
+bacterial|adjective|4|חיידקי; בקטריאלי|microbial, germ-related|Antibiotics are effective against bacterial infections but have no effect at all on viruses.
+believable|adjective|3|אמין; מתקבל על הדעת|credible, plausible, convincing|The novelist made even the most unusual characters believable through careful psychological detail.
+benevolence|noun|5|נדיבות; טוב לב; חסד|kindness, generosity, goodwill|The ruler's apparent benevolence was, according to historians, a strategy to win popular support.
+biochemical|adjective|4|ביוכימי|chemical, biological, metabolic|Fear produces biochemical changes in the body, such as the sudden release of adrenaline.
+blindfold|verb|5|לכסות את העיניים; לקשור עיניים|cover the eyes, hoodwink|Participants were blindfolded and asked to identify various objects using only their sense of touch.
+bombardment|noun|4|הפצצה; הפגזה; הצפה (במידע או בגירויים)|shelling, attack, barrage|Constant bombardment with advertisements may shape our preferences without our awareness.
+breathtaking|adjective|4|עוצר נשימה; מרהיב|stunning, spectacular, astonishing|The breathtaking pace of technological change makes it difficult for laws to keep up.
+brevity|noun|5|קיצור; תמציתיות; קוצר (זמן)|conciseness, shortness, succinctness|The brevity of human life compared with geological time makes slow changes hard to notice.
+broaden|verb|4|להרחיב|expand, widen, extend|Studying abroad can broaden students' understanding of cultures very different from their own.
+capitalist|adjective|4|קפיטליסטי|free-market, commercial|In a capitalist economy, prices are determined mainly by supply and demand rather than by the state.
+capitalization|noun|5|שווי שוק; היוון; שימוש באותיות גדולות|market value, financing, capitalizing|The company's market capitalization tripled within two years of launching its first product.
+caption|noun|4|כיתוב (לתמונה); כותרת משנה|heading, legend, title|Each photograph in the exhibition was accompanied by a short caption explaining its historical context.
+captivate|verb|5|לשבות את הלב; להקסים|fascinate, charm, enthrall|The myths of ancient Greece continue to captivate readers more than two thousand years later.
+captive|noun|4|שבוי; אסיר|prisoner, hostage, detainee|Some captives were released in exchange for ransom, while others were sold into slavery.
+carnivorous|adjective|5|טורף; אוכל בשר|meat-eating, predatory|Carnivorous plants obtain nutrients by trapping and digesting insects in poor soils.
+catalyze|verb|5|לזרז (תגובה כימית); להאיץ; לחולל|trigger, accelerate, spark|Enzymes catalyze chemical reactions in the body that would otherwise occur far too slowly.
+catapult|verb|4|להזניק; להעיף; לשגר|launch, propel, hurl|A single successful film catapulted the unknown actress to international fame almost overnight.
+categorization|noun|5|סיווג; מיון; קטגוריזציה|classification, grouping, sorting|The categorization of animals into species has changed considerably with advances in genetics.
+clairvoyant|adjective|5|רואה את הנסתר; בעל ראייה על-חושית|psychic, prophetic, telepathic|No reliable study has ever demonstrated that clairvoyant abilities actually exist.
+clement|adjective|5|נוח; מתון (מזג אוויר); רחום|mild, temperate, merciful|The region's clement weather attracted settlers who hoped to grow crops throughout the year.
+coexist|verb|4|להתקיים יחד; לחיות בדו-קיום|live together, cohabit, coincide|Different religious groups coexisted peacefully in the city for several centuries.
+coherence|noun|4|קוהרנטיות; עקביות; לכידות|consistency, clarity, logic|Editors improved the coherence of the report by reorganizing its chapters around a central argument.
+collaborative|adjective|4|שיתופי; של שיתוף פעולה|cooperative, joint, combined|Collaborative projects allow students to learn from one another while developing teamwork skills.
+colonialist|noun|5|תומך קולוניאליזם; שליט או מתיישב קולוניאלי|imperialist, colonizer|Many colonialists believed they had the right to govern territories without consulting local inhabitants.
+colonist|noun|4|מתיישב (במושבה)|settler, pioneer, colonizer|The first colonists struggled to survive the harsh winter in an unfamiliar environment.
+colonization|noun|4|קולוניזציה; יישוב; התיישבות|settlement, occupation, conquest|The colonization of the Americas brought diseases that devastated native populations.
+combative|adjective|5|לוחמני; תוקפני; אוהב עימות|aggressive, belligerent, confrontational|The politician's combative style appealed to some voters but alienated many others.
+commendable|adjective|4|ראוי לשבח|praiseworthy, admirable, laudable|The hospital's efforts to reduce waiting times are commendable, though much work remains to be done.
+commute|verb|4|לנסוע יום-יום (לעבודה); להמתיק (עונש)|travel, shuttle, journey|Millions of workers commute long distances each day because housing near city centers is expensive.
+compliant|adjective|4|צייתן; תואם (לדרישות); עומד בתקנות|obedient, conforming, compatible|All new buildings must be compliant with safety regulations designed to withstand earthquakes.
+compress|verb|4|לדחוס; לכווץ; לתמצת|squeeze, condense, compact|Software can compress large image files so that they can be sent quickly over the internet.
+concoct|verb|5|לרקוח; להמציא (תירוץ או סיפור)|invent, fabricate, devise|The suspect concocted an elaborate story to explain why he had been near the scene.
+concomitant|adjective|5|נלווה; מתלווה; בא בעקבות|accompanying, associated, attendant|Rapid economic growth brought concomitant problems such as pollution and overcrowding.
+conditional|adjective|4|מותנה; על תנאי|dependent, contingent, provisional|The grant was conditional on the university publishing all of its research results.
+conduction|noun|5|הולכה (של חום או חשמל)|transmission, conveyance, transfer|Metals are efficient at heat conduction, which is why cooking pots are usually made of them.
+confide|verb|5|לגלות סוד; לשתף (בדבר אישי); לבטוח ב-|disclose, reveal, entrust|Patients are more likely to confide in doctors who listen without judging them.
+configure|verb|4|להגדיר; לתצר; לארגן|set up, arrange, adjust|The network was configured to block unauthorized users from accessing sensitive information.
+conformity|noun|4|קונפורמיות; התאמה; ציות לנורמות|compliance, conventionality, agreement|Classic experiments on conformity showed that people often follow a group even when it is clearly wrong.
+congregate|verb|5|להתקהל; להתאסף|gather, assemble, convene|Each spring, thousands of birds congregate near the lake before continuing their migration north.
+conical|adjective|4|חרוטי; בצורת חרוט|cone-shaped, tapered, pointed|Volcanoes often form conical mountains as layers of lava and ash build up over time.
+conservationist|noun|5|שומר טבע; פעיל לשימור הסביבה|environmentalist, preservationist, ecologist|Conservationists argue that protecting wetlands is essential for maintaining biodiversity.
+constructive|adjective|4|בונה; מועיל; קונסטרוקטיבי|helpful, productive, positive|Constructive criticism helps employees improve, while harsh personal attacks usually reduce motivation.
+contemplative|adjective|5|מהורהר; מתבונן; הגותי|reflective, thoughtful, meditative|Monks in the medieval period often lived a contemplative life devoted to prayer and study.
+contentious|adjective|4|שנוי במחלוקת; מעורר ויכוח|controversial, disputed, debatable|The use of animals in medical research remains a contentious issue in many countries.
+contentment|noun|4|שביעות רצון; סיפוק; נחת|satisfaction, happiness, fulfillment|Studies suggest that contentment depends more on close relationships than on income.
+continuity|noun|4|רציפות; המשכיות|consistency, persistence, connection|The new leader promised continuity in foreign policy in order to reassure allies.
+convent|noun|4|מנזר (של נזירות)|nunnery, cloister, abbey|Many women in medieval Europe received an education only by entering a convent.
+converge|verb|4|להתכנס; להתלכד; להיפגש בנקודה אחת|meet, merge, come together|The three rivers converge near the city, which explains its historical importance as a trading center.
+coronation|noun|4|הכתרה|crowning, enthronement, investiture|The coronation of the new king was attended by representatives from every European court.
+correlated|adjective|4|בעל מתאם; קשור; מתואם|related, linked, associated|Higher levels of education are correlated with longer life expectancy, though the causes are debated.
+counterterrorism|noun|5|לוחמה בטרור; סיכול טרור|antiterrorism, security operations|Governments have expanded counterterrorism programs, raising concerns about privacy and civil liberties.
+crimson|adjective|4|ארגמן; אדום עז|deep red, scarlet, ruby|The crimson dye extracted from insects was once more valuable than gold in European markets.
+culpability|noun|5|אשמה; אחריות (פלילית או מוסרית)|guilt, blame, responsibility|The court had to determine the culpability of each company involved in the environmental disaster.
+cultivation|noun|4|עיבוד (אדמה); גידול; טיפוח|farming, growing, development|The cultivation of rice requires large amounts of water and careful management of fields.
+cuneiform|adjective|5|(כתב) יתדות; בצורת יתד|wedge-shaped|Cuneiform tablets from ancient Mesopotamia record everything from royal decrees to simple trade receipts.
+decadence|noun|5|ניוון; שקיעה מוסרית; הוללות|decline, decay, degeneration|Roman writers often blamed the decadence of the elite for the weakening of the empire.
+decadent|adjective|4|מנוון; שוקע; מתמכר להנאות|self-indulgent, corrupt, degenerate|Critics described the court as decadent, spending enormous sums on luxury while peasants starved.
+deception|noun|4|הונאה; רמייה; הטעיה|deceit, trickery, fraud|Some insects survive through deception, imitating the appearance of more dangerous species.
+defiant|adjective|4|מתריס; מתנגד בגלוי|rebellious, resistant, disobedient|Despite repeated warnings, the protesters remained defiant and refused to leave the square.
+definitive|adjective|4|סופי; מוחלט; מוסמך|conclusive, final, authoritative|There is still no definitive answer to the question of why dinosaurs grew so large.
+delineate|verb|5|לשרטט; לתחום; לתאר במדויק|outline, define, describe|The treaty clearly delineated the borders between the two kingdoms for the first time.
+depressive|adjective|4|דיכאוני; מדכא|melancholic, gloomy, depressed|Researchers found that regular exercise can reduce depressive symptoms in older adults.
+deprivation|noun|4|מחסור; שלילה; קיפוח|lack, poverty, hardship|Sleep deprivation impairs memory, judgment, and the ability to regulate emotions.
+desirability|noun|5|רצויות; כדאיות; אטרקטיביות|attractiveness, appeal, advisability|Economists debated the desirability of raising interest rates during a period of slow growth.
+desperation|noun|4|ייאוש|despair, hopelessness, anguish|In desperation, many farmers abandoned their land and moved to the cities in search of work.
+detract|verb|4|לגרוע; להפחית (מערך)|diminish, reduce, lessen|Minor errors in the data do not detract from the overall importance of the study.
+detriment|noun|4|נזק; פגיעה; רעה|harm, damage, disadvantage|Students who work long hours often do so to the detriment of their academic performance.
+devastate|verb|4|להחריב; להרוס; להמם (רגשית)|destroy, ruin, wreck|The hurricane devastated coastal towns, leaving thousands of families without homes.
+developmental|adjective|4|התפתחותי|growth-related, formative, evolutionary|Developmental psychologists study how children's thinking changes from infancy to adolescence.
+diagonal|adjective|4|אלכסוני|slanting, oblique, angled|The artist used strong diagonal lines to create a sense of movement in the painting.
+diction|noun|5|הגייה; סגנון דיבור; בחירת מילים|pronunciation, articulation, wording|The poet's simple diction made complex ideas accessible to ordinary readers.
+disband|verb|5|לפרק (ארגון או יחידה); להתפזר|dissolve, break up, disperse|The rebel army was disbanded shortly after the peace agreement was signed.
+discontinue|verb|4|להפסיק; לבטל; לחדול מייצור|stop, end, terminate|The trial was discontinued when patients began to experience serious side effects.
+discredit|verb|4|להכפיש; לערער אמינות; להפריך|disprove, undermine, refute|New evidence discredited the theory that the disease was spread through contaminated water.
+diseased|adjective|4|חולה; נגוע|infected, sick, unhealthy|Surgeons removed the diseased tissue before it could spread to nearby organs.
+disenchantment|noun|5|התפכחות; אכזבה|disillusionment, disappointment, dissatisfaction|Growing disenchantment with traditional parties led many voters to support new movements.
+dispense|verb|4|לחלק; לנפק; לספק (תרופות)|distribute, provide, supply|Pharmacists are trained to dispense medicine and to advise patients about possible side effects.
+disperse|verb|4|לפזר; להתפזר|scatter, spread, dissipate|Wind helps many plants disperse their seeds over large distances.
+dissident|noun|4|מתנגד משטר; פורש|rebel, objector, protester|Many dissidents were forced into exile for criticizing the government in their writings.
+distill|verb|5|לזקק; לתמצת|purify, extract, condense|The author managed to distill decades of research into a short and readable book.
+distortion|noun|4|עיוות; סילוף|misrepresentation, deformation, falsification|Media coverage can create a distortion of reality by focusing only on dramatic events.
+distrust|verb|4|לא לבטוח; לחשוד|mistrust, doubt, suspect|Many citizens distrust official statistics after years of government secrecy.
+dizzying|adjective|4|מסחרר|bewildering, staggering, overwhelming|Cities grew at a dizzying rate during the industrial revolution, creating serious housing shortages.
+doctorate|noun|4|דוקטורט; תואר שלישי|PhD, doctoral degree|She completed her doctorate in biology before moving into public health policy.
+dramatist|noun|5|מחזאי|playwright, dramaturge|The dramatist wrote more than forty plays, many of which criticized the society of his time.
+ecotourism|noun|5|תיירות אקולוגית|green tourism, nature tourism|Ecotourism can fund conservation, but large numbers of visitors may also harm fragile habitats.
+electromagnetism|noun|5|אלקטרומגנטיות|electromagnetic force, electrodynamics|The discovery of electromagnetism made possible the invention of electric motors and generators.
+elliptic|adjective|5|אליפטי; סגלגל|elliptical, oval|Kepler showed that planets move in elliptic orbits rather than in perfect circles.
+embarrassment|noun|3|מבוכה; דבר מביך|shame, humiliation, awkwardness|Fear of embarrassment often prevents students from asking questions in large classes.
+embellishment|noun|5|קישוט; ייפוי; הגזמה|decoration, ornamentation, exaggeration|Historians suspect that later storytellers added embellishments to the original account of the battle.
+embodiment|noun|4|התגלמות; גילום|personification, incarnation, expression|For many citizens, the constitution was the embodiment of the nation's highest ideals.
+emigration|noun|4|הגירה (מהארץ); יציאה מהארץ|departure, migration, exodus|Mass emigration during the famine reduced the country's population by nearly a quarter.
+empathic|adjective|5|אמפתי|empathetic, understanding, compassionate|Empathic listeners pay attention not only to words but also to the emotions behind them.
+empower|verb|4|להעצים; להסמיך; לתת כוח|enable, authorize, strengthen|Education programs that empower women have been shown to improve the health of entire communities.
+enchantment|noun|5|קסם; הקסמה; כישוף|charm, fascination, magic|Many travelers described their enchantment with the ancient city and its winding streets.
+encroach|verb|5|לפלוש; להסיג גבול; לחדור בהדרגה|intrude, invade, trespass|As cities expand, they encroach on farmland and the natural habitats of wild animals.
+encroachment|noun|5|פלישה הדרגתית; הסגת גבול|intrusion, invasion, infringement|Civil rights groups warned against any encroachment on freedom of speech by the new law.
+endemic|adjective|4|אנדמי; ייחודי לאזור מסוים; נפוץ דרך קבע באזור|native, local, prevalent|The island is home to many endemic species found nowhere else on Earth.
+escalation|noun|4|הסלמה; החרפה|intensification, increase, expansion|Diplomats worked to prevent further escalation of the conflict between the neighboring states.
+eternity|noun|4|נצח|infinity, perpetuity, forever|Ancient Egyptians prepared elaborate tombs because they believed the soul would live for eternity.
+evacuation|noun|4|פינוי; ריקון|removal, withdrawal, clearance|The early evacuation of coastal villages saved thousands of lives when the storm arrived.
+eviction|noun|4|פינוי (מדירה); גירוש|expulsion, removal, ejection|Rising rents have led to a sharp increase in evictions in many large cities.
+exaggeration|noun|4|הגזמה; הפרזה|overstatement, embellishment, hyperbole|It is no exaggeration to say that the printing press transformed European society.
+excavation|noun|4|חפירה (ארכאולוגית)|digging, dig, unearthing|The excavation revealed the foundations of a temple built more than four thousand years ago.
+exclaim|verb|4|לקרוא (בהתרגשות); להכריז|cry out, shout, declare|Observers reportedly exclaimed in surprise when the first airplane rose from the ground.
+existential|adjective|4|קיומי; אקזיסטנציאלי|fundamental, essential, philosophical|Some scientists regard climate change as an existential threat to human civilization.
+expansive|adjective|4|נרחב; מקיף; פתוח ודברן|extensive, broad, wide-ranging|The museum's expansive collection covers art from prehistoric times to the present day.
+expatriate|noun|5|גולה; תושב חוץ; מי שחי מחוץ לארצו|emigrant, exile, foreigner|Many expatriates in the capital work for international organizations or foreign companies.
+extraction|noun|4|הפקה; כרייה; עקירה; מוצא|removal, mining, withdrawal|The extraction of oil from deep underwater wells is both expensive and environmentally risky.
+extravagance|noun|5|בזבזנות; פזרנות; ראוותנות|excess, wastefulness, lavishness|The queen's extravagance angered citizens who were suffering from severe food shortages.
+factual|adjective|4|עובדתי|accurate, objective, true|Journalists are expected to separate factual reporting from personal opinion.
+fantasize|verb|5|לפנטז; לחלום בהקיץ|daydream, imagine, dream|Children often fantasize about heroic adventures, which may help them explore their fears.
+ferocious|adjective|4|אכזרי; פראי; עז (מאוד)|fierce, savage, violent|The tiger is a ferocious predator, yet it avoids humans whenever it can.
+fertilize|verb|4|לדשן; להפרות|enrich, feed, pollinate|Farmers fertilize their fields with nitrogen to increase crop yields.
+festive|adjective|4|חגיגי|celebratory, joyful, cheerful|The harvest was marked by festive gatherings that strengthened ties within the village.
+fibrosis|noun|5|פיברוזיס; היווצרות רקמת צלקת|scarring, tissue hardening|Long-term exposure to dust can cause fibrosis, making it difficult for the lungs to function.
+fictitious|adjective|4|בדוי; פיקטיבי; מומצא|invented, imaginary, fake|The company used fictitious names to hide the true owners of its accounts.
+firsthand|adjective|4|ממקור ראשון; ישיר|direct, personal, immediate|Firsthand accounts from survivors provide historians with valuable details about the disaster.
+flagrant|adjective|4|בוטה; בולט; בלתי מוסתר|blatant, obvious, glaring|The court described the company's actions as a flagrant violation of environmental law.
+flammable|adjective|4|דליק|combustible, inflammable, burnable|Flammable materials must be stored far from heat sources in all laboratories.
+fluorescent|adjective|4|פלואורסצנטי; זוהר|glowing, luminous, bright|Scientists attached a fluorescent marker to the protein to track its movement inside the cell.
+foresee|verb|4|לחזות; לצפות מראש|predict, anticipate, forecast|Few economists were able to foresee the financial crisis, despite many clear warning signs.
+formulation|noun|4|ניסוח; הרכב (של תכשיר); גיבוש|wording, composition, development|The formulation of the new vaccine allows it to be stored without refrigeration.
+fragrance|noun|4|ניחוח; ריח נעים; בושם|scent, aroma, perfume|Flowers use fragrance to attract insects that carry their pollen from plant to plant.
+frenetic|adjective|5|קדחתני; תזזיתי|frantic, hectic, frenzied|The frenetic pace of modern city life has been linked to higher levels of stress.
+frustrate|verb|3|לתסכל; לסכל|discourage, thwart, hinder|Repeated technical problems frustrated the engineers' efforts to launch the satellite on time.
+futuristic|adjective|4|עתידני; פוטוריסטי|advanced, modern, ultramodern|The architect's futuristic designs were considered impractical when they were first presented.
+generational|adjective|4|דורי; בין-דורי|age-related, between generations|Generational differences in technology use can create misunderstandings within families.
+geneticist|noun|5|גנטיקאי|genetic scientist, biologist|The geneticist identified a mutation that increases the risk of developing the disease.
+gigantic|adjective|3|ענק; עצום|enormous, huge, massive|Gigantic dinosaurs needed to eat enormous quantities of plants every day to survive.
+grammatical|adjective|4|דקדוקי|syntactic, linguistic|Children acquire complex grammatical rules without ever being formally taught them.
+gravitational|adjective|4|כבידתי; של כוח המשיכה|gravity-related, attractive|The moon's gravitational pull is responsible for the rise and fall of ocean tides.
+grievous|adjective|5|חמור; קשה; כואב|serious, severe, grave|Ignoring the warnings of local experts proved to be a grievous mistake for the government.
+haggard|adjective|5|מותש; תשוש; כחוש|exhausted, worn, gaunt|Photographs of the soldiers returning from the front show haggard faces marked by fatigue.
+hairstylist|noun|4|מעצב שיער; ספר|hairdresser, barber, stylist|The hairstylist became a popular figure in the town, and her salon was a center of local gossip.
+handheld|adjective|4|נישא ביד; ידני|portable, mobile, pocket-sized|Handheld devices have made it possible for doctors to monitor patients from distant locations.
+hesitate|verb|3|להסס|pause, waver, hold back|Many patients hesitate to report symptoms because they fear being judged.
+hormonal|adjective|4|הורמונלי|endocrine, glandular|Hormonal changes during adolescence affect mood, sleep, and physical growth.
+humiliate|verb|4|להשפיל; לבזות|embarrass, shame, degrade|The defeated general was humiliated by being forced to march through the streets of the capital.
+hydroelectric|adjective|4|הידרואלקטרי|water-powered, hydropower|The hydroelectric dam supplies electricity to millions of homes but displaced many villages.
+identifiable|adjective|4|ניתן לזיהוי; מזוהה|recognizable, distinguishable, detectable|Personal data must be protected whenever individuals are identifiable from the information collected.
+idiomatic|adjective|5|אידיומטי; ניבי; טבעי לשפה|colloquial, natural, vernacular|Learners often struggle with idiomatic expressions whose meaning cannot be guessed from individual words.
+illuminate|verb|4|להאיר; להבהיר|light up, clarify, explain|Recently discovered letters illuminate the private life of the famous composer.
+illumination|noun|4|תאורה; הארה; הבהרה|lighting, light, clarification|Before electric illumination, most people went to bed soon after sunset.
+imaginable|adjective|4|שניתן לדמיין; אפשרי|conceivable, possible, thinkable|The museum displays tools for every imaginable purpose, from fishing to surgery.
+imbalance|noun|4|חוסר איזון|disproportion, inequality, asymmetry|A chemical imbalance in the brain was once thought to be the sole cause of depression.
+immeasurable|adjective|5|שאין לו שיעור; עצום; בלתי ניתן למדידה|boundless, immense, incalculable|The invention of writing had an immeasurable effect on the development of human societies.
+impenetrable|adjective|4|בלתי חדיר; בלתי מובן|impassable, dense, incomprehensible|Early explorers described the jungle as impenetrable, with vegetation too dense to cross.
+imperfect|adjective|4|לא מושלם; פגום|flawed, faulty, defective|Every measuring instrument is imperfect, so scientists must estimate the size of possible errors.
+improper|adjective|4|לא הולם; לא תקין; לא ראוי|inappropriate, unsuitable, incorrect|Improper storage of food can lead to the growth of harmful bacteria.
+improvise|verb|4|לאלתר|ad-lib, invent, extemporize|Jazz musicians improvise melodies, creating new music in response to one another during a performance.
+inaction|noun|4|חוסר מעש; אי-עשייה|passivity, inactivity, idleness|Critics blamed government inaction for the rapid spread of the epidemic.
+inactive|adjective|4|לא פעיל; רדום|idle, dormant, passive|The volcano had been inactive for centuries before it suddenly erupted.
+inactivity|noun|4|חוסר פעילות; בטלה|idleness, inertia, passivity|Physical inactivity is one of the leading risk factors for heart disease.
+incalculable|adjective|5|שלא ניתן לחשב; עצום; שאין לו שיעור|immeasurable, enormous, inestimable|The loss of the ancient library caused incalculable damage to human knowledge.
+incidental|adjective|4|אגבי; משני; נלווה|minor, secondary, accidental|The study found that much of what children learn is incidental, acquired outside formal lessons.
+incline|verb|4|לנטות; להטות|tend, lean, slope|Research suggests that people incline toward information that confirms what they already believe.
+incompetence|noun|4|חוסר יכולת; חוסר כשירות|inability, ineptitude, inefficiency|The report blamed the disaster on the incompetence of officials who ignored clear warnings.
+inconsiderate|adjective|4|חסר התחשבות|thoughtless, selfish, insensitive|Inconsiderate behavior by tourists has led some cities to restrict access to historic sites.
+incursion|noun|5|פלישה; חדירה (צבאית)|invasion, raid, intrusion|Repeated incursions by nomadic tribes weakened the empire's northern provinces.
+indestructible|adjective|4|בלתי ניתן להשמדה; בלתי שביר|unbreakable, durable, permanent|Plastic is not indestructible, but it may take centuries to break down in the environment.
+indicative|adjective|4|מעיד; מצביע על|suggestive, symptomatic, characteristic|A persistent cough may be indicative of a serious lung condition.
+indifference|noun|4|אדישות|apathy, unconcern, detachment|Public indifference to the election resulted in the lowest voter turnout in decades.
+indistinguishable|adjective|4|שאי אפשר להבחין בינו לבין; זהה|identical, alike, inseparable|The forged painting was so skillful that it was almost indistinguishable from the original.
+indulgence|noun|4|פינוק; התמכרות להנאה; סלחנות|luxury, self-gratification, leniency|Chocolate was once considered a rare indulgence reserved for the wealthy.
+industrialist|noun|5|תעשיין|manufacturer, tycoon, magnate|The wealthy industrialist used his fortune to fund libraries across the country.
+industrialization|noun|4|תיעוש|modernization, development, mechanization|Rapid industrialization drew millions of rural workers into crowded factory towns.
+inevitability|noun|5|בלתי נמנעות; הכרחיות|certainty, necessity, unavoidability|Many philosophers have written about the inevitability of death and how it gives life meaning.
+inexhaustible|adjective|5|בלתי נדלה; שאינו אוזל|unlimited, endless, infinite|Early economists wrongly assumed that natural resources were practically inexhaustible.
+inexperienced|adjective|4|חסר ניסיון|untrained, inexpert, unseasoned|Inexperienced drivers are far more likely to be involved in serious accidents.
+inexplicable|adjective|4|בלתי מוסבר; שאין לו הסבר|unexplainable, mysterious, puzzling|The sudden disappearance of the colony remains one of history's most inexplicable events.
+infidelity|noun|4|בגידה; חוסר נאמנות|unfaithfulness, betrayal, disloyalty|In many ancient societies, infidelity was punished far more severely for women than for men.
+inflamed|adjective|4|מודלק; נסער; מלובה|swollen, irritated, agitated|The inflamed tissue around the wound indicated that an infection had developed.
+inflexible|adjective|4|נוקשה; לא גמיש|rigid, unyielding, stubborn|Inflexible work schedules make it difficult for parents to balance careers and family life.
+informative|adjective|4|אינפורמטיבי; מלמד; מועיל|educational, instructive, enlightening|The guide to the exhibition was informative and easy to read, even for young visitors.
+infringement|noun|4|הפרה (של חוק או זכות); פגיעה|violation, breach, encroachment|The musician sued the company for copyright infringement after it used his song without permission.
+innermost|adjective|5|הפנימי ביותר; הכמוס ביותר|deepest, inmost, private|Diaries often reveal the innermost thoughts that writers never expressed in public.
+innocuous|adjective|5|תמים; לא מזיק|harmless, inoffensive, safe|A seemingly innocuous comment can sometimes trigger a serious diplomatic dispute.
+inseparable|adjective|4|בלתי נפרד|indivisible, inextricable, joined|For many ancient cultures, religion and politics were completely inseparable.
+inspirational|adjective|4|מעורר השראה|inspiring, uplifting, motivating|The coach's inspirational speeches helped the team recover from a series of defeats.
+instability|noun|4|חוסר יציבות|insecurity, volatility, unsteadiness|Political instability discourages foreign investment and slows economic development in many poor countries.
+instinctive|adjective|4|אינסטינקטיבי; יצרי; טבעי|innate, automatic, natural|Newborn babies have an instinctive ability to grasp objects placed in their hands.
+instructive|adjective|4|מאלף; מלמד|educational, informative, enlightening|Comparing the two economic crises is instructive, since their causes were surprisingly similar.
+insufficient|adjective|4|לא מספיק; בלתי מספק|inadequate, lacking, deficient|The judge dismissed the case because there was insufficient evidence to convict the accused.
+insurgent|noun|4|מורד; לוחם גרילה|rebel, revolutionary, guerrilla|The insurgents controlled much of the countryside, while the government held only the main cities.
+intercede|verb|5|לתווך; להתערב לטובת מישהו; להשתדל|mediate, intervene, plead|Several foreign leaders interceded on behalf of the imprisoned journalist.
+interdependence|noun|5|תלות הדדית|mutual dependence, interconnection, reciprocity|Global trade has created a high degree of economic interdependence between nations.
+interpretive|adjective|4|פרשני; פרשנותי|explanatory, interpretative, analytical|Literary critics bring very different interpretive approaches to the same poem.
+intimidation|noun|4|הפחדה; איום|threats, coercion, bullying|Voters reported widespread intimidation at polling stations during the disputed election.
+intolerant|adjective|4|חסר סובלנות; לא סובל (רגישות למזון)|bigoted, narrow-minded, prejudiced|People who are lactose intolerant cannot properly digest the sugar found in milk.
+introvert|noun|4|מופנם; אינטרוברט|loner, shy person|Introverts often prefer working alone and may find large social gatherings exhausting.
+intrusive|adjective|4|פולשני; חודרני|invasive, interfering, meddlesome|Many users consider personalized advertising intrusive because it relies on private data.
+inventive|adjective|4|יצירתי; ממציא; מקורי|creative, innovative, original|The inventive use of recycled materials made the building both cheap and environmentally friendly.
+inversion|noun|5|היפוך; הפיכה|reversal, inverting, transposition|A temperature inversion traps polluted air close to the ground, especially in valleys.
+irreconcilable|adjective|5|בלתי ניתן ליישוב; בלתי מתיישב|incompatible, conflicting, opposed|The two groups had irreconcilable views on the role of religion in public education.
+irresponsible|adjective|4|חסר אחריות|reckless, careless, negligent|Scientists criticized the irresponsible reporting that exaggerated the risks of the new vaccine.
+jubilant|adjective|5|צוהל; עליז מאוד|joyful, elated, triumphant|Jubilant crowds filled the streets when the end of the war was announced.
+justifiable|adjective|4|מוצדק; שניתן להצדיק|reasonable, defensible, legitimate|The researchers argued that the risks of the experiment were justifiable given its potential benefits.
+lamentable|adjective|5|מצער; עלוב; מעורר רחמים|regrettable, unfortunate, deplorable|The lamentable condition of many rural schools reflects decades of neglect.
+liberalization|noun|5|ליברליזציה; הסרת הגבלות|deregulation, relaxation, freeing|The liberalization of trade policies allowed foreign companies to enter previously closed markets.
+likeable|adjective|4|חביב; נעים; אהוד|pleasant, friendly, appealing|Studies show that likeable candidates often win elections even when voters disagree with their policies.
+lobbyist|noun|4|לוביסט; שתדלן|advocate, campaigner, representative|Lobbyists for the tobacco industry fought against laws restricting advertising for decades.
+locality|noun|4|מקום; אזור; יישוב|area, neighborhood, district|Each locality was responsible for maintaining its own roads and schools.
+magnificence|noun|5|הדר; פאר; תפארת|splendor, grandeur, glory|Visitors are still struck by the magnificence of the palace and its gardens.
+maneuver|verb|4|לתמרן; להזיז בזהירות|steer, navigate, manipulate|The pilot maneuvered the damaged aircraft safely onto a narrow runway.
+manipulative|adjective|4|מניפולטיבי; מתמרן|scheming, cunning, deceitful|Manipulative advertising exploits viewers' insecurities to persuade them to buy products.
+masquerade|verb|5|להתחפש; להתחזות|pose, pretend, disguise oneself|Some harmless insects masquerade as wasps in order to frighten away predators.
+materialistic|adjective|5|חומרני; מטריאליסטי|acquisitive, consumerist, worldly|Critics argue that modern advertising has created a more materialistic society.
+materialize|verb|5|להתממש; להתגשם; להופיע|happen, occur, appear|The promised economic benefits never materialized, and unemployment continued to rise.
+meander|verb|5|להתפתל; לנדוד ללא מטרה|wind, twist, wander|The river meanders slowly across the plain before finally reaching the sea.
+mediate|verb|4|לתווך; לגשר|negotiate, arbitrate, intervene|A neutral country was invited to mediate between the two sides in the dispute.
+mediocre|adjective|4|בינוני; סביר בלבד|average, ordinary, second-rate|The film received mediocre reviews but became popular among younger audiences.
+migrant|noun|4|מהגר; נודד|immigrant, emigrant, wanderer|Migrants often send part of their earnings to relatives in their home countries.
+militaristic|adjective|5|מיליטריסטי|warlike, aggressive, belligerent|The militaristic regime spent most of its budget on weapons rather than education.
+miniature|noun|4|מיניאטורה; זוטא|model, replica, small version|Medieval artists painted detailed miniatures to illustrate the pages of religious manuscripts.
+minimalist|adjective|4|מינימליסטי|simple, plain, spare|The architect's minimalist design used very few materials and almost no decoration.
+misbehave|verb|4|להתנהג שלא כראוי; להשתובב|act up, disobey, be naughty|Children may misbehave in class when they feel bored or misunderstood.
+mistreat|verb|5|להתעלל; לנהוג באכזריות|abuse, harm, maltreat|Animals that are mistreated in early life often show signs of anxiety as adults.
+misunderstand|verb|3|לא להבין נכון; לטעות בהבנה|misinterpret, misread, misjudge|Speakers from different cultures may misunderstand each other's gestures and silences.
+modernism|noun|4|מודרניזם|modernity, avant-garde|Modernism rejected many traditional forms of art in favor of bold experimentation.
+modification|noun|4|שינוי; התאמה|change, alteration, adjustment|Genetic modification of crops can increase their resistance to disease.
+movable|adjective|4|נייד; שניתן להזיז|portable, mobile, transportable|The invention of movable type made books far cheaper to produce.
+moveable|adjective|5|נייד; שניתן להזיז (כתיב חלופי של movable)|portable, mobile, adjustable|Easter is a moveable holiday whose date changes from year to year.
+municipality|noun|4|עירייה; רשות מקומית|town, city council, local authority|Each municipality decides how to spend its share of the national education budget.
+mythical|adjective|4|מיתי; אגדי; דמיוני|legendary, fabled, imaginary|The unicorn is a mythical creature that appears in the folklore of many cultures.
+mythological|adjective|4|מיתולוגי|legendary, mythical, fabled|Ancient vases often depict mythological scenes involving gods and heroes.
+neanderthal|noun|5|ניאנדרטלי; אדם ניאנדרטלי|early human, hominid|Neanderthals lived in Europe and western Asia for hundreds of thousands of years before disappearing.
+negligence|noun|4|רשלנות|carelessness, neglect, irresponsibility|The hospital was found guilty of negligence after a patient received the wrong medication.
+neurobiology|noun|5|נוירוביולוגיה; חקר מערכת העצבים|neuroscience, brain science|Advances in neurobiology have changed how psychologists understand memory and learning.
+neutralise|verb|5|לנטרל (כתיב בריטי)|neutralize, counteract, cancel out|Antacids neutralise excess acid in the stomach and quickly relieve the discomfort of heartburn.
+newborn|adjective|4|שזה עתה נולד; תינוק|neonatal, infant, newly born|Newborn infants can recognize their mother's voice within days of birth.
+nonsensical|adjective|5|חסר היגיון; מגוחך|absurd, meaningless, illogical|Some early theories about disease now seem nonsensical, but they were widely accepted at the time.
+nutritious|adjective|4|מזין|nourishing, healthy, wholesome|Schools that provide nutritious meals often see improvements in student attention and attendance.
+obliterate|verb|5|למחוק; להשמיד כליל|destroy, erase, wipe out|The volcanic eruption obliterated the town, burying it under several meters of ash.
+oblivious|adjective|4|לא מודע; לא שם לב|unaware, unconscious, heedless|Many drivers remain oblivious to the danger of using phones while driving.
+obscurity|noun|4|אלמוניות; עמימות; חוסר בהירות|anonymity, insignificance, vagueness|The painter died in obscurity, and his work was recognized only decades later.
+observable|adjective|4|נצפה; שניתן לצפות בו|visible, noticeable, detectable|Behaviorists focused only on observable actions, rejecting the study of inner mental states.
+occupational|adjective|4|תעסוקתי; מקצועי|professional, vocational, work-related|Hearing loss is a common occupational hazard for factory workers exposed to constant noise.
+occurrence|noun|4|התרחשות; מקרה; שכיחות|event, incident, incidence|Earthquakes are a frequent occurrence in regions located along tectonic plate boundaries.
+opulent|adjective|5|מפואר; עשיר; ראוותני|luxurious, lavish, wealthy|The merchants built opulent homes to display their wealth to the rest of the city.
+oration|noun|5|נאום (רשמי); נאום חגיגי|speech, address, lecture|The senator's funeral oration was later published and studied as a model of persuasive speech.
+originality|noun|4|מקוריות|creativity, novelty, inventiveness|Judges evaluated the essays on their originality as well as their accuracy.
+ornamentation|noun|5|קישוט; עיטור|decoration, embellishment, adornment|Gothic cathedrals are known for their elaborate ornamentation and enormous stained glass windows.
+outlive|verb|5|לחיות יותר מ-; להאריך ימים יותר מ-|outlast, survive, live longer than|On average, women outlive men by several years in almost every country.
+outrageous|adjective|4|מקומם; שערורייתי; מופרך|shocking, scandalous, outlandish|Many readers found the author's claims outrageous, yet some were later supported by evidence.
+overpopulation|noun|5|פיצוץ אוכלוסין; אכלוס יתר|overcrowding, congestion|Some economists warned that overpopulation would lead to famine, but agricultural productivity grew faster.
+overreact|verb|5|להגיב בצורה מוגזמת|exaggerate, panic, overdo it|Investors sometimes overreact to bad news, causing sharp but temporary falls in share prices.
+overrun|verb|4|לפלוש ולהשתלט; להציף; לחרוג (מזמן או מתקציב)|invade, overwhelm, swamp|The islands were quickly overrun by rats that arrived on European ships.
+overshadow|verb|5|להאפיל על; להעיב|eclipse, dominate, outshine|Her scientific achievements were long overshadowed by those of her famous husband.
+overstate|verb|5|להגזים; להפריז|exaggerate, overemphasize, inflate|It is difficult to overstate the importance of clean water for public health.
+overtake|verb|4|לעקוף; להשיג; לפקוד פתאום|surpass, outstrip, pass|Within a decade, the country had overtaken its rivals to become the largest exporter of cars.
+overwork|verb|5|להעביד יתר על המידה; לעבוד יותר מדי|overburden, overload, exhaust|Doctors who are overworked are more likely to make mistakes during long shifts.
+pacifist|noun|4|פציפיסט; שוחר שלום|peace lover, conscientious objector, dove|As a pacifist, the writer refused to support the war and was imprisoned for his views.
+paradoxical|adjective|5|פרדוקסלי; סותר את עצמו|contradictory, puzzling, self-contradictory|It seems paradoxical, but having more choices can make people less satisfied with their decisions.
+paternal|adjective|4|אבהי; מצד האב|fatherly, protective, patrilineal|Children in the study were raised mainly by their paternal grandparents while their parents worked abroad.
+patriotism|noun|4|פטריוטיות; אהבת המולדת|nationalism, loyalty, devotion|Governments often appeal to patriotism in times of war to encourage people to make sacrifices.
+perilous|adjective|4|מסוכן; רצוף סכנות|dangerous, hazardous, risky|The perilous journey across the mountains claimed the lives of many early settlers.
+perpetrate|verb|5|לבצע (פשע או עוול)|commit, carry out, inflict|Historians still debate who perpetrated the attack that triggered the revolt.
+persecution|noun|4|רדיפה|oppression, harassment, victimization|Many religious minorities fled to the New World to escape persecution in Europe.
+perspiration|noun|5|הזעה; זיעה|sweat, sweating|Perspiration helps the body to regulate its temperature during intense physical exercise.
+persuasion|noun|4|שכנוע; השקפה|convincing, influence, conviction|Advertisers rely on techniques of persuasion that target emotions rather than reason.
+pervasive|adjective|4|חודר לכל מקום; נפוץ מאוד; מקיף|widespread, prevalent, ubiquitous|The influence of social media on young people's self-image has become pervasive.
+pessimist|noun|4|פסימיסט|cynic, doubter, defeatist|While optimists expected rapid recovery, pessimists warned that the recession would last for years.
+philanthropic|adjective|4|פילנתרופי; נדבני|charitable, generous, humanitarian|Philanthropic foundations fund a large share of medical research in some countries.
+physiologist|noun|5|פיזיולוג|biologist, physiology researcher|The Russian physiologist became famous for his experiments on conditioned reflexes in dogs.
+physiology|noun|4|פיזיולוגיה; תפקוד הגוף|biology, bodily functions|Astronauts experience changes in their physiology after spending months in weightless conditions.
+pillage|verb|5|לבזוז; לשדוד|plunder, loot, ransack|Invading armies pillaged the city, carrying away its treasures and burning its libraries.
+possessive|adjective|4|רכושני; (בדקדוק) של שייכות|jealous, controlling, protective|Possessive behavior in relationships is often a sign of deep insecurity.
+posterity|noun|5|הדורות הבאים; צאצאים|future generations, descendants, heirs|The diaries were carefully preserved for posterity by the writer's niece after his death.
+posture|noun|4|יציבה; עמדה|stance, position, attitude|Poor posture while working at a computer can lead to long-term back problems.
+predate|verb|5|להקדים (בזמן); לקדום ל-|precede, antedate, come before|The cave paintings predate the earliest known written records by tens of thousands of years.
+preeminent|adjective|5|בולט; מוביל; עליון|leading, foremost, outstanding|She was the preeminent historian of her generation, and her books remain essential reading.
+preposterous|adjective|4|מגוחך; מופרך; אבסורדי|absurd, ridiculous, outrageous|The idea that the Earth moves around the sun once seemed preposterous to most people.
+primeval|adjective|5|קדמוני; בראשיתי; עתיק|primordial, prehistoric, ancient|Small patches of primeval forest still survive in remote parts of Eastern Europe.
+principled|adjective|4|עקרוני; בעל עקרונות; ישר|ethical, moral, honorable|The judge was known for her principled decisions, even when they were unpopular.
+prioritize|verb|4|לתעדף; לקבוע סדרי עדיפויות|rank, emphasize, put first|Hospitals must prioritize patients according to the severity of their conditions.
+procrastination|noun|5|דחיינות; סחבת|delay, postponement, stalling|Procrastination is linked to anxiety, since people often avoid tasks that make them feel uncomfortable.
+proficient|adjective|4|מיומן; בקיא; שולט היטב|skilled, competent, expert|Students who are proficient in two languages often perform better on certain cognitive tasks.
+profusion|noun|5|שפע; גודש|abundance, wealth, plenty|The tropical rainforest supports a profusion of plant and animal species found nowhere else.
+prominence|noun|4|בולטות; חשיבות; פרסום|importance, fame, prestige|The writer rose to prominence after her first novel won a national prize.
+prophetic|adjective|4|נבואי|predictive, visionary, prescient|Written fifty years ago, his warnings about environmental collapse now appear remarkably prophetic.
+proportionate|adjective|4|פרופורציונלי; יחסי; מידתי|proportional, corresponding, balanced|Punishment should be proportionate to the seriousness of the crime committed.
+provocative|adjective|4|פרובוקטיבי; מתגרה; מעורר מחשבה|controversial, challenging, inflammatory|The professor's provocative lecture led to heated debates among students for weeks.
+publicize|verb|5|לפרסם; להביא לידיעת הציבור|advertise, promote, announce|Activists used social media to publicize cases of police violence that newspapers had ignored.
+punishable|adjective|4|בר-עונשין; שדינו עונש|criminal, illegal, chargeable|In some countries, spreading false information during elections is punishable by imprisonment.
+purification|noun|4|טיהור; זיקוק|cleansing, refining, filtration|Water purification systems have greatly reduced deaths from cholera and similar diseases.
+quantifiable|adjective|5|ניתן לכימות; מדיד|measurable, calculable, numerical|The program's social benefits are real but not easily quantifiable in purely economic terms.
+quotation|noun|4|ציטוט; מובאה; הצעת מחיר|quote, citation, excerpt|The essay begins with a quotation from an ancient philosopher about the nature of happiness.
+radiance|noun|4|זוהר; קרינה; קורנות|brightness, glow, brilliance|The radiance of distant stars allows astronomers to estimate their temperature and size.
+radioactivity|noun|5|רדיואקטיביות|radiation, emission|Marie Curie's research on radioactivity earned her two Nobel prizes in different sciences.
+reassemble|verb|5|להרכיב מחדש; להתכנס שוב|rebuild, reconstruct, reconvene|The ancient temple was taken apart stone by stone and reassembled in a museum.
+receptive|adjective|4|פתוח; קשוב; מקבל|open, responsive, willing|Young children are especially receptive to learning new languages, which they acquire with little effort.
+reciprocal|adjective|4|הדדי; של גומלין|mutual, shared, corresponding|The two countries signed a reciprocal agreement allowing citizens to work in either nation.
+reclaim|verb|4|להשיב לעצמו; לתבוע בחזרה; להכשיר (קרקע)|recover, regain, retrieve|The Dutch reclaimed large areas of land from the sea by building dikes and pumps.
+recognizable|adjective|4|ניתן לזיהוי; מוכר|identifiable, distinguishable, familiar|The company's logo is instantly recognizable in almost every country in the world.
+reconstructive|adjective|5|שחזורי; משקם (ניתוח)|restorative, rebuilding|Reconstructive surgery can restore both function and appearance after serious injuries.
+recreate|verb|4|לשחזר; ליצור מחדש|reproduce, reconstruct, replicate|Scientists attempted to recreate the conditions of the early Earth inside a sealed laboratory chamber.
+redefine|verb|4|להגדיר מחדש|reformulate, reshape, revise|The smartphone redefined how people communicate, shop, and access information.
+rediscover|verb|5|לגלות מחדש|recover, find again, revive|The composer's music was rediscovered in the twentieth century after long neglect.
+reevaluate|verb|5|להעריך מחדש; לבחון מחדש|reassess, reconsider, review|The new findings forced researchers to reevaluate long-held assumptions about early human migration.
+refrigerate|verb|5|לקרר; לשמור בקירור|chill, cool, freeze|Some vaccines must be refrigerated at all times, making them difficult to distribute in remote areas.
+refrigeration|noun|4|קירור|cooling, chilling, freezing|The development of refrigeration changed diets by allowing fresh food to be transported long distances.
+regeneration|noun|4|התחדשות; צמיחה מחדש של רקמות; שיקום|renewal, regrowth, revival|Some lizards are capable of regeneration, growing a new tail after losing the original.
+reiterate|verb|4|לחזור ולומר; להדגיש שוב|repeat, restate, emphasize|The minister reiterated that the government had no plans to raise taxes this year.
+rekindle|verb|5|להצית מחדש; לעורר מחדש|revive, renew, reawaken|The discovery of the ancient manuscript rekindled interest in the forgotten poet.
+renovate|verb|4|לשפץ; לחדש|restore, refurbish, modernize|The city renovated the old railway station and turned it into a public library.
+repatriation|noun|4|החזרה למולדת; השבה|return, homecoming, restoration|Museums face growing demands for the repatriation of artifacts taken during colonial rule.
+replaceable|adjective|5|בר-החלפה; שניתן להחליף|expendable, interchangeable, substitutable|Workers fear that automation will make them easily replaceable by machines.
+replete|adjective|5|מלא; גדוש|full, filled, packed|The history of science is replete with examples of discoveries made by accident.
+repressive|adjective|4|מדכא; דכאני|oppressive, authoritarian, tyrannical|Under the repressive regime, citizens could be arrested for criticizing the government.
+reshape|verb|4|לעצב מחדש; לשנות צורה|transform, remodel, restructure|The internet has reshaped the way people find news and form political opinions.
+respectability|noun|5|מכובדות; הגינות; יוקרה|reputation, decency, standing|In Victorian society, respectability depended on strict rules of dress and behavior.
+rethink|verb|4|לחשוב מחדש; לשקול מחדש|reconsider, reassess, revise|The economic crisis forced many governments to rethink their approach to banking regulation.
+retractable|adjective|5|נשלף ונאסף; מתקפל פנימה|foldable, collapsible, withdrawable|Cats have retractable claws, which stay sharp because they are hidden when not in use.
+retrospective|adjective|4|רטרוספקטיבי; בדיעבד; לאחור|backward-looking, historical, reflective|A retrospective study examined medical records from patients treated over the previous twenty years.
+reunite|verb|4|לאחד מחדש; להתאחד שוב|reconcile, rejoin, bring together|After the war, the organization helped reunite thousands of families separated by the fighting.
+revisit|verb|4|לבקר שוב; לבחון מחדש|reconsider, review, reexamine|Historians often revisit old events when new documents become available.
+sapiens|noun|5|(בביטוי Homo sapiens) המין האנושי; האדם הנבון|humans, humankind, modern humans|Homo sapiens first appeared in Africa roughly three hundred thousand years ago, according to fossil evidence.
+saxophonist|noun|5|נגן סקסופון; סקסופוניסט|musician, saxophone player|The saxophonist became one of the most influential figures in the history of jazz.
+scathing|adjective|5|חריף; קטלני (ביקורת); עוקצני|harsh, severe, biting|The report contained scathing criticism of the officials who had ignored the warnings.
+screech|verb|5|לצרוח; לחרוק|shriek, squeal, scream|Monkeys screech loudly to warn other members of the group when predators are near.
+scrumptious|adjective|5|טעים מאוד; מעולה|delicious, tasty, delectable|The cookbook promised scrumptious meals made from cheap and locally grown ingredients.
+secretion|noun|4|הפרשה|discharge, release, emission|The secretion of stress hormones increases when people face threatening situations.
+sharpen|verb|4|לחדד; להשחיז; להחריף|hone, refine, intensify|Regular practice can sharpen both memory and attention in older adults.
+shimmer|verb|5|לנצנץ; להבהב|glimmer, glisten, sparkle|In the hot desert air, distant objects appear to shimmer and change shape.
+singular|adjective|4|יחיד; ייחודי; יוצא דופן|unique, exceptional, remarkable|Her singular talent for languages allowed her to translate texts from more than ten languages.
+slender|adjective|4|דק; צר; זעום|slim, thin, narrow|The giraffe's slender legs can support a body weighing more than a ton.
+socialize|verb|4|לבלות בחברה; לחברת|mingle, interact, associate|Children who socialize regularly with peers tend to develop stronger communication skills.
+sociological|adjective|4|סוציולוגי|social, societal|The sociological study examined how the neighborhoods where children grow up influence their educational achievement.
+southernmost|adjective|5|הדרומי ביותר|most southern, farthest south|The southernmost tip of the continent experiences strong winds throughout the year.
+southwestern|adjective|4|דרום-מערבי|southwest, south-western|Ancient communities in the southwestern desert built homes into the sides of cliffs.
+stagnation|noun|4|קיפאון; עמידה במקום|inactivity, standstill, stasis|Years of economic stagnation led to widespread frustration with the ruling party.
+startle|verb|4|להבהיל; להפתיע|surprise, frighten, alarm|Sudden loud noises startle infants, causing them to throw out their arms.
+straddle|verb|5|לשבת בפיסוק; להשתרע משני צידי|span, bridge, sit astride|The ancient city straddled a major trade route linking the Mediterranean with the markets of Asia.
+strategist|noun|4|אסטרטג|planner, tactician, mastermind|Military strategists studied the campaign for centuries as an example of brilliant planning.
+stringent|adjective|4|מחמיר; קפדני; נוקשה|strict, rigorous, demanding|New drugs must pass stringent tests before they are approved for public use.
+striped|adjective|4|מפוספס; בעל פסים|banded, streaked, lined|The striped pattern of the zebra may help it confuse predators and repel biting insects.
+subatomic|adjective|5|תת-אטומי|quantum, elementary|Physicists use huge particle accelerators to study the behavior of subatomic particles.
+subculture|noun|5|תת-תרבות|counterculture, community, group|Each youth subculture develops its own music, clothing, and language.
+subjugation|noun|5|שעבוד; הכנעה|conquest, domination, oppression|The subjugation of native peoples was justified by colonial powers through ideas of racial superiority.
+submerge|verb|4|להטביע; לשקוע; לכסות במים|immerse, sink, flood|Rising sea levels could submerge several low-lying island nations by the end of the century.
+subordinate|noun|4|כפוף; זוטר; פקוד|junior, inferior, assistant|Effective managers listen to their subordinates and encourage them to share new ideas.
+substitution|noun|4|החלפה; תחליף|replacement, exchange, swap|The substitution of sugar with artificial sweeteners has not reduced obesity rates as expected.
+subtraction|noun|4|חיסור; הפחתה|deduction, removal, minus|Young children usually master addition before they fully understand the more abstract process of subtraction.
+succulent|noun|5|צמח בשרני; סוקולנט|cactus, fleshy plant|Succulents store water in their thick leaves, allowing them to survive long periods of drought.
+superfluous|adjective|4|מיותר; עודף|unnecessary, redundant, excessive|The editor removed superfluous details so that the main argument would be clearer.
+superstition|noun|4|אמונה טפלה|myth, irrational belief, folklore|Despite scientific progress, many people still follow superstitions about luck and misfortune.
+supposition|noun|5|הנחה; השערה|assumption, hypothesis, conjecture|The theory rests on the supposition that people always act in their own economic interest.
+swagger|verb|5|להתהדר; להתרברב; להלך ביהירות|strut, boast, show off|In the film, the young officer swaggers through the town, unaware of the danger ahead.
+symbiotic|adjective|5|סימביוטי; של תועלת הדדית|mutualistic, interdependent, cooperative|Bees and flowering plants share a symbiotic relationship in which each depends on the other.
+symbolise|verb|5|לסמל (כתיב בריטי)|symbolize, represent, signify|In many Mediterranean cultures, the olive branch has long symbolised peace and reconciliation between enemies.
+synonymous|adjective|4|נרדף; זהה במשמעותו; מזוהה עם|equivalent, identical, associated|For many people, the name of the city has become synonymous with luxury and fashion.
+terrorize|verb|5|להטיל אימה; לזרוע טרור|intimidate, threaten, frighten|Pirates terrorized coastal villages for centuries, forcing residents to move inland.
+textual|adjective|4|טקסטואלי; של הטקסט|written, verbal, documentary|Scholars compared the manuscripts to identify textual differences between early versions of the poem.
+thicken|verb|5|לעבות; להסמיך; להתעבות|condense, solidify, intensify|As the clouds thickened, the temperature dropped and heavy rain began to fall.
+thinner|adjective|4|דק יותר; דליל יותר|slimmer, narrower, sparser|The air becomes thinner at high altitudes, making it harder for climbers to breathe.
+tighten|verb|4|להדק; להחמיר; למתוח|strengthen, tense, restrict|After the attack, the government tightened security at airports and border crossings.
+tolerable|adjective|4|נסבל; סביר|bearable, acceptable, endurable|The pain was tolerable at first but became severe as the infection spread.
+traction|noun|4|אחיזה; כוח משיכה; תמיכה ציבורית|grip, support, acceptance|The idea gained traction among economists after several countries adopted it successfully.
+trample|verb|5|לרמוס; לדרוס|crush, stamp on, violate|Elephants can trample crops in a single night, causing serious losses for farmers.
+tranquility|noun|4|שלווה; רוגע|calm, peace, serenity|Many visitors come to the monastery seeking tranquility away from the noise of the city.
+tremble|verb|4|לרעוד|shake, quiver, shiver|Patients with the disease often tremble, especially when trying to hold objects steady.
+trickle|verb|4|לטפטף; לזרום לאט|drip, seep, dribble|Water trickles through cracks in the rock, slowly forming caves over thousands of years.
+tyrannical|adjective|5|עריץ; רודני|oppressive, dictatorial, despotic|The tyrannical ruler imprisoned or executed anyone suspected of opposing his government.
+unattainable|adjective|5|בלתי ניתן להשגה|unreachable, impossible, unrealistic|Images in advertising often promote standards of beauty that are unattainable for most people.
+unbeknownst|adverb|5|בלי ידיעתו של; ללא ידיעת-|unknown, secretly, without the knowledge of|Unbeknownst to the researchers, the equipment had been damaged during transport to the site.
+unconcerned|adjective|5|אדיש; לא מודאג|indifferent, untroubled, unworried|Many young people appear unconcerned about the long-term risks of smoking.
+uncontrollable|adjective|4|בלתי נשלט; פרוע|unmanageable, wild, unruly|Uncontrollable fires spread across the dry forest, forcing thousands of residents to flee.
+uncooperative|adjective|5|לא משתף פעולה|unhelpful, obstructive, resistant|Investigators complained that the company had been uncooperative throughout the inquiry.
+undamaged|adjective|5|לא ניזוק; שלם|intact, unharmed, unbroken|Remarkably, the ancient manuscript remained undamaged despite the fire that destroyed most of the library.
+undaunted|adjective|5|לא נרתע; אמיץ; עיקש|fearless, determined, unafraid|Undaunted by repeated failures, the inventor continued to refine his design for years.
+undefeated|adjective|4|בלתי מנוצח|unbeaten, victorious, triumphant|The general remained undefeated in battle until his final campaign in the north.
+underdeveloped|adjective|5|לא מפותח; מפגר בהתפתחותו|undeveloped, backward, immature|Underdeveloped regions often lack basic infrastructure such as roads, schools, and hospitals.
+underscore|verb|5|להדגיש; למתוח קו תחת|emphasize, highlight, stress|The recent floods underscore the need for better planning in coastal cities.
+undisturbed|adjective|5|לא מופרע; שלא נגעו בו|untouched, peaceful, uninterrupted|The tomb had remained undisturbed for over three thousand years before archaeologists opened it.
+uneducated|adjective|4|חסר השכלה; לא משכיל|illiterate, unschooled, ignorant|In the nineteenth century, most factory workers were uneducated and could not read.
+unending|adjective|5|אינסופי; בלתי פוסק|endless, continuous, everlasting|Refugees described an unending cycle of violence that forced them to leave their homes.
+unethical|adjective|4|לא מוסרי; לא אתי|immoral, dishonest, wrong|Experiments that harm participants without their consent are now considered deeply unethical.
+unforeseen|adjective|4|בלתי צפוי|unexpected, unanticipated, unpredicted|The project was delayed by unforeseen problems with the supply of building materials.
+unforgiving|adjective|5|לא סלחן; קשה; אכזרי|harsh, severe, merciless|The unforgiving climate of the Arctic makes agriculture almost impossible.
+unfounded|adjective|4|חסר בסיס; לא מבוסס|baseless, groundless, unjustified|Fears that the vaccine caused autism were shown to be completely unfounded.
+unimpressed|adjective|5|לא מתרשם; לא מתפעל|unmoved, indifferent, unenthusiastic|Critics were unimpressed by the novel, but it became a bestseller among young readers.
+uninterested|adjective|4|לא מתעניין; אדיש|indifferent, bored, unconcerned|Many teenagers seem uninterested in politics, yet they care deeply about specific social issues.
+unnoticed|adjective|4|בלי שישימו לב; לא מורגש|unseen, overlooked, unobserved|Small changes in behavior can go unnoticed until they develop into serious problems.
+unpredictability|noun|5|חוסר צפיות; אי-ודאות|uncertainty, volatility, randomness|The unpredictability of the weather made farming in the region extremely risky.
+unprovoked|adjective|5|ללא התגרות; ללא סיבה|unjustified, unwarranted, gratuitous|The government condemned the invasion as an unprovoked act of aggression against a peaceful neighbor.
+unrealistic|adjective|4|לא מציאותי|impractical, unreasonable, idealistic|Setting unrealistic goals can lower motivation when people repeatedly fail to achieve them.
+unsatisfied|adjective|5|לא מסופק; לא שבע רצון|dissatisfied, unfulfilled, discontented|Customers who remain unsatisfied are unlikely to recommend the product to others.
+unsophisticated|adjective|5|לא מתוחכם; פשוט; תמים|simple, naive, crude|Early computers were unsophisticated by modern standards, yet they helped send astronauts to the moon.
+unsuitable|adjective|4|לא מתאים|inappropriate, unfit, improper|The land was unsuitable for farming because the soil contained too much salt.
+untamed|adjective|5|פראי; לא מבוית|wild, feral, undomesticated|The explorers described the untamed wilderness they encountered as both beautiful and terrifying.
+untouched|adjective|4|שלא נגעו בו; שלם; בתולי|intact, undisturbed, pristine|Few areas of the planet remain completely untouched by human activity and pollution.
+utilization|noun|4|ניצול; שימוש|use, employment, application|Efficient utilization of water resources is essential in dry agricultural regions.
+veracity|noun|5|אמיתות; כנות; דיוק|truthfulness, accuracy, honesty|Historians questioned the veracity of the diary after discovering errors in its dates.
+vibrate|verb|4|לרטוט; להרעיד|shake, quiver, oscillate|Sound is produced when objects vibrate and send waves through the surrounding air.
+vibration|noun|4|רטט; תנודה|shaking, oscillation, tremor|Sensitive instruments can detect the vibrations caused by distant earthquakes.
+victorious|adjective|4|מנצח; עטור ניצחון|triumphant, successful, winning|The victorious army imposed harsh conditions on the defeated nation, which later fueled resentment.
+violinist|noun|4|כנר|fiddler, musician, violin player|The violinist practiced for up to eight hours a day before major international competitions.
+visualize|verb|4|לדמיין; להמחיש חזותית|imagine, picture, envision|Athletes are often trained to visualize their performance before a competition.
+vitality|noun|4|חיוניות; חיות; מרץ|energy, vigor, liveliness|The arrival of young artists restored the vitality of the old neighborhood.
+vocation|noun|4|ייעוד; משלח יד; מקצוע|calling, career, profession|For many nurses, caring for patients is not just a job but a true vocation.
+voracious|adjective|5|רעבתני; זללני; בלתי נלאה|insatiable, greedy, avid|A voracious reader, the young scientist studied books on every subject he could find.
+vulnerability|noun|4|פגיעות; חולשה|weakness, susceptibility, exposure|The study examined the vulnerability of coastal communities to rising sea levels.
+wearable|noun|4|מכשיר לביש|smart device, gadget, fitness tracker|Wearables that monitor heart rate and sleep are becoming common tools in medical research.
+worrisome|adjective|5|מדאיג|troubling, alarming, disturbing|The rapid decline of bee populations is a worrisome trend for global agriculture.
+wrought|verb|5|חולל; גרם (צורת עבר ספרותית של work); מעובד (מתכת)|caused, brought about, created|Historians continue to study the social changes wrought by the industrial revolution.

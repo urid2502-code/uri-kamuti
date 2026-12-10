@@ -1,0 +1,277 @@
+# High-level academic words (researched), part A
+abate|verb|5|לשכוך; להיחלש; לפחות|subside, diminish, ease|Officials expected the flooding to abate once the heavy seasonal rains finally stopped.
+burgeon|verb|5|לשגשג; לצמוח במהירות; להתפתח|flourish, boom, expand|Online learning platforms began to burgeon as more universities adopted digital courses.
+decrease|verb|3|לרדת; לפחות; להפחית|decline, diminish, reduce|Researchers found that regular exercise can decrease the risk of heart disease.
+dip|verb|4|לרדת קלות; לצנוח זמנית|drop, fall, decline|Sales tend to dip slightly during the summer months before recovering in autumn.
+dilute|verb|5|למהול; לדלל; להחליש|weaken, thin, water down|Critics warned that the amendments would dilute the original purpose of the law.
+escalate|verb|4|להסלים; להחריף; לגבור|intensify, worsen, increase|Minor disagreements can quickly escalate into serious conflicts if they are ignored.
+exacerbate|verb|5|להחמיר; להחריף|worsen, aggravate, intensify|Prolonged drought is likely to exacerbate the existing shortage of drinking water.
+heighten|verb|4|להגביר; להעצים; לחדד|intensify, increase, raise|Dramatic lighting can heighten the emotional impact of a theatrical performance.
+mount|verb|4|לגדול; להצטבר; לעלות|grow, increase, build up|Pressure on the company began to mount as complaints from customers continued rising.
+multiply|verb|4|להתרבות; לגדול במהירות; להכפיל|increase, proliferate, grow|Bacteria multiply rapidly in warm, moist environments where nutrients are abundant.
+mushroom|verb|5|לצמוח במהירות; להתפשט במהירות|proliferate, boom, expand|Small coffee shops began to mushroom across the city after the new university opened.
+plateau|noun|5|התייצבות; קיפאון לאחר עלייה; רמה|leveling off, standstill, stable stage|After months of rapid progress, the patient's recovery reached a plateau.
+plummet|verb|5|לצנוח; לקרוס|plunge, crash, drop sharply|Investors feared that share prices would plummet after the disappointing earnings report.
+plunge|verb|4|לצנוח; לצלול; לרדת בחדות|plummet, drop, dive|Temperatures in the desert can plunge sharply after the sun sets.
+proliferate|verb|5|להתרבות; להתפשט במהירות|multiply, spread, mushroom|Invasive plant species tend to proliferate when they have no natural predators.
+rebound|verb|4|להתאושש; לחזור לעלות; להיהדף|recover, bounce back, revive|Economists predict that consumer spending will rebound once inflation is under control.
+rocket|verb|4|לזנק; לעלות במהירות|soar, skyrocket, shoot up|Housing prices can rocket when demand far exceeds the available supply.
+skyrocket|verb|5|לזנק; להאמיר|soar, rocket, surge|Energy costs may skyrocket if fuel supplies are suddenly disrupted.
+slump|noun|5|שפל; ירידה חדה; מיתון|downturn, decline, recession|The industry suffered a prolonged slump after demand for its products collapsed.
+soar|verb|4|להרקיע; לזנק; לנסוק|rocket, surge, climb|Demand for clean energy is expected to soar over the coming decade.
+spike|noun|5|זינוק חד; עלייה פתאומית|surge, jump, sharp rise|Hospitals reported a spike in respiratory infections during the unusually cold winter.
+stabilize|verb|4|לייצב; להתייצב|steady, balance, settle|The central bank raised interest rates to stabilize the national currency.
+stagnate|verb|5|לקפוא על השמרים; לדשדש; לעמוד במקום|stall, languish, stand still|Without investment in research, an economy may stagnate for many years.
+subside|verb|5|לשכוך; לרדת; להירגע|abate, recede, diminish|Residents returned to their homes only after the floodwaters began to subside.
+surge|noun|5|גל; זינוק; התפרצות|upsurge, rise, rush|The study documented a surge in volunteer activity following the natural disaster.
+swell|verb|4|לתפוח; לגדול; להתנפח|expand, grow, increase|Class sizes may swell if the school district fails to hire additional teachers.
+taper|verb|5|להצטמצם בהדרגה; להתמעט; להתחדד|diminish gradually, wind down, narrow|Doctors usually taper the dosage slowly rather than stopping the medication abruptly.
+upsurge|noun|5|גל עלייה; התגברות; זינוק|surge, increase, rise|Historians link the upsurge in literacy to the spread of the printing press.
+downturn|noun|5|שפל; ירידה; מיתון|slump, decline, recession|Many small businesses closed during the economic downturn that followed the crisis.
+upturn|noun|5|תפנית לטובה; שיפור; התאוששות|upswing, improvement, recovery|Analysts noted a modest upturn in manufacturing output during the final quarter.
+wane|verb|5|לדעוך; להיחלש; לפחות|decline, fade, diminish|Public interest in the issue began to wane once the media stopped covering it.
+wither|verb|5|לקמול; לנבול; לדעוך|wilt, shrivel, decline|Crops will wither quickly if the irrigation system fails during a heat wave.
+acquiesce|verb|5|להסכים בשתיקה; להיענות; להשלים עם|comply, consent, submit|The committee eventually chose to acquiesce to the students' demands for longer library hours.
+allegiance|noun|5|נאמנות; אמונים|loyalty, devotion, fidelity|Medieval knights swore allegiance to the lord who granted them land.
+ally|noun|4|בעל ברית; שותף|partner, supporter, collaborator|The museum director proved a valuable ally in the campaign to preserve the old library.
+adversary|noun|5|יריב; אויב|opponent, rival, foe|In chess, a skilled player tries to anticipate every move of the adversary.
+ardent|adjective|5|נלהב; מסור; לוהט|passionate, fervent, enthusiastic|An ardent supporter of public education, she donated much of her fortune to schools.
+champion|verb|5|לתמוך; לקדם; להיאבק למען|advocate, promote, support|Many scientists continue to champion open access to publicly funded research.
+commend|verb|5|לשבח; להלל; להמליץ|praise, applaud, laud|The review board decided to commend the nurses for their dedication during the crisis.
+concur|verb|5|להסכים; להיות תמימי דעים|agree, assent, coincide|Most experts concur that early diagnosis greatly improves treatment outcomes.
+condone|verb|5|להשלים עם; להעלים עין; לסלוח|excuse, overlook, tolerate|The university does not condone plagiarism, regardless of the circumstances.
+consent|noun|4|הסכמה; אישור|agreement, permission, approval|Participants must give written consent before taking part in any clinical trial.
+contest|verb|4|לערער על; לחלוק על; להתמודד|challenge, dispute, oppose|The company plans to contest the court's ruling in a higher court.
+corroborate|verb|5|לאשש; לחזק; לאמת|confirm, verify, substantiate|Further experiments are needed to corroborate the initial findings of the study.
+counter|verb|4|להתמודד עם; לסתור; להשיב|oppose, rebut, offset|Engineers designed new barriers to counter the effects of rising sea levels.
+defy|verb|4|להתריס; להתנגד; לסתור|resist, disobey, challenge|Some results seem to defy conventional explanations and require new theoretical models.
+denounce|verb|5|לגנות; להוקיע|condemn, criticize, censure|Human rights groups were quick to denounce the use of child labor in factories.
+detractor|noun|5|מבקר; מקטרג; מתנגד|critic, opponent, disparager|Even the novel's harshest detractor admitted that its prose was beautifully crafted.
+disapprove|verb|4|להסתייג; לא לאשר; לגנות|object, frown on, condemn|Many parents disapprove of children spending long hours in front of screens.
+dissent|noun|5|התנגדות; אי הסכמה; דעה חולקת|disagreement, objection, opposition|The new policy was adopted despite strong dissent from several board members.
+espouse|verb|5|לאמץ; לדגול ב; לתמוך|adopt, embrace, champion|Few economists still espouse the theory that markets always correct themselves.
+foil|verb|5|לסכל; להכשיל|thwart, frustrate, prevent|Alert security guards managed to foil the attempt to steal the rare manuscripts.
+object|verb|4|להתנגד; למחות|protest, oppose, disapprove|Local residents object to the plan because it would destroy a public park.
+proponent|noun|5|תומך; מצדד; חסיד|advocate, supporter, champion|A leading proponent of renewable energy, the engineer urged cities to install solar panels.
+rally|verb|5|להתגייס; לגייס תמיכה; להתאושש|unite, mobilize, recover|Volunteers began to rally around the effort to restore the damaged wetlands.
+ratify|verb|5|לאשרר; לאשר רשמית|approve, confirm, endorse|Each member state must ratify the treaty before it can take effect.
+rebuff|verb|5|לדחות בבוטות; להדוף|reject, spurn, refuse|The board chose to rebuff the takeover offer, calling it far too low.
+rebut|verb|5|להפריך; לסתור|refute, disprove, counter|The author used new archival evidence to rebut the claims of her critics.
+relent|verb|5|להתרכך; לוותר; להיכנע|yield, give in, soften|After weeks of protests, the management finally agreed to relent and restore the benefits.
+sabotage|verb|5|לחבל; לשבש בכוונה|undermine, disrupt, wreck|Unclear instructions can sabotage even the most carefully designed experiment.
+staunch|adjective|5|נאמן; נלהב; איתן|steadfast, loyal, firm|A staunch defender of free speech, the editor refused to withdraw the article.
+substantiate|verb|5|לבסס; להוכיח; לאשש|prove, support, verify|Scientists must substantiate their claims with data that others can reproduce.
+thwart|verb|5|לסכל; להכשיל|foil, frustrate, prevent|Heavy snowfall managed to thwart the climbers' plans to reach the summit.
+vehement|adjective|5|נחרץ; תקיף; נלהב|fierce, passionate, forceful|The proposal met vehement opposition from teachers who feared larger classes.
+vindicate|verb|5|להצדיק; לנקות מאשמה; להוכיח צדקה|justify, exonerate, confirm|Later discoveries would vindicate the scientist whose theory had once been ridiculed.
+categorical|adjective|5|מוחלט; חד משמעי; קטגורי|absolute, unequivocal, explicit|The spokesperson issued a categorical denial of the reports about budget cuts.
+certify|verb|5|לאשר רשמית; להעיד; להסמיך|confirm, verify, attest|An independent laboratory must certify that the product meets safety standards.
+conceivably|adverb|5|ייתכן; באופן אפשרי|possibly, plausibly, feasibly|The new vaccine could conceivably prevent thousands of infections each year.
+conclusive|adjective|4|חותך; מכריע; סופי|decisive, definitive, convincing|The researchers admitted that their data were not yet conclusive.
+conjecture|noun|5|השערה; ניחוש|speculation, guess, hypothesis|Without fossil evidence, claims about the animal's behavior remain mere conjecture.
+doubtful|adjective|4|מוטל בספק; מפקפק; לא סביר|uncertain, dubious, questionable|It is doubtful that the project will be completed before the deadline.
+equivocal|adjective|5|דו משמעי; לא חד משמעי; מעורפל|ambiguous, vague, uncertain|The results of the trial were equivocal, so the drug was not approved.
+hunch|noun|5|תחושה; תחושת בטן; ניחוש|intuition, feeling, suspicion|The detective's hunch proved correct when the missing documents were found.
+implausible|adjective|5|לא סביר; לא אמין; מופרך|unlikely, unconvincing, far-fetched|Most historians consider the legend implausible because no records support it.
+inconclusive|adjective|5|לא חד משמעי; לא מכריע|indecisive, uncertain, unresolved|Because the evidence was inconclusive, the committee requested additional tests.
+incontrovertible|adjective|5|שאין עליו עוררין; בלתי ניתן לערעור|indisputable, undeniable, irrefutable|The DNA analysis provided incontrovertible proof that the two samples were identical.
+indisputable|adjective|5|שאין עליו עוררין; ודאי|undeniable, unquestionable, certain|It is indisputable that regular sleep is essential for good health.
+irrefutable|adjective|5|שאי אפשר להפריך; חותך|undeniable, indisputable, conclusive|The satellite images offered irrefutable evidence that the glacier was shrinking.
+misgiving|noun|5|חשש; ספק; היסוס|doubt, qualm, reservation|Despite one misgiving about the cost, the board approved the new laboratory.
+ostensibly|adverb|5|לכאורה; כביכול|apparently, seemingly, supposedly|The meeting was ostensibly about safety, but its real purpose was budget cuts.
+precarious|adjective|5|רעוע; מסוכן; לא יציב|unstable, insecure, risky|Many seasonal workers live in a precarious financial situation without steady income.
+probable|adjective|4|סביר; צפוי|likely, plausible, expected|The most probable explanation for the decline is a change in climate.
+purportedly|adverb|5|לכאורה; כביכול; כנטען|allegedly, supposedly, reportedly|The letter was purportedly written by the poet, but experts doubt its authenticity.
+questionable|adjective|4|מפוקפק; מוטל בספק|dubious, doubtful, debatable|The study's conclusions are questionable because the sample was extremely small.
+reportedly|adverb|4|לפי הדיווחים; כפי שדווח|allegedly, supposedly, purportedly|The ancient manuscript was reportedly discovered in a cave near the coast.
+speculative|adjective|5|ספקולטיבי; השערתי; עיוני|hypothetical, theoretical, conjectural|Claims about life on distant planets remain largely speculative at this stage.
+surmise|verb|5|להסיק; לשער; לנחש|guess, infer, suppose|From the tools found at the site, archaeologists surmise that the people were farmers.
+unavoidable|adjective|4|בלתי נמנע|inevitable, inescapable, certain|Some delays are unavoidable when a project depends on weather conditions.
+unequivocal|adjective|5|חד משמעי; ברור; מוחלט|unambiguous, clear, categorical|The panel gave unequivocal support to the proposal to expand the research program.
+undeniable|adjective|4|שאין להכחישו; ודאי|indisputable, unquestionable, certain|The benefits of vaccination for public health are undeniable.
+uncertain|adjective|4|לא בטוח; לא ודאי|unsure, doubtful, unclear|The long-term effects of the new treatment are still uncertain.
+verifiable|adjective|5|שניתן לאמת; שניתן לבדוק|provable, testable, confirmable|Scientific claims should be based on verifiable evidence rather than personal opinion.
+colossal|adjective|5|עצום; ענקי|enormous, huge, gigantic|Building the dam required a colossal amount of concrete and steel.
+compact|adjective|4|קומפקטי; דחוס; קטן ונוח|small, dense, condensed|Engineers designed a compact device that can fit inside a standard pocket.
+copious|adjective|5|רב; שופע; בשפע|abundant, plentiful, profuse|The student took copious notes during every lecture of the semester.
+countless|adjective|4|אינספור; רבים מספור|innumerable, numerous, myriad|Countless species of insects have yet to be identified by scientists.
+cramped|adjective|5|צפוף; דחוק|crowded, confined, tight|Workers complained about the cramped offices, which had no windows or ventilation.
+dearth|noun|5|מחסור; היעדר|scarcity, lack, shortage|There is a dearth of reliable data on the long-term effects of the drug.
+excess|noun|4|עודף; הפרזה|surplus, overabundance, glut|An excess of salt in the diet may raise blood pressure.
+exorbitant|adjective|5|מופקע; מופרז|excessive, extortionate, outrageous|Many students cannot afford the exorbitant rents charged near the campus.
+glut|noun|5|עודף; הצפה|surplus, oversupply, excess|A glut of coffee beans on the world market caused prices to fall.
+hefty|adjective|5|גדול; כבד; ניכר|substantial, large, heavy|Companies that violate the regulations may face a hefty fine.
+influx|noun|5|זרם; נהירה; הגעה המונית|inflow, arrival, flood|The town struggled to cope with the sudden influx of summer tourists.
+inadequate|adjective|4|לא מספיק; לקוי; לא הולם|insufficient, deficient, unsatisfactory|The hospital's inadequate funding led to long waiting lists for surgery.
+lavish|adjective|5|מפואר; ראוותני; נדיב|extravagant, luxurious, generous|The king hosted lavish banquets to impress foreign visitors.
+manifold|adjective|5|רב גוני; מגוון; רב|numerous, diverse, multiple|The benefits of learning a second language are manifold.
+marginally|adverb|5|במעט; באופן שולי|slightly, minimally, somewhat|The new design is only marginally faster than the previous model.
+meager|adjective|5|דל; זעום; מועט|scant, paltry, insufficient|Farmers survived on meager harvests during the long years of drought.
+minuscule|adjective|5|זעיר; קטנטן|tiny, minute, microscopic|Even a minuscule amount of the toxin can be dangerous to humans.
+minute|adjective|5|זעיר; מזערי; מדוקדק|tiny, minuscule, detailed|The microscope revealed minute differences between the two cell samples.
+myriad|adjective|5|אינספור; רבים מאוד|countless, innumerable, numerous|Healthy coral reefs support myriad forms of marine life.
+paltry|adjective|5|זעום; עלוב; פעוט|meager, trivial, measly|Workers rejected the paltry pay raise offered by the management.
+plentiful|adjective|4|רב; בשפע; שופע|abundant, ample, copious|Fresh water was plentiful in the valley, so early settlers built villages there.
+plethora|noun|5|שפע; עודף|abundance, profusion, excess|Students today can choose from a plethora of online courses.
+scant|adjective|5|מועט; דל; מעט מדי|meager, insufficient, limited|The author pays scant attention to the economic causes of the war.
+scarcity|noun|5|מחסור; נדירות|shortage, dearth, lack|The scarcity of water in the region has forced farmers to adopt new methods.
+sizable|adjective|5|ניכר; גדול למדי|considerable, substantial, large|A sizable portion of the budget was allocated to scientific research.
+approximately|adverb|4|בערך; בקירוב|roughly, about, nearly|The bridge is approximately two kilometers long and took five years to build.
+chiefly|adverb|5|בעיקר; בעיקרו של דבר|mainly, primarily, principally|The disease affects chiefly older adults with weakened immune systems.
+entire|adjective|3|כל; שלם; כולו|whole, complete, total|The entire village was evacuated before the hurricane reached the coast.
+intermittent|adjective|5|לסירוגין; מקוטע; לא רציף|sporadic, periodic, irregular|The region experienced intermittent power outages throughout the winter.
+aftermath|noun|4|תוצאות; השלכות; התקופה שאחרי|consequences, wake, aftereffects|In the aftermath of the earthquake, volunteers helped rebuild schools and homes.
+belated|adjective|5|מאוחר; שבא באיחור|late, overdue, delayed|The company issued a belated apology weeks after the error was discovered.
+concurrent|adjective|5|בו זמני; מקביל|simultaneous, parallel, coinciding|The patient received concurrent treatment with two different medications.
+culminate|verb|5|להגיע לשיא; להסתיים ב|climax, conclude, peak|Years of negotiations would eventually culminate in a historic peace agreement.
+dawn|noun|4|שחר; ראשית|beginning, start, onset|The dawn of the industrial age transformed how people worked and lived.
+elapse|verb|5|לחלוף; לעבור|pass, go by, lapse|Several weeks must elapse before the results of the test become available.
+enduring|adjective|5|מתמשך; עמיד; נצחי|lasting, persistent, abiding|Shakespeare's enduring popularity shows the timeless appeal of his plays.
+ensue|verb|5|לבוא בעקבות; לנבוע|follow, result, arise|Confusion may ensue if the instructions are not clearly communicated.
+ephemeral|adjective|5|חולף; בן חלוף; קצר מועד|fleeting, transient, short-lived|Many internet trends are ephemeral, disappearing within weeks of their appearance.
+epoch|noun|5|תקופה; עידן|era, age, period|The invention of writing marked the beginning of a new epoch in human history.
+expedite|verb|5|לזרז; להחיש|accelerate, hasten, speed up|The ministry introduced new software to expedite the processing of visa applications.
+fleeting|adjective|5|חולף; רגעי; קצר|brief, transient, momentary|The astronomers caught only a fleeting glimpse of the comet before clouds rolled in.
+forthcoming|adjective|5|קרוב; עתידי; עומד לבוא|upcoming, impending, approaching|Details of the study will be published in a forthcoming issue of the journal.
+generation|noun|3|דור; הפקה; ייצור|age group, cohort, production|Each generation faces challenges that its parents could hardly have imagined.
+hasten|verb|5|לזרז; להחיש; למהר|expedite, accelerate, hurry|Rising temperatures may hasten the melting of polar ice sheets.
+impending|adjective|5|קרב; ממשמש ובא; מאיים|imminent, approaching, looming|Animals sometimes behave strangely before an impending storm.
+incessant|adjective|5|בלתי פוסק; מתמיד|constant, ceaseless, unending|The incessant noise from the construction site made it difficult to concentrate.
+metamorphosis|noun|5|גלגול; שינוי צורה; מטמורפוזה|transformation, change, conversion|The metamorphosis of a caterpillar into a butterfly takes several weeks.
+millennium|noun|5|אלף שנה; אלף|thousand years, era|The ancient city flourished for nearly a millennium before it was abandoned.
+onset|noun|5|תחילה; פרוץ; התפרצות|beginning, start, outbreak|Early treatment can delay the onset of symptoms in many chronic diseases.
+outlast|verb|5|להחזיק מעמד יותר מ; לשרוד יותר מ|outlive, survive, outwear|Well-built stone bridges can outlast many generations of the people who use them.
+outset|noun|5|התחלה; ראשית|start, beginning, inception|From the outset, the researchers knew the project would take many years.
+overdue|adjective|4|באיחור; שמועדו עבר; מתבקש מזמן|late, belated, delayed|Many experts argue that reform of the tax system is long overdue.
+overhaul|noun|5|שיפוץ יסודי; רפורמה מקיפה|reform, renovation, restructuring|The new director announced a complete overhaul of the hospital's management system.
+periodic|adjective|4|תקופתי; מחזורי|regular, recurring, intermittent|Machines in the factory require periodic inspections to ensure they operate safely.
+perpetual|adjective|5|נצחי; מתמיד; בלתי פוסק|everlasting, constant, permanent|Some mountain peaks are covered in perpetual snow throughout the year.
+preceding|adjective|4|קודם; שקדם|previous, prior, earlier|Sales this year were higher than in any of the preceding five years.
+prolonged|adjective|4|ממושך; מתמשך|extended, lengthy, protracted|Prolonged exposure to loud noise can cause permanent hearing damage.
+protracted|adjective|5|ממושך; נמשך זמן רב|prolonged, lengthy, drawn-out|After protracted negotiations, the two companies finally agreed to merge.
+recurrent|adjective|5|חוזר ונשנה; חוזר|repeated, recurring, periodic|Recurrent headaches may indicate an underlying medical condition that requires attention.
+relentless|adjective|5|בלתי פוסק; בלתי מתפשר; עיקש|incessant, unrelenting, persistent|The relentless pace of technological change makes some skills obsolete quickly.
+revolutionize|verb|5|לחולל מהפכה; לשנות מן היסוד|transform, overhaul, reshape|Gene editing could revolutionize the treatment of many inherited diseases.
+sluggish|adjective|5|איטי; חסר מרץ; רדום|slow, lethargic, inactive|Economic growth remained sluggish despite repeated cuts in interest rates.
+transient|adjective|5|חולף; ארעי; זמני|temporary, fleeting, ephemeral|The medication may cause transient side effects that disappear within a few days.
+lasting|adjective|4|מתמשך; בר קיימא; ממושך|enduring, durable, permanent|Childhood experiences can have a lasting impact on a person's adult personality.
+affable|adjective|5|נעים הליכות; חביב; ידידותי|friendly, amiable, genial|The affable professor was always willing to answer questions after class.
+aloof|adjective|5|מרוחק; מתנשא; צונן|distant, detached, reserved|Although she seemed aloof at first, her colleagues soon discovered her warmth.
+ambitious|adjective|4|שאפתני|aspiring, driven, determined|The city launched an ambitious plan to plant one million trees within a decade.
+amiable|adjective|5|חביב; נעים; ידידותי|friendly, affable, pleasant|The negotiations took place in an amiable atmosphere despite deep disagreements.
+arrogance|noun|4|יהירות; התנשאות|conceit, haughtiness, pride|The manager's arrogance prevented him from listening to valuable advice from his staff.
+assertive|adjective|5|אסרטיבי; תקיף; בטוח בעצמו|confident, forceful, self-assured|Assertive employees are more likely to express their ideas during team meetings.
+audacious|adjective|5|נועז; חצוף|bold, daring, fearless|The explorers launched an audacious expedition across the frozen continent.
+brazen|adjective|5|חצוף; עז פנים; בוטה|shameless, bold, impudent|The forger made a brazen attempt to sell a fake painting to a major museum.
+charitable|adjective|4|נדיב; של צדקה; סלחני|generous, benevolent, kind|Many charitable organizations depend on volunteers to provide food for the needy.
+compassionate|adjective|4|רחום; חומל; אמפתי|caring, sympathetic, kind|Compassionate nurses can make a significant difference in a patient's recovery.
+conceited|adjective|5|יהיר; שחצן; מתנשא|arrogant, vain, egotistical|The conceited actor believed that he deserved every award he was nominated for.
+conscientious|adjective|5|מצפוני; קפדן; חרוץ|diligent, careful, meticulous|Conscientious students tend to complete their assignments well before the deadline.
+courteous|adjective|4|אדיב; מנומס|polite, respectful, gracious|The hotel staff were courteous and helpful throughout our entire stay.
+cowardly|adjective|4|פחדני|fearful, timid, spineless|Refusing to admit the mistake was a cowardly decision that damaged his reputation.
+cunning|adjective|5|ערמומי; ממולח|sly, crafty, shrewd|The fox is often portrayed in folk tales as a cunning trickster.
+deceitful|adjective|5|רמאי; מתעתע; שקרן|dishonest, deceptive, devious|The company's deceitful advertising misled consumers about the product's benefits.
+demeanor|noun|5|התנהגות; הליכות; סבר פנים|behavior, manner, bearing|Her calm demeanor reassured the frightened passengers during the emergency landing.
+devious|adjective|5|ערמומי; עקלקל; נכלולי|sly, deceitful, cunning|The spy used devious methods to obtain the secret documents.
+diligence|noun|4|חריצות; שקדנות|industriousness, effort, persistence|Her diligence in the laboratory eventually led to an important discovery.
+discreet|adjective|5|דיסקרטי; זהיר; מאופק|tactful, careful, prudent|Doctors must be discreet when discussing their patients' medical histories.
+disposition|noun|5|מזג; נטייה; אופי|temperament, nature, tendency|Children with a cheerful disposition often adapt more easily to new schools.
+docile|adjective|5|צייתן; כנוע; נוח|obedient, submissive, compliant|Horses bred for farm work are generally docile and easy to train.
+dogmatic|adjective|5|דוגמטי; נוקשה בדעותיו|rigid, opinionated, inflexible|A dogmatic approach to science can prevent researchers from considering new evidence.
+earnest|adjective|5|רציני; כן; נלהב|sincere, serious, wholehearted|The students made an earnest effort to understand the complex theory.
+empathetic|adjective|5|אמפתי; משתתף ברגשות הזולת|understanding, compassionate, sensitive|Empathetic teachers are better able to recognize when students are struggling emotionally.
+etiquette|noun|5|כללי נימוס; גינונים|manners, protocol, decorum|Diplomats must learn the etiquette of the countries in which they serve.
+fastidious|adjective|5|קפדן; קפדני; בררן|meticulous, fussy, particular|The fastidious editor checked every reference in the manuscript twice.
+fearless|adjective|4|חסר פחד; אמיץ|brave, courageous, bold|The fearless journalist traveled to remote regions to document environmental damage.
+fickle|adjective|5|הפכפך; לא יציב|changeable, capricious, unpredictable|Fashion designers must constantly adapt to the fickle tastes of consumers.
+flamboyant|adjective|5|ראוותני; צבעוני; בולט|showy, ostentatious, flashy|The composer was known for his flamboyant style and colorful costumes.
+frivolous|adjective|5|קל דעת; שטחי; חסר חשיבות|trivial, silly, superficial|The judge dismissed the lawsuit as frivolous and ordered the plaintiff to pay costs.
+gracious|adjective|5|אדיב; נדיב; מנומס|courteous, kind, polite|The gracious host made every guest feel welcome at the conference dinner.
+gregarious|adjective|5|חברותי; אוהב חברה|sociable, outgoing, convivial|Wolves are gregarious animals that live and hunt in organized packs.
+gullible|adjective|5|פתי; תמים; קל להטעיה|naive, credulous, trusting|Gullible readers may believe false stories that are shared widely online.
+haughty|adjective|5|מתנשא; יהיר; גאוותן|arrogant, proud, condescending|The haughty aristocrat refused to speak with the servants in his household.
+hospitable|adjective|4|מכניס אורחים; מסביר פנים; נוח|welcoming, friendly, generous|The villagers were remarkably hospitable to the researchers who studied their traditions.
+humane|adjective|4|הומני; אנושי; רחום|compassionate, kind, merciful|Animal welfare groups demand more humane conditions for livestock on large farms.
+humility|noun|4|ענווה; צניעות|modesty, humbleness, meekness|Despite her international fame, the scientist was admired for her humility.
+hypocritical|adjective|5|צבוע|insincere, two-faced, sanctimonious|It seems hypocritical to promote recycling while producing tons of plastic waste.
+impulsive|adjective|4|אימפולסיבי; פזיז|rash, hasty, spontaneous|Impulsive purchases often lead to regret once the initial excitement fades.
+indolent|adjective|5|עצל; בטלן|lazy, idle, slothful|The indolent student rarely attended lectures and failed most of his exams.
+insolent|adjective|5|חצוף; עז פנים|rude, impudent, disrespectful|The insolent remark offended the elderly guests at the formal ceremony.
+irritable|adjective|4|רגזן; עצבני|grumpy, cranky, touchy|Lack of sleep can make people irritable and less able to concentrate.
+jovial|adjective|5|עליז; שמח; חביב|cheerful, jolly, good-humored|The jovial guide entertained the tourists with amusing stories about local history.
+meek|adjective|5|עניו; כנוע; שקט|humble, submissive, timid|The meek student rarely spoke in class, although she understood the material well.
+merciful|adjective|4|רחום; רחמן|compassionate, lenient, forgiving|The judge was merciful and gave the young offender a reduced sentence.
+mischievous|adjective|5|שובב; קונדסי; מזיק|naughty, playful, impish|The mischievous children hid their teacher's keys as a harmless prank.
+obstinate|adjective|4|עקשן; עיקש|stubborn, inflexible, headstrong|The obstinate committee member refused to consider any alternative proposals.
+opinionated|adjective|5|דעתן; נחרץ בדעותיו|dogmatic, assertive, stubborn|The opinionated critic rarely changed his mind, even when presented with new evidence.
+ostentatious|adjective|5|ראוותני; מתהדר|showy, flamboyant, pretentious|The ostentatious mansion was designed to display the owner's enormous wealth.
+outspoken|adjective|4|גלוי לב; בוטה; אומר את דעתו|candid, frank, vocal|The outspoken scientist publicly criticized the lack of funding for basic research.
+pompous|adjective|5|מתנשא; נפוח; מתייהר|pretentious, self-important, arrogant|The speaker's pompous language made his simple ideas seem unnecessarily complicated.
+reserved|adjective|4|מאופק; מסויג; שמור|restrained, reticent, aloof|Although reserved in public, the author was lively and talkative among friends.
+resourceful|adjective|4|בעל תושייה; יצירתי|inventive, ingenious, capable|Resourceful engineers repaired the equipment using parts salvaged from old machines.
+reticent|adjective|5|שתקן; מאופק; מסויג|reserved, taciturn, restrained|The witness was reticent about the events and answered only with brief statements.
+selfless|adjective|4|אלטרואיסטי; לא אנוכי|altruistic, unselfish, generous|The selfless volunteers worked through the night to rescue stranded residents.
+shrewd|adjective|5|ממולח; פיקח; נבון|astute, clever, sharp|A shrewd investor recognized the potential of the company before anyone else.
+sly|adjective|5|ערמומי; חמקמק|cunning, crafty, devious|With a sly smile, the magician revealed that the card had been in his pocket.
+sociable|adjective|4|חברותי|gregarious, outgoing, friendly|Dolphins are highly sociable animals that communicate through a complex system of sounds.
+sober|adjective|4|מפוכח; רציני; מיושב|serious, sensible, rational|The report offers a sober assessment of the risks facing coastal cities.
+spiteful|adjective|5|נקמני; מרושע; זדוני|malicious, vindictive, mean|The spiteful comment was intended to embarrass her in front of her colleagues.
+stoic|adjective|5|סטואי; מאופק; שליו|impassive, calm, patient|The stoic patient endured months of painful treatment without a single complaint.
+subservient|adjective|5|כנוע; מתרפס; משני|submissive, obedient, servile|In the old system, local councils were entirely subservient to the central authorities.
+taciturn|adjective|5|שתקן; ממעט בדיבור|reticent, reserved, quiet|The taciturn farmer rarely spoke, but his advice was always worth hearing.
+tactful|adjective|4|טקטי; רגיש; מתחשב|diplomatic, discreet, considerate|A tactful manager can criticize an employee's work without hurting his feelings.
+tactless|adjective|4|חסר טקט; גס|insensitive, blunt, undiplomatic|His tactless remarks about her accent offended many people in the audience.
+tenacious|adjective|5|עיקש; נחוש; דבק במטרה|persistent, determined, resolute|The tenacious researcher spent fifteen years searching for a cure for the disease.
+timid|adjective|4|ביישן; הססן; פחדן|shy, fearful, meek|The timid child hesitated before joining the other children in the playground.
+trustworthy|adjective|4|אמין; ראוי לאמון|reliable, dependable, honest|Patients need trustworthy doctors who explain treatment options honestly and clearly.
+unscrupulous|adjective|5|חסר מצפון; חסר עקרונות|unprincipled, dishonest, corrupt|Unscrupulous landlords sometimes take advantage of tenants who do not know their rights.
+vain|adjective|4|יהיר; גנדרן; שווא|conceited, narcissistic, futile|The vain prince spent hours admiring his reflection in the palace mirrors.
+vengeful|adjective|5|נקמני|vindictive, spiteful, revengeful|In the play, the vengeful brother plots to punish those who betrayed him.
+versatile|adjective|4|רב גוני; רב שימושי; רב צדדי|adaptable, flexible, multifaceted|Bamboo is a versatile material used in construction, furniture, and even clothing.
+vigilant|adjective|5|ערני; דרוך; זהיר|alert, watchful, attentive|Parents must remain vigilant when their children use the internet.
+vindictive|adjective|5|נקמני; זדוני|vengeful, spiteful, malicious|The vindictive former partner tried to ruin the company's reputation after leaving.
+virtuous|adjective|5|מוסרי; ישר; צדיק|moral, righteous, ethical|Ancient philosophers debated what it means to live a virtuous life.
+whimsical|adjective|5|גחמני; משעשע; דמיוני|playful, fanciful, capricious|The children's book is full of whimsical illustrations of talking animals.
+witty|adjective|4|שנון; מבדח|clever, humorous, amusing|The witty lecturer kept the audience laughing throughout the two-hour presentation.
+malicious|adjective|5|זדוני; מרושע|spiteful, malevolent, hostile|Malicious software can steal personal information from unprotected computers.
+lethargic|adjective|5|רדום; חסר מרץ; אדיש|sluggish, listless, inactive|Patients with the condition often feel lethargic and struggle to complete daily tasks.
+abhor|verb|5|לתעב; לשנוא|detest, loathe, despise|Many artists abhor censorship because it limits their freedom of expression.
+adore|verb|4|להעריץ; לאהוב מאוד|love, cherish, worship|Young children often adore their older siblings and copy their behavior.
+affection|noun|4|חיבה; אהבה|fondness, warmth, love|Studies suggest that physical affection helps infants develop a sense of security.
+amused|adjective|4|משועשע|entertained, delighted, diverted|The audience seemed amused by the lecturer's humorous examples.
+animosity|noun|5|איבה; עוינות; טינה|hostility, enmity, antagonism|Years of competition created deep animosity between the two rival companies.
+appalled|adjective|5|מזועזע; נחרד|horrified, shocked, dismayed|Visitors were appalled by the poor conditions in which the animals were kept.
+apprehensive|adjective|5|חושש; מודאג|anxious, worried, uneasy|Many students feel apprehensive before taking an important entrance exam.
+astonished|adjective|4|נדהם; מופתע מאוד|amazed, astounded, stunned|Scientists were astonished to find living organisms in the boiling hot springs.
+astounded|adjective|5|המום; נדהם|astonished, amazed, stunned|The engineers were astounded by how quickly the new material absorbed water.
+bewildered|adjective|5|מבולבל; נבוך; תמה|confused, puzzled, perplexed|The tourists looked bewildered by the complex map of the city's subway system.
+bitter|adjective|4|ממורמר; מר; חריף|resentful, embittered, acrimonious|After losing the competition unfairly, the team felt bitter toward the judges.
+bliss|noun|5|אושר עילאי; עונג|joy, ecstasy, happiness|For the exhausted hikers, a hot meal and a warm bed were pure bliss.
+cherish|verb|4|להוקיר; לנצור; לאהוב|treasure, value, prize|Many people cherish memories of their childhood more than any material possession.
+delighted|adjective|3|שמח מאוד; מרוצה|pleased, thrilled, overjoyed|The researchers were delighted when their paper was accepted by a leading journal.
+despise|verb|4|לבוז; לתעב|detest, loathe, scorn|Many musicians despise the practice of copying songs without permission.
+despondent|adjective|5|מיואש; מדוכדך|dejected, hopeless, depressed|After months without work, the unemployed engineer grew increasingly despondent.
+detest|verb|5|לתעב; לשנוא|loathe, abhor, hate|Some children detest vegetables because of their bitter taste.
+devastated|adjective|4|הרוס; מרוסק; שבור|shattered, crushed, heartbroken|The farmers were devastated when the storm destroyed their entire harvest.
+disconcerting|adjective|5|מטריד; מבלבל; מערער|unsettling, disturbing, troubling|It was disconcerting to discover that the data had been recorded incorrectly.
+disdain|noun|5|בוז; זלזול|contempt, scorn, disrespect|The critic expressed disdain for films that rely entirely on special effects.
+disgruntled|adjective|5|ממורמר; לא מרוצה|dissatisfied, discontented, displeased|Disgruntled employees are more likely to leave the company within a year.
+dismay|noun|5|אכזבה; מורת רוח; חרדה|distress, alarm, disappointment|To the dismay of the researchers, the samples were contaminated during transport.
+disillusioned|adjective|5|מאוכזב; שהתפכח מאשליות|disenchanted, disappointed, disheartened|Many young graduates become disillusioned when their first jobs fail to meet expectations.
+dread|verb|4|לחשוש; לפחד מאוד|fear, be terrified of, be anxious about|Many people dread speaking in public more than they fear illness.
+ecstatic|adjective|5|נלהב; באקסטזה; מאושר מאוד|elated, overjoyed, thrilled|The team was ecstatic after winning the international robotics competition.
+elated|adjective|5|נרגש; מאושר; שמח מאוד|ecstatic, jubilant, overjoyed|The students were elated to learn that they had all passed the exam.
+embarrassed|adjective|3|נבוך; מובך|ashamed, awkward, uncomfortable|He felt embarrassed when he realized he had mispronounced the guest's name.
+enraged|adjective|5|זועם; מתרתח|furious, infuriated, incensed|Residents were enraged by the decision to close the only hospital in the area.
+envious|adjective|4|מקנא; קנאי|jealous, covetous, resentful|Some colleagues were envious of her rapid promotion to senior manager.
+esteem|noun|5|הערכה; כבוד|respect, admiration, regard|The physician was held in high esteem by patients and colleagues alike.
+exasperated|adjective|5|מתוסכל; נרגז; מוקצף|frustrated, irritated, annoyed|The exasperated teacher repeated the instructions for the third time.
+exhilarated|adjective|5|נלהב; מרומם רוח; נרגש|thrilled, elated, excited|The climbers felt exhilarated when they finally reached the summit.
+fond|adjective|4|אוהב; מחבב; חם|affectionate, loving, attached|The author was fond of long walks in the countryside, where he found inspiration.
+frantic|adjective|5|מבוהל; קדחתני; נסער|frenzied, panicked, hectic|There was a frantic search for the missing child after she disappeared from the park.
+frustrated|adjective|4|מתוסכל|exasperated, discouraged, annoyed|Students often feel frustrated when they cannot see any progress in their learning.
+furious|adjective|4|זועם; כועס מאוד|enraged, livid, irate|The customers were furious when their flight was cancelled without explanation.
+gloat|verb|5|לשמוח לאיד; להתהדר|exult, crow, brag|It is unsportsmanlike to gloat over an opponent's defeat.
+gloomy|adjective|4|קודר; עגום; פסימי|bleak, dismal, pessimistic|The report painted a gloomy picture of the economy for the coming year.
+grudge|noun|5|טינה; משטמה|resentment, grievance, bitterness|She held a grudge against her former partner for years after their dispute.
+grumpy|adjective|4|רגזן; זעף; נרגן|irritable, grouchy, bad-tempered|Lack of sleep can make even the most cheerful person grumpy.

@@ -1,0 +1,982 @@
+{
+  "passages": [
+    {
+      "id": "pi1",
+      "title": "The Gorilla Nobody Saw",
+      "topic": "פסיכולוגיה קוגניטיבית",
+      "difficulty": 2,
+      "text": "Most people believe that if something unusual happened right in front of them, they would certainly notice it. A famous experiment suggests that this belief is often wrong. In the late 1990s, two psychologists asked volunteers to watch a short video of two teams passing basketballs to each other. The viewers had a simple task: to count the passes made by the players in white shirts. In the middle of the video, a person wearing a gorilla costume walked slowly across the scene, stopped to beat its chest, and then walked away.\n\nWhen the video ended, the volunteers were asked whether they had seen anything strange. Surprisingly, many of them had not seen the gorilla at all. When they watched the video a second time, some could hardly believe that they had missed something so obvious. A few were even sure that the researchers had secretly changed the video.\n\nPsychologists call this effect inattentional blindness. It happens because our attention is limited. When we concentrate hard on one task, the brain filters out information that does not seem related to that task, even if the information is clearly in view. In other words, seeing depends not only on our eyes but also on where our attention is directed.\n\nThe effect can have serious consequences in everyday life. A driver who is busy with a phone conversation may look directly at a cyclist and still fail to see him. For this reason, safety experts argue that keeping one's eyes on the road is not enough. Drivers also need to keep their minds on it."
+    },
+    {
+      "id": "pi2",
+      "title": "Money Too Heavy to Carry",
+      "topic": "היסטוריה של הכסף",
+      "difficulty": 2,
+      "text": "When we think of money, we usually picture coins or paper notes. On the small Pacific island of Yap, however, people once used something very different: large stone discs with a hole in the middle. These stones, known as rai, came in many sizes. Some were small enough to carry, but others were taller than a person and far too heavy to move easily.\n\nThe stone used to make rai could not be found on Yap. Islanders sailed hundreds of kilometres to the island of Palau, where they cut the discs out of rock and brought them home by canoe. The journey was long and dangerous, and this was part of what made the stones valuable. The worth of a stone depended not only on its size but also on its history, including how difficult it had been to bring it to Yap.\n\nWhat makes rai especially interesting is the way they were used. Because the largest stones were so hard to move, they usually stayed in one place even when they changed hands. Instead of moving the stone, everyone in the community simply remembered who owned it. According to one well-known story, a stone once fell into the sea during the journey from Palau. Since everyone agreed that it existed, its owner was still considered wealthy, even though no one could see the stone.\n\nEconomists have often pointed to Yap to make an important point. Money, they argue, is not valuable because of what it is made of. It works because people share a record of who owns what and trust that others will accept it."
+    },
+    {
+      "id": "pi3",
+      "title": "What Really Happened at Hawthorne?",
+      "topic": "ניהול ועבודה",
+      "difficulty": 3,
+      "text": "In the 1920s, researchers at the Hawthorne Works, a large electrical equipment factory near Chicago, set out to answer a practical question: does better lighting make workers more productive? When the lighting was increased for one group of workers, output went up, as expected. The puzzling part came next. When the lighting was reduced, output often went up as well, and even a group whose lighting had not been changed at all became more productive.\n\nThe studies were later extended, and the psychologist Elton Mayo became involved. In one well-known series of experiments, a small group of women who assembled telephone parts was moved to a separate room, where their rest breaks and working hours were changed again and again. Once more, output seemed to rise almost regardless of the specific change. Mayo and his colleagues concluded that what mattered most was not physical conditions but social ones: the workers were being observed, consulted and treated as important, and this attention itself improved their performance.\n\nThis conclusion proved highly influential. It helped to launch the \"human relations\" movement in management, which encouraged companies to pay attention to workers' feelings and group relationships. Decades later, the idea that people change their behaviour simply because they know they are being studied was given a name: the Hawthorne effect.\n\nYet the original evidence was much less solid than the legend suggests. The experiments were small and poorly controlled by modern standards, and other changes took place at the same time. In the test room, for instance, two of the workers were replaced and the way the group was paid was altered. Researchers who have re-examined the surviving data have found the dramatic effects reported at the time difficult to detect. Being observed may well influence behaviour, but the Hawthorne studies are a weak foundation for that claim."
+    },
+    {
+      "id": "pi4",
+      "title": "Seen It Before?",
+      "topic": "פרסום",
+      "difficulty": 3,
+      "text": "Why do companies pay to show the same advertisement again and again, even when it contains no new information? Part of the answer comes from research begun in the 1960s by the psychologist Robert Zajonc. In a series of experiments, he showed people unfamiliar items, such as invented words or characters from a language they could not read. Some items were shown many times, others only once or twice. Afterwards, people tended to rate the items they had seen more often as more pleasant, although they had no other reason to prefer them. Zajonc called this the mere exposure effect.\n\nLater studies produced an even more surprising result. The effect appeared even when images were flashed so quickly that people could not say whether they had seen them before. This suggests that the preference does not depend on conscious memory. One popular explanation is that familiar things are easier for the brain to process, and people tend to mistake this feeling of ease for liking. In effect, \"I have seen this before\" is quietly translated into \"I like this.\"\n\nFor advertisers, the lesson seems obvious: repeat the message. Yet the research also points to clear limits. The effect is strongest for things people feel neutral about; repeating something they already dislike may only strengthen their dislike. Moreover, beyond a certain point, repetition leads to boredom and even irritation, a problem that marketers call \"wear-out.\" This is one reason why many campaigns use several slightly different versions of the same advertisement rather than a single version shown endlessly.\n\nThe mere exposure effect, then, is real but modest. Familiarity can tip the balance between two similar products, but it rarely persuades anyone to buy something they do not want."
+    },
+    {
+      "id": "pi5",
+      "title": "The Pull of an Arbitrary Number",
+      "topic": "קבלת החלטות",
+      "difficulty": 4,
+      "text": "Imagine being asked whether the population of a distant city is larger or smaller than a certain figure, and then being asked to estimate the actual number. Common sense suggests that the first figure, if obviously arbitrary, should have no effect on the second. A large body of research indicates otherwise. Estimates tend to be drawn toward any number a person has recently considered, a tendency known as anchoring.\n\nIn a classic demonstration in the early 1970s, the psychologists Amos Tversky and Daniel Kahneman spun a wheel of fortune in front of participants. Unknown to them, the wheel had been rigged to stop at either a low or a high number. Participants were first asked whether the percentage of African nations in the United Nations was higher or lower than that number, and then to give their own estimate. Those who had seen the higher number gave considerably higher estimates, even though they had every reason to regard the wheel as irrelevant.\n\nSubsequent studies have shown that anchoring is not confined to trivia questions or inexperienced participants. Professional estate agents asked to value a house have been found to be swayed by the asking price they were shown, while insisting that it had played no part in their judgement. Similarly, experienced judges reading a hypothetical case have recommended harsher sentences after being exposed to a higher sentencing demand, even when that demand was determined by a roll of dice.\n\nWhy should an irrelevant number exert such influence? Tversky and Kahneman proposed that people start from the anchor and adjust away from it, but typically stop too soon. Other researchers argue that an anchor operates more subtly: considering whether a value might be correct brings to mind information consistent with it, which then colours the final estimate. The two accounts are not incompatible, and each may apply in different circumstances.\n\nAttempts to counteract anchoring have met with only partial success. Merely warning people about the bias generally achieves little. Deliberately considering reasons why the anchor might be inappropriate is somewhat more effective, although it reduces rather than eliminates the effect."
+    },
+    {
+      "id": "pi6",
+      "title": "Tulip Mania Reconsidered",
+      "topic": "היסטוריה כלכלית",
+      "difficulty": 4,
+      "text": "In the 1630s, the Dutch Republic, then among the wealthiest societies in Europe, experienced what is often described as the first speculative bubble in history. The object of speculation was the tulip, a flower introduced to western Europe from the Ottoman Empire some decades earlier. Particularly prized were so-called \"broken\" tulips, whose petals displayed striking streaks of colour. Growers did not know that the streaks were caused by a virus, and since the patterns could not be reliably reproduced, the rarest bulbs commanded extraordinary prices.\n\nBecause bulbs could be dug up and moved for only a few months each year, much of the trade took the form of contracts promising future delivery. During the winter of 1636-37, such contracts changed hands repeatedly, often in taverns, and prices rose rapidly. Then, in February 1637, buyers suddenly failed to appear at a sale in the city of Haarlem, and the market collapsed within days.\n\nThe popular version of the story owes much to a book published two centuries later by the Scottish journalist Charles Mackay, who portrayed a nation gripped by madness, in which people of every class sold their homes to buy bulbs and were ruined when prices fell. This vivid account has been retold countless times as a warning against financial excess.\n\nMore recent historical research, however, has cast considerable doubt on it. A detailed study of contemporary archives found little evidence of widespread bankruptcy. The trade appears to have been confined largely to a fairly small circle of merchants and skilled craftsmen, and many contracts were simply never honoured, with the courts reluctant to enforce them. Some economists have further argued that high prices for genuinely rare bulbs were not in themselves irrational.\n\nWhy, then, did the exaggerated version endure? Part of the answer is that much of Mackay's material derived from moralizing pamphlets published soon after the collapse, which presented the episode as a lesson about greed. A story with a clear moral, it seems, can outlive the evidence on which it was supposedly based."
+    },
+    {
+      "id": "pi7",
+      "title": "The Reconstructive Nature of Memory",
+      "topic": "זיכרון",
+      "difficulty": 5,
+      "text": "It is tempting to regard memory as a kind of recording, faithfully preserving experiences until they are retrieved. Decades of experimental research have rendered this metaphor untenable. Remembering is better understood as an act of reconstruction, in which fragments of the original experience are combined with general knowledge, expectations and, crucially, information encountered after the event. Nowhere are the consequences of this malleability more conspicuous than in the domain of eyewitness testimony.\n\nIn an influential study conducted in the 1970s, participants watched film footage of a traffic accident and were subsequently asked how fast the cars had been travelling when they \"hit\" each other. For other participants, the verb was replaced with \"smashed into.\" Not only did the latter group give higher estimates of speed, but when questioned a week later, they were also more likely to report having seen broken glass, although none had appeared in the film. A single word, innocuously embedded in a question, had apparently altered not merely a judgement but the content of the memory itself.\n\nNumerous subsequent experiments have corroborated this so-called misinformation effect: when misleading details are introduced after an event, whether through leading questions, conversations with other witnesses or media reports, a considerable proportion of people later incorporate them into their accounts. What remains contested is the underlying mechanism. Some researchers contend that the misleading information overwrites or impairs the original trace. Others maintain that the original memory frequently survives intact, and that the error lies instead in source monitoring: witnesses retain both versions but misattribute a detail acquired afterwards to the event itself. Ingenious experimental designs have yielded evidence for each position, and it is plausible that both processes operate under different conditions.\n\nThe practical ramifications are considerable. Analyses of cases in which convicted individuals were later exonerated by DNA evidence have repeatedly identified mistaken eyewitness identification as a contributing factor. In response, researchers have devised interviewing protocols that rely on open-ended prompts rather than suggestive questions and that discourage witnesses from conferring with one another. Some scholars nonetheless caution against an unduly pessimistic conclusion. Recent work suggests that a witness's initial confidence, if recorded before any contamination has had an opportunity to occur, can be a reasonably informative indicator of accuracy; it is confidence inflated by subsequent feedback that is particularly misleading."
+    },
+    {
+      "id": "pi8",
+      "title": "Silver, Grain and Rising Prices",
+      "topic": "אינפלציה בהיסטוריה",
+      "difficulty": 5,
+      "text": "Between the late fifteenth and the mid-seventeenth centuries, much of western Europe experienced a sustained and, to contemporaries, bewildering rise in prices. By modern standards the annual rate of increase was modest, yet compounded over several generations it transformed the cost of living: by the end of the period, staples such as grain cost several times what they had at its outset. Historians have long referred to this protracted episode as the Price Revolution.\n\nThe most venerable explanation attributes the inflation to the influx of precious metals from the Americas. After the discovery of rich silver deposits at Potosí, in present-day Bolivia, in the 1540s, enormous quantities of bullion were shipped to Seville and dispersed throughout Europe through trade and the repayment of Spanish debts. As early as the mid-sixteenth century, scholars associated with the University of Salamanca, and later the French jurist Jean Bodin, argued that prices rose because money had become more abundant relative to goods, an insight that anticipates what economists now call the quantity theory of money.\n\nCompelling as this account is, it has been subjected to substantial qualification. Prices in several regions had begun to climb before American silver arrived in significant volumes, which suggests that additional forces were at work. Foremost among them was demographic recovery: as Europe's population rebounded from the devastation of the Black Death, demand for food outstripped agricultural output, and grain prices rose markedly faster than those of manufactured goods, a pattern more consistent with pressure on scarce land than with a uniform monetary cause. Monarchs compounded the problem by debasing their coinage, reducing its precious-metal content in order to finance wars. Furthermore, a considerable share of American silver did not remain in Europe at all, but flowed onward to Asia, where it was exchanged for silk, porcelain and spices.\n\nMost economic historians now regard the Price Revolution as the product of interacting causes rather than a single one, though the relative weight assigned to each remains disputed. The episode's distributional consequences are less controversial. Wage earners, whose pay lagged behind the cost of food, saw their purchasing power erode, as did landlords bound by long-term fixed rents, whereas those able to sell agricultural produce at rising prices frequently prospered. The Price Revolution thus offers an early and instructive illustration of a lesson repeatedly confirmed since: inflation is never merely a rise in prices, but also a redistribution of wealth."
+    }
+  ],
+  "questions": [
+    {
+      "id": "ri4001",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 2,
+      "passageId": "pi1",
+      "qtype": "detail",
+      "prompt": "According to paragraph 1, the volunteers were asked to ____ .",
+      "options": [
+        "count all the passes made in the game",
+        "describe the clothes worn by the players",
+        "count the passes made by the players in white shirts",
+        "report anything unusual that happened in the video"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 1 נאמר שהמשימה הייתה \"to count the passes made by the players in white shirts\", ולכן התשובה הנכונה היא (3). אפשרות (1) מפתה כי גם בה מדובר בספירת מסירות, אך היא משמיטה את ההגבלה החשובה – רק המסירות של השחקנים בחולצות הלבנות. אפשרות (4) מפתה גם היא, אך על דברים מוזרים נשאלו המשתתפים רק בסוף הסרטון (פסקה 2), ולא זו הייתה משימתם.",
+      "terms": [
+        "volunteer",
+        "pass",
+        "costume"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4002",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 2,
+      "passageId": "pi1",
+      "qtype": "detail",
+      "prompt": "According to paragraph 2, some of the volunteers who watched the video a second time -",
+      "options": [
+        "thought that the researchers had changed the video",
+        "still did not notice the gorilla",
+        "counted the passes more accurately",
+        "asked to take part in another experiment"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 2 נאמר: \"A few were even sure that the researchers had secretly changed the video\", ולכן התשובה הנכונה היא (1). אפשרות (2) מפתה כי הקטע עוסק בכך שהמשתתפים לא ראו את הגורילה, אך בצפייה השנייה הם כן ראו אותה – ולכן התקשו להאמין \"that they had missed something so obvious\".",
+      "terms": [
+        "obvious",
+        "secretly",
+        "notice"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4003",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pi1",
+      "qtype": "vocabulary",
+      "prompt": "In paragraph 3, the phrase \"filters out\" is closest in meaning to -",
+      "options": [
+        "points out",
+        "leaves out",
+        "mixes up",
+        "saves for later"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 3 נאמר שהמוח \"filters out information that does not seem related to that task\" – כלומר מסנן ומשאיר בחוץ מידע שאינו קשור למשימה, ולכן התשובה הנכונה היא (2) leaves out. אפשרות (1) points out מפתה בגלל המבנה הדומה (פועל + out), אך משמעותה \"מצביע על\" – ההפך מהתעלמות מהמידע.",
+      "terms": [
+        "filter out",
+        "concentrate",
+        "attention"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4004",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pi1",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 4 that a driver who is talking on the phone ____ .",
+      "options": [
+        "is safe as long as his eyes are on the road",
+        "usually drives faster than other drivers",
+        "will notice cyclists who wear bright clothes",
+        "may not notice something he is looking at"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 4 נאמר שנהג העסוק בשיחת טלפון \"may look directly at a cyclist and still fail to see him\". מכאן שהוא עלול לא להבחין במשהו שהוא מסתכל עליו – אפשרות (4). אפשרות (1) מפתה, אך היא סותרת את הטקסט: מומחי הבטיחות טוענים ש-\"keeping one's eyes on the road is not enough\".",
+      "terms": [
+        "consequence",
+        "cyclist",
+        "fail to"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4005",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 2,
+      "passageId": "pi1",
+      "qtype": "main-idea",
+      "prompt": "The main purpose of the passage is to -",
+      "options": [
+        "explain why people may miss obvious things when their attention is focused elsewhere",
+        "show that most people's eyesight is weaker than they believe",
+        "argue that phones should be banned in all cars",
+        "describe a new method for training basketball players"
+      ],
+      "answer": 0,
+      "explanation": "הקטע מציג ניסוי שבו אנשים לא ראו גורילה (פסקאות 1-2), מסביר את התופעה – \"our attention is limited\" (פסקה 3) – ומראה את השלכותיה (פסקה 4). לכן התשובה הנכונה היא (1). אפשרות (2) מפתה, אך בפסקה 3 נאמר במפורש שהראייה תלויה \"not only on our eyes but also on where our attention is directed\" – הבעיה היא בקשב, לא בעיניים. אפשרות (3) נוגעת לפסקה 4 בלבד ואינה נטענת בה.",
+      "terms": [
+        "inattentional blindness",
+        "limited",
+        "directed"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4006",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 2,
+      "passageId": "pi2",
+      "qtype": "detail",
+      "prompt": "According to paragraph 1, rai were -",
+      "options": [
+        "coins that were made on the island of Yap",
+        "stone discs that came in different sizes",
+        "stones that were always small enough to carry",
+        "paper notes used by Pacific traders"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 1 נאמר שה-rai היו \"large stone discs\" ש-\"came in many sizes\", ולכן התשובה הנכונה היא (2). אפשרות (3) מפתה כי נאמר ש-\"Some were small enough to carry\", אך המילה always הופכת אותה לשגויה: אחרות היו \"far too heavy to move easily\".",
+      "terms": [
+        "disc",
+        "picture",
+        "heavy"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4007",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pi2",
+      "qtype": "except",
+      "prompt": "According to paragraph 2, all of the following affected the value of a stone EXCEPT -",
+      "options": [
+        "its size",
+        "its history",
+        "how difficult it had been to bring it to Yap",
+        "the place on Yap where it was kept"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 2 נאמר ש-\"The worth of a stone depended not only on its size but also on its history, including how difficult it had been to bring it to Yap\" – כלומר (1), (2) ו-(3) מוזכרות. על המקום שבו הוצבה האבן לא נאמר שהוא השפיע על ערכה, ולכן התשובה הנכונה היא (4). אפשרות (3) מפתה כי היא נשמעת כתיאור של המסע ולא של האבן, אך היא מופיעה במפורש כחלק מ-\"its history\".",
+      "terms": [
+        "worth",
+        "canoe",
+        "valuable"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4008",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 2,
+      "passageId": "pi2",
+      "qtype": "reference",
+      "prompt": "In paragraph 3, the word \"they\" in \"they usually stayed in one place\" refers to -",
+      "options": [
+        "the owners of the stones",
+        "the largest stones",
+        "the people of Palau",
+        "the canoes"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 3 נאמר: \"Because the largest stones were so hard to move, they usually stayed in one place even when they changed hands\". המילה they מתייחסת לאבנים הגדולות, שנשארו במקומן גם כשעברו לבעלים חדשים – אפשרות (2). אפשרות (1) מפתה כי הבעלים מוזכרים בהמשך, אך הביטוי \"changed hands\" מראה שדווקא הבעלים התחלפו, ואילו האבנים נשארו במקום.",
+      "terms": [
+        "change hands",
+        "community",
+        "own"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4009",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pi2",
+      "qtype": "inference",
+      "prompt": "It can be inferred from the story in paragraph 3 that the value of a stone ____ .",
+      "options": [
+        "depended on the community agreeing that it existed",
+        "was lost as soon as no one could see it",
+        "was higher if the stone was kept underwater",
+        "was decided by the people of Palau"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 3 מסופר על אבן שנפלה לים, ובכל זאת \"Since everyone agreed that it existed, its owner was still considered wealthy\". מכאן שהערך נשען על הסכמת הקהילה – אפשרות (1). אפשרות (2) מפתה, אך היא הפוכה למסקנת הסיפור: הבעלים נחשב עשיר \"even though no one could see the stone\".",
+      "terms": [
+        "agree",
+        "exist",
+        "wealthy"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4010",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 2,
+      "passageId": "pi2",
+      "qtype": "title",
+      "prompt": "Which of the following is the most suitable title for the passage?",
+      "options": [
+        "Dangerous Voyages Across the Pacific",
+        "How Coins Replaced Stones on Yap",
+        "Stone Money and the Meaning of Money",
+        "An Island Without Any Money"
+      ],
+      "answer": 2,
+      "explanation": "הקטע מתאר את אבני ה-rai כאמצעי תשלום, ובפסקה 4 מסיק ממנו מסקנה כללית: \"Money... is not valuable because of what it is made of\". לכן הכותרת המתאימה היא (3). אפשרות (1) מפתה כי המסע המסוכן מתואר בפסקה 2, אך זהו רק פרט אחד בקטע ולכן הכותרת צרה מדי. אפשרות (4) סותרת את הטקסט – לאי היה כסף, אם כי מסוג שונה.",
+      "terms": [
+        "record",
+        "trust",
+        "accept"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4011",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pi3",
+      "qtype": "detail",
+      "prompt": "According to paragraph 1, the results of the lighting experiments were puzzling because ____ .",
+      "options": [
+        "output fell whenever the lighting was increased",
+        "the workers refused to take part in them",
+        "the managers ended the experiments early",
+        "output often rose even when the lighting was reduced"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 1 נאמר: \"The puzzling part came next. When the lighting was reduced, output often went up as well\". לכן התשובה הנכונה היא (4). אפשרות (1) מפתה כי היא עוסקת בקשר בין תאורה לתפוקה, אך היא הופכת את הנתונים: כשהתאורה הוגברה התפוקה עלתה – \"as expected\".",
+      "terms": [
+        "output",
+        "productive",
+        "puzzling"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4012",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pi3",
+      "qtype": "purpose",
+      "prompt": "The phrase \"almost regardless of the specific change\" (paragraph 2) is used to emphasize that -",
+      "options": [
+        "the particular changes made did not seem to explain the rise in output",
+        "the researchers did not record which changes they had made",
+        "the workers disliked having their conditions changed so often",
+        "longer rest breaks were more effective than shorter hours"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 2 נאמר שהתפוקה עלתה \"almost regardless of the specific change\" – כלומר לא משנה איזה שינוי נעשה, התפוקה עלתה, ולכן נראה שלא השינויים עצמם הסבירו אותה; מכאן המסקנה ש-\"what mattered most was not physical conditions\". התשובה הנכונה היא (1). אפשרות (2) מפתה כי regardless נשמע כמו חוסר תשומת לב, אך בטקסט אין רמז לכך שהחוקרים לא תיעדו את השינויים.",
+      "terms": [
+        "regardless of",
+        "assemble",
+        "consult"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4013",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pi3",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 3 that the term \"Hawthorne effect\" -",
+      "options": [
+        "was invented by Elton Mayo during the experiments",
+        "refers mainly to the effect of lighting on output",
+        "was not used by the researchers at the time of the studies",
+        "was rejected by the human relations movement"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 3 נאמר שהרעיון קיבל את שמו רק \"Decades later\". מכאן שהחוקרים עצמם לא השתמשו במונח בזמן המחקרים – אפשרות (3). אפשרות (1) מפתה כי מאיו הוא החוקר המרכזי בקטע, אך המונח נטבע עשרות שנים לאחר הניסויים ולא נאמר מי טבע אותו.",
+      "terms": [
+        "influential",
+        "launch",
+        "behaviour"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4014",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pi3",
+      "qtype": "attitude",
+      "prompt": "The author's attitude toward the Hawthorne studies as evidence for the Hawthorne effect (paragraph 4) can best be described as -",
+      "options": [
+        "admiring of their careful design",
+        "sceptical of their reliability",
+        "neutral, since no opinion is expressed",
+        "dismissive of the idea that being observed affects behaviour"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 4 הכותב קובע שהראיות \"much less solid than the legend suggests\" ושהמחקרים הם \"a weak foundation for that claim\" – עמדה ספקנית לגבי מהימנותם, אפשרות (2). אפשרות (4) מפתה, אך הכותב אינו פוסל את הרעיון עצמו: \"Being observed may well influence behaviour\". הביקורת מופנית למחקרים, לא לתופעה.",
+      "terms": [
+        "legend",
+        "poorly controlled",
+        "foundation"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4015",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pi3",
+      "qtype": "main-idea",
+      "prompt": "The main purpose of the passage is to ____ .",
+      "options": [
+        "argue that lighting has no effect on how well people work",
+        "explain how to design a well-controlled experiment",
+        "praise the human relations movement in management",
+        "describe a famous set of studies and question the strength of their evidence"
+      ],
+      "answer": 3,
+      "explanation": "פסקאות 1-3 מתארות את מחקרי הות'ורן ואת השפעתם, ופסקה 4 מערערת עליהם: \"the original evidence was much less solid than the legend suggests\". לכן התשובה הנכונה היא (4). אפשרות (3) מפתה כי תנועת יחסי האנוש מוזכרת בפסקה 3, אך הכותב רק מתאר את השפעת המחקרים עליה ואינו משבח אותה.",
+      "terms": [
+        "human relations",
+        "evidence",
+        "re-examine"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4016",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pi4",
+      "qtype": "detail",
+      "prompt": "According to paragraph 1, the people in Zajonc's experiments ____ .",
+      "options": [
+        "tended to prefer the items they had seen more often",
+        "learned to read words in a foreign language",
+        "remembered invented words better than real ones",
+        "were shown advertisements for new products"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 1 נאמר ש-\"people tended to rate the items they had seen more often as more pleasant\", ולכן התשובה הנכונה היא (1). אפשרות (4) מפתה כי הפסקה נפתחת בשאלה על פרסומות, אך בניסויים הוצגו \"invented words or characters from a language they could not read\" – לא פרסומות.",
+      "terms": [
+        "unfamiliar",
+        "rate",
+        "mere exposure"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4017",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pi4",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 2 that the mere exposure effect -",
+      "options": [
+        "depends mainly on how well people remember what they saw",
+        "works only when images are shown for a long time",
+        "can occur even when people do not realize they have seen something before",
+        "disappears once people know that an image is familiar"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 2 נאמר שההשפעה הופיעה גם כאשר התמונות הוצגו מהר כל כך ש-\"people could not say whether they had seen them before\". מכאן שהיא יכולה להתרחש גם ללא מודעות – אפשרות (3). אפשרות (1) מפתה, אך היא הפוכה לטקסט: \"the preference does not depend on conscious memory\".",
+      "terms": [
+        "conscious",
+        "process",
+        "flash"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4018",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pi4",
+      "qtype": "vocabulary",
+      "prompt": "In paragraph 2, the phrase \"quietly translated\" suggests that the change from familiarity to liking happens -",
+      "options": [
+        "only when people hear a foreign language",
+        "slowly, over a period of many years",
+        "when people are asked to speak softly",
+        "without people being aware of it"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 2 מוסבר שאנשים \"mistake this feeling of ease for liking\" ושההעדפה אינה תלויה בזיכרון מודע. לכן quietly translated פירושו שהמעבר מ\"ראיתי\" ל\"אני אוהב\" מתרחש בלי שאנשים מודעים לו – אפשרות (4). אפשרות (1) מפתה בגלל המילה translated, אך היא משמשת כאן בהשאלה ואינה קשורה לשפה זרה.",
+      "terms": [
+        "translate",
+        "mistake for",
+        "ease"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4019",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pi4",
+      "qtype": "except",
+      "prompt": "According to paragraph 3, all of the following are possible problems with repeating an advertisement EXCEPT that it may -",
+      "options": [
+        "strengthen an existing dislike",
+        "make people forget the product's name",
+        "cause boredom",
+        "cause irritation"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 3 מוזכרות שלוש בעיות: חזרה על דבר שאנשים לא אוהבים \"may only strengthen their dislike\" (1), וחזרה מרובה מובילה \"to boredom and even irritation\" (3)-(4). שכחת שם המוצר אינה מוזכרת, ולכן התשובה הנכונה היא (2). אפשרות (1) מפתה כי היא עוסקת בהעדפות ולא בתחושת שעמום, אך היא מופיעה במפורש כמגבלה של החזרה.",
+      "terms": [
+        "neutral",
+        "irritation",
+        "wear-out"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4020",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pi4",
+      "qtype": "title",
+      "prompt": "Which of the following is the most suitable title for the passage?",
+      "options": [
+        "How Advertisers Hide Messages in Images",
+        "The Life and Work of Robert Zajonc",
+        "Why Repetition Can Make Us Like Things",
+        "Why Advertising No Longer Works"
+      ],
+      "answer": 2,
+      "explanation": "הקטע מסביר את \"the mere exposure effect\" – הנטייה לחבב דברים שראינו פעמים רבות – ואת השלכותיו ומגבלותיו בפרסום. לכן (3) היא הכותרת המתאימה. אפשרות (1) מפתה כי בפסקה 2 מוזכרות תמונות שהוצגו במהירות, אך זהו ממצא מחקרי ולא תיאור של פרסומאים המסתירים מסרים. אפשרות (4) סותרת את פסקה 4: ההשפעה \"real but modest\".",
+      "terms": [
+        "repetition",
+        "familiarity",
+        "tip the balance"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4021",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pi5",
+      "qtype": "purpose",
+      "prompt": "The example of the population of a distant city in paragraph 1 is mainly intended to ____ .",
+      "options": [
+        "show that people know little about geography",
+        "introduce the idea that an arbitrary number can influence an estimate",
+        "explain how the size of a population is calculated",
+        "prove that common sense is usually reliable"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 1 הדוגמה מובילה לטענה ש-\"Estimates tend to be drawn toward any number a person has recently considered\", כלומר היא מציגה את רעיון העיגון – אפשרות (2). אפשרות (1) מפתה כי מדובר בשאלת ידע על עיר רחוקה, אך העניין אינו בידע הגאוגרפי אלא בהשפעת המספר הראשון. אפשרות (4) הפוכה: המחקר מראה ש-common sense טועה כאן.",
+      "terms": [
+        "arbitrary",
+        "estimate",
+        "anchoring"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4022",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pi5",
+      "qtype": "detail",
+      "prompt": "According to paragraph 2, the participants in Tversky and Kahneman's study -",
+      "options": [
+        "were told that the number on the wheel was relevant",
+        "spun the wheel of fortune themselves",
+        "had special knowledge of the United Nations",
+        "did not know that the wheel had been set in advance"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 2 נאמר: \"Unknown to them, the wheel had been rigged to stop at either a low or a high number\". לכן התשובה הנכונה היא (4). אפשרות (2) מפתה, אך לפי הטקסט החוקרים הם שסובבו את הגלגל \"in front of participants\". אפשרות (1) סותרת את הנאמר ש-\"they had every reason to regard the wheel as irrelevant\".",
+      "terms": [
+        "rig",
+        "irrelevant",
+        "unknown to"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4023",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pi5",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 3 that the estate agents -",
+      "options": [
+        "were not aware of how much the asking price affected them",
+        "deliberately copied the asking price they were shown",
+        "were less influenced than inexperienced participants",
+        "refused to value a house without seeing it"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 3 נאמר שהמתווכים הושפעו ממחיר המבוקש \"while insisting that it had played no part in their judgement\". מכאן שלא היו מודעים להשפעה – אפשרות (1). אפשרות (3) מפתה כי מדובר באנשי מקצוע, אך הפסקה נפתחת בטענה שהעיגון \"is not confined to... inexperienced participants\", ואין בה השוואה שלפיה הושפעו פחות.",
+      "terms": [
+        "be swayed by",
+        "insist",
+        "confined to"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4024",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pi5",
+      "qtype": "detail",
+      "prompt": "According to paragraph 4, the two explanations of anchoring ____ .",
+      "options": [
+        "were both proposed by Tversky and Kahneman",
+        "completely contradict each other",
+        "may each apply in different circumstances",
+        "have both been shown to be wrong"
+      ],
+      "answer": 2,
+      "explanation": "בסוף פסקה 4 נאמר: \"The two accounts are not incompatible, and each may apply in different circumstances\" – אפשרות (3). אפשרות (2) מפתה כי מוצגות שתי גישות שונות, אך incompatible פירושו \"שאינם מתיישבים זה עם זה\", והטקסט שולל זאת במפורש (not incompatible). אפשרות (1) שגויה כי ההסבר השני הוצע על ידי \"Other researchers\".",
+      "terms": [
+        "adjust",
+        "incompatible",
+        "consistent with"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4025",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pi5",
+      "qtype": "main-idea",
+      "prompt": "The passage is mainly concerned with -",
+      "options": [
+        "the mistakes judges make when deciding on sentences",
+        "the influence of irrelevant numbers on judgement and attempts to explain and reduce it",
+        "the best strategies for winning a negotiation",
+        "the role of chance in scientific experiments"
+      ],
+      "answer": 1,
+      "explanation": "הקטע מציג את תופעת העיגון (פסקאות 1-3), את ההסברים לה (פסקה 4) ואת הניסיונות \"to counteract anchoring\" (פסקה 5). לכן התשובה הנכונה היא (2). אפשרות (1) מפתה כי השופטים מוזכרים בפסקה 3, אך הם רק דוגמה אחת לכך שהתופעה פוגעת גם באנשים מנוסים, ולכן התשובה צרה מדי.",
+      "terms": [
+        "counteract",
+        "bias",
+        "eliminate"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4026",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pi6",
+      "qtype": "detail",
+      "prompt": "According to paragraph 1, \"broken\" tulips were especially valuable because ____ .",
+      "options": [
+        "they were protected from disease",
+        "they were brought directly from the Ottoman Empire",
+        "their patterns could not be reliably reproduced",
+        "they flowered throughout the year"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 1 נאמר: \"since the patterns could not be reliably reproduced, the rarest bulbs commanded extraordinary prices\" – אפשרות (3). אפשרות (2) מפתה כי האימפריה העות'מאנית מוזכרת, אך היא מוזכרת כמקור הצבעוני באופן כללי, \"some decades earlier\", ולא כסיבה לערכם של הצבעונים ה\"שבורים\". אפשרות (1) הפוכה: הפסים נגרמו דווקא מנגיף.",
+      "terms": [
+        "speculative bubble",
+        "prized",
+        "command a price"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4027",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pi6",
+      "qtype": "reference",
+      "prompt": "In paragraph 2, the words \"such contracts\" refer to contracts that -",
+      "options": [
+        "were signed at the sale in Haarlem",
+        "promised the delivery of bulbs at a later date",
+        "allowed bulbs to be dug up during the winter",
+        "were later rejected by the courts"
+      ],
+      "answer": 1,
+      "explanation": "הביטוי such contracts מפנה למשפט הקודם בפסקה 2: \"contracts promising future delivery\" – חוזים שהבטיחו מסירת פקעות במועד מאוחר יותר, אפשרות (2). אפשרות (1) מפתה כי המכירה בהארלם מוזכרת באותה פסקה, אך היא מתוארת רק כרגע הקריסה. אפשרות (3) הפוכה: החוזים נחתמו משום שלא ניתן היה להוציא פקעות מהאדמה רוב השנה.",
+      "terms": [
+        "bulb",
+        "delivery",
+        "change hands"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4028",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pi6",
+      "qtype": "attitude",
+      "prompt": "The author's attitude toward the version of the story presented in paragraph 3 can best be described as -",
+      "options": [
+        "doubtful",
+        "approving",
+        "indifferent",
+        "mocking"
+      ],
+      "answer": 0,
+      "explanation": "בפסקאות 4-5 הכותב מציין שמחקרים \"cast considerable doubt on it\" ומכנה אותה \"the exaggerated version\" – עמדה ספקנית, אפשרות (1). אפשרות (4) מפתה כי הכותב דוחה את הגרסה, אך הוא אינו לועג לה או למקאיי; הוא מתאר אותה כ-\"vivid\" ומסביר בצורה עניינית מדוע היא שרדה.",
+      "terms": [
+        "portray",
+        "vivid",
+        "excess"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4029",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pi6",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 4 that the fall in tulip prices -",
+      "options": [
+        "ruined people of every social class",
+        "was caused by the decisions of the courts",
+        "led to new laws protecting buyers",
+        "probably caused less economic damage than is often believed"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 4 נאמר שנמצאו \"little evidence of widespread bankruptcy\", שהמסחר הוגבל ל-\"a fairly small circle\" ושחוזים רבים \"were simply never honoured\". מכאן שהנזק הכלכלי היה כנראה קטן מהמקובל – אפשרות (4). אפשרות (1) מפתה כי היא לקוחה מתיאורו של מקאיי בפסקה 3, אך זו בדיוק הגרסה שהמחקר החדש מטיל בה ספק.",
+      "terms": [
+        "bankruptcy",
+        "honour a contract",
+        "enforce"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4030",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pi6",
+      "qtype": "main-idea",
+      "prompt": "The main purpose of the passage is to ____ .",
+      "options": [
+        "describe a famous financial episode and show how its popular version has been challenged",
+        "explain how a virus changes the colour of flowers",
+        "argue that every speculative bubble is rational",
+        "compare Dutch trade with Ottoman trade"
+      ],
+      "answer": 0,
+      "explanation": "פסקאות 1-3 מתארות את \"שגעון הצבעונים\" ואת גרסתו המקובלת, ופסקאות 4-5 מציגות מחקר שמערער עליה ומסבירות מדוע \"the exaggerated version\" נשמרה. לכן התשובה הנכונה היא (1). אפשרות (3) מפתה כי בפסקה 4 נאמר שמחירים גבוהים לפקעות נדירות \"were not in themselves irrational\", אך זו טענה של חלק מהכלכלנים על מקרה אחד, לא קביעה כללית על כל בועה.",
+      "terms": [
+        "endure",
+        "moralizing",
+        "outlive"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4031",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pi7",
+      "qtype": "vocabulary",
+      "prompt": "In paragraph 1, the word \"untenable\" is closest in meaning to -",
+      "options": [
+        "difficult to remember",
+        "widely accepted",
+        "hard to measure",
+        "impossible to defend"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 1 נאמר שהמחקר \"rendered this metaphor untenable\", ומיד לאחר מכן מוצעת תפיסה אחרת: \"Remembering is better understood as an act of reconstruction\". כלומר, את המטפורה של ההקלטה כבר אי אפשר להצדיק – אפשרות (4). אפשרות (1) מפתה בגלל נושא הזיכרון, אך untenable מתאר טענה שאי אפשר להחזיק בה, לא דבר שקשה לזכור.",
+      "terms": [
+        "untenable",
+        "reconstruction",
+        "malleability"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4032",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pi7",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 2 that, for the participants who heard \"smashed into,\" ____ .",
+      "options": [
+        "the film they watched was more violent than the one shown to others",
+        "the wording of the question altered what they later remembered",
+        "their memory of broken glass was accurate",
+        "their estimates of speed were more accurate than those of the other group"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 2 נאמר שהקבוצה ששמעה \"smashed into\" דיווחה בהמשך על זכוכית שבורה \"although none had appeared in the film\", והכותב מסכם ש-\"A single word... had apparently altered... the content of the memory itself\". לכן התשובה הנכונה היא (2). אפשרות (1) מפתה כי הקבוצה זכרה תאונה חמורה יותר, אך כל המשתתפים צפו באותו סרט; רק הפועל בשאלה הוחלף. אפשרות (3) סותרת את הטקסט.",
+      "terms": [
+        "subsequently",
+        "innocuously",
+        "embed"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4033",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pi7",
+      "qtype": "detail",
+      "prompt": "According to paragraph 3, researchers who stress the role of source monitoring believe that -",
+      "options": [
+        "misleading information permanently erases the original memory",
+        "witnesses deliberately invent details in order to please interviewers",
+        "witnesses may keep both versions but confuse where a detail came from",
+        "misleading information has no effect on later accounts"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 3 נאמר שלפי גישה זו \"the original memory frequently survives intact\" ו-\"witnesses retain both versions but misattribute a detail acquired afterwards to the event itself\" – אפשרות (3). אפשרות (1) מפתה כי היא מופיעה באותה פסקה, אך זו עמדת הקבוצה האחרת, הטוענת שהמידע המטעה \"overwrites or impairs the original trace\".",
+      "terms": [
+        "misattribute",
+        "intact",
+        "contend"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4034",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pi7",
+      "qtype": "purpose",
+      "prompt": "The author mentions individuals who \"were later exonerated by DNA evidence\" (paragraph 4) in order to -",
+      "options": [
+        "illustrate the real-world consequences of errors in memory",
+        "show that DNA evidence is less reliable than eyewitnesses",
+        "argue that eyewitness testimony should never be used in court",
+        "explain how DNA testing is carried out"
+      ],
+      "answer": 0,
+      "explanation": "פסקה 4 נפתחת במשפט \"The practical ramifications are considerable\", והמקרים שבהם הורשעו חפים מפשע ממחישים זאת: \"mistaken eyewitness identification\" תרמה להרשעתם. לכן התשובה הנכונה היא (1). אפשרות (3) מפתה כי הדוגמה חושפת את חולשת העדות, אך הכותב מציג בהמשך דרכים לשיפור הראיונות ואף מציין שביטחון ראשוני של עד יכול להיות \"a reasonably informative indicator\" – כלומר אינו פוסל עדות ראייה.",
+      "terms": [
+        "exonerate",
+        "ramifications",
+        "protocol"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4035",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pi7",
+      "qtype": "main-idea",
+      "prompt": "The main idea of the passage is that ____ .",
+      "options": [
+        "memory works like a recording that occasionally fails",
+        "a witness's confidence is never a useful guide to accuracy",
+        "researchers now fully understand how misinformation affects memory",
+        "memory is reconstructive and can be altered by later information, with serious consequences for testimony"
+      ],
+      "answer": 3,
+      "explanation": "הקטע טוען שהזיכרון הוא \"an act of reconstruction\" (פסקה 1), מדגים כיצד מידע מאוחר משנה אותו (פסקאות 2-3) ומתאר את ההשלכות על עדות ראייה (פסקה 4) – אפשרות (4). אפשרות (2) מפתה כי בפסקה 4 מוזכר ביטחון \"inflated by subsequent feedback\" כמטעה, אך נאמר שם גם שביטחון ראשוני יכול להיות מדד אמין למדי. אפשרות (3) סותרת את \"What remains contested\" בפסקה 3.",
+      "terms": [
+        "testimony",
+        "corroborate",
+        "contamination"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4036",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pi8",
+      "qtype": "detail",
+      "prompt": "According to paragraph 1, the Price Revolution was remarkable because ____ .",
+      "options": [
+        "modest yearly increases accumulated into a very large rise over time",
+        "prices rose faster each year than in most modern inflations",
+        "it affected only the price of grain",
+        "people at the time fully understood its causes"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 1 נאמר: \"By modern standards the annual rate of increase was modest, yet compounded over several generations it transformed the cost of living\" – אפשרות (1). אפשרות (2) מפתה כי היא עוסקת בהשוואה לימינו, אך היא הופכת אותה: הקצב השנתי היה דווקא \"modest\" ביחס לסטנדרטים מודרניים. אפשרות (4) סותרת את המילה bewildering.",
+      "terms": [
+        "compound",
+        "staple",
+        "protracted"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4037",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pi8",
+      "qtype": "vocabulary",
+      "prompt": "In paragraph 2, the word \"venerable\" is closest in meaning to -",
+      "options": [
+        "recently proposed",
+        "proven to be accurate",
+        "rarely discussed",
+        "long-established"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 2 מתואר ההסבר כ-\"The most venerable explanation\", ומיד מוזכר שכבר באמצע המאה ה-16 חוקרים העלו אותו – כלומר זהו הסבר ותיק ומבוסס, אפשרות (4). אפשרות (2) מפתה כי venerable מבטא כבוד, אך הכבוד נובע מוותק ולא מהוכחה; פסקה 3 אף מראה שההסבר \"has been subjected to substantial qualification\".",
+      "terms": [
+        "venerable",
+        "influx",
+        "bullion"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4038",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pi8",
+      "qtype": "except",
+      "prompt": "All of the following are presented in paragraph 3 as weakening the view that American silver alone caused the inflation EXCEPT -",
+      "options": [
+        "prices in some regions began rising before much silver arrived",
+        "grain prices rose faster than those of manufactured goods",
+        "scholars in Salamanca linked rising prices to more abundant money",
+        "much American silver was sent on to Asia"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 3 מוזכרים עליית מחירים \"before American silver arrived\" (1), עליית מחירי התבואה \"markedly faster than those of manufactured goods\" (2) וזרימת כסף \"onward to Asia\" (4). חוקרי סלמנקה מוזכרים בפסקה 2, ודווקא כתומכים בהסבר הכספי – ולכן התשובה הנכונה היא (3). אפשרות (2) מפתה כי לא ברור מיד מדוע עובדה זו מחלישה את הסבר הכסף, אך הטקסט מבהיר שהיא \"more consistent with pressure on scarce land than with a uniform monetary cause\".",
+      "terms": [
+        "qualification",
+        "outstrip",
+        "debase"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4039",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pi8",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 3 that the faster rise in grain prices ____ .",
+      "options": [
+        "proves that American silver had no effect on prices",
+        "would be difficult to explain if more money had been the only cause",
+        "was caused mainly by the debasement of coins",
+        "shows that manufacturing collapsed during the period"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 3 נאמר שהדפוס הזה \"more consistent with pressure on scarce land than with a uniform monetary cause\" – גורם כספי היה אמור להעלות את כל המחירים באופן אחיד, ולכן קשה להסביר בעזרתו בלבד את הפער – אפשרות (2). אפשרות (1) מפתה אך קיצונית: הטקסט מסייג את הסבר הכסף ואינו טוען שלא הייתה לו השפעה; בפסקה 4 נאמר שהמהפכה נבעה מ-\"interacting causes\".",
+      "terms": [
+        "demographic",
+        "rebound",
+        "uniform"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "ri4040",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pi8",
+      "qtype": "title",
+      "prompt": "Which of the following is the most suitable title for the passage?",
+      "options": [
+        "The Mines of Potosí and the Wealth of Spain",
+        "How Monarchs Debased Their Coins",
+        "Explaining Europe's Long Inflation",
+        "The Birth of Modern Banking"
+      ],
+      "answer": 2,
+      "explanation": "הקטע מתאר את עליית המחירים הממושכת באירופה (פסקה 1), דן בהסברים השונים לה (פסקאות 2-3) ובהשלכותיה (פסקה 4) – ולכן (3) היא הכותרת המתאימה. אפשרות (1) מפתה כי מכרות פוטוסי מוזכרים בפסקה 2, אך הם רק חלק מהסבר אחד, והקטע אינו עוסק בעושרה של ספרד. גם (2) צרה מדי – פיחות המטבעות הוא רק אחד הגורמים בפסקה 3.",
+      "terms": [
+        "redistribution",
+        "purchasing power",
+        "lag behind"
+      ],
+      "source": "URI Learning original practice content"
+    }
+  ]
+}

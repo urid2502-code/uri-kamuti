@@ -1,0 +1,470 @@
+# Exam-core words from the official NITE corpus, part A
+paragraph|noun|2|פסקה|passage, section, segment|The author summarizes the main argument of the article in the final paragraph of the text.
+describe|verb|2|לתאר|depict, portray, characterize|Early travelers described the city as a crowded center of trade, learning, and religious life.
+restatement|noun|5|ניסוח מחדש; חזרה במילים אחרות|paraphrase, rewording, reformulation|The professor's restatement of the theory in simpler terms helped students grasp its central idea.
+contain|verb|2|להכיל|hold, include, comprise|Ancient clay jars found near the river contained traces of olive oil and wine.
+introduce|verb|2|להציג; להנהיג; להכניס לשימוש|present, launch, bring in|The government introduced new regulations to limit air pollution in large industrial cities.
+discover|verb|2|לגלות|find, uncover, detect|In 1928, Alexander Fleming discovered that a common mold could kill harmful bacteria.
+scientist|noun|1|מדען|researcher, scholar, investigator|Many scientists believe that rising ocean temperatures are changing the migration patterns of fish.
+refer|verb|3|להתייחס ל־; להפנות|mention, allude, direct|The term renaissance refers to a period of renewed interest in classical art and learning.
+characteristic|noun|3|מאפיין; תכונה|feature, trait, attribute|One characteristic of desert plants is their ability to store water for long periods.
+encourage|verb|2|לעודד|support, motivate, promote|Teachers who encourage questions often find that their students remember the material better.
+recognize|verb|2|לזהות; להכיר ב־|identify, acknowledge, accept|Infants can recognize their mother's voice within a few days of birth.
+unusual|adjective|2|לא רגיל; חריג|uncommon, rare, strange|Researchers noticed an unusual increase in bird deaths along the northern coast last spring.
+importance|noun|2|חשיבות|significance, value, weight|Historians have long debated the importance of trade routes in the spread of new ideas.
+invent|verb|2|להמציא|create, devise, design|The printing press, invented in the fifteenth century, transformed the way knowledge spread across Europe.
+relate|verb|3|להתייחס; לקשר; לספר|connect, link, associate|Psychologists study how early childhood experiences relate to behavior later in adult life.
+researcher|noun|2|חוקר|scientist, investigator, scholar|A team of researchers measured the sleep patterns of two hundred volunteers over six months.
+involve|verb|3|לכלול; לערב; להיות כרוך ב־|include, entail, engage|Learning a second language involves memory, attention, and a great deal of practice.
+consist|verb|3|להיות מורכב (מ־)|comprise, be made up of, be composed of|The ancient city's diet consisted mainly of bread, beans, fish, and dried fruit.
+paint|verb|1|לצבוע; לצייר|depict, color, portray|Many Dutch artists of the seventeenth century painted scenes of ordinary domestic life.
+technique|noun|3|טכניקה; שיטה|method, approach, procedure|Farmers in the region developed an irrigation technique that saved large amounts of water.
+arrive|verb|1|להגיע|reach, come, appear|When the first European settlers arrived, the island was already home to several native tribes.
+inspire|verb|3|לעורר השראה; להניע|motivate, stimulate, influence|The speeches of civil rights leaders inspired a generation of young activists.
+suffer|verb|2|לסבול|endure, undergo, experience|Patients who suffer from chronic pain often report difficulties with sleep and concentration.
+prize|noun|2|פרס|award, reward, honor|She was the first woman to win a Nobel Prize, receiving it for her work on radioactivity.
+refuse|verb|2|לסרב|decline, reject, deny|Several scientists refused to accept the new theory until more evidence became available.
+destroy|verb|2|להרוס; להשמיד|ruin, demolish, wreck|A massive earthquake destroyed most of the ancient city in the fourth century.
+prepare|verb|1|להכין; להתכונן|ready, arrange, plan|Students who prepare regularly throughout the semester tend to feel less anxious before exams.
+phrase|noun|2|ביטוי; צירוף מילים|expression, term, saying|The phrase survival of the fittest is often wrongly attributed to Charles Darwin.
+danger|noun|2|סכנה|risk, threat, hazard|Scientists warned of the danger that rising sea levels pose to coastal communities.
+prefer|verb|2|להעדיף|favor, choose, opt for|Studies show that many young children prefer sweet foods to bitter ones.
+vegetable|noun|1|ירק|produce, greens, plant food|A diet rich in fresh vegetables has been linked to a lower risk of heart disease.
+favor|verb|3|להעדיף; לתמוך ב־|prefer, support, back|Natural selection favors animals whose coloring helps them hide from predators.
+solve|verb|2|לפתור|resolve, settle, work out|Mathematicians spent more than three centuries trying to solve the famous problem.
+landscape|noun|3|נוף|scenery, terrain, view|Glaciers shaped the rugged landscape of northern Europe during the last ice age.
+skill|noun|2|מיומנות; כישור|ability, expertise, competence|Reading maps was an essential skill for sailors exploring unknown waters.
+strip|noun|3|רצועה; פס|band, stretch, ribbon|A narrow strip of land connects the two continents and separates two great oceans.
+engineer|noun|2|מהנדס|designer, builder, technician|The engineers who designed the bridge had to account for strong winds and frequent earthquakes.
+invention|noun|2|המצאה|creation, innovation, discovery|The invention of the telephone changed the way people communicated over long distances.
+convince|verb|3|לשכנע|persuade, satisfy, win over|The young astronomer finally convinced her colleagues that the comet would return.
+belong|verb|2|להשתייך; להיות שייך|be part of, be owned by, pertain|The bones belong to a species of bird that disappeared about ten thousand years ago.
+depend|verb|2|להיות תלוי (ב־)|rely, hinge, rest|The survival of many desert animals depends on their ability to find water quickly.
+poem|noun|2|שיר; פואמה|verse, poetry, ode|The poem describes the poet's childhood in a small village near the sea.
+puzzle|verb|3|לבלבל; להביך; להתמיה|confuse, baffle, perplex|The strange behavior of the planet's orbit puzzled astronomers for decades.
+architect|noun|3|אדריכל|designer, planner, builder|The architect combined traditional local materials with modern construction methods.
+tourist|noun|2|תייר|traveler, visitor, sightseer|Every year, millions of tourists visit the ancient pyramids near the city of Cairo.
+meter|noun|2|מטר|metre, unit of length, measure|Some redwood trees in California grow to a height of more than one hundred meters.
+hunt|verb|2|לצוד|chase, pursue, track|Early humans hunted large animals such as mammoths using simple stone weapons.
+careful|adjective|2|זהיר; קפדני|cautious, attentive, thorough|Careful analysis of the data revealed a small but important error in the original study.
+critic|noun|3|מבקר|reviewer, commentator, detractor|Some critics argued that the novel's ending was too optimistic to be believable.
+preserve|verb|3|לשמר; לשמור|conserve, protect, maintain|The dry desert climate helped preserve the ancient scrolls for nearly two thousand years.
+trace|verb|3|להתחקות; לאתר את מקורו|track, follow, find|Historians trace the origins of the modern university to medieval Europe.
+excite|verb|3|לרגש; לעורר|thrill, stimulate, arouse|The discovery of water on Mars excited scientists who study the possibility of life elsewhere.
+symbol|noun|2|סמל|sign, emblem, representation|In many ancient cultures, the snake was a symbol of both healing and danger.
+intrigue|verb|4|לסקרן; לעורר עניין|fascinate, interest, captivate|The unusual shape of the ancient tools has intrigued archaeologists for many years.
+tradition|noun|2|מסורת|custom, practice, convention|The tradition of storytelling allowed communities to pass knowledge from one generation to the next.
+survive|verb|2|לשרוד|endure, outlive, persist|Only a few copies of the original manuscript have survived to the present day.
+belief|noun|2|אמונה; השקפה|conviction, view, faith|The belief that the earth was flat was less common in the Middle Ages than many people think.
+agricultural|adjective|3|חקלאי|farming, agrarian, rural|The invention of the plow led to a dramatic increase in agricultural production.
+physician|noun|3|רופא|doctor, medical practitioner, clinician|Ancient Greek physicians believed that illness resulted from an imbalance of bodily fluids.
+speaker|noun|2|דובר; נואם; רמקול|orator, lecturer, talker|Native speakers of the language often find it difficult to explain its grammar rules.
+continent|noun|2|יבשת|landmass, mainland, territory|Australia is the only continent that is also occupied by a single country.
+explorer|noun|3|חוקר ארצות; מגלה ארצות|adventurer, traveler, discoverer|Portuguese explorers mapped much of the African coastline during the fifteenth century.
+fame|noun|3|תהילה; פרסום|renown, celebrity, prominence|The scientist's fame grew rapidly after her research appeared in a popular magazine.
+surround|verb|2|להקיף|encircle, enclose, envelop|The ancient city was surrounded by thick stone walls to protect it from invaders.
+celebrate|verb|2|לחגוג|commemorate, honor, mark|Many cultures celebrate the end of the harvest season with festivals and shared meals.
+earn|verb|2|להרוויח; לזכות ב־|gain, obtain, receive|Workers in the textile factories earned very low wages and worked long hours.
+expression|noun|3|ביטוי; הבעה|phrase, display, manifestation|Facial expressions such as smiling appear to be understood in nearly every human culture.
+sharp|adjective|2|חד; חריף|steep, keen, pointed|The report noted a sharp decline in the number of bees across the region.
+everyday|adjective|2|יומיומי|daily, ordinary, routine|The museum displays objects from everyday life, including cooking pots, tools, and children's toys.
+examine|verb|2|לבחון; לבדוק|inspect, investigate, analyze|The researchers examined the effects of social media use on teenagers' self-esteem.
+fortune|noun|3|הון; מזל|wealth, riches, luck|The merchant made a large fortune by trading spices between Asia and Europe.
+recognition|noun|3|הכרה; זיהוי|acknowledgment, appreciation, identification|Her work on the structure of DNA did not receive proper recognition until after her death.
+fruit|noun|1|פרי|produce, crop, yield|Birds that eat fruit help spread the seeds of many tropical trees.
+deliver|verb|2|למסור; לספק; להעביר|transport, bring, convey|In the nineteenth century, mail was often delivered by horse riders across vast distances.
+dish|noun|1|מנה; תבשיל; צלחת|meal, course, plate|Rice is the main ingredient in many traditional dishes throughout Asia.
+ban|verb|3|לאסור|prohibit, forbid, outlaw|Several countries have banned the use of certain pesticides that harm bees.
+historian|noun|3|היסטוריון|chronicler, scholar, researcher|Historians disagree about the main causes of the decline of the Roman Empire.
+tale|noun|3|סיפור; מעשייה|story, narrative, legend|Folk tales often contain moral lessons that reflect the values of the society that created them.
+creature|noun|3|יצור|being, animal, organism|Many deep-sea creatures produce their own light to attract prey in the darkness.
+explanation|noun|2|הסבר|account, clarification, interpretation|Scientists have offered several explanations for the sudden extinction of the dinosaurs.
+communicate|verb|2|לתקשר|convey, transmit, interact|Dolphins communicate with one another using a complex system of clicks and whistles.
+desert|verb|3|לנטוש; לעזוב|abandon, leave, forsake|For reasons that remain unclear, the inhabitants deserted the city around the year 1300.
+farmer|noun|1|חקלאי|grower, cultivator, peasant|Farmers in the valley rotate their crops to keep the soil rich in nutrients.
+neighbor|noun|1|שכן|local resident, fellow resident, person next door|Studies suggest that people who know their neighbors feel safer in their communities.
+painter|noun|2|צייר|artist, illustrator, portraitist|The painter used bright colors to capture the changing light of the countryside.
+treasure|noun|3|אוצר|riches, wealth, valuables|Divers recovered gold coins and other treasure from a ship that sank in 1715.
+capture|verb|3|ללכוד; לתפוס; להנציח|seize, catch, record|Early photographers struggled to capture moving objects because exposure times were so long.
+writings|noun|3|כתבים|works, texts, publications|The philosopher's writings had a deep influence on European political thought.
+mile|noun|2|מייל (יחידת מרחק)|distance unit, 1.6 kilometers, length|The Great Wall stretches for thousands of miles across northern China.
+construct|verb|3|לבנות; להקים|build, erect, assemble|The Romans constructed an extensive network of roads that connected distant provinces.
+divide|verb|2|לחלק; להפריד|split, separate, partition|The researchers divided the participants into two groups of equal size.
+organize|verb|2|לארגן|arrange, coordinate, structure|Ants organize their colonies according to a strict division of labor.
+pen|noun|1|עט|writing instrument, quill, ballpoint|Before the invention of the fountain pen, writers dipped feathers into ink.
+propose|verb|3|להציע|suggest, put forward, recommend|In 1912, Alfred Wegener proposed that the continents had once been joined together.
+crystal|noun|3|גביש; בדולח|gem, mineral formation, quartz|Snowflakes are ice crystals that form when water vapor freezes in the atmosphere.
+illness|noun|2|מחלה|disease, sickness, disorder|Mental illness was poorly understood by doctors until the late nineteenth century.
+archaeologist|noun|3|ארכאולוג|excavator, antiquarian, researcher|Archaeologists uncovered the remains of a large settlement beneath the modern town.
+clay|noun|3|חימר|mud, earth, loam|Ancient scribes wrote on tablets made of wet clay that hardened in the sun.
+tall|adjective|1|גבוה|high, lofty, towering|The tallest buildings of the ancient world were temples and pyramids built for religious purposes.
+kilometer|noun|2|קילומטר|thousand meters, km, distance unit|Some migrating birds fly more than ten thousand kilometers each year.
+mathematical|adjective|3|מתמטי|numerical, arithmetic, computational|Scientists used a mathematical model to predict how the disease would spread.
+electricity|noun|2|חשמל|power, electric current, energy|The spread of electricity in the early twentieth century changed daily life in cities.
+melt|verb|2|להימס; להמיס|thaw, dissolve, liquefy|As polar ice melts, sea levels rise and threaten low-lying coastal areas.
+mystery|noun|2|תעלומה; מסתורין|puzzle, enigma, riddle|The purpose of the giant stone circle remains a mystery to archaeologists.
+rainfall|noun|3|כמות משקעים; גשם|precipitation, rain, downpour|Changes in annual rainfall have a direct effect on crop production in the region.
+dump|verb|3|להשליך; לזרוק|discard, throw away, unload|Factories once dumped their waste directly into rivers, causing serious environmental damage.
+lifetime|noun|2|משך חיים; כל החיים|lifespan, life, existence|The artist sold only one painting during his lifetime, yet his work is priceless today.
+lover|noun|3|אוהב; חובב; מאהב|enthusiast, admirer, devotee|Music lovers from around the world gather each summer for the famous festival.
+restate|verb|5|לנסח מחדש; לחזור על (במילים אחרות)|rephrase, reword, paraphrase|In the conclusion, the author restates the central argument and summarizes the evidence.
+ages|noun|2|תקופה; זמן רב|eras, epochs, a long time|During the Middle Ages, monasteries served as important centers of learning in Europe.
+crop|noun|3|גידול חקלאי; יבול|harvest, yield, produce|Wheat and barley were among the first crops cultivated by humans.
+physicist|noun|3|פיזיקאי|scientist, researcher, theorist|The physicist spent years trying to explain why light behaves both as a wave and a particle.
+behave|verb|2|להתנהג|act, conduct oneself, function|Animals raised in captivity often behave differently from those living in the wild.
+disappear|verb|2|להיעלם|vanish, fade, die out|Many species of frogs have disappeared from the rain forests over the past forty years.
+household|noun|3|משק בית|family, home, domestic unit|In the nineteenth century, most households produced much of their own food and clothing.
+carve|verb|3|לגלף; לחצוב|sculpt, engrave, cut|Ancient artists carved detailed images of animals into the walls of the cave.
+differ|verb|3|להיות שונה; להבדל|vary, diverge, contrast|The two species differ mainly in the shape of their beaks.
+expense|noun|3|הוצאה; עלות|cost, expenditure, price|The high expense of the experiment forced the researchers to seek additional funding.
+magnificent|adjective|3|מפואר; נהדר|splendid, impressive, grand|The magnificent cathedral took more than two centuries to complete.
+praise|verb|3|לשבח; להלל|commend, applaud, acclaim|Critics praised the novel for its realistic portrayal of working-class life.
+revolutionary|adjective|3|מהפכני|radical, innovative, groundbreaking|The theory of relativity was a revolutionary idea that changed our understanding of space and time.
+suitable|adjective|3|מתאים; הולם|appropriate, fitting, proper|Scientists searched for a suitable location to build the new observatory.
+tower|noun|2|מגדל|spire, turret, high-rise|The tower was built in the twelfth century to warn the city of approaching enemies.
+scribe|noun|4|סופר; לבלר; מעתיק כתבים|copyist, clerk, writer|In ancient Egypt, scribes enjoyed high social status because few people could read or write.
+whale|noun|2|לווייתן|cetacean, sea mammal, leviathan|Blue whales are the largest animals that have ever lived on Earth.
+lecture|noun|2|הרצאה|talk, address, presentation|The professor's lecture on ancient astronomy attracted hundreds of students.
+emperor|noun|3|קיסר|ruler, monarch, sovereign|The emperor ordered the construction of a canal linking two major rivers.
+wheat|noun|3|חיטה|grain, cereal, corn|Wheat was first domesticated in the Middle East about ten thousand years ago.
+mathematics|noun|2|מתמטיקה|math, arithmetic, numerical science|Ancient Babylonians developed advanced mathematics to track the movements of the stars.
+smell|verb|1|להריח; להדיף ריח|sniff, scent, detect an odor|Dogs can smell certain diseases long before human doctors can detect them.
+height|noun|2|גובה|altitude, elevation, stature|Average human height has increased significantly over the past two centuries.
+mathematician|noun|3|מתמטיקאי|scientist, theorist, scholar|The Greek mathematician Euclid wrote a textbook that was used for more than two thousand years.
+popularity|noun|3|פופולריות; אהדה|fame, acceptance, appeal|The popularity of coffee spread rapidly across Europe in the seventeenth century.
+stain|verb|3|להכתים; לצבוע (דגימה)|discolor, dye, mark|Scientists stain cells with special chemicals to make their structures visible under a microscope.
+biologist|noun|3|ביולוג|life scientist, naturalist, researcher|Marine biologists study how changes in water temperature affect coral reefs.
+camel|noun|2|גמל|dromedary, desert animal, pack animal|Camels can survive for long periods without water, which makes them ideal for desert travel.
+disposal|noun|4|סילוק; פינוי; רשות (לרשות)|removal, discarding, elimination|The safe disposal of nuclear waste remains one of the greatest challenges of modern energy production.
+hide|verb|1|להסתיר; להתחבא|conceal, cover, shelter|Some insects hide from predators by looking exactly like leaves or twigs.
+imagination|noun|2|דמיון|creativity, fantasy, inventiveness|Children's play is an important way of developing imagination and social skills.
+meal|noun|1|ארוחה|dinner, repast, food|In many cultures, sharing a meal is an important way of building social bonds.
+threaten|verb|3|לאיים; לסכן|endanger, menace, jeopardize|Deforestation threatens the survival of thousands of plant and animal species.
+artistic|adjective|3|אמנותי|creative, aesthetic, imaginative|The city became a center of artistic innovation during the early twentieth century.
+inventor|noun|3|ממציא|creator, designer, originator|The inventor of the steam engine never imagined how greatly it would change industry.
+marble|noun|3|שיש|stone, limestone, granite|Greek sculptors preferred white marble for their statues of gods and heroes.
+fisherman|noun|2|דייג|angler, fisher, trawlerman|Local fishermen reported that the number of fish in the bay had declined sharply.
+spell|verb|2|לאיית|write out, form words, letter|Many English words are not spelled the way they are pronounced.
+wash|verb|1|לשטוף; לרחוץ|clean, rinse, cleanse|Doctors in the nineteenth century slowly accepted that washing their hands could prevent infection.
+egg|noun|1|ביצה|ovum, embryo, roe|Sea turtles return to the beach where they were born to lay their eggs.
+grounds|noun|4|נימוק; עילה; שטח|reasons, basis, justification|The court rejected the claim on the grounds that there was insufficient evidence.
+ruler|noun|3|שליט; סרגל|leader, monarch, sovereign|The ruler of the kingdom encouraged scholars from many countries to settle in the capital.
+singer|noun|1|זמר|vocalist, performer, musician|The opera singer trained for years to control her breathing and voice.
+staple|noun|4|מצרך בסיסי; מרכיב עיקרי; סיכת שדכן|basic food, mainstay, essential|Rice has been a staple of the Asian diet for thousands of years.
+visitor|noun|2|מבקר; אורח|guest, tourist, caller|The museum attracts more than a million visitors each year.
+warn|verb|2|להזהיר|alert, caution, advise|Health officials warned that the virus could spread rapidly in crowded cities.
+arrange|verb|2|לסדר; לארגן|organize, order, plan|The librarian arranged the ancient manuscripts according to their date of creation.
+attraction|noun|3|משיכה; אטרקציה; מוקד משיכה|appeal, draw, allure|The waterfall has become the region's most popular tourist attraction, drawing visitors from many countries.
+conquer|verb|3|לכבוש; להתגבר על|defeat, overcome, seize|Alexander the Great conquered a vast empire before he was thirty-three years old.
+lend|verb|2|להשאיל; להלוות; לשוות|loan, give, provide|The use of authentic documents lends credibility to the historian's account.
+mixture|noun|3|תערובת; שילוב|blend, combination, mix|Bronze is a mixture of copper and tin that is much harder than either metal alone.
+percentage|noun|3|אחוז|proportion, share, rate|A large percentage of the population lived in rural areas until the twentieth century.
+thick|adjective|2|עבה; סמיך|dense, heavy, wide|A thick layer of ice covers most of Antarctica throughout the year.
+characterize|verb|3|לאפיין|describe, distinguish, typify|The period was characterized by rapid economic growth and great political instability.
+collaboration|noun|3|שיתוף פעולה|cooperation, partnership, teamwork|The vaccine was developed through a collaboration between universities in five countries.
+collect|verb|2|לאסוף|gather, accumulate, assemble|Researchers collected data from more than three thousand households across the country.
+distract|verb|3|להסיח את הדעת|divert, sidetrack, disturb|Students who are distracted by their phones tend to remember less of the lecture.
+enthusiastic|adjective|3|נלהב|eager, keen, passionate|The public was enthusiastic about the new railway, which made travel faster and cheaper.
+fascinate|verb|3|לרתק|captivate, intrigue, enthrall|The night sky has fascinated human beings since the earliest times.
+instant|noun|3|רגע|moment, second, flash|In an instant, the volcanic eruption buried the entire town under a thick layer of ash.
+nearby|adjective|2|סמוך; קרוב|neighboring, close, adjacent|Residents of nearby villages were evacuated before the river flooded.
+offend|verb|3|לפגוע; להעליב|insult, upset, displease|The playwright's comedy offended many religious leaders when it was first performed.
+persuasive|adjective|3|משכנע|convincing, compelling, influential|The lawyer presented a persuasive argument that changed the opinion of the jury.
+physics|noun|2|פיזיקה|natural science, mechanics, physical science|Newton's laws of motion laid the foundations of classical physics.
+realistic|adjective|3|ריאליסטי; מציאותי|practical, lifelike, sensible|The novel offers a realistic picture of life in industrial cities during the nineteenth century.
+shortly|adverb|3|בקרוב; זמן קצר (אחרי/לפני)|soon, briefly, presently|The scientist died shortly after completing his most important work.
+stem|noun|3|גבעול; גזע|stalk, trunk, shoot|Water travels from the roots to the leaves through the plant's stem.
+surprising|adjective|2|מפתיע|unexpected, astonishing, startling|The study produced a surprising result: older adults learned the task faster than teenagers.
+tend|verb|3|לנטות (ל־); לטפל ב־|be inclined, be likely, incline|People tend to remember emotional events more clearly than neutral ones.
+ton|noun|2|טון|metric ton, thousand kilograms, unit of weight|An adult African elephant can weigh more than six tons.
+rice|noun|1|אורז|grain, cereal, paddy|Rice requires large amounts of water and is usually grown in flooded fields.
+garbage|noun|2|זבל; אשפה|trash, waste, rubbish|Large amounts of plastic garbage end up in the oceans every year.
+butterfly|noun|2|פרפר|insect, moth, lepidopteran|Each autumn, millions of monarch butterflies migrate from Canada to central Mexico.
+highway|noun|2|כביש מהיר; כביש ראשי|motorway, freeway, main road|The construction of the highway divided the forest and isolated several animal populations.
+habit|noun|2|הרגל|custom, routine, practice|Researchers found that eating habits formed in childhood often continue into adulthood.
+tablet|noun|3|לוח; טבליה; מחשב לוח|slab, tablet computer, pill|Archaeologists found clay tablets containing some of the earliest known written laws.
+clock|noun|1|שעון|timepiece, timer, chronometer|Mechanical clocks first appeared in European towers during the thirteenth century.
+bamboo|noun|3|במבוק|cane, reed, grass|Bamboo is one of the fastest-growing plants in the world and is widely used in construction.
+coin|noun|2|מטבע|piece, token, currency|The earliest known coins were made in the kingdom of Lydia around 600 BCE.
+athlete|noun|2|ספורטאי; אתלט|sportsperson, competitor, player|Professional athletes often work with psychologists to improve their concentration.
+chemistry|noun|2|כימיה|chemical science, chemical makeup, composition|Modern chemistry grew out of the ancient practice of alchemy.
+psychological|adjective|3|פסיכולוגי|mental, emotional, cognitive|Long periods of isolation can have serious psychological effects on astronauts.
+wolf|noun|2|זאב|canine, predator, wild dog|The return of the gray wolf to the national park changed the behavior of deer and elk.
+breathe|verb|2|לנשום|inhale, respire, exhale|Whales must rise to the surface to breathe, even though they live in water.
+comedy|noun|3|קומדיה|humor, farce, satire|Ancient Greek comedy often mocked politicians and other powerful members of society.
+flavor|noun|2|טעם|taste, savor, tang|Spices were valued in medieval Europe because they improved the flavor of food.
+palace|noun|2|ארמון|castle, royal residence, mansion|The king's palace contained hundreds of rooms, gardens, and private courtyards.
+grain|noun|3|דגן; גרגר|cereal, seed, particle|Ancient Egypt stored large quantities of grain to prepare for years of poor harvests.
+philosophy|noun|3|פילוסופיה|thought, ideology, worldview|Ancient Greek philosophy raised questions about ethics that are still discussed today.
+bury|verb|3|לקבור|inter, entomb, cover|Some cultures bury their dead with tools and food intended for use in the afterlife.
+tooth|noun|1|שן|fang, tusk, molar|By examining a single tooth, scientists can learn a great deal about an animal's diet.
+civilization|noun|3|ציוויליזציה; תרבות|culture, society, nation|The Maya civilization developed a sophisticated calendar and system of writing.
+sail|verb|2|להפליג; לשוט|navigate, voyage, cruise|Viking explorers sailed to North America about five hundred years before Columbus.
+childhood|noun|2|ילדות|youth, infancy, early years|Many psychologists believe that early childhood experiences strongly shape adult personality and relationships.
+organic|adjective|3|אורגני|natural, biological, living|Organic matter in the soil provides nutrients that plants need to grow.
+plot|noun|3|עלילה; מזימה; חלקת אדמה|storyline, scheme, plan|The plot of the novel follows a young woman who leaves her village to study medicine.
+sight|noun|2|ראייה; מראה|vision, view, spectacle|Birds of prey rely on their sharp sight to spot small animals from great heights.
+solar|adjective|3|סולארי; של השמש|sun-related, sun-powered, heliacal|Solar energy now provides a growing share of the country's electricity.
+underwater|adjective|3|תת־מימי; מתחת למים|submerged, undersea, submarine|Divers explored the underwater ruins of a city that sank during an earthquake.
+conclusion|noun|2|מסקנה; סיום|inference, ending, result|The researchers reached the conclusion that regular exercise improves memory.
+excitement|noun|2|התרגשות|enthusiasm, thrill, agitation|The discovery of the tomb caused great excitement among archaeologists and the public.
+intelligent|adjective|2|נבון; אינטליגנטי|clever, smart, bright|Crows are highly intelligent birds that can use tools to obtain food.
+invite|verb|2|להזמין|ask, request, summon|The university invited scholars from around the world to discuss climate change.
+attend|verb|2|להשתתף; לנכוח; ללמוד ב־|be present, go to, participate|Fewer than ten percent of children attended school in the country a century ago.
+calculation|noun|3|חישוב|computation, estimate, reckoning|Early astronomers made remarkably accurate calculations of the length of the year.
+educate|verb|3|לחנך; ללמד|teach, instruct, train|Public campaigns were launched to educate people about the dangers of smoking.
+gather|verb|2|לאסוף; להתאסף|collect, assemble, accumulate|Early human societies survived by hunting animals and gathering wild plants.
+instance|noun|3|מקרה; דוגמה|example, case, occurrence|For instance, some birds can recognize their own reflection in a mirror.
+lesson|noun|1|שיעור; לקח|class, lecture, moral|Historians argue that the lessons of past economic crises are often forgotten.
+soil|noun|2|אדמה; קרקע|earth, ground, dirt|Volcanic soil is extremely fertile and has supported intensive agriculture for thousands of years.
+statue|noun|2|פסל|sculpture, figure, monument|The giant stone statues on Easter Island were carved by the island's early inhabitants.
+sunlight|noun|2|אור שמש|sunshine, daylight, sunbeams|Plants use sunlight to convert water and carbon dioxide into sugar.
+swim|verb|1|לשחות|bathe, paddle, float|Salmon swim hundreds of kilometers upstream to return to the rivers where they were born.
+tilt|verb|4|להטות; לנטות|tip, lean, incline|Because the Earth is tilted on its axis, different regions receive different amounts of sunlight.
+uncover|verb|3|לחשוף; לגלות|reveal, expose, discover|Investigators uncovered evidence that the company had hidden the dangers of its product.
+broad|adjective|3|רחב; כללי|wide, extensive, general|The course offers a broad introduction to the history of modern science.
+creation|noun|3|יצירה; בריאה|production, formation, invention|The creation of national parks helped protect many endangered species.
+disappoint|verb|3|לאכזב|let down, dissatisfy, fail|The results of the experiment disappointed researchers who had expected a clear effect.
+feat|noun|4|הישג; מעשה גבורה|achievement, accomplishment, exploit|Building the pyramids without modern machinery was a remarkable feat of engineering.
+formation|noun|3|היווצרות; תצורה; מבנה|creation, development, structure|The formation of the Grand Canyon took millions of years of erosion by the Colorado River.
+interrupt|verb|3|להפריע; לקטוע|disrupt, break off, interfere|The outbreak of war interrupted the scientist's research for several years.
+manner|noun|3|אופן; דרך; נימוסים|way, method, style|Children learn language in a manner that is very different from the way adults learn it.
+marry|verb|2|להתחתן; לשאת לאישה|wed, get married, unite|In many societies, young people traditionally married partners chosen by their parents.
+musician|noun|2|מוזיקאי; נגן|performer, player, instrumentalist|Studies suggest that musicians have stronger connections between certain regions of the brain.
+operate|verb|3|לתפעל; לפעול; לנתח|run, function, work|The first steam trains operated at speeds of only a few kilometers per hour.
+repeat|verb|2|לחזור על|redo, reiterate, duplicate|Other scientists failed to repeat the results of the original experiment.
+spectacle|noun|4|מחזה; מראה מרהיב|display, show, sight|The annual migration of wildebeest across the plains is an extraordinary natural spectacle.
+barrier|noun|3|מחסום; מכשול|obstacle, barricade, hurdle|Language barriers can make it difficult for immigrants to access health services.
+bone|noun|1|עצם|skeleton part, fragment, remains|Calcium is essential for building strong bones and healthy teeth throughout life.
+colorful|adjective|2|צבעוני; ססגוני|vivid, bright, vibrant|Many poisonous frogs have colorful skin that warns predators to stay away.
+curious|adjective|2|סקרן; מוזר|inquisitive, interested, strange|Young children are naturally curious and constantly ask questions about the world.
+disagree|verb|2|לא להסכים; לחלוק על|differ, dispute, object|Experts disagree about whether the ancient structure was a temple or an observatory.
+discomfort|noun|3|אי נוחות|unease, pain, distress|Some patients reported mild discomfort after taking the new medication.
+dose|noun|3|מנה (של תרופה); מינון|amount, dosage, quantity|A small dose of the drug was enough to reduce the patient's fever.
+dull|adjective|3|משעמם; עמום; קהה|boring, dim, blunt|Workers who perform dull, repetitive tasks are more likely to make mistakes.
+establishment|noun|3|הקמה; ייסוד; הממסד; מוסד|founding, creation, institution|The establishment of the first universities in Europe began in the eleventh century.
+harbor|verb|4|לשמש מחסה ל־; להכיל; לטפח (רגש)|shelter, house, hold|Wetlands harbor a remarkable variety of birds, fish, and insects.
+hue|noun|4|גוון|shade, tint, tone|The artist used subtle hues of blue and green to paint the evening sea.
+independence|noun|3|עצמאות|freedom, autonomy, self-rule|Many African countries gained independence from European powers during the 1960s.
+linguist|noun|4|בלשן|language scholar, philologist, grammarian|Linguists estimate that about half of the world's languages may disappear this century.
+overturn|verb|4|להפוך; לבטל (החלטה)|reverse, overthrow, upset|The discovery overturned the long-held belief that the brain cannot produce new cells.
+owe|verb|3|להיות חייב; לחוב|be indebted, be in debt, be obligated|Modern medicine owes a great deal to the careful observations of ancient physicians.
+pace|noun|3|קצב|speed, rate, tempo|The pace of technological change has accelerated dramatically over the past fifty years.
+possibility|noun|2|אפשרות|chance, likelihood, potential|Scientists are investigating the possibility that life once existed on Mars.
+punctuate|verb|5|לפסק; לקטוע מדי פעם|interrupt, break up, pepper|The long periods of peace were punctuated by brief but violent wars.
+recitation|noun|5|דקלום; הקראה|reading aloud, recital, narration|In ancient Greece, the public recitation of epic poems was a popular form of entertainment.
+revival|noun|4|החייאה; התחדשות; תחייה|renewal, resurgence, restoration|The nineteenth century saw a revival of interest in medieval architecture.
+tire|verb|3|לעייף; להתעייף|exhaust, fatigue, weary|Long-distance runners tire less quickly when they train at high altitudes.
+dye|verb|3|לצבוע (בד, שיער)|color, stain, tint|Ancient weavers dyed their cloth using colors extracted from plants and insects.
+laughter|noun|2|צחוק|laughing, amusement, hilarity|Researchers found that laughter reduces stress and may strengthen the immune system.
+papyrus|noun|5|פפירוס|ancient paper, scroll, reed paper|The ancient Egyptians made papyrus from a plant that grew along the banks of the Nile.
+slave|noun|3|עבד|servant, captive, bondsman|In ancient Rome, slaves performed much of the labor in households, mines, and farms.
+soldier|noun|2|חייל|fighter, warrior, serviceman|Many soldiers returning from the war suffered from psychological trauma.
+sailor|noun|2|מלח; ימאי|seaman, mariner, seafarer|Sailors used the position of the stars to navigate across the open ocean.
+skyscraper|noun|3|גורד שחקים|high-rise, tower, tall building|The invention of the elevator made the construction of skyscrapers possible.
+gender|noun|3|מגדר; מין|sex, sexual identity, male or female|The study found no significant differences between the genders in mathematical ability.
+scroll|noun|3|מגילה|roll, parchment, manuscript|The Dead Sea Scrolls include some of the oldest known copies of the Hebrew Bible.
+liquid|adjective|2|נוזלי|fluid, watery, runny|Scientists believe that liquid water once flowed across the surface of Mars.
+advisor|noun|3|יועץ|counselor, consultant, mentor|The king relied on a small group of advisors to make decisions about war and trade.
+attach|verb|3|לצרף; להצמיד; לייחס|fasten, connect, join|Researchers attached small tracking devices to the birds to follow their migration.
+creativity|noun|3|יצירתיות|imagination, inventiveness, originality|Some psychologists argue that short periods of boredom can actually encourage creativity in children.
+philosophical|adjective|4|פילוסופי|theoretical, reflective, intellectual|The novel raises philosophical questions about the nature of free will.
+prediction|noun|3|תחזית; ניבוי|forecast, prophecy, projection|The scientist's prediction about the comet's return proved to be correct.
+tomb|noun|3|קבר; מצבת קבורה|grave, burial chamber, crypt|The tomb of the young pharaoh was discovered almost intact in 1922.
+toy|noun|1|צעצוע|plaything, game, doll|Archaeologists have found children's toys made of clay in many ancient settlements.
+tragedy|noun|3|טרגדיה; אסון|disaster, catastrophe, drama|Greek tragedy often explored the conflict between human desire and fate.
+chef|noun|2|שף; טבח ראשי|cook, head cook, culinary expert|The famous chef introduced French cooking techniques to restaurants across the country.
+crack|verb|3|להיסדק; לפצח|split, break, fracture|As the clay dried in the sun, it began to crack into small pieces.
+deposit|verb|4|להפקיד; לשקע (משקעים); להניח|lay down, leave, place|Rivers deposit rich sediment on their banks when they flood each year.
+geographical|adjective|3|גאוגרפי|territorial, spatial, regional|The country's geographical isolation helped it preserve a unique culture.
+voyage|noun|3|מסע (ימי); הפלגה|journey, expedition, trip|Darwin's five-year voyage aboard the Beagle shaped his ideas about evolution.
+ceramics|noun|4|קרמיקה|pottery, earthenware, porcelain|Chinese ceramics were highly valued in Europe and traded across long distances.
+culinary|adjective|4|קולינרי; של בישול|cooking, gastronomic, kitchen|The region's culinary traditions reflect centuries of trade with distant countries.
+disaster|noun|2|אסון|catastrophe, calamity, tragedy|The nuclear disaster forced thousands of people to leave their homes permanently.
+essay|noun|2|חיבור; מסה|composition, article, paper|In his famous essay, the philosopher argued that individuals have a duty to resist unjust laws.
+existence|noun|3|קיום|being, life, presence|Scientists first suggested the existence of black holes long before any were observed.
+muscle|noun|2|שריר|tissue, brawn, strength|Regular exercise strengthens the heart muscle and improves blood circulation.
+photograph|noun|2|תצלום|photo, picture, image|Early photographs required people to sit perfectly still for several minutes.
+punctuation|noun|4|פיסוק|punctuation marks, pointing, marks|Ancient Greek texts were written without spaces or punctuation between words.
+recipe|noun|2|מתכון|formula, instructions, method|The oldest known written recipes were found on clay tablets from ancient Mesopotamia.
+sand|noun|1|חול|grit, dust, sediment|Glass is made by heating sand to extremely high temperatures in a furnace.
+automatic|adjective|3|אוטומטי|mechanical, self-operating, involuntary|Breathing is an automatic process that continues even while we sleep.
+beneficial|adjective|3|מועיל|helpful, advantageous, useful|Some bacteria are beneficial because they help the body digest food.
+bottle|noun|1|בקבוק|container, flask, jar|Plastic bottles can take hundreds of years to break down in the environment.
+globe|noun|3|כדור הארץ; גלובוס|world, earth, sphere|The disease spread rapidly across the globe within a few months.
+grammar|noun|2|דקדוק|syntax, structure, language rules|Children acquire the basic grammar of their native language without formal instruction.
+instruct|verb|3|להורות; להדריך|direct, order, teach|Participants were instructed to memorize a list of words within two minutes.
+plague|verb|4|להציק; לפקוד (בעיות); להכות|afflict, trouble, torment|Financial problems and technical failures plagued the space project from the very beginning.
+restoration|noun|4|שחזור; שיקום; השבה|renovation, repair, renewal|The restoration of the ancient fresco took a team of experts nearly ten years.
+universe|noun|2|יקום|cosmos, space, creation|Astronomers estimate that the universe is about fourteen billion years old.
+brick|noun|2|לבנה|block, stone, building block|Ancient Mesopotamian cities were built mainly from bricks made of mud and straw.
+deaf|adjective|3|חירש|hearing-impaired, unhearing, without hearing|Sign languages developed naturally in communities of deaf people around the world.
+deeply|adverb|3|עמוקות; מאוד|profoundly, intensely, greatly|The philosopher's ideas were deeply influenced by his experiences during the war.
+expedition|noun|3|משלחת; מסע|journey, voyage, mission|The expedition reached the South Pole in December 1911 after a difficult journey.
+genius|noun|3|גאון; גאונות|mastermind, prodigy, brilliance|Many people regard Leonardo da Vinci as a genius in both art and science.
+jungle|noun|2|ג'ונגל|rainforest, tropical forest, wilderness|Ruins of ancient cities lay hidden in the jungle for centuries.
+lengthy|adjective|4|ארוך; ממושך|long, extended, prolonged|After a lengthy debate, the committee approved the new research program.
+medicinal|adjective|4|רפואי; מרפא|healing, therapeutic, curative|Many plants used for medicinal purposes contain chemicals that are still used in modern drugs.
+mold|verb|4|לעצב; ליצוק בתבנית|shape, form, fashion|Parents and teachers play a major role in molding a child's values and beliefs.
+temple|noun|2|מקדש|shrine, sanctuary, place of worship|The temple was dedicated to the goddess of wisdom and stood at the center of the city.
+wooden|adjective|2|עשוי עץ; עצי|timber, wood-made, carved|Archaeologists found the remains of wooden houses preserved in the wet soil of the lake.
+alarm|noun|3|אזעקה; בהלה; דאגה|alert, warning, fear|The rapid decline in bee populations has caused alarm among farmers and scientists.
+architectural|adjective|4|אדריכלי|structural, design, building|The cathedral is considered one of the great architectural achievements of the Middle Ages.
+arrival|noun|2|הגעה; בואו של|coming, appearance, entrance|The arrival of European settlers brought new diseases to the native population.
+aside|adverb|3|הצידה; בצד|apart, away, to one side|The government set aside large areas of land to protect endangered wildlife.
+bound|adjective|4|קשור; מחויב; עומד ל־; בטוח ש־|certain, obliged, tied|Scientists warn that rising temperatures are bound to affect food production worldwide.
+burst|verb|3|להתפוצץ; לפרוץ|explode, break, erupt|The dam burst after days of heavy rain, flooding several villages in the valley.
+completion|noun|3|השלמה; סיום|finish, conclusion, fulfillment|The completion of the railway in 1869 linked the east and west coasts of the country.
+decorate|verb|2|לקשט|adorn, ornament, embellish|The walls of the palace were decorated with scenes from ancient myths.
+delicious|adjective|2|טעים|tasty, flavorful, appetizing|Tomatoes were once considered poisonous in Europe, though today they are regarded as delicious.
+difficulty|noun|2|קושי|problem, trouble, hardship|Children with reading difficulties often benefit from early support at school.
+emotion|noun|2|רגש|feeling, sentiment, passion|Music has a powerful ability to influence our emotions and mood.
+enchant|verb|5|לכשף; להקסים|charm, captivate, delight|The beauty of the ancient city enchanted travelers who visited it in the nineteenth century.
+endless|adjective|3|אינסופי; בלתי נגמר|infinite, unlimited, constant|Early settlers faced an endless struggle against drought, disease, and hunger.
+exploration|noun|3|חקירה; גילוי; סיור|investigation, discovery, survey|Space exploration has produced many technologies that are now used in daily life.
+facial|adjective|3|של הפנים|face-related, of the face, visage|Researchers studied how facial features influence first impressions of trustworthiness.
+factory|noun|2|מפעל; בית חרושת|plant, mill, works|The first textile factories in England employed many young children.
+flame|noun|2|להבה|fire, blaze, flare|Early chemists observed that different metals produce flames of different colors.
+forth|adverb|4|קדימה; הלאה|forward, onward, out|The theory put forth by the young scientist was rejected by most of her colleagues.
+inspiration|noun|3|השראה|stimulus, motivation, influence|The artist drew inspiration from the traditional crafts of her native village.
+latter|adjective|3|האחרון (מבין שניים); המאוחר|second, last-mentioned, later|Of the two theories, the latter is supported by more recent evidence.
+lifestyle|noun|3|אורח חיים|way of life, habits, routine|A sedentary lifestyle increases the risk of heart disease and diabetes.
+luxury|noun|3|מותרות; פאר|extravagance, indulgence, opulence|In medieval Europe, sugar was a luxury that only the wealthy could afford.
+possession|noun|3|רכוש; חזקה; בעלות|property, belongings, ownership|Archaeologists study personal possessions found in graves to learn about social status.
+prescribe|verb|4|לרשום (תרופה); לקבוע|order, recommend, dictate|Doctors sometimes prescribe exercise as a treatment for mild depression.
+psychologist|noun|3|פסיכולוג|therapist, mental health expert, counselor|Psychologists have found that people often overestimate their own abilities.
+seal|verb|3|לאטום; לחתום; להכריע|close, shut, secure|The ancient jars were sealed with wax to protect their contents from air and moisture.
+shorten|verb|3|לקצר|reduce, cut, abbreviate|The new canal shortened the sea route between Europe and Asia by thousands of kilometers.
+significance|noun|3|משמעות; חשיבות|importance, meaning, relevance|Historians continue to debate the significance of the treaty for later European politics.
+situate|verb|4|למקם; למצוא מקום (ל־)|locate, place, position|The ancient city was situated at the meeting point of two important trade routes.
+surroundings|noun|3|סביבה|environment, setting, vicinity|Chameleons can change color to blend in with their surroundings.
+tongue|noun|2|לשון; שפה|language, speech, idiom|Most children learn their mother tongue without any formal instruction.
+traveler|noun|2|נוסע; מטייל|voyager, tourist, wanderer|Medieval travelers often recorded their experiences in detailed journals that historians still study today.
+unearth|verb|4|לחשוף; לחפור ולגלות|dig up, uncover, excavate|Construction workers unearthed the remains of a Roman bathhouse beneath the city center.
+accomplishment|noun|3|הישג|achievement, success, feat|The decoding of the human genome was one of the greatest scientific accomplishments of the century.
+attractive|adjective|2|מושך; אטרקטיבי|appealing, pleasing, alluring|Low taxes made the city attractive to merchants and craftsmen from other regions.
+blunder|verb|4|לטעות טעות גסה; לפעול בגמלוניות|err, bungle, stumble|The general blundered badly when he sent his troops into the narrow mountain pass.
+brave|adjective|2|אמיץ|courageous, bold, fearless|Brave explorers crossed the frozen continent with little more than dogs and sledges.
+burn|verb|1|לשרוף; לבעור|ignite, scorch, char|Burning fossil fuels releases large amounts of carbon dioxide into the atmosphere.
+calculate|verb|3|לחשב|compute, estimate, figure out|Eratosthenes calculated the circumference of the Earth with remarkable accuracy.
+caution|noun|4|זהירות; אזהרה|care, prudence, warning|Doctors urge caution when interpreting the results of small medical studies.
+chant|verb|4|לזמר בצורה חזרתית; לקרוא קריאות|intone, recite, sing|Monks chanted prayers in the cathedral several times each day.
+charm|noun|3|קסם; חן; קמע|appeal, attraction, charisma|Much of the village's charm lies in its narrow streets and old stone houses.
+coat|noun|2|מעיל; שכבה; פרווה|layer, covering, fur|Arctic foxes grow a thick white coat that helps them survive the winter.
+comic|adjective|3|קומי; מצחיק|humorous, funny, amusing|The playwright used comic scenes to criticize the political leaders of his time.
+complicate|verb|4|לסבך|confuse, hinder, entangle|Changing weather conditions complicated the rescue efforts on the mountain.
+concentration|noun|3|ריכוז|focus, attention, density|High concentrations of lead were found in the drinking water of the old city.
+continual|adjective|4|מתמיד; חוזר ונשנה|constant, repeated, recurrent|The castle walls required continual repair because of frequent attacks.
+contrary|adjective|3|הפוך; מנוגד|opposite, conflicting, contradictory|Contrary to popular belief, bats are not blind and many can see quite well.
+cooperation|noun|3|שיתוף פעולה|collaboration, teamwork, partnership|International cooperation is necessary to address global problems such as climate change.
+criticism|noun|3|ביקורת|critique, disapproval, censure|The new policy faced strong criticism from both doctors and patients.
+defeat|verb|3|להביס; לנצח|beat, conquer, overcome|The small army defeated a much larger force by using the mountainous terrain to its advantage.
+dot|noun|2|נקודה|point, spot, speck|In early maps, small dots marked the locations of towns and trading posts.
+dramatic|adjective|3|דרמטי; חד; מרשים|striking, sharp, sudden|The twentieth century saw a dramatic increase in average life expectancy.
+elsewhere|adverb|3|במקום אחר|somewhere else, in other places, abroad|Similar tools have been found elsewhere in Africa, suggesting a shared tradition.
+empty|adjective|1|ריק|vacant, bare, hollow|Many villages became empty as young people moved to the cities in search of work.
+emulate|verb|4|לחקות (מתוך הערצה); לנסות להשתוות ל־|imitate, copy, follow|Young artists often emulate the style of established masters before developing their own.
+entertain|verb|3|לבדר; לארח; לשקול (רעיון)|amuse, host, consider|Traveling performers entertained audiences in towns and villages throughout the medieval period.
+excuse|verb|3|לסלוח; לתרץ; לפטור|forgive, pardon, justify|Nothing can excuse the cruel treatment that prisoners received in the camps.
+experimentation|noun|4|ניסויים; עריכת ניסויים|testing, trial, research|Years of experimentation finally led to the development of a reliable vaccine.
+founder|noun|3|מייסד|creator, establisher, originator|The founder of the company began by selling handmade goods in a small market.
+frighten|verb|3|להפחיד|scare, alarm, terrify|Loud noises frighten many wild animals and can disrupt their feeding habits.
+handful|noun|3|קומץ; חופן|few, small number, small amount|Only a handful of scholars could read the ancient script when it was discovered.
+heresy|noun|5|כפירה; מינות|heterodoxy, dissent, blasphemy|In the seventeenth century, Galileo was accused of heresy for supporting the idea that the Earth moves around the sun.
+hut|noun|3|בקתה; צריף|cabin, shack, shelter|The early settlers lived in simple huts made of wood, mud, and straw.
+ignite|verb|4|להצית; לעורר|kindle, light, spark|A single spark can ignite a forest fire during the dry summer months.
+insist|verb|3|להתעקש; לעמוד על|demand, maintain, assert|The scientist insisted that her results were accurate despite strong criticism.
+instruction|noun|3|הוראה; הדרכה; לימוד|direction, teaching, guidance|Students who received instruction in their native language performed better on reading tests.
+instrumental|adjective|4|מכריע; בעל תפקיד מרכזי; אינסטרומנטלי|important, influential, helpful|She was instrumental in establishing the first public library in the town.
+intimidate|verb|4|להפחיד; להטיל אימה|frighten, threaten, bully|Some animals make themselves look larger in order to intimidate their rivals.
+journalist|noun|2|עיתונאי|reporter, correspondent, writer|The journalist spent two years investigating working conditions in the clothing industry.
+litter|noun|4|פסולת (מפוזרת); המלטה (גורים)|trash, rubbish, brood|Plastic litter on beaches poses a serious threat to seabirds and turtles.
+maker|noun|3|יצרן; יוצר|creator, producer, manufacturer|Policy makers must balance economic growth with the protection of the environment.
+manifestation|noun|5|ביטוי; גילוי; הופעה|expression, sign, display|Fever is a common manifestation of the body's response to infection.
+odor|noun|3|ריח|smell, scent, aroma|Some flowers produce an unpleasant odor that attracts flies rather than bees.
+patrol|noun|3|סיור; משמר|guard, watch, surveillance|Coast guard patrols were increased to prevent illegal fishing in the protected area.
+personality|noun|3|אישיות|character, nature, temperament|Psychologists have long debated whether personality is shaped mainly by genes or environment.
+populate|verb|4|לאכלס|inhabit, occupy, settle|Small mammals populated the forests after the dinosaurs became extinct.
+potato|noun|1|תפוח אדמה|tuber, spud, root vegetable|The potato was brought to Europe from South America in the sixteenth century.
+pray|verb|2|להתפלל|worship, appeal, beg|In many ancient societies, farmers prayed to the gods for rain and a good harvest.
+presidential|adjective|3|נשיאותי|executive, of the president, leadership|The presidential election attracted the highest number of voters in the nation's history.
+profession|noun|3|מקצוע|occupation, career, vocation|Medicine was among the first professions to establish formal training and licensing.
+relax|verb|2|להירגע; להרפות|rest, unwind, loosen|Listening to slow music can help people relax and lower their blood pressure.
+reporter|noun|2|כתב; עיתונאי|journalist, correspondent, newsman|The reporter interviewed survivors of the earthquake to describe the scale of the destruction.
+rescue|verb|3|להציל; לחלץ|save, free, recover|Volunteers rescued hundreds of animals trapped by the rising floodwaters.
+restriction|noun|3|הגבלה|limitation, constraint, restraint|The government introduced restrictions on fishing to allow fish populations to recover.
+revert|verb|4|לחזור (למצב קודם)|return, go back, regress|After the drought ended, the farmland quickly reverted to its natural state.
+silk|noun|3|משי|fabric, cloth, fine textile|For centuries, China kept the method of producing silk a closely guarded secret.
+similarity|noun|3|דמיון|resemblance, likeness, correspondence|Linguists have noted striking similarities between Sanskrit and ancient Greek.
+steal|verb|2|לגנוב|rob, take, loot|Thieves often steal valuable objects from ancient tombs before archaeologists can study them.
+stretch|verb|3|להשתרע; למתוח|extend, spread, reach|The mountain range stretches for more than seven thousand kilometers along the west coast of South America.
+tail|noun|1|זנב|end, rear, appendage|Many lizards can lose their tail to escape a predator and later grow a new one.
+talented|adjective|2|מוכשר|gifted, skilled, able|The school offered scholarships to talented students from poor families.
+translate|verb|3|לתרגם; להפוך ל־|interpret, render, convert|The ancient text was translated into Latin and later into many European languages.
+tune|noun|3|מנגינה; לחן|melody, song, air|Folk tunes were passed down orally for generations before anyone wrote them down.
+unaware|adjective|3|לא מודע|ignorant, oblivious, uninformed|Many people are unaware of how much sugar is hidden in processed foods.
+vitamin|noun|2|ויטמין|nutrient, supplement, micronutrient|Sailors on long voyages often developed scurvy because their diet lacked vitamin C.
+vocal|adjective|4|קולי; מביע עמדה בגלוי|outspoken, voiced, oral|Several scientists were vocal critics of the government's environmental policy.
+weakness|noun|2|חולשה|frailty, flaw, shortcoming|The main weakness of the study was the small number of participants.
+wealthy|adjective|2|עשיר|rich, affluent, prosperous|Wealthy families in Renaissance Italy often paid artists to decorate their homes and chapels.
+wipe|verb|3|לנגב; למחות|clean, erase, rub|A powerful storm wiped out the entire harvest in just one night.
+lemming|noun|5|למינג (מכרסם ארקטי)|rodent, vole, arctic rodent|Contrary to popular myth, lemmings do not deliberately jump off cliffs in large numbers.
+bubble|noun|2|בועה|globule, blister, air pocket|Tiny air bubbles trapped in ancient ice reveal the composition of the atmosphere long ago.
+clan|noun|4|שבט; חמולה|tribe, family group, kin|Society in the Scottish Highlands was organized around large clans led by powerful chiefs.
+landfill|noun|4|מטמנה; אתר הטמנת פסולת|dump, waste site, tip|Much of the plastic we throw away ends up in landfills, where it can remain for centuries.
+pizza|noun|1|פיצה|pie, flatbread, dish|Pizza originated in Naples as a cheap meal for the city's working poor.
+cookbook|noun|3|ספר בישול|recipe book, cookery book, culinary guide|One of the oldest surviving cookbooks was written in ancient Rome.
+sing|verb|1|לשיר|chant, vocalize, perform|Male birds often sing to attract a mate and defend their territory.
+beam|noun|3|קרן; קורה|ray, shaft, girder|Scientists directed a beam of light through the crystal to study its structure.
+constitution|noun|3|חוקה; מבנה גופני|charter, basic law, makeup|The constitution guarantees freedom of speech and religion to all citizens.
+gastrointestinal|adjective|5|של מערכת העיכול|digestive, intestinal, stomach|Some medications cause gastrointestinal problems such as nausea and stomach pain.
+leopard|noun|3|נמר|big cat, panther, predator|Leopards often drag their prey into trees to protect it from lions and hyenas.
+turtle|noun|2|צב (ימי)|tortoise, terrapin, reptile|Sea turtles can travel thousands of kilometers between feeding and nesting areas.
+domesticate|verb|4|לביית|tame, breed, cultivate|Humans domesticated dogs long before they began to grow crops.
+neuroscientist|noun|5|מדען מוח; חוקר מדעי המוח|brain scientist, neurologist, researcher|Neuroscientists use brain scans to study how memories are formed and stored.
+sensor|noun|3|חיישן|detector, sensing device, monitor|Sensors placed on the bridge measure vibrations caused by wind and traffic.
+ballet|noun|3|בלט|dance, classical dance, performance|Ballet developed in the royal courts of Italy and France during the fifteenth and sixteenth centuries.
+coal|noun|2|פחם|fuel, charcoal, carbon|Coal powered the factories and railways of the Industrial Revolution.
+monkey|noun|1|קוף|primate, ape, simian|In the wild, researchers observed monkeys using stones to crack open hard nuts.
+buffalo|noun|3|ביזון; תאו|bison, ox, wild cattle|Millions of buffalo once roamed the plains of North America before being hunted almost to extinction.
+lean|verb|3|להישען; לנטות|incline, tilt, rest|The famous tower began to lean soon after construction started because of the soft ground.
+pound|noun|2|ליברה; לירה שטרלינג|weight unit, sterling, lb|In the eighteenth century, a pound of tea cost more than a week's wages for many workers.
+soluble|adjective|4|מסיס|dissolvable, dissoluble, solvable|Salt and sugar are both soluble in water, but oil is not.
+thermodynamic|adjective|5|תרמודינמי|heat-related, thermal, energetic|Engineers apply thermodynamic principles to improve the efficiency of engines and power plants.
+edible|adjective|4|אכיל; ראוי למאכל|eatable, safe to eat, consumable|Early humans learned through trial and error which plants were edible and which were poisonous.
+elect|verb|3|לבחור (בבחירות)|choose, vote for, select|She was the first woman elected to the national parliament.
+euro|noun|2|אירו|currency, European currency, money|Several European countries replaced their national currencies with the euro in 2002.
+penguin|noun|2|פינגווין|seabird, flightless bird, bird|Emperor penguins survive the Antarctic winter by huddling together for warmth.
+pollute|verb|3|לזהם|contaminate, poison, dirty|Factories that pollute rivers can harm fish and the people who depend on them.
+socialist|noun|4|סוציאליסט|leftist, collectivist, progressive|Nineteenth-century socialists argued that workers should share in the profits they helped produce.
+steam|noun|2|קיטור; אדים|vapor, mist, water vapor|The invention of the steam engine transformed transportation and manufacturing.
+travels|noun|3|מסעות|journeys, trips, voyages|Marco Polo's account of his travels in Asia fascinated European readers for centuries.
+volcanic|adjective|3|געשי; וולקני|eruptive, igneous, explosive|Volcanic ash from the eruption spread across several countries and disrupted air travel.
+abacus|noun|5|חשבונייה|counting frame, counting board, calculator|Merchants in ancient China used the abacus to perform complex calculations quickly.
+affair|noun|3|עניין; פרשה; רומן|matter, issue, event|The newspaper covered foreign affairs in great detail during the war.
+cattle|noun|3|בקר|cows, livestock, herd|Cattle were first domesticated about ten thousand years ago in the Near East.
+collector|noun|3|אספן; גובה|gatherer, accumulator, hobbyist|Wealthy collectors in the nineteenth century bought many ancient objects for their private homes.
+decorative|adjective|4|דקורטיבי; לנוי|ornamental, ornate, embellishing|Many plants were first grown for decorative purposes before their medicinal value was recognized.
+explosion|noun|3|פיצוץ; התפוצצות|blast, eruption, burst|The population explosion of the twentieth century placed great pressure on natural resources.
+fungus|noun|4|פטרייה|mold, mushroom, mildew|A fungus that attacks potatoes caused a severe famine in Ireland during the 1840s.
+gasoline|noun|3|בנזין|petrol, fuel, gas|Cars that run on gasoline release carbon dioxide and other pollutants into the air.
+graze|verb|4|לרעות; לשרוט קלות|feed, pasture, browse|Sheep and goats graze on the hillsides throughout the spring and summer.
+heal|verb|2|לרפא; להחלים|cure, recover, mend|Broken bones usually heal within six to eight weeks if they are kept still.
+ivory|noun|4|שנהב|tusk, elephant tusk, bone|The international ban on the ivory trade was introduced to protect elephants from hunters.
+loud|adjective|1|רועש; חזק (קול)|noisy, deafening, booming|Long exposure to loud noise can cause permanent damage to hearing.
+overcrowd|verb|4|לגרום לצפיפות יתר; להצטופף|congest, crowd, overfill|Rapid migration to the cities overcrowded many neighborhoods and helped spread disease.
+pill|noun|2|גלולה; כדור (תרופה)|tablet, capsule, medicine|Patients who took the sugar pill reported nearly as much improvement as those who took the drug.
+polar|adjective|3|קוטבי|arctic, antarctic, frozen|Polar bears depend on floating sea ice to hunt seals during the long winter.
+waterfall|noun|2|מפל|cascade, falls, cataract|The waterfall is formed where the river flows over a cliff of hard volcanic rock.
+workplace|noun|3|מקום עבודה|office, workspace, job site|Studies show that stress in the workplace can lead to serious health problems.
+adhesive|noun|4|דבק; חומר הדבקה|glue, paste, cement|Scientists developed a powerful adhesive inspired by the feet of geckos.
+bark|noun|3|קליפת עץ; נביחה|tree skin, rind, outer layer|Some ancient peoples used the bark of certain trees to treat fever and pain.
+cleanliness|noun|4|ניקיון|hygiene, cleanness, sanitation|Improvements in cleanliness and sanitation greatly reduced deaths from disease in nineteenth-century cities.
+cry|verb|1|לבכות; לצעוק|weep, sob, shout|Newborn babies cry to communicate hunger, discomfort, or the need for attention.
+drawing|noun|2|ציור; רישום|sketch, illustration, picture|Leonardo's drawings of the human body were remarkably accurate for his time.
+eagle|noun|2|עיט; נשר|bird of prey, raptor, hawk|Eagles build their nests high in trees or on cliffs to protect their young.
+indoors|adverb|3|בתוך הבית; בפנים|inside, within doors, under a roof|People in industrial countries spend about ninety percent of their time indoors.
+numeral|noun|4|ספרה; סימן מספרי|digit, number, figure|Roman numerals were used throughout Europe until the Arabic system gradually replaced them.
+painful|adjective|2|כואב; מכאיב|sore, agonizing, distressing|The disease causes painful swelling in the joints of the hands and feet.
+postal|adjective|3|דואר; של הדואר|mail, mailing, post-office|The national postal service made it possible for ordinary citizens to exchange letters cheaply.
+react|verb|2|להגיב|respond, act, answer|Researchers measured how quickly participants reacted to sudden sounds after a night without sleep.

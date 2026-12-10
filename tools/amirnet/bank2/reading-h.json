@@ -1,0 +1,982 @@
+{
+  "passages": [
+    {
+      "id": "ph1",
+      "title": "Every Drop to the Root",
+      "topic": "חקלאות ומים",
+      "difficulty": 2,
+      "text": "For most of history, farmers have watered their fields by flooding them or by spraying water over the whole surface. Both methods are simple, but they are also wasteful. Much of the water evaporates in the sun, runs off the field or sinks deep into the ground, where plant roots cannot reach it. In dry regions, where every litre counts, this waste is a serious problem.\n\nIn the 1930s, an engineer named Simcha Blass noticed something unusual near a leaking water pipe: one tree was growing much larger than the trees around it. Blass realized that a slow, steady supply of water given at one point could be more effective than large amounts given all at once. Decades later, in 1965, he worked with a kibbutz in the Negev to turn the idea into a commercial product, and modern drip irrigation was born.\n\nThe principle is simple. Thin plastic tubes run along rows of crops, and small devices called emitters release water drop by drop directly at the base of each plant. Because the water goes only where it is needed, far less is lost. Fertilizer can also be added to the water, so that plants receive nutrients in small, regular doses.\n\nToday drip systems are used in many countries around the world. They are not perfect: they cost more to install than traditional methods, and the emitters can become blocked by dirt or minerals. Still, as water becomes scarcer in many regions, more and more farmers find that the savings are worth the price."
+    },
+    {
+      "id": "ph2",
+      "title": "Cooling Cities from the Top",
+      "topic": "ערים ואקלים",
+      "difficulty": 2,
+      "text": "On a sunny summer afternoon, a dark roof can become extremely hot – in some cases hot enough to fry an egg. Dark surfaces absorb most of the sunlight that falls on them and turn it into heat. Some of this heat passes into the building below, and some is released into the surrounding air. In cities, where roofs, roads and car parks cover much of the ground, the result is the \"urban heat island\": city centres are often several degrees warmer than the nearby countryside.\n\nOne simple response is to make roofs lighter in colour. A \"cool roof\" is covered with white paint or special materials that reflect a large part of the sunlight back toward the sky. On a hot day, such a roof can stay much cooler than a black one. As a result, less heat enters the building, and the people inside need less air conditioning to stay comfortable.\n\nSeveral cities have encouraged this idea. In New York, for example, volunteers and workers have painted millions of square feet of rooftops white as part of a city programme. Because cool roofs are cheap compared with many other solutions, they are especially attractive for poorer neighbourhoods, which are often among the hottest parts of a city.\n\nCool roofs are not a perfect answer, however. In places with cold winters, a white roof may reflect sunlight that would have helped to warm the building, slightly increasing heating costs. White surfaces also become dirty over time and must be cleaned or repainted to keep working well. Even so, for many hot cities, the benefits are clearly greater than the costs."
+    },
+    {
+      "id": "ph3",
+      "title": "The Garbage Patch That Is Not an Island",
+      "topic": "זיהום אוקיינוסים",
+      "difficulty": 3,
+      "text": "Somewhere between Hawaii and California lies what is often called the Great Pacific Garbage Patch. The name suggests a floating island of rubbish, solid enough to walk on, and some news reports have encouraged this image. Sailors who cross the area, however, are often surprised by how little they see. In most places, the water looks almost clean from the deck of a ship.\n\nThe patch exists because of the way ocean currents move. In the North Pacific, several large currents form a slowly rotating system known as a gyre. Floating objects that enter the gyre tend to drift toward its calm centre and remain there for years. Over time, sunlight and waves break plastic objects into smaller and smaller pieces, many of them no larger than a grain of rice. These fragments, known as microplastics, are spread through the upper layers of the water rather than piled together on the surface.\n\nFor this reason, many scientists prefer to compare the patch to a thin soup rather than to an island. This does not mean that it is harmless. Surveys have found that the area contains an enormous number of plastic pieces, and that a large share of its total weight comes from lost or abandoned fishing nets. Such \"ghost nets\" can continue to trap turtles, seals and fish long after they have been lost. Smaller pieces, meanwhile, are often mistaken for food by seabirds and other animals.\n\nThe nature of the patch also explains why cleaning it up is so difficult. Collecting large objects is possible, but removing tiny fragments scattered over a vast area without also catching plankton and other marine life is far harder. Many researchers therefore argue that the most effective solution is to stop plastic from reaching the ocean in the first place."
+    },
+    {
+      "id": "ph4",
+      "title": "An Old Solution to a New Problem",
+      "topic": "אנרגיה",
+      "difficulty": 3,
+      "text": "Electricity has an awkward property: it is difficult to store. For most of the twentieth century this was not a serious problem, because power stations burning coal or gas could simply produce more electricity when demand rose and less when it fell. Solar panels and wind turbines, however, generate power only when the sun shines or the wind blows, which is not always when people need it. As these sources grow, finding ways to save electricity for later has become one of the central challenges of the energy transition.\n\nSurprisingly, the most widely used solution is more than a century old. Pumped-storage hydropower relies on two reservoirs, one located well above the other. When electricity is plentiful and cheap, it is used to pump water from the lower reservoir up to the higher one. When demand rises, the water is released downhill through turbines, generating electricity again. In effect, the upper lake works as a giant battery, holding energy in the form of water waiting to fall.\n\nThe method is not perfectly efficient: some energy is lost in pumping and generating, so a typical plant returns roughly three-quarters of the electricity it uses. Even so, pumped storage still accounts for most of the energy storage capacity connected to the world's electricity grids. Its plants can operate for many decades and can store very large amounts of energy.\n\nThe technology does have clear limits. It requires suitable geography – usually hills or mountains – as well as large amounts of land and water, and building a new plant can take many years. For these reasons, chemical batteries, whose prices have fallen sharply, are increasingly used alongside it, especially for shorter periods of storage. Most experts expect future grids to depend not on a single method but on a combination of them."
+    },
+    {
+      "id": "ph5",
+      "title": "The Other Carbon Dioxide Problem",
+      "topic": "אוקיינוגרפיה",
+      "difficulty": 4,
+      "text": "Discussions of carbon dioxide usually focus on its role in warming the planet. Yet a considerable portion of the carbon dioxide released by human activity does not remain in the atmosphere at all. Scientists estimate that the oceans have absorbed roughly a quarter of the CO2 emitted since the Industrial Revolution. At first glance, this seems fortunate, since every tonne taken up by the sea is a tonne that does not contribute to atmospheric warming. The benefit, however, comes at a cost.\n\nWhen carbon dioxide dissolves in seawater, it reacts with the water to form carbonic acid, which releases hydrogen ions. As a result, the average pH of surface ocean water has fallen from about 8.2 to about 8.1. The change appears trivial, but because the pH scale is logarithmic, it corresponds to an increase in acidity of roughly 30 percent. Strictly speaking, the ocean remains alkaline; \"acidification\" describes the direction of change, not a state of being acidic.\n\nThe chemistry matters most for organisms that build shells or skeletons from calcium carbonate, among them corals, oysters, clams and tiny floating snails called pteropods. Some of the extra hydrogen ions combine with carbonate ions, reducing the supply of the very building blocks these creatures depend on. Building shells therefore demands more energy, and in especially corrosive water existing shells may begin to dissolve. The consequences are not merely theoretical: in the mid-2000s, oyster hatcheries on the Pacific coast of the United States suffered massive die-offs of larvae, which researchers linked to unusually corrosive water rising from the deep.\n\nPredicting the long-term effects is nonetheless difficult. Laboratory experiments show that species respond very differently; some appear surprisingly tolerant, while others struggle even under modest changes. Whether populations can adapt over generations, and how the stress of acidification will interact with rising temperatures and declining oxygen, remain open questions. What is clear is that the ocean's service as a carbon sink is not free, and that its price is paid largely by organisms that have no way of escaping the water they live in."
+    },
+    {
+      "id": "ph6",
+      "title": "Did Wolves Really Change the Rivers?",
+      "topic": "שימור טבע",
+      "difficulty": 4,
+      "text": "By the 1920s, wolves had been eliminated from Yellowstone National Park, the result of a long campaign to protect livestock and game animals. Without their main predator, elk became abundant and spent long periods feeding along rivers and streams, where they browsed heavily on young willow and aspen trees. When wolves were reintroduced in 1995 and 1996, ecologists were eager to see whether the return of a single predator could reverse decades of change.\n\nThe story that emerged has become one of the most celebrated examples of a \"trophic cascade\" – a chain of effects passing down through a food web. According to the popular version, wolves reduced elk numbers and, just as importantly, made the surviving elk avoid risky areas near streams. Freed from constant browsing, willows and aspens recovered; beavers returned to use the trees; and the stabilized riverbanks even altered the course of streams. A widely shared online video summed up the idea in a memorable phrase: wolves had changed the rivers.\n\nMany researchers now regard this account as an oversimplification. Elk numbers fell for several reasons at once, including hunting by people outside the park, severe droughts and growing numbers of other predators such as bears and cougars. Studies of whether elk actually avoid \"dangerous\" places have produced conflicting results. Moreover, the recovery of willows has been patchy. In many streams, the long absence of beavers allowed channels to cut deeper into the ground, leaving the water table too low for young trees to thrive, even where elk are now scarce.\n\nNone of this means that wolves have had no effect. Rather, it suggests that ecosystems, once altered, do not necessarily return to their former state simply because a missing species is restored. Some ecologists have even suggested that, in certain streams, beavers may need to be actively reintroduced, or old channels physically repaired, before the trees can fully return. For conservation, this is a sobering lesson: removing a predator may take only a few decades, but undoing the consequences can be far more complicated."
+    },
+    {
+      "id": "ph7",
+      "title": "The Efficiency Paradox",
+      "topic": "כלכלת אנרגיה",
+      "difficulty": 5,
+      "text": "In 1865 the English economist William Stanley Jevons published The Coal Question, a treatise examining whether Britain's industrial supremacy could survive the eventual exhaustion of its coal seams. Among its arguments was one that struck many contemporaries as perverse. Improvements in the efficiency of steam engines, Jevons contended, would not conserve coal but would accelerate its consumption. As engines extracted more work from each ton of fuel, steam power became economical in applications where it had previously been prohibitively expensive, and aggregate demand for coal rose accordingly.\n\nEconomists now discuss this phenomenon under the more neutral heading of the \"rebound effect.\" Its logic is straightforward: an efficiency gain effectively lowers the price of the service that energy provides, whether light, heat or transport, and cheaper services tend to be consumed more. A driver whose new car uses less fuel per kilometre may drive further; a household that installs efficient lighting may illuminate rooms it would once have left dark. Beyond such direct responses lie indirect ones, as money saved on energy is spent on other goods whose production itself requires energy, and economy-wide effects, as efficiency stimulates growth across entire industries. Only when the combined rebound exceeds the original savings – a scenario termed \"backfire\" – does Jevons's paradox hold in its strict form.\n\nHow large the rebound actually is remains contested. Empirical studies of household energy use generally find direct rebounds that are real but partial, eroding a fraction of the anticipated savings rather than eliminating them. Economy-wide effects, by contrast, are notoriously difficult to measure, since they are entangled with countless other determinants of growth, and estimates vary so widely that some scholars regard the question as unresolved. Proponents of efficiency policies therefore caution against invoking Jevons as a pretext for complacency, while their critics warn against assuming that engineering estimates of savings will materialize intact.\n\nThe practical implication is less paradoxical than it first appears. Efficiency is not futile, but neither is it self-sufficient. If the goal is to reduce total energy consumption or emissions rather than merely the energy used per unit of output, efficiency measures may need to be accompanied by instruments – such as energy pricing or caps on emissions – that prevent the savings from being absorbed by expanded use. Jevons's insight, in short, is a warning about the gap between doing things more efficiently and doing less."
+    },
+    {
+      "id": "ph8",
+      "title": "Forgetting What Nature Once Was",
+      "topic": "אקולוגיה ימית",
+      "difficulty": 5,
+      "text": "In 1995 the fisheries scientist Daniel Pauly published a brief but influential essay identifying what he called the \"shifting baseline syndrome.\" Each generation of researchers, Pauly observed, tends to accept as its reference point the size and composition of fish stocks at the beginning of its own career, and to measure subsequent decline against that benchmark. When the next generation begins work, stocks have already diminished, yet this depleted state becomes the new baseline. The cumulative result is an insidious erosion of expectations: profound, long-term losses are perceived as a series of modest fluctuations.\n\nThe concept was soon extended beyond professional science to ordinary perception. Psychologists and ecologists have documented a form of \"generational amnesia\" in which people regard the environment of their childhood as natural and normal, regardless of how degraded it may already have been. Older fishers in a region frequently describe catches and species that younger fishers have never encountered and, in some surveys, scarcely believe ever existed. Because direct experience is inherently confined to a single lifetime, each cohort's sense of what is ecologically plausible is circumscribed accordingly.\n\nCorrecting for this bias demands evidence that predates living memory. Researchers have consequently turned to unconventional sources: ships' logs, market records, archaeological deposits of bones and shells, even photographs. In one striking study, an analysis of photographs of trophy fish caught by recreational anglers off Key West, Florida, revealed that the fish displayed at the dock had become dramatically smaller between the 1950s and the 2000s – a decline largely invisible to anglers who compared their catches only with those of recent seasons. Such sources, however imperfect, can extend the temporal horizon of ecological inquiry by decades or even centuries.\n\nYet historical reconstruction raises its own difficulties. Archival records are fragmentary and were rarely compiled with scientific purposes in mind, and ecosystems are intrinsically dynamic, fluctuating even in the absence of human interference. Selecting a baseline is thus not purely a technical matter; it involves a judgement about which past state, if any, ought to serve as a target for restoration. The principal value of Pauly's insight may lie less in specifying the correct baseline than in compelling scientists and policymakers to make that choice explicitly rather than inheriting it unexamined."
+    }
+  ],
+  "questions": [
+    {
+      "id": "rh4001",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 2,
+      "passageId": "ph1",
+      "qtype": "detail",
+      "prompt": "According to paragraph 1, flooding and spraying are wasteful because ____.",
+      "options": [
+        "they require expensive equipment",
+        "they can only be used in dry regions",
+        "much of the water never reaches the plants' roots",
+        "they damage the soil of the field"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 1 נאמר שחלק גדול מהמים מתאדה, זורם מהשדה או שוקע עמוק לאדמה \"where plant roots cannot reach it\". לכן (3) נכונה. אפשרות (2) מפתה משום שאזורים יבשים מוזכרים באותה פסקה, אך הם מוזכרים כמקום שבו הבזבוז חמור במיוחד (\"where every litre counts\"), ולא נאמר שהשיטות מתאימות רק להם.",
+      "terms": [
+        "flood",
+        "evaporate",
+        "wasteful"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4002",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 2,
+      "passageId": "ph1",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 2 that the tree near the leaking pipe grew larger because it ____.",
+      "options": [
+        "received a small but constant amount of water",
+        "was planted earlier than the other trees",
+        "received fertilizer from the pipe",
+        "was given large amounts of water at once"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 2 בלאס הבין מן העץ ש-\"a slow, steady supply of water given at one point\" יעיל יותר. מכאן שהעץ גדל בזכות טפטוף קטן וקבוע מהצינור הדולף, ולכן (1) נכונה. אפשרות (4) מפתה כי היא עוסקת בכמות המים, אך היא הפוכה לטקסט: \"large amounts given all at once\" מוצגות כשיטה הפחות יעילה.",
+      "terms": [
+        "leak",
+        "steady",
+        "supply"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4003",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 2,
+      "passageId": "ph1",
+      "qtype": "vocabulary",
+      "prompt": "In paragraph 3, the word \"emitters\" refers to -",
+      "options": [
+        "the plastic tubes that run along the rows",
+        "the farmers who install the system",
+        "the nutrients that are added to the water",
+        "small devices that let water out drop by drop"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 3 נאמר במפורש: \"small devices called emitters release water drop by drop\". לכן (4) נכונה. אפשרות (1) מפתה משום שהצינורות מוזכרים באותו משפט, אך הצינורות רק מובילים את המים לאורך השורות, ואילו ה-emitters הם ההתקנים שמשחררים אותם ליד כל צמח.",
+      "terms": [
+        "emitter",
+        "release",
+        "principle"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4004",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 2,
+      "passageId": "ph1",
+      "qtype": "except",
+      "prompt": "All of the following are mentioned in the passage as features of drip irrigation EXCEPT -",
+      "options": [
+        "it delivers water directly to the base of each plant",
+        "it protects plants from being harmed by insects",
+        "it can supply fertilizer together with water",
+        "it can be more expensive to install than older methods"
+      ],
+      "answer": 1,
+      "explanation": "הגנה מפני חרקים אינה מוזכרת בקטע כלל, ולכן (2) היא התשובה. שאר האפשרויות מופיעות: \"directly at the base of each plant\" ו-\"Fertilizer can also be added\" בפסקה 3, ו-\"cost more to install\" בפסקה 4. אפשרות (4) עשויה להטעות כי היא חיסרון ולא יתרון, אך השאלה שואלת על מאפיינים בכלל, והיא מוזכרת בפסקה 4.",
+      "terms": [
+        "feature",
+        "fertilizer",
+        "install"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4005",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 2,
+      "passageId": "ph1",
+      "qtype": "title",
+      "prompt": "Which of the following is the most suitable title for the passage?",
+      "options": [
+        "The Life of Simcha Blass",
+        "Why Farming in the Desert Is Impossible",
+        "Drip Irrigation: Saving Water One Drop at a Time",
+        "The Problem of Blocked Emitters"
+      ],
+      "answer": 2,
+      "explanation": "הקטע מציג את בעיית בזבוז המים (פסקה 1), את המצאת ההשקיה בטפטוף (פסקה 2), את אופן פעולתה (פסקה 3) ואת יתרונותיה וחסרונותיה (פסקה 4). לכן (3) נכונה. אפשרות (1) מפתה כי בלאס מוזכר בפסקה 2, אך הקטע אינו מתאר את חייו אלא רק את הרגע שבו \"noticed something unusual\"; הכותרת צרה מדי.",
+      "terms": [
+        "irrigation",
+        "title",
+        "scarce"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4006",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 2,
+      "passageId": "ph2",
+      "qtype": "detail",
+      "prompt": "According to paragraph 1, the \"urban heat island\" refers to the fact that -",
+      "options": [
+        "dark roofs can become hot enough to fry an egg",
+        "city centres are often warmer than the countryside around them",
+        "buildings in cities use more air conditioning",
+        "cities have fewer trees than rural areas"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 1, אחרי הנקודתיים שלאחר המונח, מוסבר: \"city centres are often several degrees warmer than the nearby countryside\". לכן (2) נכונה. אפשרות (1) מפתה משום שהיא מופיעה בתחילת הפסקה, אך היא מתארת גג בודד ולא את התופעה העירונית שהמונח מגדיר.",
+      "terms": [
+        "absorb",
+        "urban",
+        "surrounding"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4007",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 2,
+      "passageId": "ph2",
+      "qtype": "reference",
+      "prompt": "In paragraph 2, the words \"such a roof\" refer to -",
+      "options": [
+        "a black roof",
+        "any roof in a hot city",
+        "a roof with air conditioning",
+        "a roof that reflects much of the sunlight"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 2 \"such a roof\" מתייחס ל-\"cool roof\" שתואר במשפט הקודם, גג ש-\"reflect[s] a large part of the sunlight\". לכן (4) נכונה. אפשרות (1) מפתה כי \"a black one\" מופיע באותו משפט, אך הגג השחור הוא מה שאליו משווים את הגג הקריר (\"much cooler than a black one\").",
+      "terms": [
+        "reflect",
+        "refer to",
+        "comfortable"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4008",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 2,
+      "passageId": "ph2",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 3 that cool roofs suit poorer neighbourhoods partly because they ____.",
+      "options": [
+        "do not cost very much",
+        "are painted by volunteers from the neighbourhood",
+        "are required by law in New York",
+        "last longer than other roofs"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 3 נאמר: \"Because cool roofs are cheap compared with many other solutions, they are especially attractive for poorer neighbourhoods\". לכן (1) נכונה. אפשרות (2) מפתה כי מתנדבים מוזכרים באותה פסקה, אך לא נאמר שהם תושבי השכונות, וזו לא הסיבה שניתנת להתאמה לשכונות עניות.",
+      "terms": [
+        "neighbourhood",
+        "attractive",
+        "volunteer"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4009",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 2,
+      "passageId": "ph2",
+      "qtype": "except",
+      "prompt": "According to paragraph 4, which of the following is NOT mentioned as a disadvantage of cool roofs?",
+      "options": [
+        "They may raise heating costs in places with cold winters.",
+        "They lose some of their effectiveness when they get dirty.",
+        "They make the air inside buildings too dry.",
+        "They require maintenance to keep working well."
+      ],
+      "answer": 2,
+      "explanation": "פסקה 4 מזכירה עלייה בעלויות החימום (\"slightly increasing heating costs\") ולכלוך המחייב ניקוי או צביעה מחדש (\"must be cleaned or repainted\"), אך לא נאמר דבר על יובש האוויר. לכן (3) נכונה. אפשרות (4) עשויה להיראות כתוספת, אך היא ניסוח אחר של הצורך לנקות ולצבוע מחדש, ולכן היא כן מוזכרת.",
+      "terms": [
+        "disadvantage",
+        "repaint",
+        "maintenance"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4010",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 2,
+      "passageId": "ph2",
+      "qtype": "main-idea",
+      "prompt": "The main purpose of the passage is to -",
+      "options": [
+        "present a simple way of reducing heat in cities and discuss its limits",
+        "explain why cities are warmer than the countryside",
+        "argue that all buildings should have white roofs",
+        "describe a volunteer programme in New York"
+      ],
+      "answer": 0,
+      "explanation": "פסקאות 2-3 מציגות את הגגות הקרירים כפתרון (\"One simple response\"), ופסקה 4 דנה במגבלותיהם (\"not a perfect answer\"). לכן (1) נכונה. אפשרות (3) מפתה משום שהכותב תומך ברעיון, אך הוא מסייג אותו ומציין שבמקומות קרים הגג הלבן עלול לייקר את החימום, כך שאינו טוען שכל המבנים צריכים גג לבן.",
+      "terms": [
+        "purpose",
+        "limit",
+        "benefit"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4011",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "ph3",
+      "qtype": "purpose",
+      "prompt": "The author mentions sailors in paragraph 1 in order to -",
+      "options": [
+        "show that the patch is a danger to ships crossing the Pacific",
+        "explain how the patch was first discovered",
+        "prove that the area contains almost no plastic",
+        "challenge the popular image of the patch as a solid island"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 1 הכותב מציג את הדימוי של \"a floating island of rubbish\" ומיד מוסיף שהמלחים \"surprised by how little they see\" – כלומר הוא מערער על הדימוי. לכן (4) נכונה. אפשרות (3) מפתה, אך בפסקה 3 נאמר שהאזור מכיל \"an enormous number of plastic pieces\"; המלחים פשוט אינם רואים אותם כי הם זעירים ומפוזרים.",
+      "terms": [
+        "patch",
+        "rubbish",
+        "image"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4012",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "ph3",
+      "qtype": "detail",
+      "prompt": "According to paragraph 2, floating objects collect in the centre of the gyre because ____.",
+      "options": [
+        "plastic is heavier than sea water",
+        "rotating currents carry them toward its calm centre",
+        "sunlight breaks them into small pieces",
+        "ships dump their rubbish in that area"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 2 נאמר שהזרמים יוצרים \"a slowly rotating system\" ושעצמים צפים \"tend to drift toward its calm centre\". לכן (2) נכונה. אפשרות (3) מפתה כי גם היא מופיעה בפסקה, אך אור השמש מסביר את התפרקות הפלסטיק לחלקיקים ולא את הצטברותו במרכז.",
+      "terms": [
+        "current",
+        "gyre",
+        "drift"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4013",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "ph3",
+      "qtype": "vocabulary",
+      "prompt": "In paragraph 3, the comparison of the patch to \"a thin soup\" suggests that the plastic is -",
+      "options": [
+        "dangerous mainly to animals that eat it",
+        "slowly dissolving in the water",
+        "spread out in small pieces through the water",
+        "concentrated in a few thick layers"
+      ],
+      "answer": 2,
+      "explanation": "ההשוואה מבוססת על פסקה 2: הפלסטיק נשבר לחלקיקים קטנים ש-\"are spread through the upper layers of the water\". לכן (3) נכונה. אפשרות (2) מפתה כי \"מרק\" מעלה אסוציאציה של חומר מומס, אך הקטע מדבר על \"fragments\" – חלקיקים שעדיין קיימים ולא נמסו במים.",
+      "terms": [
+        "comparison",
+        "fragment",
+        "harmless"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4014",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "ph3",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 4 that a large-scale effort to remove microplastics from the patch -",
+      "options": [
+        "might harm the marine life it is meant to protect",
+        "has already removed most of the large objects",
+        "would be cheaper than preventing plastic pollution",
+        "is unnecessary because the fragments are harmless"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 4 נאמר שקשה להוציא חלקיקים זעירים \"without also catching plankton and other marine life\". מכאן שמאמץ ניקוי עלול לפגוע בבעלי החיים הימיים, ולכן (1) נכונה. אפשרות (3) מפתה כי הפסקה משווה בין ניקוי למניעה, אך היא אומרת שהמניעה היא \"the most effective solution\" ואינה טוענת שהניקוי זול יותר.",
+      "terms": [
+        "scatter",
+        "plankton",
+        "in the first place"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4015",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "ph3",
+      "qtype": "main-idea",
+      "prompt": "Which of the following best expresses the main idea of the passage?",
+      "options": [
+        "Ghost nets are the most serious threat to marine animals today.",
+        "The Great Pacific Garbage Patch is real and harmful, but it is not the floating island many people imagine.",
+        "Ocean currents are responsible for most of the plastic in the sea.",
+        "Cleaning up the Great Pacific Garbage Patch will soon be possible."
+      ],
+      "answer": 1,
+      "explanation": "פסקאות 1-2 מסבירות שהכתם אינו אי מוצק אלא פיזור של חלקיקים, ופסקה 3 מדגישה \"This does not mean that it is harmless\". לכן (2) נכונה. אפשרות (1) מפתה כי רשתות רפאים מוזכרות בפסקה 3, אך זהו פרט אחד בלבד, והקטע אינו טוען שהן האיום החמור ביותר על בעלי החיים בים.",
+      "terms": [
+        "ghost net",
+        "abandoned",
+        "marine"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4016",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "ph4",
+      "qtype": "detail",
+      "prompt": "According to paragraph 1, storing electricity has become more important because ____.",
+      "options": [
+        "solar and wind power are not always available when they are needed",
+        "coal and gas power stations are becoming less efficient",
+        "demand for electricity no longer rises and falls",
+        "most power stations were built in the twentieth century"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 1 נאמר שפאנלים סולאריים וטורבינות רוח מייצרים חשמל רק כשיש שמש או רוח, \"which is not always when people need it\". לכן (1) נכונה. אפשרות (4) מפתה כי המאה העשרים מוזכרת בפסקה, אך רק כדי לומר שבתקופה ההיא האחסון לא היה בעיה, ולא כסיבה לחשיבותו כיום.",
+      "terms": [
+        "store",
+        "demand",
+        "transition"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4017",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "ph4",
+      "qtype": "vocabulary",
+      "prompt": "In paragraph 2, the phrase \"In effect\" could best be replaced by -",
+      "options": [
+        "As a result",
+        "On the other hand",
+        "In practical terms",
+        "For the first time"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 2 \"In effect, the upper lake works as a giant battery\" פירושו שבפועל, מבחינה מעשית, האגם העליון מתפקד כמו סוללה. לכן (3) נכונה. אפשרות (1) מפתה בגלל הדמיון בין effect לתוצאה, אך הביטוי אינו מציג תוצאה של המשפט הקודם אלא דרך אחרת לתאר את אותו מנגנון.",
+      "terms": [
+        "in effect",
+        "reservoir",
+        "turbine"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4018",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "ph4",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 3 that a pumped-storage plant that uses 100 units of electricity to pump water will later produce about -",
+      "options": [
+        "100 units",
+        "more than 100 units",
+        "25 units",
+        "75 units"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 3 נאמר שתחנה טיפוסית \"returns roughly three-quarters of the electricity it uses\" – שלושה רבעים מ-100 הם כ-75. לכן (4) נכונה. אפשרות (3) מפתה כי 25 הוא החלק שאובד בתהליך השאיבה והייצור, ולא הכמות שהתחנה מחזירה.",
+      "terms": [
+        "efficient",
+        "capacity",
+        "grid"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4019",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "ph4",
+      "qtype": "except",
+      "prompt": "All of the following are mentioned in paragraph 4 as limitations of pumped storage EXCEPT -",
+      "options": [
+        "it depends on a particular type of landscape",
+        "it cannot store energy for long periods",
+        "it needs a great deal of land and water",
+        "new plants take a long time to build"
+      ],
+      "answer": 1,
+      "explanation": "פסקה 4 מזכירה צורך ב-\"suitable geography\", ב-\"large amounts of land and water\" ובזמן בנייה של \"many years\". אך לא נאמר שהשיטה אינה מתאימה לאחסון ארוך; להפך, בפסקה 4 הסוללות הן אלה המתאימות \"for shorter periods\". לכן (2) נכונה. אפשרות (1) עשויה להטעות כי \"landscape\" אינה מופיעה בטקסט, אך היא ניסוח מחדש של \"hills or mountains\".",
+      "terms": [
+        "limitation",
+        "geography",
+        "alongside"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4020",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "ph4",
+      "qtype": "title",
+      "prompt": "Which of the following is the most suitable title for the passage?",
+      "options": [
+        "Why Batteries Will Replace Pumped Storage",
+        "The End of Coal and Gas",
+        "The Problem of Wasted Energy",
+        "An Old Solution to a New Problem"
+      ],
+      "answer": 3,
+      "explanation": "פסקה 1 מציגה בעיה חדשה – אחסון חשמל מאנרגיה מתחדשת – ופסקה 2 מציגה פתרון \"more than a century old\". לכן (4) נכונה. אפשרות (1) מפתה כי הסוללות מוזכרות בפסקה 4, אך הן מתוארות כמשמשות \"alongside it\", והמומחים צופים שילוב של שיטות ולא החלפה.",
+      "terms": [
+        "renewable",
+        "combination",
+        "replace"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4021",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "ph5",
+      "qtype": "purpose",
+      "prompt": "The author describes the oceans' absorption of carbon dioxide as \"fortunate\" in paragraph 1 in order to -",
+      "options": [
+        "argue that ocean absorption solves the problem of global warming",
+        "show that scientists disagree about the role of the oceans",
+        "present an apparent advantage before revealing its hidden cost",
+        "explain why most carbon dioxide stays in the atmosphere"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 1 הכותב אומר \"At first glance, this seems fortunate\" ומיד אחר כך \"The benefit, however, comes at a cost\" – הוא מציג יתרון לכאורה כדי לחשוף את המחיר שלו. לכן (3) נכונה. אפשרות (2) מפתה כי המילה \"estimate\" עשויה לרמוז על מחלוקת, אך הכותב אינו מציג דעות מנוגדות של מדענים, אלא מעבר מיתרון למחיר.",
+      "terms": [
+        "absorb",
+        "at first glance",
+        "emit"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4022",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "ph5",
+      "qtype": "vocabulary",
+      "prompt": "In paragraph 2, the word \"trivial\" is closest in meaning to -",
+      "options": [
+        "sudden",
+        "insignificant",
+        "temporary",
+        "measurable"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 2 נאמר \"The change appears trivial, but...\" – השינוי נראה זניח, אך בפועל הוא מבטא עלייה של כ-30 אחוז בחומציות. לכן (2) נכונה. אפשרות (4) מפתה כי מדובר במספרים (8.2 ו-8.1), אך המילה \"but\" מראה ניגוד בין המראה החיצוני של השינוי לבין משמעותו, ולא בין מדיד ללא מדיד.",
+      "terms": [
+        "trivial",
+        "logarithmic",
+        "alkaline"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4023",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "ph5",
+      "qtype": "detail",
+      "prompt": "According to paragraph 3, acidification makes shell-building harder mainly because ____.",
+      "options": [
+        "fewer carbonate ions are available to the organisms",
+        "the water becomes too warm for shell-building",
+        "hydrogen ions attack the organisms' soft tissues",
+        "pteropods compete with oysters for calcium"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 3 נאמר שיוני המימן מתחברים ליוני הקרבונט, \"reducing the supply of the very building blocks these creatures depend on\". לכן (1) נכונה. אפשרות (3) מפתה כי יוני המימן אכן ממלאים תפקיד במנגנון, אך הם פוגעים בזמינות אבני הבניין של הקונכייה ולא ברקמות הרכות – פרט שאינו מופיע בקטע.",
+      "terms": [
+        "carbonate",
+        "corrosive",
+        "dissolve"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4024",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "ph5",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 3 that the oyster die-offs are mentioned as evidence that -",
+      "options": [
+        "oyster hatcheries were poorly managed in the mid-2000s",
+        "only shell-building animals in the Pacific are affected",
+        "deep water is always more corrosive than surface water",
+        "the effects of corrosive water can already be observed outside the laboratory"
+      ],
+      "answer": 3,
+      "explanation": "הדוגמה מוצגת בפסקה 3 אחרי המשפט \"The consequences are not merely theoretical\" – כלומר היא מראה שההשפעות כבר נראות במציאות. לכן (4) נכונה. אפשרות (3) מפתה כי המים המאכלים הגיעו \"from the deep\", אך הקטע מתאר מקרה מסוים של מים \"unusually corrosive\" ואינו קובע כלל שמים עמוקים תמיד מאכלים יותר.",
+      "terms": [
+        "hatchery",
+        "larvae",
+        "die-off"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4025",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "ph5",
+      "qtype": "main-idea",
+      "prompt": "The passage mainly deals with -",
+      "options": [
+        "a less familiar consequence of carbon dioxide emissions and its effects on marine life",
+        "the reasons why the oceans absorb carbon dioxide",
+        "the history of oyster farming on the Pacific coast",
+        "the debate over whether the ocean is acidic or alkaline"
+      ],
+      "answer": 0,
+      "explanation": "הכותרת והפסקה הראשונה מבחינות בין ההתחממות לבין הבעיה \"האחרת\" של CO2, ופסקאות 2-4 מתארות את החמצת האוקיינוס ואת השפעתה על יצורים בונֵי קונכיות. לכן (1) נכונה. אפשרות (4) מפתה כי בפסקה 2 נאמר ש-\"the ocean remains alkaline\", אך זו הבהרה של מונח ולא ויכוח שבו עוסק הקטע.",
+      "terms": [
+        "consequence",
+        "carbon sink",
+        "tolerant"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4026",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "ph6",
+      "qtype": "detail",
+      "prompt": "According to paragraph 1, before wolves were reintroduced, elk -",
+      "options": [
+        "had left the park to avoid human hunters",
+        "spent much of their time feeding near rivers and streams",
+        "were themselves in danger of disappearing from the park",
+        "fed mainly on the grasses of open areas"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 1 נאמר שהאיילים \"spent long periods feeding along rivers and streams\". לכן (2) נכונה. אפשרות (1) מפתה כי ציד בידי בני אדם מחוץ לפארק מוזכר בפסקה 3, אך שם הוא מוצג כאחת הסיבות לירידת מספרם לאחר חזרת הזאבים, ולא כתיאור התקופה שקדמה לה.",
+      "terms": [
+        "eliminate",
+        "abundant",
+        "browse"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4027",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "ph6",
+      "qtype": "vocabulary",
+      "prompt": "In paragraph 2, the word \"cascade\" in the phrase \"trophic cascade\" refers to -",
+      "options": [
+        "the change in the course of the rivers",
+        "the sudden increase in elk numbers",
+        "the return of beavers to the park",
+        "a series of effects passing from one level of a food web to the next"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 2 המונח מוגדר מיד אחרי המקף: \"a chain of effects passing down through a food web\". לכן (4) נכונה. אפשרות (1) מפתה כי cascade פירושו גם מפל מים, ושינוי מסלול הנהרות מוזכר באותה פסקה, אך הוא רק החוליה האחרונה בשרשרת ולא המשמעות של המונח.",
+      "terms": [
+        "cascade",
+        "food web",
+        "reintroduce"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4028",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "ph6",
+      "qtype": "attitude",
+      "prompt": "In paragraphs 3 and 4, the author's attitude toward the popular account described in paragraph 2 can best be described as -",
+      "options": [
+        "enthusiastic acceptance",
+        "complete rejection",
+        "qualified scepticism",
+        "amused indifference"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 3 הסיפור מוגדר \"an oversimplification\" ומובאות סיבות נוספות, אך בפסקה 4 נאמר \"None of this means that wolves have had no effect\". זוהי ספקנות מסויגת, ולכן (3) נכונה. אפשרות (2) מפתה בגלל הביקורת שבפסקה 3, אך הכותב אינו דוחה את הסיפור לחלוטין, כפי שמראה המשפט מפסקה 4.",
+      "terms": [
+        "oversimplification",
+        "sceptical",
+        "conflicting"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4029",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "ph6",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 3 that in some streams willows have not recovered because ____.",
+      "options": [
+        "conditions created by the absence of beavers remain in place",
+        "elk continue to browse there in large numbers",
+        "wolves have not been able to reach those areas",
+        "beavers have eaten most of the young trees"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 3 נאמר שהיעדרם הממושך של הבונים גרם לערוצים להעמיק, וכך נותר מפלס מי התהום נמוך מדי לעצים צעירים \"even where elk are now scarce\". לכן (1) נכונה. אפשרות (2) מפתה כי זה ההסבר המתבקש לפי הסיפור הפופולרי, אך המילים \"even where elk are now scarce\" שוללות אותה במפורש.",
+      "terms": [
+        "patchy",
+        "water table",
+        "thrive"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4030",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "ph6",
+      "qtype": "main-idea",
+      "prompt": "Which of the following best expresses the main idea of the passage?",
+      "options": [
+        "Wolves have had no real effect on Yellowstone's ecosystem.",
+        "Elk are the main cause of environmental damage in Yellowstone.",
+        "The return of wolves to Yellowstone has had a more complex and limited impact than a popular story suggests.",
+        "Beavers, rather than wolves, are the key species in Yellowstone."
+      ],
+      "answer": 2,
+      "explanation": "הקטע מציג את הסיפור הפופולרי (פסקה 2), מסייג אותו (פסקה 3) ומסיק שמערכות אקולוגיות אינן חוזרות למצבן הקודם \"simply because a missing species is restored\" (פסקה 4). לכן (3) נכונה. אפשרות (1) מפתה בגלל הביקורת על הסיפור, אך היא סותרת את \"None of this means that wolves have had no effect\" בפסקה 4.",
+      "terms": [
+        "sobering",
+        "restore",
+        "predator"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4031",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "ph7",
+      "qtype": "detail",
+      "prompt": "According to paragraph 1, Jevons argued that more efficient steam engines would ____.",
+      "options": [
+        "increase the total amount of coal used",
+        "allow Britain's coal supply to last indefinitely",
+        "become too expensive for most industries",
+        "reduce the work obtained from each ton of coal"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 1 נאמר שלטענת ג'בונס היעילות \"would not conserve coal but would accelerate its consumption\" ושהביקוש הכולל לפחם \"rose accordingly\". לכן (1) נכונה. אפשרות (2) מפתה כי זו הציפייה האינטואיטיבית שבני דורו החזיקו בה – ולכן ראו בטענתו \"perverse\" – אך היא הפוכה לטענתו של ג'בונס.",
+      "terms": [
+        "treatise",
+        "accelerate",
+        "aggregate"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4032",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "ph7",
+      "qtype": "vocabulary",
+      "prompt": "In paragraph 1, the word \"perverse\" is closest in meaning to -",
+      "options": [
+        "morally offensive",
+        "carefully argued",
+        "contrary to what one would expect",
+        "politically dangerous"
+      ],
+      "answer": 2,
+      "explanation": "בפסקה 1 הטענה שיעילות תגדיל את צריכת הפחם \"struck many contemporaries as perverse\" – כלומר נראתה הפוכה להיגיון ולציפייה. לכן (3) נכונה. אפשרות (1) מפתה כי זו משמעות נפוצה אחרת של perverse, אך בהקשר מדובר בטענה כלכלית שנראתה מנוגדת לאינטואיציה, ולא בפגיעה מוסרית.",
+      "terms": [
+        "perverse",
+        "contemporaries",
+        "contend"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4033",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "ph7",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 2 that if the combined rebound from an efficiency improvement equals 60 percent of the expected savings, then -",
+      "options": [
+        "Jevons's paradox holds in its strict form",
+        "total energy use will still fall, though by less than expected",
+        "total energy use will rise",
+        "no indirect effects have occurred"
+      ],
+      "answer": 1,
+      "explanation": "לפי פסקה 2, הפרדוקס מתקיים במלואו רק כאשר \"the combined rebound exceeds the original savings\" (backfire). אפקט של 60 אחוז אינו עולה על החיסכון, ולכן 40 אחוז מהחיסכון נשמרים והצריכה עדיין יורדת. לכן (2) נכונה. אפשרות (1) מפתה כי קיים אפקט ריבאונד, אך הוא נמוך מ-100 אחוז ולכן אינו עומד בתנאי הצורה המחמירה.",
+      "terms": [
+        "rebound effect",
+        "backfire",
+        "exceed"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4034",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "ph7",
+      "qtype": "attitude",
+      "prompt": "In paragraph 4, the author's attitude toward the view that efficiency policies are pointless can best be described as -",
+      "options": [
+        "full agreement, based on Jevons's historical evidence",
+        "uncertainty, since the size of the rebound is unresolved",
+        "indifference, since the issue is mainly theoretical",
+        "rejection, combined with the view that efficiency alone may not be enough"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 4 הכותב קובע \"Efficiency is not futile, but neither is it self-sufficient\" – הוא דוחה את הטענה שיעילות חסרת טעם, אך מוסיף שיש לשלבה בכלים נוספים. לכן (4) נכונה. אפשרות (2) מפתה כי בפסקה 3 נאמר שגודל האפקט \"remains contested\", אך אי-הוודאות נוגעת לגודל האפקט ולא לשאלה אם היעילות מועילה.",
+      "terms": [
+        "futile",
+        "self-sufficient",
+        "complacency"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4035",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "ph7",
+      "qtype": "main-idea",
+      "prompt": "The main purpose of the passage is to -",
+      "options": [
+        "praise Jevons as the founder of modern environmental economics",
+        "explain an apparent paradox about energy efficiency and its implications for policy",
+        "prove that efficiency improvements always increase energy consumption",
+        "describe the use of the steam engine in nineteenth-century Britain"
+      ],
+      "answer": 1,
+      "explanation": "הקטע מציג את טענת ג'בונס (פסקה 1), מסביר את אפקט הריבאונד (פסקה 2), דן בגודלו (פסקה 3) ומסיק מסקנה מעשית למדיניות (\"The practical implication\", פסקה 4). לכן (2) נכונה. אפשרות (3) מפתה כי זו גרסת ה-backfire, אך בפסקה 3 נאמר שהאפקט הישיר בדרך כלל \"real but partial\", כלומר היעילות אינה מגדילה תמיד את הצריכה.",
+      "terms": [
+        "paradox",
+        "implication",
+        "instrument"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4036",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "ph8",
+      "qtype": "detail",
+      "prompt": "According to paragraph 1, the \"shifting baseline syndrome\" causes long-term losses to be -",
+      "options": [
+        "exaggerated by each new generation of scientists",
+        "recorded accurately but ignored by policymakers",
+        "reversed when stocks are measured more often",
+        "mistaken for a series of minor changes"
+      ],
+      "answer": 3,
+      "explanation": "בפסקה 1 נאמר שבעקבות התסמונת \"profound, long-term losses are perceived as a series of modest fluctuations\". לכן (4) נכונה. אפשרות (1) מפתה כי היא עוסקת בדורות של חוקרים, אך היא הפוכה לטקסט: כל דור מקבל מצב מדולדל כנקודת ייחוס, ולכן ממעיט בהיקף הירידה ולא מגזים בו.",
+      "terms": [
+        "baseline",
+        "benchmark",
+        "insidious"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4037",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "ph8",
+      "qtype": "vocabulary",
+      "prompt": "In paragraph 2, the word \"circumscribed\" is closest in meaning to -",
+      "options": [
+        "limited",
+        "described",
+        "corrected",
+        "exaggerated"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 2 נאמר שהניסיון הישיר \"is inherently confined to a single lifetime\", ולכן תחושת האפשרי של כל דור \"is circumscribed accordingly\" – מוגבלת באותה מידה. לכן (1) נכונה. אפשרות (2) מפתה בגלל הדמיון הצורני בין circumscribed ל-described, אך המשפט עוסק בגבולות התפיסה ולא בתיאור שלה.",
+      "terms": [
+        "circumscribe",
+        "cohort",
+        "amnesia"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4038",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "ph8",
+      "qtype": "purpose",
+      "prompt": "The study of trophy-fish photographs is mentioned in paragraph 3 in order to ____.",
+      "options": [
+        "show that recreational fishing is the main cause of declining fish stocks",
+        "argue that photographs are more reliable than ships' logs",
+        "illustrate how historical sources can reveal declines that living observers missed",
+        "explain why anglers prefer to fish near Key West"
+      ],
+      "answer": 2,
+      "explanation": "פסקה 3 פותחת בכך שתיקון ההטיה דורש \"evidence that predates living memory\", והמחקר מדגים זאת: התמונות חשפו ירידה \"largely invisible to anglers who compared their catches only with those of recent seasons\". לכן (3) נכונה. אפשרות (2) מפתה כי תמונות ויומני ספינות מופיעים יחד ברשימת המקורות, אך הכותב אינו משווה ביניהם מבחינת אמינות.",
+      "terms": [
+        "predate",
+        "angler",
+        "unconventional"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4039",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "ph8",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 4 that the author believes the choice of a baseline -",
+      "options": [
+        "should always be the earliest state for which records exist",
+        "depends partly on values and not only on scientific data",
+        "is impossible because ecosystems never stop changing",
+        "should be left to historians rather than ecologists"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 4 נאמר שבחירת נקודת ייחוס \"is thus not purely a technical matter; it involves a judgement about which past state... ought to serve as a target\" – כלומר היא כרוכה גם בשיפוט ערכי. לכן (2) נכונה. אפשרות (3) מפתה כי הפסקה מציינת שמערכות אקולוגיות \"intrinsically dynamic\", אך הכותב אינו טוען שהבחירה בלתי אפשרית; הוא קורא לבצע אותה \"explicitly\".",
+      "terms": [
+        "fragmentary",
+        "intrinsically",
+        "explicitly"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rh4040",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "ph8",
+      "qtype": "title",
+      "prompt": "Which of the following is the most suitable title for the passage?",
+      "options": [
+        "Daniel Pauly and the Crisis of Modern Fisheries",
+        "How Photographs Reveal the Past",
+        "The Unreliability of Historical Records",
+        "Forgetting What Nature Once Was"
+      ],
+      "answer": 3,
+      "explanation": "הקטע עוסק בתופעה שבה כל דור שוכח את מצבו הקודם של הטבע ומקבל מצב מדולדל כנורמלי (פסקאות 1-2), בדרכים לשחזר את העבר (פסקה 3) ובקשיים שבכך (פסקה 4). לכן (4) נכונה. אפשרות (1) מפתה כי פאולי פותח את הקטע, אך הקטע אינו עוסק בו עצמו או במשבר הדיג, אלא ברעיון \"shifting baseline syndrome\" שטבע ובהרחבתו מעבר לדיג.",
+      "terms": [
+        "reconstruction",
+        "restoration",
+        "unexamined"
+      ],
+      "source": "URI Learning original practice content"
+    }
+  ]
+}

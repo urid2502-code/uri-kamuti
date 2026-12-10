@@ -1,0 +1,276 @@
+# High-level academic words (researched), part D
+pilgrim|noun|4|עולה רגל; צליין|traveler, devotee|The medieval pilgrim often walked hundreds of miles to reach a sacred site.
+pilgrimage|noun|5|עלייה לרגל; מסע קודש|journey, trek|Historians describe the pilgrimage as both a religious duty and an important economic activity.
+pioneer|verb|4|לחלוץ; להיות הראשון לפתח|initiate, introduce, launch|Several small laboratories helped to pioneer techniques that later became standard in modern medicine.
+playwright|noun|4|מחזאי|dramatist, scriptwriter|The playwright revised the final scene after early audiences found the ending confusing.
+poetry|noun|4|שירה|verse, poems|Ancient poetry was often memorized and recited aloud long before it was written down.
+poet|noun|4|משורר|bard, versifier|The poet used simple everyday language to express surprisingly complex emotions about loss.
+portrait|noun|4|דיוקן; תיאור|likeness, depiction|The museum's oldest portrait shows a merchant holding a letter and a pair of scales.
+prehistoric|adjective|4|פרהיסטורי; קדום|primeval, ancient|Prehistoric cave paintings offer rare clues about how early humans viewed the animals around them.
+prodigy|noun|5|ילד פלא; עילוי|genius, wunderkind|A musical prodigy, she performed with a professional orchestra at the age of nine.
+prose|noun|5|פרוזה|writing, text|Unlike his poems, the author's prose is plain, direct and almost free of ornament.
+relic|noun|4|שריד; מזכרת מן העבר|remnant, artifact, vestige|The old law is a relic of an era when few citizens could read.
+renaissance|noun|4|תחייה; התעוררות מחודשת|revival, rebirth, resurgence|The city experienced a cultural renaissance after new galleries and theaters opened downtown.
+rhyme|noun|4|חריזה; חרוז|rhyming, jingle|Children remember lessons more easily when the key facts are set to rhyme.
+rhythm|noun|4|קצב; מקצב|beat, tempo, pattern|Researchers have found that a steady rhythm can help patients regain smooth walking movements.
+ruins|noun|4|חורבות; הריסות|remains, wreckage|Archaeologists studied the ruins of the ancient city to reconstruct its daily life.
+scholar|noun|4|חוקר; מלומד|academic, researcher, intellectual|The scholar spent a decade comparing early manuscripts of the same medieval text.
+scholarly|adjective|4|אקדמי; מחקרי; למדני|academic, learned, erudite|The book is scholarly, yet it remains accessible to readers without special training.
+scholarship|noun|4|מלגה; למדנות|grant, learning, erudition|She won a scholarship that covered her tuition and living costs for three years.
+scripture|noun|4|כתבי קודש|holy writ, sacred texts|Scholars of ancient languages often compare translations of scripture to trace changes in vocabulary.
+sculpture|noun|4|פסל; פיסול|statue, carving|The bronze sculpture was restored after centuries of exposure to rain and wind.
+seminar|noun|4|סמינר; סדנה|workshop, tutorial|In the graduate seminar, each student presents research and responds to critical questions.
+shrine|noun|5|מקדש; מקום קדוש|sanctuary, temple|Visitors left flowers and candles at the small roadside shrine near the old bridge.
+stanza|noun|5|בית בשיר|verse, strophe|Each stanza of the poem ends with the same haunting line about the sea.
+symphony|noun|4|סימפוניה|orchestral work, composition|The composer completed his final symphony only months before his death.
+syllabus|noun|5|סילבוס; תוכנית לימודים|curriculum, course outline|The syllabus lists the required readings, assignment deadlines and grading criteria for the course.
+tuition|noun|4|שכר לימוד; הוראה|fees, instruction|Rising tuition has led many students to work part-time while completing their degrees.
+tutor|noun|4|מורה פרטי; מדריך|instructor, teacher, coach|A private tutor helped him master the statistics required for his thesis.
+undergraduate|noun|4|סטודנט לתואר ראשון|student, college student|As an undergraduate, she assisted in a laboratory studying sleep and memory.
+veteran|noun|4|ותיק; חייל משוחרר|old hand, ex-serviceman|A veteran of thirty years in journalism, he trained many young reporters.
+verse|noun|4|שירה; בית בשיר|poetry, stanza|Many ancient histories were composed in verse so that they could be memorized.
+virtuoso|noun|5|וירטואוז; אמן מחונן|maestro, master|The violin virtuoso played the difficult passage with astonishing speed and precision.
+worship|verb|4|לסגוד; להתפלל; להעריץ|revere, venerate, adore|Ancient communities built temples where they would worship gods associated with rain and harvest.
+secular|adjective|4|חילוני|nonreligious, lay, worldly|The country's secular courts handle civil disputes regardless of the parties' beliefs.
+clergy|noun|5|כמורה; אנשי דת|clerics, priesthood|In medieval Europe, members of the clergy were often among the few literate people.
+creed|noun|5|אמונה; עיקרי אמונה|belief, doctrine, credo|The university welcomes students of every creed, nationality and social background.
+orthodox|adjective|5|אורתודוקסי; מקובל; שמרני|conventional, traditional, accepted|Her findings challenged the orthodox view that the disease was caused by a single gene.
+customs|noun|4|מנהגים; מכס|traditions, practices, border control|Anthropologists recorded the wedding customs of several villages before they changed with modernization.
+nomadic|adjective|5|נוודי|wandering, migratory|Nomadic herders moved their animals seasonally in search of fresh pasture and water.
+peasant|noun|4|איכר|farmer, rural laborer|A medieval peasant typically owed part of each harvest to the local landowner.
+affirm|verb|4|לאשר; לאשש; להצהיר|confirm, assert, declare|The latest experiments affirm earlier conclusions about the benefits of regular exercise.
+ascend|verb|5|לעלות; לטפס|climb, rise|Hikers must ascend slowly at high altitude to avoid dizziness and headaches.
+bestow|verb|5|להעניק|grant, confer, award|The academy will bestow its highest honor on the researcher next month.
+blur|verb|4|לטשטש|obscure, cloud, dim|Social media can blur the line between private life and public performance.
+bypass|verb|4|לעקוף|circumvent, avoid, skirt|Some apps try to bypass security settings in order to collect user data.
+cling|verb|4|להיאחז; לדבוק|hold on, stick, adhere|People often cling to familiar beliefs even when faced with strong contrary evidence.
+collide|verb|4|להתנגש|crash, clash|When two galaxies collide, their stars rarely hit one another directly.
+commemorate|verb|5|להנציח; לציין|honor, memorialize, mark|The city built a monument to commemorate the founders of its first university.
+commission|verb|4|להזמין (יצירה או מחקר); להטיל משימה|order, assign, contract|The ministry decided to commission an independent study of air quality in schools.
+confiscate|verb|5|להחרים; לתפוס|seize, impound|Border officials may confiscate goods that were not properly declared on arrival.
+convene|verb|5|לכנס; להתכנס|assemble, gather, summon|The committee will convene next week to review the proposed budget.
+curb|verb|5|לרסן; להגביל|restrain, limit, check|New regulations aim to curb pollution from older factories near the river.
+decipher|verb|5|לפענח|decode, interpret, decrypt|Linguists worked for decades to decipher the ancient script found on clay tablets.
+demolish|verb|4|להרוס; לנתץ; להפריך|destroy, raze, tear down|The city plans to demolish the unsafe building and replace it with a park.
+descend|verb|4|לרדת|go down, drop|As divers descend, the water pressure around them increases steadily.
+detach|verb|5|לנתק; להפריד|separate, disconnect, remove|Users can detach the keyboard and use the device as a tablet.
+dictate|verb|4|להכתיב; לקבוע|determine, prescribe, command|Local climate tends to dictate which crops farmers can grow successfully.
+discard|verb|4|להשליך; לפסול|throw away, reject, dispose of|Researchers decided to discard incomplete surveys before analyzing the results.
+dismantle|verb|5|לפרק|take apart, disassemble, break up|Engineers had to dismantle the old reactor piece by piece over several years.
+dispatch|verb|5|לשגר; לשלוח|send, deliver, transmit|The agency will dispatch medical teams to the flooded region tomorrow morning.
+dispose|verb|4|להיפטר (מ־); לסלק|discard, get rid of, throw out|Hospitals must dispose of used needles in special sealed containers.
+drain|verb|4|לנקז; לרוקן; להתיש|empty, exhaust, deplete|Farmers dug channels to drain excess water from the low fields.
+elicit|verb|5|לעורר; לחלץ (תגובה או מידע)|evoke, draw out, provoke|Interviewers use open questions to elicit detailed answers from participants.
+embark|verb|5|לצאת לדרך; לפתוח (במיזם)|set out, begin, launch|Before they embark on a long study, researchers usually run a small pilot.
+encompass|verb|5|לכלול; להקיף|include, cover, embrace|The new course will encompass both classical theory and recent empirical research.
+endow|verb|5|להעניק; לתרום קרן; לחונן|grant, bestow, fund|Wealthy donors often endow chairs that pay for a professor's salary permanently.
+engulf|verb|5|לבלוע; להציף; לעטוף|swallow, overwhelm, envelop|Rising seas could engulf low coastal villages within the next century.
+entice|verb|5|לפתות; למשוך|lure, tempt, attract|Stores use bright displays to entice shoppers into buying items they do not need.
+exempt|verb|5|לפטור|excuse, release, free|The law may exempt small businesses from some reporting requirements.
+flee|verb|4|לברוח; לנוס|escape, run away|Many animals flee the area long before a volcano actually erupts.
+forge|verb|5|לחשל; ליצור; לזייף|build, create, counterfeit|The two universities hope to forge a lasting partnership in climate research.
+forsake|verb|5|לנטוש; לזנוח|abandon, desert, renounce|Few artists are willing to forsake financial security for complete creative freedom.
+gauge|verb|5|לאמוד; להעריך; למדוד|measure, assess, estimate|Teachers use short quizzes to gauge how well students understand the material.
+hurl|verb|5|להטיל; להשליך בכוח|throw, fling, toss|Powerful storms can hurl heavy debris hundreds of meters through the air.
+impart|verb|5|להקנות; למסור|convey, pass on, transmit|Good mentors impart not only knowledge but also habits of careful thinking.
+incur|verb|5|לספוג (הפסד או הוצאה); לגרור|suffer, sustain, bring on|Companies that ignore safety rules may incur heavy fines and legal costs.
+disguise|verb|4|להסוות; להתחפש|mask, conceal, camouflage|Some insects disguise themselves as leaves to avoid hungry predators.
+instill|verb|5|להחדיר; להנחיל|implant, inculcate, impart|Parents try to instill a love of reading in their children from an early age.
+intercept|verb|5|ליירט; לעצור בדרך|block, catch, stop|Security systems can intercept suspicious messages before they reach their targets.
+interfere|verb|4|להפריע; להתערב|meddle, intervene, disrupt|Loud background noise can interfere with students' ability to concentrate on complex tasks.
+intrude|verb|5|לחדור; להתפרץ; להפריע|encroach, trespass, interrupt|Journalists should not intrude on the private grief of victims' families.
+invoke|verb|5|להסתמך על; להפעיל; להעלות|cite, call upon, appeal to|Lawyers often invoke earlier rulings to support their arguments in court.
+lure|verb|5|לפתות; למשוך|entice, tempt, attract|Cities offer tax breaks to lure technology companies away from rival regions.
+mingle|verb|5|להתערבב; להתרועע|mix, blend, socialize|At the conference, students had a chance to mingle with leading researchers.
+negate|verb|5|לבטל; לשלול; לסתור|cancel, nullify, contradict|Poor sleep can negate many of the benefits gained from regular exercise.
+oblige|verb|4|לחייב; לכפות|require, compel, force|New rules oblige companies to report their carbon emissions every year.
+pervade|verb|5|לחלחל; לפשות; למלא|permeate, fill, spread through|A sense of optimism seemed to pervade the city after the long recession ended.
+plunder|verb|5|לבזוז; לשדוד|loot, pillage, rob|Invading armies would often plunder temples and carry off their treasures.
+probe|verb|5|לחקור; לבדוק לעומק|investigate, examine, explore|The committee will probe the causes of the bridge's sudden collapse.
+propel|verb|5|להניע; לדחוף קדימה|drive, push, thrust|Powerful engines propel the rocket beyond the atmosphere within minutes.
+quench|verb|5|להרוות; לכבות|satisfy, slake, extinguish|Camels can go days without water and then quench their thirst very quickly.
+regard|verb|4|לראות (כ־); להחשיב|consider, view, deem|Many historians regard the printing press as a turning point in European culture.
+relinquish|verb|5|לוותר על; להעביר (שליטה)|surrender, give up, yield|The founder was reluctant to relinquish control of the company he had built.
+replenish|verb|5|לחדש מלאי; למלא מחדש|refill, restore, restock|Heavy winter rains help replenish underground water supplies after a dry summer.
+reverberate|verb|5|להדהד|echo, resound, resonate|The effects of the financial crisis continue to reverberate through the global economy.
+saturate|verb|5|להרוות; להציף|soak, flood, drench|Advertisers often saturate popular websites with banners, pop-ups and short videos.
+scatter|verb|4|לפזר; להתפזר|disperse, spread, strew|Birds help scatter seeds across wide areas, allowing plants to colonize new ground.
+shun|verb|5|להתרחק מ־; להחרים|avoid, ostracize, spurn|Some consumers shun products from companies with poor environmental records.
+sift|verb|5|לסנן; לנפות; למיין|sort, screen, filter|Investigators had to sift through thousands of documents to find the key evidence.
+sprawl|verb|5|להתפשט ללא תכנון; להשתרע|spread, extend, stretch|Without planning rules, suburbs tend to sprawl into surrounding farmland and forests.
+subdue|verb|5|להכניע; לרסן|suppress, overpower, quell|The empire used both force and diplomacy to subdue rebellious provinces.
+supplant|verb|5|לדחוק; לתפוס את מקומו של|replace, supersede, displace|Many experts expect electric vehicles to gradually supplant cars powered by gasoline.
+tamper|verb|5|לחבל; להתעסק שלא כדין|interfere, meddle, alter|Anyone who tries to tamper with the voting machines will face criminal charges.
+tarnish|verb|5|להכתים; לפגוע (במוניטין)|stain, sully, damage|A single scandal can tarnish a company's reputation for many years.
+unleash|verb|5|לשחרר; לחולל|release, unlock, let loose|The new technology could unleash a wave of innovation in renewable energy.
+unveil|verb|5|לחשוף; להציג לראשונה|reveal, present, disclose|The company will unveil its latest model at the international trade fair.
+usher|verb|5|להוביל; להכניס; לבשר (עידן)|guide, escort, introduce|The steam engine helped usher in a new era of industrial production.
+wield|verb|5|להפעיל (כוח או השפעה); להחזיק|exercise, exert, hold|Large technology firms wield enormous influence over how information is shared online.
+absent|adjective|4|נעדר; חסר|missing, lacking, away|Key safety features were absent from the early versions of the device.
+stagnant|adjective|5|עומד; קופא על שמריו|still, static, sluggish|Mosquitoes breed rapidly in stagnant water left in old tires and containers.
+antiquated|adjective|5|מיושן|outdated, obsolete, old-fashioned|The hospital still relies on antiquated computers that frequently crash.
+appealing|adjective|4|מושך; אטרקטיבי|attractive, inviting, tempting|Flexible hours make the job especially appealing to students and young parents.
+archaic|adjective|5|ארכאי; עתיק; מיושן|ancient, obsolete, outdated|The legal document was full of archaic terms that few modern readers understood.
+austere|adjective|5|מחמיר; צנוע; סגפני|severe, stern, plain|The monks lived an austere life with simple food and few possessions.
+bland|adjective|5|תפל; משעמם|tasteless, dull, insipid|Critics described the novel's characters as bland and its plot as predictable.
+blatant|adjective|5|בוטה; גלוי; בולט|obvious, flagrant, glaring|The report was criticized for a blatant error in its central calculation.
+brisk|adjective|4|נמרץ; מהיר; רענן|quick, lively, energetic|A brisk walk of thirty minutes a day can improve heart health.
+brittle|adjective|4|שביר; פריך|fragile, breakable, delicate|With age, bones can become brittle and more likely to break after a fall.
+chaotic|adjective|4|כאוטי; מבולגן|disorderly, confused, turbulent|The first days after the earthquake were chaotic, with roads blocked and phones silent.
+crisp|adjective|4|פריך; צלול; רענן|crunchy, clear, fresh|The photographs are remarkably crisp despite being taken more than a century ago.
+damp|adjective|4|לח; רטוב מעט|moist, humid, wet|Mold grows quickly on damp walls in poorly ventilated rooms.
+decrepit|adjective|5|רעוע; בלה; תשוש|dilapidated, run-down, frail|The decrepit factory had been abandoned for decades before developers bought the site.
+derelict|adjective|5|נטוש; מוזנח|abandoned, deserted, neglected|Volunteers transformed a derelict railway yard into a public garden.
+dilapidated|adjective|5|רעוע; מט ליפול|run-down, crumbling, decrepit|Many families still live in dilapidated housing without reliable heating or plumbing.
+dismal|adjective|5|עגום; קודר; גרוע|gloomy, dreary, poor|The team's dismal results led the board to replace its entire management.
+drab|adjective|5|אפור; משמים|dull, dreary, colorless|The architects used bright murals to transform the drab concrete courtyard.
+elastic|adjective|4|גמיש; אלסטי|flexible, stretchy, adaptable|Healthy arteries are elastic, expanding slightly with each beat of the heart.
+exquisite|adjective|5|מעודן; משובח; יפהפה|delicate, beautiful, superb|The museum displays exquisite jewelry crafted by ancient artisans.
+extraordinary|adjective|4|יוצא דופן; מדהים|remarkable, exceptional, unusual|The expedition uncovered an extraordinary collection of well-preserved fossils.
+flawless|adjective|4|ללא רבב; מושלם|perfect, impeccable, faultless|No experiment is flawless, so researchers must report possible sources of error.
+gaudy|adjective|5|צעקני; ראוותני|flashy, garish, showy|Critics dismissed the hotel's gaudy decorations as tasteless and excessive.
+glaring|adjective|5|בולט; צורם; מסנוור|obvious, blatant, conspicuous|The study contains a glaring flaw: it never included a control group.
+grim|adjective|4|קודר; עגום; חמור|bleak, gloomy, stern|The report paints a grim picture of the region's water supply.
+gruesome|adjective|5|מחריד; מזוויע|horrific, grisly, ghastly|Some historical accounts include gruesome details that modern editors choose to omit.
+hollow|adjective|4|חלול; ריק; חסר ערך|empty, vacant, insincere|The trunk of the ancient tree is hollow, yet it still produces leaves.
+humid|adjective|4|לח|muggy, damp, sticky|In humid climates, sweat evaporates slowly, making hot days feel even hotter.
+immaculate|adjective|5|נקי לחלוטין; ללא רבב|spotless, pristine, flawless|Laboratory equipment must be kept in immaculate condition to avoid contaminating samples.
+impeccable|adjective|5|ללא דופי; מושלם|flawless, perfect, faultless|The candidate's impeccable record made her the committee's obvious choice.
+inconspicuous|adjective|5|לא בולט; צנוע|unnoticeable, unobtrusive, discreet|The camera was small and inconspicuous, so the animals behaved naturally.
+jagged|adjective|5|משונן; מחוספס|serrated, rough, uneven|Climbers carefully avoided the jagged rocks along the narrow mountain ridge.
+lucid|adjective|5|צלול; בהיר; ברור|clear, coherent, articulate|The professor gave a lucid explanation of a theory most students had found baffling.
+luminous|adjective|5|זוהר; מאיר|glowing, radiant, bright|Some deep-sea fish have luminous organs that attract prey in the darkness.
+lush|adjective|5|שופע; עבות|abundant, luxuriant, verdant|Heavy rainfall supports the lush vegetation that covers the island's slopes.
+majestic|adjective|4|מלכותי; מרשים; נשגב|grand, magnificent, stately|The majestic cathedral took nearly two centuries to complete.
+mellow|adjective|5|רך; נעים; מתון|soft, smooth, gentle|The musician's mellow tone made the slow piece especially moving.
+moist|adjective|4|לח|damp, humid, wet|Seeds germinate best when the soil is kept moist but not waterlogged.
+murky|adjective|5|עכור; עמום; מפוקפק|cloudy, muddy, obscure|Divers struggled to see anything in the murky water of the harbor.
+opaque|adjective|5|אטום; לא שקוף; סתום|nontransparent, cloudy, unclear|Critics argue that the agency's decision-making process remains opaque to the public.
+ornate|adjective|5|מקושט; מעוטר|elaborate, decorated, fancy|The palace's ornate ceilings are covered with gold leaf and painted scenes.
+outdated|adjective|4|מיושן; לא עדכני|obsolete, old-fashioned, antiquated|Many textbooks still contain outdated information about the human brain.
+pallid|adjective|5|חיוור; חסר חיות|pale, wan, dull|After weeks indoors, the patient looked pallid and completely exhausted.
+pliable|adjective|5|גמיש; כפיף; נוח להשפעה|flexible, bendable, malleable|Warm clay is pliable, allowing potters to shape it easily by hand.
+pristine|adjective|5|בתולי; טהור; במצב מושלם|untouched, unspoiled, immaculate|Few pristine forests remain in regions where logging has continued for centuries.
+rugged|adjective|5|טרשי; מחוספס; עמיד|rough, rocky, sturdy|The rugged terrain made it difficult to build roads into the mountain villages.
+rustic|adjective|5|כפרי; פשוט|rural, country, simple|The guesthouse offers rustic charm, with wooden furniture and a stone fireplace.
+shabby|adjective|4|מרופט; עלוב; מוזנח|worn, run-down, tatty|Despite its shabby appearance, the old library holds a priceless manuscript collection.
+sleek|adjective|5|מלוטש; חלק ומבריק; אלגנטי|smooth, streamlined, glossy|The new train has a sleek design that reduces air resistance at high speeds.
+spotless|adjective|4|נקי לחלוטין; ללא רבב|immaculate, clean, flawless|Operating rooms must remain spotless to reduce the risk of infection.
+stale|adjective|4|לא טרי; מעופש; נדוש|old, musty, hackneyed|Without fresh ideas, the debate quickly became stale and repetitive.
+stark|adjective|5|חד; בולט; עגום|sharp, harsh, bleak|The data reveal a stark contrast between urban and rural access to healthcare.
+stout|adjective|5|חסון; עבה; נחוש|sturdy, thick, robust|The bridge was supported by stout wooden beams that survived several floods.
+sumptuous|adjective|5|מפואר; שופע|lavish, luxurious, opulent|The king hosted a sumptuous banquet for visiting ambassadors and nobles.
+supple|adjective|5|גמיש; רך|flexible, pliant, lithe|Regular stretching keeps muscles supple and may reduce the risk of injury.
+tangible|adjective|4|מוחשי; ממשי|concrete, real, palpable|The program produced tangible benefits, including higher test scores and better attendance.
+tattered|adjective|5|קרוע; בלוי|ragged, torn, worn|Historians carefully unrolled the tattered map, which dated back to the sixteenth century.
+tepid|adjective|5|פושר; חסר התלהבות|lukewarm, unenthusiastic, halfhearted|The proposal received only tepid support from members of the committee.
+translucent|adjective|5|שקוף למחצה; מעביר אור|semitransparent, clear, sheer|The jellyfish's translucent body makes it almost invisible in open water.
+unexpected|adjective|4|בלתי צפוי; מפתיע|unforeseen, surprising, sudden|The experiment produced an unexpected result that forced the team to rethink its model.
+vacant|adjective|4|פנוי; ריק; חלול|empty, unoccupied, blank|Several vacant lots in the city center have been converted into community gardens.
+vibrant|adjective|4|תוסס; חי; עז|lively, dynamic, vivid|The neighborhood has a vibrant cultural scene with galleries, cafés and street festivals.
+worn|adjective|4|בלוי; שחוק; מותש|frayed, shabby, exhausted|The old stone steps were worn smooth by centuries of visitors' feet.
+additionally|adverb|4|בנוסף; כמו כן|also, furthermore, moreover|Additionally, the survey asked participants how many hours they slept each night.
+admittedly|adverb|5|יש להודות; אמנם|granted, to be fair, certainly|The sample was admittedly small, but the results were remarkably consistent.
+alternatively|adverb|4|לחלופין|instead, otherwise, or|Students may submit a written paper; alternatively, they can give an oral presentation.
+amid|preposition|5|בתוך; בעיצומו של; על רקע|amidst, among, during|The company reported strong profits amid growing concerns about the wider economy.
+amidst|preposition|5|בתוך; בין; על רקע|amid, among, in the middle of|Amidst the chaos of the evacuation, volunteers kept careful records of every family.
+beneath|preposition|4|מתחת ל־; למטה מ־|below, under, underneath|Scientists discovered a vast lake hidden beneath the Antarctic ice sheet.
+beyond|preposition|4|מעבר ל־; מחוץ ל־|past, outside, above|The causes of the decline lie beyond the control of any single government.
+concerning|preposition|4|בנוגע ל־; לגבי|regarding, about, with respect to|The committee raised several questions concerning the safety of the new drug.
+dramatically|adverb|4|באופן דרמטי; באופן חד|sharply, significantly, considerably|Life expectancy rose dramatically during the twentieth century in most countries.
+drastically|adverb|4|באופן קיצוני; באופן חריף|severely, radically, sharply|Funding for the program was drastically reduced after the election.
+evidently|adverb|4|כנראה; ככל הנראה; באופן ברור|apparently, clearly, obviously|The author had evidently read widely, as the book cites hundreds of sources.
+fiercely|adverb|4|בעוצמה; בלהט; בעזות|intensely, strongly, ferociously|The two companies compete fiercely for the same small group of customers.
+fundamentally|adverb|4|ביסודו; באופן מהותי|basically, essentially, radically|The internet has fundamentally changed the way scientists share their results.
+inherently|adverb|5|מטבעו; באופן מובנה|intrinsically, by nature, essentially|No technology is inherently good or bad; its effects depend on how it is used.
+intrinsically|adverb|5|באופן מהותי; מעצם טבעו|inherently, essentially, fundamentally|Some students find mathematics intrinsically rewarding, regardless of grades or praise.
+markedly|adverb|5|באופן ניכר; באופן בולט|noticeably, significantly, distinctly|Crime rates fell markedly after the city improved its street lighting.
+mercilessly|adverb|5|ללא רחמים|ruthlessly, cruelly, relentlessly|Critics mercilessly attacked the film for its weak script and wooden acting.
+overwhelmingly|adverb|4|באופן מכריע; ברובו המכריע|largely, predominantly, massively|Respondents were overwhelmingly in favor of extending library opening hours.
+per|preposition|4|לכל; ל־; לפי|for each, a, according to|The average household uses about three hundred liters of water per day.
+profoundly|adverb|4|באופן עמוק; באופן משמעותי|deeply, greatly, intensely|The discovery of antibiotics profoundly altered the course of modern medicine.
+provided|conjunction|4|בתנאי ש־; ובלבד ש־|if, on condition that, as long as|Patients usually recover fully, provided they receive treatment within a few hours.
+regardless|adverb|4|בלי קשר; בכל זאת|anyway, nevertheless, irrespective|The weather was terrible, but the researchers continued their fieldwork regardless.
+regarding|preposition|4|בנוגע ל־; בעניין|concerning, about, with regard to|The university issued new guidelines regarding the use of artificial intelligence in assignments.
+remarkably|adverb|4|באופן מפתיע; באופן יוצא דופן|surprisingly, strikingly, unusually|The ancient manuscript was remarkably well preserved despite centuries in a damp cellar.
+significantly|adverb|4|באופן משמעותי; במידה ניכרת|considerably, substantially, markedly|Regular tutoring significantly improved the reading skills of struggling pupils.
+strikingly|adverb|5|באופן בולט; באופן מרשים|remarkably, notably, conspicuously|The two theories are strikingly similar, though they were developed independently.
+throughout|preposition|4|לאורך כל; בכל רחבי|during, all through, across|Temperatures were recorded hourly throughout the entire twelve-month study period.
+unanimously|adverb|5|פה אחד|unitedly, with one voice, by consensus|The board voted unanimously to approve the new research center.
+undeniably|adverb|4|ללא ספק; באופן שאין להכחישו|unquestionably, certainly, indisputably|The project was expensive, but its benefits were undeniably significant.
+versus|preposition|4|לעומת; נגד|against, compared with, as opposed to|The study compared outcomes for patients treated at home versus those treated in hospitals.
+via|preposition|4|דרך; באמצעות|through, by way of, by means of|Participants completed the questionnaire via a secure online platform.
+vigorously|adverb|5|במרץ; בתוקף; בעוצמה|energetically, strongly, forcefully|The author vigorously defended her methods against criticism from rival researchers.
+abruptly|adverb|4|בפתאומיות; באופן חד|suddenly, unexpectedly, sharply|The meeting ended abruptly when the fire alarm went off.
+relentlessly|adverb|5|ללא הרף; בעקשנות|persistently, tirelessly, unremittingly|The journalist pursued the story relentlessly until the hidden documents were finally released.
+simultaneously|adverb|4|בו זמנית; בעת ובעונה אחת|concurrently, at once, together|The device can measure temperature and humidity simultaneously in several rooms.
+adhere to|phrase|4|לדבוק ב־; לציית ל־|follow, comply with, stick to|All participants must adhere to strict ethical guidelines throughout the study.
+allow for|phrase|4|לקחת בחשבון; לאפשר|take into account, consider, permit|Planners must allow for delays caused by bad weather during construction.
+amount to|phrase|4|להסתכם ב־; להיות שקול ל־|total, add up to, constitute|Such small daily savings can amount to a considerable sum over a decade.
+back down|phrase|4|לסגת מעמדה; להתקפל|retreat, give in, yield|Despite strong public pressure, the minister refused to back down on the reform.
+back out|phrase|4|לחזור בו; לסגת מהתחייבות|withdraw, pull out, renege|Two sponsors decided to back out of the project shortly before it launched.
+bear in mind|phrase|4|לזכור; לקחת בחשבון|remember, consider, keep in mind|Readers should bear in mind that the survey included only urban residents.
+build up|phrase|4|לבנות בהדרגה; להצטבר|accumulate, develop, increase|Athletes need several months to build up the endurance required for a marathon.
+call for|phrase|4|לדרוש; לקרוא ל־; להצריך|demand, require, urge|Many scientists call for stricter limits on the use of certain pesticides.
+cast doubt on|phrase|5|להטיל ספק ב־|question, undermine, challenge|New evidence may cast doubt on the widely accepted theory of the city's origins.
+come about|phrase|4|לקרות; להתרחש|happen, occur, arise|Historians still debate how such a sudden collapse could come about so quickly.
+come to terms with|phrase|5|להשלים עם|accept, reconcile oneself to, adjust to|Communities often need years to come to terms with the loss of a major industry.
+draw on|phrase|5|להסתמך על; לשאוב מ־|use, rely on, utilize|The novelist was able to draw on her own childhood experiences in rural Ireland.
+draw up|phrase|5|לנסח; לערוך (מסמך)|draft, prepare, formulate|Lawyers will draw up a contract outlining the responsibilities of each partner.
+dwell on|phrase|5|להתעכב על; לשקוע במחשבות על|brood over, linger over, ruminate on|Therapists encourage patients not to dwell on past mistakes they cannot change.
+end up|phrase|4|להגיע בסופו של דבר; להיגמר ב־|finish, wind up, land|Much of the plastic we discard will end up in the oceans.
+fall behind|phrase|4|לפגר; להישאר מאחור|lag, trail, slip behind|Students who miss several classes can quickly fall behind in advanced mathematics.
+fall through|phrase|5|להיכשל; לא לצאת לפועל|fail, collapse, founder|The merger may fall through if regulators raise serious objections.
+fend off|phrase|5|להדוף; לעמוד בפני|repel, ward off, resist|The immune system works constantly to fend off bacteria and viruses.
+get across|phrase|4|להעביר מסר; להבהיר|convey, communicate, put across|Good diagrams help teachers get across complex ideas in a short time.
+get by|phrase|4|להסתדר; להתקיים בדוחק|manage, cope, survive|Many students struggle to get by on small part-time salaries.
+give way to|phrase|5|לפנות מקום ל־; להתחלף ב־|yield to, be replaced by, make way for|In spring, the cold winds give way to warm, humid air from the south.
+hand down|phrase|5|להוריש; להנחיל; לפסוק|pass on, bequeath, transmit|Many cultures hand down traditional stories orally from one generation to the next.
+hold up|phrase|4|לעמוד במבחן; לעכב|withstand scrutiny, delay, endure|The theory did not hold up when other laboratories tried to repeat the experiment.
+keep pace with|phrase|5|לעמוד בקצב של|keep up with, match, keep abreast of|Schools are struggling to keep pace with rapid changes in technology.
+lead to|phrase|4|להוביל ל־; לגרום ל־|cause, result in, produce|Chronic stress can lead to serious problems with sleep and digestion.
+make do with|phrase|5|להסתפק ב־; להסתדר עם|manage with, get by with, settle for|During the war, families had to make do with very limited food supplies.
+narrow down|phrase|5|לצמצם; למקד|reduce, limit, focus|Genetic testing helped doctors narrow down the possible causes of the illness.
+opt for|phrase|5|לבחור ב־|choose, select, prefer|Many commuters opt for public transport when fuel prices rise sharply.
+pass on|phrase|4|להעביר הלאה; למסור|transmit, convey, hand down|Parents can pass on certain genetic conditions without showing any symptoms themselves.
+pull off|phrase|5|להצליח במשימה קשה; לבצע|achieve, accomplish, manage|Few expected the small team to pull off such an ambitious engineering project.
+set about|phrase|5|לגשת ל־; להתחיל ב־|begin, start, undertake|After the flood, residents set about repairing their damaged homes and shops.
+set back|phrase|4|לעכב; להחזיר לאחור|delay, hinder, impede|A shortage of funding could set back the vaccine program by several years.
+settle for|phrase|4|להסתפק ב־; להשלים עם|accept, make do with, content oneself with|The negotiators had to settle for a partial agreement rather than a full treaty.
+show up|phrase|4|להופיע; להגיע; להתגלות|appear, arrive, emerge|Early signs of the disease often show up in routine blood tests.
+sort out|phrase|4|לסדר; לפתור; למיין|resolve, organize, settle|The two departments met to sort out the confusion over the shared budget.
+stand out|phrase|4|לבלוט; להצטיין|be prominent, excel, be conspicuous|Bright colors help certain flowers stand out against the green background of leaves.
+step down|phrase|5|להתפטר; לפרוש מתפקיד|resign, quit, retire|The director agreed to step down after the financial irregularities became public.
+stick to|phrase|4|לדבוק ב־; להיצמד ל־|adhere to, keep to, follow|Researchers must stick to the original plan to avoid biased results.
+take on|phrase|4|לקבל על עצמו; לגייס; לקבל צורה|undertake, assume, accept|Few junior staff members were willing to take on such a demanding project.
+take advantage of|phrase|4|לנצל; להפיק תועלת מ־|exploit, make use of, capitalize on|Students should take advantage of the free tutoring offered by the library.
+tell apart|phrase|5|להבחין בין; להבדיל בין|distinguish, differentiate, discriminate|Experts use DNA analysis when they cannot tell apart closely related species by sight.
+track down|phrase|5|לאתר; להתחקות אחר|locate, trace, find|Health officials worked quickly to track down everyone who had contact with the patient.
+weigh up|phrase|5|לשקול; להעריך|consider, assess, evaluate|Policymakers must weigh up the economic costs and environmental benefits of the new law.
+wipe out|phrase|5|למחוק; להשמיד; לחסל|destroy, eradicate, annihilate|A single disease could wipe out an entire population of genetically identical crops.
+at stake|phrase|5|על כף המאזניים; בסכנה|at risk, in jeopardy, on the line|With millions of jobs at stake, the negotiations attracted intense public attention.
+at odds with|phrase|5|בסתירה ל־; במחלוקת עם|in conflict with, inconsistent with, contrary to|The new findings are at odds with earlier studies on the same topic.
+by virtue of|phrase|5|מכוח; בזכות|because of, owing to, on account of|By virtue of its location, the port became a major center of trade.
+in the face of|phrase|5|לנוכח; אל מול|despite, confronted with, notwithstanding|The community showed great resilience in the face of repeated natural disasters.
+to a large extent|phrase|4|במידה רבה|largely, mostly, substantially|Success in the course depends to a large extent on regular practice.
+on the grounds that|phrase|5|בטענה ש־; מן הטעם ש־|because, since, on the basis that|The proposal was rejected on the grounds that it was far too expensive.
+all in all|phrase|4|בסך הכול; לסיכום|overall, on the whole, in sum|All in all, the pilot program was a success despite a few technical problems.
+sooner or later|phrase|4|במוקדם או במאוחר|eventually, in time, ultimately|Sooner or later, most growing cities face serious shortages of affordable housing.
+once and for all|phrase|5|אחת ולתמיד|finally, permanently, definitively|The new evidence may settle the long-running debate once and for all.
+for the time being|phrase|4|לעת עתה; בינתיים|for now, temporarily, at present|For the time being, the museum will remain closed for renovations.
+in the meantime|phrase|4|בינתיים; בינו לבין|meanwhile, for now, in the interim|The final report is due in June; in the meantime, researchers continue collecting data.
+at the expense of|phrase|5|על חשבון|to the detriment of, at the cost of|Rapid growth often comes at the expense of the natural environment.
+in favor of|phrase|4|בעד; לטובת|supporting, for, in support of|Most residents voted in favor of building a new public library.
+in response to|phrase|4|בתגובה ל־|reacting to, in reply to, as a result of|In response to public complaints, the city extended bus service to late hours.
+in the wake of|phrase|5|בעקבות; בעקבותיו של|following, after, as a result of|In the wake of the crisis, banks introduced stricter lending rules.
+on the verge of|phrase|5|על סף|on the brink of, close to, about to|Several local languages are on the verge of disappearing completely.
+lose sight of|phrase|5|לשכוח את; להתעלם מ־|forget, overlook, neglect|In pursuing profits, firms must not lose sight of their responsibility to customers.
+turn a blind eye to|phrase|5|להעלים עין מ־|ignore, overlook, disregard|Regulators were accused of choosing to turn a blind eye to obvious safety violations.
+a double-edged sword|phrase|5|חרב פיפיות|mixed blessing, two-sided issue|For many teenagers, social media is a double-edged sword, connecting yet isolating them.
+a blessing in disguise|phrase|5|ברכה במסווה; רעה שהתבררה כטובה|hidden benefit, silver lining|Losing the contract proved a blessing in disguise, forcing the firm to innovate.
+the tip of the iceberg|phrase|5|קצה הקרחון|small part, visible portion|The reported cases are probably only the tip of the iceberg, experts warn.
+from scratch|phrase|4|מאפס; מההתחלה|from the beginning, anew, afresh|After the fire destroyed their data, the team had to start from scratch.
+on the brink of|phrase|5|על סף|on the verge of, close to, near|Scientists believe they are on the brink of a major breakthrough in battery technology.
+in a nutshell|phrase|5|בקצרה; בתמצית|briefly, in short, in summary|In a nutshell, the study shows that sleep strongly affects long-term memory.
+in retrospect|phrase|5|בדיעבד; במבט לאחור|looking back, with hindsight, retrospectively|In retrospect, the early warning signs of the crisis seem remarkably obvious.
+as a matter of fact|phrase|4|למעשה; בעצם|actually, in fact, indeed|As a matter of fact, the plan had been proposed years earlier but was ignored.

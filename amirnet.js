@@ -60,6 +60,17 @@
   var cardQueue = [];
   var forcedCardId = '';
   var cardRevealed = false;
+  // words answered "don't know" come back after a few cards in the same round
+  var cardAgain = [];
+  function cardTick() {
+    cardAgain.forEach(function (x) { x.wait--; });
+    var back = cardAgain.filter(function (x) { return x.wait <= 0; })[0];
+    if (back) {
+      cardAgain = cardAgain.filter(function (x) { return x !== back; });
+      cardSkip = cardSkip.filter(function (id) { return id !== back.id; });
+      forcedCardId = back.id;
+    }
+  }
   var dictionaryIndex = Math.max(0, wiktionaryEntries.findIndex(function (entry) {
     return entry.term === state.dictionaryCardTerm;
   }));
@@ -479,20 +490,21 @@
   // right answer -> the correct word counts as known; wrong answer -> the correct word and the one picked
   // count as mistakes, the other options are scheduled for practice, and the picked word comes back later.
   function rateOptionWords(q, correct, picked) {
-    if (!q || !q.options || isTyped(q) || q.type === 'listening') return;
+    var learned = [];
+    if (!q || !q.options || isTyped(q) || q.type === 'listening') return learned;
     var seen = {};
     var rate = function (text, rating) {
       var w = lookupWord(text);
       if (!w || seen[w.id] || (q.wordId && w.id === q.wordId)) return null;
       seen[w.id] = true;
-      rateWord(w.id, rating, true);
+      if (rateWord(w.id, rating, true)) learned.push(w.word);
       return w;
     };
     if (!shortOptions(q) || !/[A-Za-z]/.test(q.options[q.answer])) {
       if (!correct) (q.terms || []).forEach(function (t) { rate(t, 'seen-wrong'); });
-      return;
+      return learned;
     }
-    if (correct) { rate(q.options[q.answer], 'known'); return; }
+    if (correct) { rate(q.options[q.answer], 'known'); return learned; }
     rate(q.options[q.answer], 'difficult');
     var pw = picked !== null && picked !== undefined ? rate(q.options[picked], 'difficult') : null;
     q.options.forEach(function (o) { rate(o, 'seen-wrong'); });
@@ -501,6 +513,10 @@
       state.followUps = (state.followUps || []).filter(function (f) { return f.term !== term; });
       state.followUps.push({from:q.id, due:state.history.length + 6, tries:0, term:term});
     }
+    return learned;
+  }
+  function learnedNote(list) {
+    return list && list.length ? '<p class="afb-known">✓ נוספו למילים שאתה יודע: <bdi dir="ltr">' + esc(list.join(', ')) + '</bdi></p>' : '';
   }
 
   function hasWord(text, term) {
@@ -1572,19 +1588,25 @@
     if (word.synonyms.length) extra.push('מילים נרדפות: <bdi dir="ltr">' + esc(word.synonyms.join(', ')) + '</bdi>');
     if (word.antonyms && word.antonyms.length) extra.push('הפכים: <bdi dir="ltr">' + esc(word.antonyms.join(', ')) + '</bdi>');
     if (word.wordFamily && word.wordFamily.length) extra.push('משפחת מילים: <bdi dir="ltr">' + esc(word.wordFamily.join(', ')) + '</bdi>');
-    var details = cardRevealed ?
+    var status = wordStatus(word);
+    var top = '<div class="fc-top"><span class="tag">' + esc(wordLevelTag(word)) + '</span>' +
+      (status === 'mastered' || status === 'weak' ? termBadge(word.word) : '') +
+      '<button class="fc-star' + (progress.favorite ? ' on' : '') + '" type="button" data-action="favorite-word" data-word="' + esc(word.id) + '" aria-pressed="' + !!progress.favorite + '" aria-label="' + (progress.favorite ? 'הסרה מהמועדפים' : 'הוספה למועדפים') + '">' + (progress.favorite ? '★' : '☆') + '</button></div>';
+    var head = '<div class="fc-word"><h3 class="flash-word">' + esc(word.word) + '</h3>' +
+      '<button class="fc-speak" type="button" data-action="speak-word" data-word="' + esc(word.id) + '" aria-label="השמעת הגייה">🔊</button></div>' +
+      (word.pronunciation ? '<p class="muted">' + esc(word.pronunciation) + '</p>' : '');
+    if (!cardRevealed) {
+      return '<article class="flashcard" data-word-card="' + esc(word.id) + '">' + top + head +
+        '<div class="fc-actions"><button class="fc-yes" type="button" data-action="card-know" data-word="' + esc(word.id) + '">✓ יודע</button>' +
+        '<button class="fc-no" type="button" data-action="card-dunno" data-word="' + esc(word.id) + '">✗ לא יודע</button></div></article>';
+    }
+    // after "don't know": the meaning, then on to the next word (this one comes back in a few cards)
+    return '<article class="flashcard revealed" data-word-card="' + esc(word.id) + '">' + top + head +
       '<p class="flash-translation">' + esc(word.translation) + '</p><p class="flash-example" dir="ltr" lang="en">' + esc(word.exampleSentence) + '</p>' +
       (word.exampleTranslation ? '<p class="muted">' + esc(word.exampleTranslation) + '</p>' : '') +
-      (extra.length ? '<p class="muted small">' + extra.join(' · ') + '</p>' : '') : '<p class="muted">חשבו על המשמעות ואז חשפו את התשובה.</p>';
-    return '<article class="flashcard" data-word-card="' + esc(word.id) + '"><span class="tag">' + esc(wordLevelTag(word)) + '</span>' +
-      '<h3 class="flash-word">' + esc(word.word) + '</h3>' + (word.pronunciation ? '<p class="muted">' + esc(word.pronunciation) + '</p>' : '') + details +
-      '<div class="flash-controls">' + (cardRevealed ? '' : '<button type="button" data-action="reveal-card">חשיפת התרגום</button>') +
-      '<button type="button" data-action="speak-word" data-word="' + esc(word.id) + '">השמעת הגייה</button>' +
-      '<button type="button" data-action="favorite-word" data-word="' + esc(word.id) + '">' + (progress.favorite ? 'הסרה ממועדפים' : 'שמירה במועדפים') + '</button>' +
-      '<button class="known" type="button" data-action="rate-word" data-rating="known" data-word="' + esc(word.id) + '">ידעתי</button>' +
-      '<button class="difficult" type="button" data-action="rate-word" data-rating="difficult" data-word="' + esc(word.id) + '">קשה לי</button>' +
-      '<button type="button" data-action="next-card">למילה הבאה</button></div>' +
-      '<p class="muted small">חזרה הבאה: ' + (progress.dueAt ? formatDate(progress.dueAt) : 'לא תוזמנה עדיין') + '</p></article>';
+      (extra.length ? '<p class="muted small">' + extra.join(' · ') + '</p>' : '') +
+      '<p class="fc-note">נחזור למילה הזו עוד כמה כרטיסים.</p>' +
+      '<div class="fc-actions"><button class="fc-next" type="button" data-action="next-card">למילה הבאה ←</button></div></article>';
   }
 
   function rateWord(wordId, rating, fromQuiz) {
@@ -1600,6 +1622,8 @@
       progress.right = (progress.right || 0) + (rating === 'known' ? 1 : 0);
       progress.wrong = (progress.wrong || 0) + (rating === 'known' ? 0 : 1);
     }
+    var easy = rating === 'easy';
+    if (easy) rating = 'known';
     if (rating === 'known') {
       progress.reps = (progress.reps || 0) + 1;
       progress.interval = progress.reps === 1 ? 1 : progress.reps === 2 ? 3 : Math.max(1,Math.ceil((progress.interval || 1) * (progress.ease || 2.5)));
@@ -1611,6 +1635,7 @@
       progress.ease = Math.max(1.3,(progress.ease || 2.5) - .2);
       progress.status = 'learning';
     }
+    if (easy) { progress.interval = Math.max(progress.interval || 0, 14); progress.status = 'mastered'; }
     var due = dateOffset(progress.interval);
     progress.dueAt = due.getTime();
     var last3 = (progress.recent || []).slice(-3);
@@ -1629,6 +1654,7 @@
     state.wordProgress[wordId] = progress;
     touchActivity();
     saveState();
+    return old.status !== 'mastered' && progress.status === 'mastered';
   }
 
   function toggleFavorite(wordId) {
@@ -1962,7 +1988,7 @@
       var caseNote = activePractice.typedResult === 'case' ? 'המילה נכונה, אבל האותיות הגדולות לא: בבחינה תשובה כזו לא מתקבלת. ' : '';
       feedback = (caseNote ? '<p class="feedback incorrect">' + caseNote + '</p>' : '') +
         answerFeedback(q, activePractice.correct, isTyped(q) ? null : activePractice.selected,
-          !activePractice.correct && practiceType !== 'listening' ? '<p class="afb-next">🔁 נחזור לזה בעוד כמה שאלות, בשאלה אחרת.</p>' : '') +
+          learnedNote(activePractice.learned) + (!activePractice.correct && practiceType !== 'listening' ? '<p class="afb-next">🔁 נחזור לזה בעוד כמה שאלות, בשאלה אחרת.</p>' : '')) +
         (activePractice.levelChange ? '<p class="level-change ' + activePractice.levelChange + '">' + (activePractice.levelChange === 'up' ?
           '▲ עליתם רמה ב' + esc(skillLabel(q.skill)) + ': מעכשיו השאלות ברמה ' + activePractice.levelAfter + ' מתוך 5.' :
           '▼ הרמה ב' + esc(skillLabel(q.skill)) + ' ירדה ל־' + activePractice.levelAfter + ' מתוך 5, כדי לחזק את היסודות.') + '</p>' : '');
@@ -2121,9 +2147,9 @@
     activePractice.levelAfter = levelAfter;
     if (activePractice.followUp) settleFollowUp(activePractice.followUp, correct);
     if (!correct && practiceType !== 'listening') addFollowUp(q);
-    rateOptionWords(q, correct, activePractice.selected);
+    activePractice.learned = rateOptionWords(q, correct, activePractice.selected);
     saveState();
-    if (q.wordId) rateWord(q.wordId,correct ? 'known' : 'difficult',true);
+    if (q.wordId && rateWord(q.wordId,correct ? 'known' : 'difficult',true)) { var lw = wordById(q.wordId); if (lw) activePractice.learned.push(lw.word); }
     if (q.wordId && vocabMode === 'daily' && state.dailyChallenge) {
       if (state.dailyChallenge.answered.indexOf(q.wordId) === -1) state.dailyChallenge.answered.push(q.wordId);
       saveState();
@@ -3142,8 +3168,8 @@
     s.level = after > before ? 'up' : after < before ? 'down' : '';
     if (s.followUp) settleFollowUp(s.followUp, correct);
     if (!correct) addFollowUp(q);
-    rateOptionWords(q, correct, s.picked);
-    if (q.wordId) rateWord(q.wordId, correct ? 'known' : 'difficult', true);
+    s.learned = rateOptionWords(q, correct, s.picked);
+    if (q.wordId && rateWord(q.wordId, correct ? 'known' : 'difficult', true)) { var sw2 = wordById(q.wordId); if (sw2) s.learned.push(sw2.word); }
     saveState();
     session.stats.answered++; if (correct) session.stats.correct++;
     renderSession();
@@ -3198,7 +3224,7 @@
         var cls = !s.checked ? (s.picked === k ? ' is-picked' : '') : k === qq.answer ? ' is-correct' : k === s.picked ? ' is-wrong' : ' is-dim';
         return '<li><button class="ss-opt' + cls + '" type="button" dir="' + optDir(o) + '" data-ss-opt="' + k + '"' + (s.checked ? ' disabled' : '') + '><span class="ss-letter">' + (k + 1) + '</span><span dir="auto">' + esc(o) + '</span></button></li>';
       }).join('');
-      var fb2 = s.checked ? answerFeedback(qq, s.picked === qq.answer, s.picked, (s.picked !== qq.answer ? '<p class="afb-next">🔁 נחזור לזה בעוד כמה שאלות, בשאלה אחרת.</p>' : '') +
+      var fb2 = s.checked ? answerFeedback(qq, s.picked === qq.answer, s.picked, learnedNote(s.learned) + (s.picked !== qq.answer ? '<p class="afb-next">🔁 נחזור לזה בעוד כמה שאלות, בשאלה אחרת.</p>' : '') +
         (s.level === 'up' ? '<p class="level-change up">▲ עלית לרמה ' + targetDifficulty(qq.skill) + ' ב' + esc(skillLabel(qq.skill)) + '.</p>' : s.level === 'down' ? '<p class="level-change down">▼ הרמה ירדה ל־' + targetDifficulty(qq.skill) + ', כדי לחזק את הבסיס.</p>' : '') +
         '<button class="button primary" type="button" data-action="ss-q-next">' + (have >= t.n ? 'סיום השלב ←' : 'לשאלה הבאה ←') + '</button>') : '';
       return head + (s.followUp ? '<p class="ss-review">🔁 חוזרת מטעות קודמת' + (s.followUp.term ? ': <bdi dir="ltr">' + esc(s.followUp.term) + '</bdi>' : '') + ', הפעם בשאלה אחרת.</p>' : '') + (s.review ? '<p class="ss-review">' + (s.repeat ? 'כבר פתרת את כל השאלות בסוג הזה, אז זו חזרה על השאלה שפתרת הכי מזמן.' : '↺ חזרה על שאלה שטעית בה. הפעם נסה לזהות את המלכודת.') + '</p>' : '') +
@@ -3695,6 +3721,25 @@
       if (passed) cardSkip = cardSkip.filter(function (id) { return id !== passed; }).concat([passed]);
       cardIndex = 0;
       cardRevealed = false;
+      cardTick();
+      return renderVocabulary();
+    }
+    if (action === 'card-know') {
+      var kid = target.dataset.word, kw = wordById(kid), kp = getWordProgress(kid);
+      var nowKnown = rateWord(kid, kp.status === 'new' || !kp.status ? 'easy' : 'known');
+      cardSkip = cardSkip.filter(function (id) { return id !== kid; }).concat([kid]);
+      cardAgain = cardAgain.filter(function (x) { return x.id !== kid; });
+      cardIndex = 0; cardRevealed = false;
+      cardTick();
+      if (kw) showNotice((nowKnown ? '✓ נוספה למילים שאתה יודע: ' : '✓ ') + kw.word + ' – ' + plGloss(kw));
+      return renderVocabulary();
+    }
+    if (action === 'card-dunno') {
+      var did = target.dataset.word;
+      rateWord(did, 'difficult');
+      cardAgain = cardAgain.filter(function (x) { return x.id !== did; }).concat([{id:did, wait:4}]);
+      forcedCardId = did;
+      cardRevealed = true;
       return renderVocabulary();
     }
     if (action === 'focus-word') {
@@ -3740,6 +3785,7 @@
     }
     if (action === 'favorite-word') {
       toggleFavorite(target.dataset.word);
+      forcedCardId = target.dataset.word;   // stay on the same card
       return renderVocabulary();
     }
     if (action === 'speak-word') {

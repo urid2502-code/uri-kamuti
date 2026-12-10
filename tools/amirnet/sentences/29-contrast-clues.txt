@@ -30,12 +30,12 @@
 4|v|The scientists had expected the experiment to fail; ___ , it was a complete success.|surprisingly|predictably|naturally|obviously|ציפו לכישלון → מפתיע.
 4|v|Some critics found the film ___ , while others thought it was a masterpiece.|tedious|brilliant|outstanding|superb|"while others masterpiece" → משעמם.
 5|v|Although the speaker was usually ___ , on this occasion he spoke for nearly three hours.|succinct|verbose|long-winded|rambling|"Although" + שלוש שעות → תמציתי בדרך כלל.
-4|v|The patient, ordinarily ___ , became aggressive after taking the medicine.|docile|violent|hostile|belligerent|ניגוד לתוקפני → צייתן.
+5|v|The patient, ordinarily ___ , became aggressive after taking the medicine.|docile|violent|hostile|belligerent|ניגוד לתוקפני → צייתן.
 4|v|Far from being ___ , the professor's ideas were adopted by universities around the world.|marginalized|accepted|adopted|praised|"Far from" + אומצו → נדחקו לשוליים.
-4|v|The diplomat's public statements were ___ , but in private she was surprisingly blunt.|guarded|frank|candid|outspoken|"but in private blunt" → זהירות.
+5|v|The diplomat's public statements were ___ , but in private she was surprisingly blunt.|guarded|frank|candid|outspoken|"but in private blunt" → זהירות.
 4|v|Whereas the first edition of the dictionary was ___ , the new one contains more than 500,000 words.|slim|comprehensive|exhaustive|massive|"Whereas" + 500,000 → דק.
-4|v|The novel's tone shifts from ___ in the early chapters to deep despair at the end.|optimism|gloom|sorrow|grief|"from ... to despair" → אופטימיות.
-4|v|Contrary to his reputation for ___ , the general was known among his soldiers as a kind man.|cruelty|gentleness|kindness|mercy|"Contrary to" + אדם טוב → אכזריות.
-5|v|Rather than ___ the scandal, the government's denials only drew more attention to it.|defusing|inflaming|spreading|publicizing|"Rather than" + משך תשומת לב → לנטרל.
+5|v|The novel's tone shifts from ___ in the early chapters to deep despair at the end.|optimism|gloom|sorrow|grief|"from ... to despair" → אופטימיות.
+5|v|Contrary to his reputation for ___ , the general was known among his soldiers as a kind man.|cruelty|gentleness|kindness|mercy|"Contrary to" + אדם טוב → אכזריות.
+4|v|Rather than ___ the scandal, the government's denials only drew more attention to it.|defusing|inflaming|spreading|publicizing|"Rather than" + משך תשומת לב → לנטרל.
 4|v|Unlike his predecessor, who was known for his ___ , the new president makes decisions quickly.|indecision|speed|haste|resolve|ניגוד למהיר → היסוס.
 4|v|What began as a ___ disagreement soon turned into a bitter feud.|minor|serious|violent|major|"began as ... turned into bitter" → קטנה.

@@ -2659,7 +2659,7 @@
       if (x.shift > 0) diff.push(li('<b>' + esc(skillLabel(s)) + '</b>: עולים לרמה ' + lvl + ' (' + pct(x.acc) + ' הצלחה).'));
       if (x.shift < 0) diff.push(li('<b>' + esc(skillLabel(s)) + '</b>: יורדים לרמה ' + lvl + ' לחיזוק הבסיס (' + pct(x.acc) + ').'));
     });
-    if (eliteTime('sentence')) diff.push(li('<b>השלמת משפטים</b>: שאלות עילית ברמה 5, מילים נדירות ומסיחים קרובים.'));
+    if (eliteTime('sentence')) diff.push(li('<b>השלמת משפטים</b>: קודם שאלות ברמה 5 שנבנו לפי השאלות הקשות במבחנים הרשמיים (מילים אקדמיות, מסיחים דומים).'));
     if (!diff.length) diff.push(li('הרמות נשארות כמו שהן. הן עולות אחרי 8 תשובות לפחות עם 80% הצלחה, ויורדות מתחת ל־50%.'));
     var card = function (code, title, body) { return '<article class="coach-card"><span class="coach-code" dir="ltr">' + code + '</span><h4>' + title + '</h4><ul>' + body + '</ul></article>'; };
     return '<section class="panel coach"><div class="coach-head"><h3>המאמן היומי</h3><p class="muted small">כל בוקר שלושה סוכנים עוברים על התשובות שלך מ־3 הימים האחרונים ומתאימים את היום: אבחון, תכנון וקושי.</p></div>' +

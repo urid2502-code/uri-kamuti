@@ -33,7 +33,7 @@
 4|v|The meeting ended without any ___ , so the two sides will meet again next week.|agreement|argument|conflict|delay|ייפגשו שוב → בלי הסכמה.
 4|v|Many people have a strong ___ to change, preferring to keep things as they are.|resistance|attraction|commitment|desire|מעדיפים להשאיר → התנגדות.
 4|v|The ___ of the disease has made it difficult to find a cure.|complexity|simplicity|rarity|popularity|קשה למצוא תרופה → מורכבות.
-4|v|The scientist's ___ was rewarded when the experiment finally worked after years of failure.|persistence|laziness|ignorance|carelessness|שנים של כישלון → התמדה.
+5|v|The scientist's ___ was rewarded when the experiment finally worked after years of failure.|persistence|laziness|ignorance|carelessness|שנים של כישלון → התמדה.
 4|v|The ___ of the forest has forced many animals to leave the area.|destruction|protection|growth|expansion|נאלצו לעזוב → הרס.
 4|v|The company is under ___ to reduce its prices.|pressure|control|attack|threat|under pressure = בלחץ.
 4|v|There is a ___ belief that eating carrots improves eyesight, but it is not really true.|common|rare|scientific|proven|"but" לא נכון → אמונה רווחת.

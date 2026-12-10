@@ -22,8 +22,8 @@
 4|v|The study found that people who meditate regularly are less ___ to anxiety.|prone|immune|resistant|opposed|prone to = נוטה ל.
 4|v|Chronic stress can ___ the immune system and make people more likely to get sick.|weaken|strengthen|repair|protect|יותר חולים → מחליש.
 4|v|The patient's condition is ___ ; doctors expect him to leave the hospital tomorrow.|stable|critical|hopeless|worsening|ישתחרר מחר → יציב.
-4|v|Children who are praised for their effort rather than their intelligence tend to be more ___ when facing difficulties.|persistent|helpless|discouraged|lazy|מתמודדים עם קשיים → מתמידים.
-4|v|The drug has several ___ side effects, including headaches and nausea.|unpleasant|pleasant|beneficial|desirable|כאבי ראש ובחילה → לא נעימות.
+5|v|Children who are praised for their effort rather than their intelligence tend to be more ___ when facing difficulties.|persistent|helpless|discouraged|lazy|מתמודדים עם קשיים → מתמידים.
+5|v|The drug has several ___ side effects, including headaches and nausea.|unpleasant|pleasant|beneficial|desirable|כאבי ראש ובחילה → לא נעימות.
 4|v|Smoking during pregnancy can ___ the health of the unborn child.|endanger|improve|protect|ensure|מסכן את העובר.
 4|v|The psychologist helped him ___ his fear of flying.|overcome|develop|increase|create|לעזור → להתגבר.
 4|v|Studies show that loneliness is ___ to depression and poor health.|linked|immune|opposed|unrelated|linked to = קשור ל.
@@ -41,11 +41,11 @@
 4|v|Children learn language by ___ the people around them.|imitating|ignoring|correcting|punishing|לומדים שפה → מחקים.
 4|v|The patient's symptoms were so ___ that doctors initially failed to recognize the disease.|subtle|severe|obvious|dramatic|לא זיהו → עדינים.
 4|v|The therapy aims to help patients ___ painful memories rather than avoid them.|confront|suppress|forget|deny|ולא להימנע → להתמודד.
-4|v|The study suggests that optimism may ___ people against the harmful effects of stress.|buffer|expose|weaken|attack|מגן → בולם.
-4|v|His fear of crowds was so ___ that he rarely left his apartment.|debilitating|mild|trivial|occasional|כמעט לא יצא → משתק.
+5|v|The study suggests that optimism may ___ people against the harmful effects of stress.|buffer|expose|weaken|attack|מגן → בולם.
+5|v|His fear of crowds was so ___ that he rarely left his apartment.|debilitating|mild|trivial|occasional|כמעט לא יצא → משתק.
 4|v|The researchers warned that the findings are ___ and need to be confirmed in larger studies.|preliminary|definitive|conclusive|final|צריך אישור → ראשוניים.
 4|v|Excessive praise can make children ___ to criticism later in life.|vulnerable|immune|indifferent|resistant|פגיעים לביקורת.
-4|v|The disease is ___ ; patients can live with it for decades without serious problems.|benign|lethal|aggressive|acute|עשרות שנים בלי בעיות → לא מסוכן.
+5|v|The disease is ___ ; patients can live with it for decades without serious problems.|benign|lethal|aggressive|acute|עשרות שנים בלי בעיות → לא מסוכן.
 4|v|Some experts believe that intelligence is largely ___ , while others stress the role of education.|innate|acquired|learned|taught|"while others stress education" → מולד.
 4|v|The drug's effects are ___ ; they disappear within a few hours.|transient|permanent|lasting|chronic|נעלמות תוך שעות → חולפות.
 4|v|Social media can ___ feelings of envy by constantly showing the best moments of other people's lives.|exacerbate|alleviate|eliminate|cure|מציג רגעים מושלמים → מחריף.

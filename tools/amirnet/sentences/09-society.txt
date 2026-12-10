@@ -20,13 +20,13 @@
 4|v|Many citizens ___ the government's decision to raise taxes.|opposed|supported|celebrated|ignored|העלאת מסים → התנגדו.
 4|v|The company was accused of ___ its workers by paying them less than the minimum wage.|exploiting|rewarding|protecting|training|פחות משכר מינימום → ניצול.
 4|v|The report found that women are still ___ in senior management positions.|underrepresented|overrepresented|dominant|equal|עדיין → מיוצגות בחסר.
-4|v|The government ___ millions of dollars to rebuild the areas damaged by the flood.|allocated|withdrew|wasted|stole|הקצתה לשיקום.
+5|v|The government ___ millions of dollars to rebuild the areas damaged by the flood.|allocated|withdrew|wasted|stole|הקצתה לשיקום.
 4|v|The new policy aims to ___ the gap between rich and poor.|narrow|widen|ignore|create|לצמצם את הפער.
 4|v|The election results were ___ ; the winning party received only a few hundred more votes.|close|clear|decisive|overwhelming|כמה מאות קולות → צמודות.
 4|v|The protesters demanded that the government ___ the unpopular law.|withdraw|enforce|extend|celebrate|לא פופולרי → לבטל.
-4|v|The country ___ most of its oil from abroad, which makes it vulnerable to price changes.|imports|exports|produces|refuses|פגיע למחירים מחו"ל → מייבאת.
+5|v|The country ___ most of its oil from abroad, which makes it vulnerable to price changes.|imports|exports|produces|refuses|פגיע למחירים מחו"ל → מייבאת.
 4|v|The company's ___ fell sharply after the scandal, and several investors sold their shares.|profits|debts|losses|expenses|משקיעים מכרו → רווחים ירדו.
-4|v|The law ___ every child the right to free education.|guarantees|denies|forbids|limits|מבטיח זכות.
+5|v|The law ___ every child the right to free education.|guarantees|denies|forbids|limits|מבטיח זכות.
 4|v|The mayor's plan was ___ by the city council, so it will go ahead next year.|approved|rejected|delayed|cancelled|יתקדם → אושר.
 4|v|The country's ___ has grown so much that it now has more people than its neighbor.|population|territory|history|culture|יותר אנשים → אוכלוסייה.
 4|v|Critics say the new tax is ___ because it hurts the poor more than the rich.|unfair|fair|generous|reasonable|פוגע בעניים יותר → לא הוגן.
@@ -45,17 +45,17 @@
 4|v|Many economists ___ that prices will continue to rise next year.|forecast|deny|regret|forget|צפי לשנה הבאה → חוזים.
 4|v|The country's ___ on foreign oil has made its economy very fragile.|dependence|independence|influence|control|כלכלה שבירה → תלות.
 4|v|Corruption is a serious problem that ___ public trust in government.|undermines|strengthens|builds|restores|שחיתות → מערערת אמון.
-4|v|The government's austerity measures were deeply ___ , and thousands took to the streets in protest.|unpopular|welcomed|celebrated|uncontroversial|אלפים ברחובות → לא פופולריים.
+5|v|The government's austerity measures were deeply ___ , and thousands took to the streets in protest.|unpopular|welcomed|celebrated|uncontroversial|אלפים ברחובות → לא פופולריים.
 4|v|The economist argued that the crisis was ___ ; it was the natural result of years of reckless lending.|inevitable|unforeseeable|accidental|preventable|תוצאה טבעית → בלתי נמנע.
 4|v|The new regulations ___ small businesses, which cannot afford the cost of following them.|burden|benefit|exempt|favor|לא יכולים לעמוד בעלות → מכבידות.
-4|v|The court's ruling set an important ___ that will guide judges in similar cases.|precedent|obstacle|exception|penalty|ינחה שופטים → תקדים.
+5|v|The court's ruling set an important ___ that will guide judges in similar cases.|precedent|obstacle|exception|penalty|ינחה שופטים → תקדים.
 4|v|The politician's ___ promises were not taken seriously by most voters.|grandiose|modest|realistic|sincere|לא נלקחו ברצינות → מופרזות.
 4|v|The government's attempts to ___ the protests only made them grow larger.|suppress|support|encourage|organize|רק גדלו → לדכא.
-4|v|The scandal ___ public confidence in the banking system.|eroded|bolstered|restored|reinforced|אמון → נשחק.
+5|v|The scandal ___ public confidence in the banking system.|eroded|bolstered|restored|reinforced|אמון → נשחק.
 4|v|Many observers saw the election as ___ , since the main opposition party was not allowed to take part.|illegitimate|fair|democratic|transparent|האופוזיציה לא הורשתה → לא לגיטימיות.
-4|v|The company's ___ practices, such as hiding its debts, eventually led to its collapse.|fraudulent|transparent|ethical|prudent|הסתרת חובות → הונאתיות.
-4|v|Despite the government's claims, the reforms have done little to ___ poverty.|alleviate|aggravate|perpetuate|cause|"Despite" → לא הקלו על העוני.
+5|v|The company's ___ practices, such as hiding its debts, eventually led to its collapse.|fraudulent|transparent|ethical|prudent|הסתרת חובות → הונאתיות.
+5|v|Despite the government's claims, the reforms have done little to ___ poverty.|alleviate|aggravate|perpetuate|cause|"Despite" → לא הקלו על העוני.
 4|v|The new law was passed ___ the objections of several human rights groups.|over|by|for|with|passed over objections = למרות התנגדות.
-4|v|The report concluded that the disaster was the result of ___ by officials who ignored repeated warnings.|negligence|diligence|caution|foresight|התעלמו מאזהרות → רשלנות.
+5|v|The report concluded that the disaster was the result of ___ by officials who ignored repeated warnings.|negligence|diligence|caution|foresight|התעלמו מאזהרות → רשלנות.
 4|v|The minister's statement was so ___ that both supporters and opponents claimed it backed their position.|ambiguous|explicit|clear|precise|שני הצדדים → דו־משמעית.
 4|v|Rising inequality threatens to ___ social cohesion.|erode|strengthen|build|celebrate|מאיים → לשחוק.

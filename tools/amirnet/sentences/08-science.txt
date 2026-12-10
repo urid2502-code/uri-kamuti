@@ -50,7 +50,7 @@
 4|v|The insects are ___ to light and gather around street lamps at night.|attracted|blind|resistant|unrelated|מתקבצים סביב פנסים → נמשכים.
 4|v|Scientists ___ the age of the rock by measuring the radioactive elements in it.|estimated|invented|ignored|changed|מדידה → העריכו.
 4|v|The ___ of the experiment were so surprising that the scientists repeated it twice.|findings|questions|budgets|tools|תוצאות מפתיעות → ממצאים.
-4|v|The forest fire ___ a huge area, leaving only black earth behind.|devastated|protected|enriched|watered|אדמה שחורה → החריבה.
+5|v|The forest fire ___ a huge area, leaving only black earth behind.|devastated|protected|enriched|watered|אדמה שחורה → החריבה.
 4|v|Many animals use ___ to hide from their enemies.|camouflage|noise|light|speed|להסתתר → הסוואה.
 4|v|Unlike most snakes, this species is not ___ ; its bite is painful but harmless.|venomous|dangerous|large|fast|הנשיכה לא מזיקה → לא ארסי.
 4|v|The scientist ___ that the bones were more than a million years old.|concluded|forgot|denied|refused|הסיק.

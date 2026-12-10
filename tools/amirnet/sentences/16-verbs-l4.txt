@@ -7,12 +7,12 @@
 4|v|The company was forced to ___ its plans after the government refused to give permission.|abandon|announce|expand|celebrate|לא קיבלו אישור → לנטוש.
 4|v|The professor ___ the students' attention by starting the lecture with a surprising fact.|captured|lost|ignored|wasted|עובדה מפתיעה → לכדה.
 4|v|The researchers ___ that the decline in bird numbers is caused by pesticides.|suspect|deny|forget|regret|חושדים.
-4|v|The disease can ___ for years without causing any symptoms.|persist|disappear|vanish|heal|שנים בלי סימפטומים → להימשך.
+5|v|The disease can ___ for years without causing any symptoms.|persist|disappear|vanish|heal|שנים בלי סימפטומים → להימשך.
 4|v|The company ___ the rumors that it was about to close.|denied|confirmed|started|spread|הכחישה שמועות.
 4|v|The professor asked the students to ___ their arguments with examples from the text.|support|replace|hide|weaken|לחזק בדוגמאות.
 4|v|The new law will ___ companies to publish information about their pollution.|oblige|forbid|prevent|discourage|יחייב.
 4|v|Smoking ___ the risk of lung cancer by more than twenty times.|increases|reduces|eliminates|prevents|פי עשרים → מגדיל.
-4|v|The team ___ the data carefully before drawing any conclusions.|analyzed|ignored|deleted|invented|לפני מסקנות → ניתחו.
+5|v|The team ___ the data carefully before drawing any conclusions.|analyzed|ignored|deleted|invented|לפני מסקנות → ניתחו.
 4|v|The government plans to ___ the use of plastic bags by charging customers for them.|discourage|encourage|promote|increase|לגבות תשלום → להרתיע.
 4|v|The disease mainly ___ children under the age of five.|strikes|spares|avoids|protects|פוגעת בעיקר בילדים.
 4|v|The new road will ___ the journey from two hours to forty minutes.|shorten|lengthen|double|delay|משעתיים ל־40 דקות → יקצר.
@@ -23,7 +23,7 @@
 4|v|The study ___ the eating habits of 10,000 people over twenty years.|examined|ignored|changed|invented|בחן הרגלים.
 4|v|The new technology ___ doctors to detect cancer at a much earlier stage.|enables|prevents|forbids|forces|מאפשרת.
 4|v|The professor ___ her theory with evidence from dozens of experiments.|backed up|gave up|put off|turned down|גיבתה בראיות.
-4|v|The government has ___ a plan to reduce air pollution by 50%.|unveiled|hidden|rejected|forgotten|חשפה תוכנית.
+5|v|The government has ___ a plan to reduce air pollution by 50%.|unveiled|hidden|rejected|forgotten|חשפה תוכנית.
 4|v|The children ___ their parents by cleaning the whole house.|surprised|disappointed|punished|ignored|ניקו הכל → הפתיעו.
 4|v|The professor's lectures ___ thousands of students to study physics.|inspired|discouraged|prevented|forbade|השראה.
 4|v|The company's new product failed to ___ customers' expectations.|meet|raise|lower|create|meet expectations = לעמוד בציפיות.

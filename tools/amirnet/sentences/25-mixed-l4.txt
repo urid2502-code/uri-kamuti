@@ -14,7 +14,7 @@
 4|v|The scientists ___ the water samples for signs of pollution.|tested|drank|ignored|polluted|בדקו.
 4|v|The plan was ___ because it would have cost too much.|rejected|approved|adopted|celebrated|יקר מדי → נדחה.
 4|v|The country's ___ industry employs thousands of people in the vineyards.|wine|steel|car|computer|כרמים → יין.
-4|v|The children were ___ by the clown and laughed for hours.|amused|frightened|bored|annoyed|צחקו → משועשעים.
+5|v|The children were ___ by the clown and laughed for hours.|amused|frightened|bored|annoyed|צחקו → משועשעים.
 4|v|The professor ___ the students' questions patiently and in detail.|answered|ignored|avoided|refused|בסבלנות → ענה.
 4|v|The government ___ an investigation into the causes of the disaster.|launched|stopped|prevented|refused|פתחה חקירה.
 4|v|The new technology could ___ the way doctors treat cancer.|revolutionize|prevent|ignore|repeat|לחולל מהפכה.

@@ -24,13 +24,13 @@
 4|v|___ is a person who is trained to treat animals.|A veterinarian|A dentist|A pharmacist|A lawyer|בעלי חיים → וטרינר.
 4|v|___ , the art of beautiful handwriting, was highly valued in ancient China.|Calligraphy|Photography|Sculpture|Pottery|כתב יפה → קליגרפיה.
 4|v|___ is a long period without rain.|A drought|A flood|A storm|A season|בלי גשם → בצורת.
-5|v|___ is a word or phrase that has a meaning different from the meanings of its separate words.|An idiom|An acronym|An antonym|A synonym|משמעות שונה מהמילים → ניב.
-5|v|___ is a person who is excessively fond of books.|A bibliophile|A technophobe|A xenophobe|A misanthrope|אוהב ספרים → ביבליופיל.
+4|v|___ is a word or phrase that has a meaning different from the meanings of its separate words.|An idiom|An acronym|An antonym|A synonym|משמעות שונה מהמילים → ניב.
+4|v|___ is a person who is excessively fond of books.|A bibliophile|A technophobe|A xenophobe|A misanthrope|אוהב ספרים → ביבליופיל.
 5|v|___ , the fear of foreigners, has grown in several countries in recent years.|Xenophobia|Claustrophobia|Nostalgia|Patriotism|פחד מזרים → קסנופוביה.
 4|v|___ is a statement that seems to contradict itself but may still be true.|A paradox|A fact|A theory|A proof|סותר את עצמו → פרדוקס.
 5|v|___ is a short, amusing story about a real person or event.|An anecdote|An antidote|An epitaph|An epilogue|סיפור קצר ומשעשע → אנקדוטה.
-5|v|___ is a person who believes that people are motivated mainly by self-interest.|A cynic|An optimist|An idealist|An altruist|אינטרס עצמי → ציניקן.
-5|v|___ , the belief that one's own culture is superior to others, can lead to discrimination.|Ethnocentrism|Altruism|Pluralism|Humility|עליונות התרבות שלי → אתנוצנטריות.
+4|v|___ is a person who believes that people are motivated mainly by self-interest.|A cynic|An optimist|An idealist|An altruist|אינטרס עצמי → ציניקן.
+4|v|___ , the belief that one's own culture is superior to others, can lead to discrimination.|Ethnocentrism|Altruism|Pluralism|Humility|עליונות התרבות שלי → אתנוצנטריות.
 5|v|___ is a substance that counteracts the effects of a poison.|An antidote|An anecdote|A catalyst|A toxin|נגד רעל → נוגדן.
-5|v|___ is a statement that is obviously true and adds nothing new.|A truism|A hypothesis|A paradox|A fallacy|ברור מאליו → קלישאה/אמת פשוטה.
+4|v|___ is a statement that is obviously true and adds nothing new.|A truism|A hypothesis|A paradox|A fallacy|ברור מאליו → קלישאה/אמת פשוטה.
 4|v|___ is a mistaken belief based on unsound reasoning.|A fallacy|A fact|A theorem|A law|טיעון שגוי → כשל.

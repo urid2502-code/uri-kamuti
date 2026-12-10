@@ -19,17 +19,17 @@
 4|v|The study ___ a strong link between education and income.|found|denied|lost|forgot|מצא קשר.
 4|v|The professor ___ the difference between correlation and causation.|explained|confused|denied|ignored|הסביר.
 4|v|The researchers ___ the possibility that the results were caused by chance.|ruled out|ruled over|took out|gave out|שללו.
-4|v|The results were ___ after the researchers discovered an error in their calculations.|withdrawn|confirmed|praised|repeated|טעות → נמשכו.
-4|v|The author ___ her argument with examples from history.|illustrates|weakens|hides|replaces|ממחישה.
+5|v|The results were ___ after the researchers discovered an error in their calculations.|withdrawn|confirmed|praised|repeated|טעות → נמשכו.
+5|v|The author ___ her argument with examples from history.|illustrates|weakens|hides|replaces|ממחישה.
 4|v|The scientists ___ that the drug would be ready within five years.|estimated|denied|forgot|regretted|העריכו.
-4|v|The article ___ the reader to consider the long-term effects of the policy.|invites|forbids|prevents|stops|מזמין.
+5|v|The article ___ the reader to consider the long-term effects of the policy.|invites|forbids|prevents|stops|מזמין.
 4|v|The professor's theory has gained ___ among younger scholars.|acceptance|opposition|hostility|silence|צוברת → קבלה.
 4|v|The study ___ only women over the age of sixty.|involved|ignored|excluded|rejected|כלל.
 4|v|The professor ___ a new course on climate change.|introduced|cancelled|failed|attended|הכניס קורס.
 4|v|The experiment ___ that the substance becomes toxic when heated.|demonstrated|denied|hid|forgot|הוכיח.
 4|v|The author's main ___ is that schools should start later in the morning.|contention|question|doubt|mistake|טענה.
 4|v|The scientists ___ the volcano closely for signs of activity.|monitored|ignored|climbed|built|ניטרו.
-4|v|The results ___ the scientists' expectations; they were much better than anyone had hoped.|exceeded|disappointed|matched|lowered|יותר טוב → עלו על.
+5|v|The results ___ the scientists' expectations; they were much better than anyone had hoped.|exceeded|disappointed|matched|lowered|יותר טוב → עלו על.
 4|v|The professor ___ her students to read widely outside their field.|encourages|forbids|prevents|discourages|מעודדת.
 4|v|The scientist's approach is ___ ; she combines biology, chemistry and physics.|interdisciplinary|narrow|traditional|limited|משלבת תחומים → בינתחומית.
 4|v|The study's results cannot be ___ to the general population because the sample was too small.|generalized|limited|denied|hidden|להכליל.

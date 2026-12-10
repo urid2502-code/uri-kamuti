@@ -3,7 +3,7 @@
 4|v|The minister's speech was so ___ that even his opponents agreed with him.|persuasive|offensive|tedious|incoherent|גם המתנגדים הסכימו → משכנע.
 4|v|Despite years of research, the cause of the disease remains ___ .|elusive|obvious|familiar|trivial|למרות שנים של מחקר → חמקמק.
 4|v|The new evidence ___ the theory that the city was destroyed by an earthquake.|supports|ignores|invents|forbids|ראיות תומכות בתאוריה.
-4|v|The report was criticized for being ___ ; it presented only one side of the story.|biased|balanced|objective|thorough|צד אחד בלבד → מוטה.
+5|v|The report was criticized for being ___ ; it presented only one side of the story.|biased|balanced|objective|thorough|צד אחד בלבד → מוטה.
 4|v|The negotiations reached a ___ when neither side was willing to compromise.|deadlock|breakthrough|celebration|consensus|אף צד לא מתפשר → מבוי סתום.
 4|v|The professor's argument was ___ by the data, which showed exactly the opposite.|undermined|confirmed|reinforced|strengthened|הנתונים הראו הפוך → נחלש.
 4|v|The scientist's findings were ___ ; other laboratories obtained the same results.|consistent|contradictory|random|questionable|אותן תוצאות → עקביים.
@@ -11,24 +11,24 @@
 4|v|The rare plant is ___ to this small island and grows nowhere else in the world.|native|foreign|harmful|unknown|לא גדל בשום מקום אחר → מקומי.
 4|v|The author uses ___ language, so the book is accessible even to young readers.|straightforward|obscure|technical|archaic|נגיש לצעירים → פשוטה.
 4|v|Many ancient customs have ___ in remote villages, while they have disappeared from the cities.|survived|vanished|declined|ceased|"while" נעלמו בערים → שרדו בכפרים.
-4|v|The witness's account was ___ ; it changed every time she told it.|inconsistent|reliable|accurate|detailed|השתנה כל פעם → לא עקבי.
+5|v|The witness's account was ___ ; it changed every time she told it.|inconsistent|reliable|accurate|detailed|השתנה כל פעם → לא עקבי.
 4|v|The disease is highly ___ , so patients are kept in isolation.|contagious|rare|harmless|mild|בבידוד → מדבק.
 4|v|The professor gave only a ___ explanation, so the students had to read more on their own.|superficial|thorough|lengthy|detailed|נאלצו לקרוא עוד → שטחי.
 4|v|The president's decision was ___ ; he did not consult anyone before making it.|arbitrary|careful|democratic|thoughtful|לא התייעץ → שרירותית.
-4|v|In order to ___ the spread of fake news, the site now checks all its articles.|curb|encourage|ignore|accelerate|בודקים כתבות → לבלום.
+5|v|In order to ___ the spread of fake news, the site now checks all its articles.|curb|encourage|ignore|accelerate|בודקים כתבות → לבלום.
 4|v|The government's plan was ___ ; it was impossible to carry out with the money available.|unrealistic|practical|modest|affordable|אי אפשר לבצע → לא מציאותית.
 4|v|The book offers a ___ overview of the war, covering every major battle.|comprehensive|partial|brief|misleading|כל קרב → מקיפה.
 4|v|The professor is ___ about new theories until they have been tested carefully.|skeptical|enthusiastic|certain|naive|עד שייבדקו → ספקן.
 4|v|Children ___ the behavior of the adults around them.|imitate|ignore|punish|predict|ילדים מחקים.
 4|v|The scientist's work was largely ___ during his lifetime and became famous only after his death.|ignored|celebrated|rewarded|copied|רק אחרי מותו → התעלמו.
-4|v|The disease is ___ in tropical countries but rare in Europe.|prevalent|absent|unknown|harmless|"but" נדיר באירופה → נפוץ.
+5|v|The disease is ___ in tropical countries but rare in Europe.|prevalent|absent|unknown|harmless|"but" נדיר באירופה → נפוץ.
 4|v|The company ___ responsibility for the accident and refused to pay compensation.|denied|accepted|claimed|shared|סירבה לשלם → הכחישה.
 4|v|The two scientists ___ on the project for ten years and published many papers together.|collaborated|competed|argued|quarreled|פרסמו יחד → שיתפו פעולה.
 4|v|The new drug ___ the symptoms but does not cure the disease.|alleviates|worsens|causes|spreads|"but" לא מרפא → מקל.
 4|v|The building's design is ___ ; nothing like it has been built before.|unprecedented|conventional|common|ordinary|לא נבנה כמותו → חסר תקדים.
 4|v|Critics argue that the test is ___ because it measures memory rather than understanding.|flawed|perfect|reliable|valid|זיכרון במקום הבנה → פגום.
 4|v|The scientist ___ that the bones belonged to a new species, but later tests proved her wrong.|assumed|proved|confirmed|demonstrated|"but" התברר שטעתה → הניחה.
-4|v|The soldiers were ordered to ___ the village before the enemy arrived.|evacuate|occupy|decorate|invade|לפני שהאויב מגיע → לפנות.
+5|v|The soldiers were ordered to ___ the village before the enemy arrived.|evacuate|occupy|decorate|invade|לפני שהאויב מגיע → לפנות.
 4|v|The country's economy is heavily ___ on tourism; when tourists stop coming, many people lose their jobs.|dependent|independent|focused|based|dependent on → תלויה.
 4|v|The professor's lecture was so ___ that several students fell asleep.|tedious|fascinating|lively|brief|נרדמו → מייגעת.
 4|v|The agreement will ___ at the end of the year unless both sides decide to renew it.|expire|begin|improve|continue|אלא אם יחדשו → יפוג.
@@ -40,7 +40,7 @@
 4|v|The documents were ___ , so only a few officials were allowed to read them.|confidential|public|available|famous|רק מעטים → חסויים.
 4|v|The theory is difficult to ___ because there is no way to test it directly.|verify|understand|teach|remember|אין דרך לבדוק → לאמת.
 4|v|The old law was ___ last year and replaced with a new one.|repealed|enforced|praised|extended|הוחלף בחדש → בוטל.
-4|v|The professor ___ the importance of reading the original sources rather than summaries.|emphasized|ignored|denied|questioned|הדגיש את החשיבות.
+5|v|The professor ___ the importance of reading the original sources rather than summaries.|emphasized|ignored|denied|questioned|הדגיש את החשיבות.
 4|v|The results of the survey were ___ ; half of the people agreed and half disagreed.|inconclusive|decisive|clear|unanimous|חצי־חצי → לא חד־משמעיות.
 4|v|The forest provides a ___ for many rare animals.|habitat|threat|danger|market|בית גידול לבעלי חיים.
 4|v|The country's leaders tried to ___ the tension between the two groups by organizing joint events.|ease|increase|provoke|ignore|אירועים משותפים → להפיג.
@@ -51,7 +51,7 @@
 4|v|The study ___ that people who sleep less tend to eat more.|suggests|denies|prevents|ignores|המחקר מצביע.
 4|v|Many workers ___ the new system because they did not want to change their habits.|resisted|welcomed|supported|designed|לא רצו לשנות → התנגדו.
 4|v|The mountains act as a natural ___ that protects the valley from cold winds.|barrier|bridge|gate|path|מגן מרוחות → מחסום.
-4|v|The artist ___ ideas from nature, especially from the shapes of leaves and flowers.|derives|hides|rejects|deletes|derive from = שואב מ.
+5|v|The artist ___ ideas from nature, especially from the shapes of leaves and flowers.|derives|hides|rejects|deletes|derive from = שואב מ.
 4|v|The professor has a ___ knowledge of the subject; there is almost nothing about it she does not know.|profound|limited|shallow|basic|כמעט הכל → עמוק.
 4|v|The water shortage has become ___ ; if nothing is done, the city will run out of water within a month.|critical|minor|stable|temporary|תוך חודש → קריטי.
 4|v|The company ___ its success to the hard work of its employees.|attributes|denies|prevents|limits|attribute to = מייחס ל.
@@ -60,7 +60,7 @@
 4|v|The professor's explanation ___ the main difference between the two theories.|clarified|confused|concealed|ignored|הסבר מבהיר.
 4|v|The new policy is ___ to reduce unemployment, although it is too early to know for sure.|expected|forbidden|unable|reluctant|"although" מוקדם לדעת → צפויה.
 4|v|The ancient manuscript was found in ___ condition, with almost no damage.|excellent|poor|terrible|fragile|כמעט ללא נזק → מצוין.
-4|v|The young pianist's performance was ___ ; she played without a single mistake.|flawless|clumsy|careless|mediocre|ללא טעות → מושלמת.
+5|v|The young pianist's performance was ___ ; she played without a single mistake.|flawless|clumsy|careless|mediocre|ללא טעות → מושלמת.
 4|v|Because the evidence was ___ , the judge had no choice but to release the suspect.|insufficient|overwhelming|convincing|clear|שוחרר → ראיות לא מספיקות.
 4|v|The professor ___ that the essay should be no longer than five pages.|specified|forgot|denied|ignored|קבע במפורש.
 4|v|The rapid growth of the city has ___ serious problems of traffic and pollution.|created|solved|prevented|reduced|צמיחה מהירה → יצרה בעיות.

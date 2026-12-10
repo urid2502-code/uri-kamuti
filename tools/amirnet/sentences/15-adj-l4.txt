@@ -6,10 +6,10 @@
 4|v|The two reports are ___ ; one says sales rose, while the other says they fell.|contradictory|identical|consistent|similar|עלו מול ירדו → סותרים.
 4|v|The new manager is very ___ ; she listens to everyone's opinions before making a decision.|open-minded|stubborn|arrogant|careless|מקשיבה לכולם → פתוחה.
 4|v|Many species are ___ to extinction because of the loss of their habitat.|vulnerable|immune|resistant|indifferent|פגיעים.
-4|v|The professor is ___ for his strict grading; few students get high marks in his course.|notorious|unknown|praised|unaware|מעטים מקבלים ציון גבוה → ידוע לשמצה.
+5|v|The professor is ___ for his strict grading; few students get high marks in his course.|notorious|unknown|praised|unaware|מעטים מקבלים ציון גבוה → ידוע לשמצה.
 4|v|The results of the study were ___ ; no clear pattern could be found.|inconclusive|decisive|obvious|definite|אין דפוס ברור → לא חד־משמעיות.
 4|v|The professor's views are considered ___ ; most of her colleagues share them.|mainstream|radical|controversial|eccentric|רוב העמיתים שותפים → מקובלות.
-4|v|The scientist was ___ about her results and checked them many times before publishing.|cautious|careless|hasty|reckless|בדקה פעמים רבות → זהירה.
+5|v|The scientist was ___ about her results and checked them many times before publishing.|cautious|careless|hasty|reckless|בדקה פעמים רבות → זהירה.
 4|v|The city's ___ population includes people from more than eighty countries.|diverse|uniform|small|local|שמונים מדינות → מגוונת.
 4|v|The professor's lecture was ___ to the topic of the course, so students wondered why it was included.|irrelevant|essential|central|related|תהו למה → לא רלוונטית.
 4|v|The building's ___ design has won several international awards.|innovative|outdated|ordinary|ugly|פרסים → חדשני.
@@ -18,7 +18,7 @@
 4|v|Her ___ attitude toward her work impressed her managers.|conscientious|careless|lazy|indifferent|התרשמו → מצפוני.
 4|v|The country's rapid growth is ___ ; most experts expect it to slow down soon.|unsustainable|permanent|stable|guaranteed|תאט בקרוב → לא בר־קיימא.
 4|v|The researcher's methods were ___ , so her results could not be trusted.|flawed|rigorous|careful|precise|לא אמינות → פגומות.
-4|v|The weather in the mountains is ___ ; it can change from sunny to stormy within minutes.|volatile|stable|mild|predictable|משתנה תוך דקות → הפכפך.
+5|v|The weather in the mountains is ___ ; it can change from sunny to stormy within minutes.|volatile|stable|mild|predictable|משתנה תוך דקות → הפכפך.
 4|v|The book is ___ reading for anyone interested in the history of science.|essential|optional|boring|irrelevant|לכל מי שמתעניין → חובה.
 4|v|The government's plans are still ___ ; nothing has been decided yet.|tentative|final|official|definite|לא הוחלט → זמניות.
 4|v|The professor's comments were ___ ; she praised the essay's strengths but also pointed out its weaknesses.|balanced|hostile|flattering|harsh|חוזקות וחולשות → מאוזנות.
@@ -29,7 +29,7 @@
 4|v|Her ___ knowledge of the city made her an excellent guide.|extensive|limited|basic|poor|מדריכה מצוינת → נרחב.
 4|v|The disease is ___ in young children but can be dangerous for the elderly.|mild|severe|fatal|acute|"but" מסוכן לקשישים → קלה.
 4|v|The new policy will have a ___ impact on small businesses, which already struggle to survive.|negative|positive|beneficial|helpful|כבר נאבקים → שלילית.
-4|v|The professor is ___ ; she knows a great deal about many different subjects.|knowledgeable|ignorant|naive|inexperienced|יודעת הרבה → בקיאה.
+5|v|The professor is ___ ; she knows a great deal about many different subjects.|knowledgeable|ignorant|naive|inexperienced|יודעת הרבה → בקיאה.
 4|v|The country's climate is ___ for growing grapes, with long dry summers and mild winters.|ideal|unsuitable|harsh|dangerous|קיץ יבש וחורף מתון → אידיאלי.
 4|v|The building is structurally ___ and could collapse at any time.|unsound|solid|safe|strong|עלול לקרוס → לא יציב.
 4|v|The professor's argument is ___ : each step follows logically from the one before.|coherent|confused|random|illogical|כל שלב נובע מהקודם → קוהרנטי.

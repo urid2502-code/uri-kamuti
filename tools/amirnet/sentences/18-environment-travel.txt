@@ -19,9 +19,9 @@
 3|v|The new airport will ___ thousands of jobs for local residents.|create|destroy|steal|end|יספק → ייצור.
 3|v|During the drought, people were asked to ___ water.|save|waste|sell|pollute|בצורת → לחסוך.
 3|v|The city is famous for its ___ markets, where you can buy almost anything.|colorful|empty|silent|closed|שווקים מפורסמים → צבעוניים.
-4|v|Scientists warn that the region's water supply is being ___ faster than it can be replaced.|depleted|renewed|cleaned|stored|מהר מכפי שמתחדש → מתרוקן.
+5|v|Scientists warn that the region's water supply is being ___ faster than it can be replaced.|depleted|renewed|cleaned|stored|מהר מכפי שמתחדש → מתרוקן.
 4|v|Wind and solar power are ___ sources of energy; they will never run out.|renewable|limited|dirty|expensive|לא ייגמרו → מתחדשים.
-4|v|The factory was ordered to stop ___ waste into the river.|dumping|cleaning|recycling|collecting|זיהום → השלכה.
+5|v|The factory was ordered to stop ___ waste into the river.|dumping|cleaning|recycling|collecting|זיהום → השלכה.
 4|v|Rising temperatures are ___ glaciers around the world to shrink.|causing|preventing|forbidding|stopping|גורמים להתכווצות.
 4|v|The government has created several protected areas to ___ endangered species.|safeguard|hunt|threaten|ignore|להגן.
 4|v|The city's rapid ___ has led to traffic jams and a shortage of housing.|expansion|decline|shrinking|collapse|פקקים ומחסור → התרחבות.
@@ -36,6 +36,6 @@
 4|v|The trip was ___ due to a strike by airport workers.|disrupted|improved|enjoyed|planned|שביתה → שובש.
 4|v|Visitors are ___ to stay on the marked paths in order to protect the plants.|requested|forbidden|prevented|refused|להגן → מתבקשים.
 4|v|The old harbor has been ___ into a lively area full of restaurants and shops.|converted|destroyed|abandoned|closed|נמל שהפך → הוסב.
-4|v|The flood ___ thousands of people from their homes.|displaced|welcomed|invited|protected|אלפים מבתיהם → עקר.
+5|v|The flood ___ thousands of people from their homes.|displaced|welcomed|invited|protected|אלפים מבתיהם → עקר.
 4|v|The eruption of the volcano ___ air travel across Europe for a week.|disrupted|improved|encouraged|cheapened|שבוע → שיבשה.
 4|v|Many species have ___ to life in the city, finding food in parks and garbage bins.|adapted|objected|surrendered|returned|מוצאים אוכל בעיר → הסתגלו.

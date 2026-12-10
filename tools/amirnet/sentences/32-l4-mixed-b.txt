@@ -1,7 +1,7 @@
 # Mixed level 4, round two
-4|v|The professor's lectures are ___ ; students from other departments often come to listen.|captivating|tedious|dull|monotonous|באים לשמוע → שובות לב.
+5|v|The professor's lectures are ___ ; students from other departments often come to listen.|captivating|tedious|dull|monotonous|באים לשמוע → שובות לב.
 4|v|The new manager quickly ___ herself as a fair and capable leader.|established|hid|lost|forgot|ביססה.
-4|v|The patient's recovery was ___ ; each week he was a little stronger.|gradual|sudden|instant|abrupt|כל שבוע קצת → הדרגתית.
+5|v|The patient's recovery was ___ ; each week he was a little stronger.|gradual|sudden|instant|abrupt|כל שבוע קצת → הדרגתית.
 4|v|The city council ___ a plan to build a new stadium.|approved|ignored|forgot|missed|אישרה.
 4|v|The children's books were ___ by age, from youngest to oldest.|arranged|thrown|hidden|lost|מסודרים.
 4|v|The scientist ___ that more research was needed before any conclusions could be drawn.|cautioned|denied|forgot|celebrated|הזהירה.
@@ -9,7 +9,7 @@
 4|v|The old man's stories were so ___ that the children could listen for hours.|captivating|dull|boring|short|שעות → מרתקים.
 4|v|The company's new policy has ___ many of its most loyal customers.|alienated|attracted|rewarded|thanked|נאמנים → הרחיקה.
 4|v|The professor ___ the students' essays with detailed comments.|returned|lost|burned|hid|החזיר עם הערות.
-4|v|The disease is ___ by mosquitoes, which carry it from one person to another.|transmitted|prevented|cured|ignored|יתושים → מועברת.
+5|v|The disease is ___ by mosquitoes, which carry it from one person to another.|transmitted|prevented|cured|ignored|יתושים → מועברת.
 4|v|The country's ___ landscape includes mountains, deserts and beaches.|varied|uniform|flat|boring|הרים ומדבר → מגוון.
 4|v|The new road will ___ travel time between the two cities by half.|cut|double|increase|extend|בחצי → יקצץ.
 4|v|The professor ___ her students' progress throughout the year.|tracked|ignored|stopped|hid|עקבה.
@@ -21,7 +21,7 @@
 4|v|The professor's warm personality made her ___ among her students.|popular|unpopular|feared|unknown|אישיות חמה → אהודה.
 4|v|The project was ___ due to a lack of interest.|abandoned|expanded|celebrated|completed|חוסר עניין → ננטש.
 4|v|The scientists ___ the age of the fossil at about two million years.|put|took|made|gave|put the age at.
-4|v|The professor's comments were meant to ___ , not to discourage.|motivate|insult|frighten|punish|ולא להרתיע → להניע.
+5|v|The professor's comments were meant to ___ , not to discourage.|motivate|insult|frighten|punish|ולא להרתיע → להניע.
 4|v|The company ___ its old logo with a more modern design.|replaced|kept|lost|hid|החליפה.
 4|v|Economists praised the government's new plan; it has been ___ received.|warmly|coldly|rarely|badly|שבחים → התקבלה בחום.
 4|v|The village's population ___ after the mine closed.|dwindled|grew|exploded|doubled|מכרה נסגר → הצטמצמה.

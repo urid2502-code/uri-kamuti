@@ -1,8 +1,11 @@
-"""Re-level vocabulary sentence completions (levels 4-5) by how rare the words really are.
+"""Re-level vocabulary sentence completions (levels 4-5) to match the real exam.
 
-Level 5 should mean an advanced answer among advanced options. A level-5 item whose answer is a common word
-(wordfreq Zipf > 3.3) or whose options are mostly common (mean Zipf > 3.5) moves to level 4; a level-4 item whose
-answer and distractors are all rare (Zipf <= 2.6 / mean distractors <= 3.0) moves up to 5. Elite files are skipped.
+The thresholds come from tools/amirnet/research/level5-calibration.md (195 of the hardest official NITE sentence
+completions): hard answers have a median wordfreq Zipf of 3.5 (p25-p75 3.25-3.95), the distractors are about as rare
+as the answer (median gap 0.44), and the answer is rarely the obviously rarest option. So a level-5 item here needs an
+answer at Zipf <= 4.0 and distractors of similar rarity; an item whose distractors are much more common than the
+answer (easy to rule out, e.g. plain antonyms) moves to level 4. A level-4 item that already looks like a real hard item
+moves up. Elite files (42-44) are written to the spec directly and are skipped.
 Rewrites the level field of tools/amirnet/sentences/*.txt in place. Needs the `wordfreq` package.
 
     python tools/amirnet/calibrate_sentences.py           # apply
@@ -22,6 +25,15 @@ def zipf(phrase):
     return min(zipf_frequency(w, 'en') for w in words) if words else 0
 
 
+def is_hard(answer, distractors):
+    mean_d = sum(distractors) / len(distractors)
+    return answer <= 4.0 and mean_d <= 4.2 and mean_d - answer <= 1.0 and min(distractors) >= 2.3
+
+
+def looks_real_hard(answer, distractors):
+    return 3.0 <= answer <= 3.9 and all(abs(d - answer) <= 0.8 for d in distractors) and min(distractors) >= 2.5
+
+
 def main():
     dry = '--dry-run' in sys.argv
     down = up = 0
@@ -34,12 +46,10 @@ def main():
             f = line.split('|')
             if len(f) != 8 or f[1].strip() != 'v' or f[0].strip() not in ('4', '5'):
                 continue
-            answer = zipf(f[3])
-            distractors = [zipf(x) for x in f[4:7]]
-            mean_all = (answer + sum(distractors)) / 4
-            if f[0].strip() == '5' and (answer > 3.3 or mean_all > 3.5):
+            answer, distractors = zipf(f[3]), [zipf(x) for x in f[4:7]]
+            if f[0].strip() == '5' and not is_hard(answer, distractors):
                 f[0] = '4'; down += 1
-            elif f[0].strip() == '4' and answer <= 2.6 and sum(distractors) / 3 <= 3.0:
+            elif f[0].strip() == '4' and looks_real_hard(answer, distractors):
                 f[0] = '5'; up += 1
             else:
                 continue

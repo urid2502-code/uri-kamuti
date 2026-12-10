@@ -20,7 +20,7 @@
 3|v|The children ___ in the snow, building a snowman.|played|slept|cried|studied|שלג → שיחקו.
 3|v|The workers were ___ because the factory had closed.|unemployed|promoted|rich|busy|מפעל נסגר → מובטלים.
 4|v|The new law ___ smoking in restaurants and bars.|bans|allows|promotes|encourages|אוסר.
-4|v|The professor's ___ approach made the subject easy to understand.|systematic|chaotic|random|confusing|קל להבין → שיטתית.
+5|v|The professor's ___ approach made the subject easy to understand.|systematic|chaotic|random|confusing|קל להבין → שיטתית.
 4|v|The scientist's ___ to her work earned her the respect of her colleagues.|dedication|indifference|resistance|hostility|כבוד → מסירות.
 4|v|The company's profits ___ after it opened stores in Asia.|soared|fell|vanished|stopped|אסיה → זינקו.
 4|v|The politician was ___ of taking bribes.|accused|proud|aware|fond|accused of = הואשם.
@@ -29,18 +29,18 @@
 4|v|The medicine should be stored in a cool, ___ place.|dry|wet|hot|bright|מקום קריר ויבש.
 4|v|The professor's ___ remarks offended several students.|insensitive|kind|thoughtful|gentle|נעלבו → חסרות רגישות.
 4|v|The rescue team worked ___ to find survivors after the earthquake.|tirelessly|lazily|slowly|rarely|עבדו ללא לאות.
-4|v|The professor ___ the class with stories about her travels.|entertained|bored|punished|ignored|שעשעה.
+5|v|The professor ___ the class with stories about her travels.|entertained|bored|punished|ignored|שעשעה.
 4|v|The city's water supply was ___ by a chemical spill.|contaminated|purified|increased|protected|דליפה → זוהם.
 4|v|The company's ___ products are sold in more than fifty countries.|popular|unknown|defective|unsold|חמישים מדינות → פופולריים.
 4|v|The new manager ___ a friendly atmosphere in the office.|fostered|destroyed|prevented|ignored|טיפחה.
 4|v|The ancient temple was ___ in the 19th century by a team of archaeologists.|excavated|built|destroyed|abandoned|ארכיאולוגים → נחפר.
 5|v|The diplomat's ___ handling of the negotiations prevented a crisis.|deft|clumsy|inept|crude|מנע משבר → מיומן.
 5|v|The economist's ___ analysis of the market has been widely praised.|incisive|superficial|muddled|shallow|שבחים → חד.
-5|v|The government's ___ efforts to reduce poverty have had little effect.|halfhearted|vigorous|determined|energetic|השפעה מעטה → חסרי התלהבות.
+4|v|The government's ___ efforts to reduce poverty have had little effect.|halfhearted|vigorous|determined|energetic|השפעה מעטה → חסרי התלהבות.
 4|v|The patient's ___ cough lasted for several months.|persistent|brief|occasional|mild|חודשים → מתמשך.
 4|v|The author's ___ wit made her essays a pleasure to read.|keen|dull|blunt|clumsy|תענוג → חד.
 4|v|The leader's ___ refusal to compromise prolonged the conflict.|obstinate|flexible|reasonable|willing|הוארך → עיקש.
-4|v|The scientist's theory was ___ by a series of careful experiments.|vindicated|discredited|abandoned|forgotten|ניסויים זהירים → הוצדקה.
-4|v|The novel offers a ___ portrait of life in a small town.|vivid|blurry|vague|dull|תיאור חי.
+5|v|The scientist's theory was ___ by a series of careful experiments.|vindicated|discredited|abandoned|forgotten|ניסויים זהירים → הוצדקה.
+5|v|The novel offers a ___ portrait of life in a small town.|vivid|blurry|vague|dull|תיאור חי.
 4|v|The CEO's ___ comments about his employees caused a public outcry.|disparaging|flattering|kind|generous|סערה ציבורית → מזלזלות.
 4|v|The professor's ___ lectures attracted students from across the university.|engaging|tedious|dull|monotonous|משכו → מרתקות.

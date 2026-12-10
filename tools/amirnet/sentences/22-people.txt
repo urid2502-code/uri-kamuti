@@ -29,7 +29,7 @@
 3|v|The soldiers were praised for their ___ during the battle.|courage|fear|weakness|laziness|שבחים → אומץ.
 3|v|He is ___ and always does what he promises.|reliable|unreliable|dishonest|lazy|מקיים → אמין.
 3|v|She has ___ personality and is always smiling.|a cheerful|a gloomy|an angry|a cold|מחייכת → עליזה.
-4|v|He is so ___ that he refuses to listen to anyone else's ideas.|arrogant|humble|modest|open-minded|לא מקשיב → יהיר.
+5|v|He is so ___ that he refuses to listen to anyone else's ideas.|arrogant|humble|modest|open-minded|לא מקשיב → יהיר.
 4|v|She remained ___ throughout the crisis, which helped everyone around her stay calm.|composed|hysterical|nervous|frantic|עזרה לאחרים להירגע → שלווה.
 4|v|He felt ___ about leaving his family to work abroad; part of him wanted to go, and part of him wanted to stay.|ambivalent|certain|enthusiastic|determined|חלק רצה וחלק לא → אמביוולנטי.
 4|v|She is very ___ ; she notices the smallest changes in people's moods.|perceptive|oblivious|careless|insensitive|שמה לב לשינויים → חדת הבחנה.
@@ -39,7 +39,7 @@
 4|v|The manager was ___ by the workers' complaints and decided to make changes.|moved|unaffected|amused|bored|החליט לשנות → הושפע.
 4|v|She is ___ about her work and always does more than she is asked.|passionate|indifferent|lazy|careless|עושה יותר → נלהבת.
 4|v|He is ___ ; he spends hours worrying about things that will probably never happen.|anxious|carefree|relaxed|calm|דואג → חרד.
-4|v|She is ___ ; she can adapt to any situation.|versatile|rigid|helpless|clumsy|מסתגלת → רב־גונית.
+5|v|She is ___ ; she can adapt to any situation.|versatile|rigid|helpless|clumsy|מסתגלת → רב־גונית.
 4|v|The boy's ___ behavior got him into trouble at school.|disruptive|polite|quiet|helpful|צרות → מפריעה.
 4|v|He is extremely ___ and spends almost nothing, even on himself.|frugal|wasteful|extravagant|generous|לא מוציא → חסכן.
 4|v|She was ___ by her colleague's rude comments.|offended|flattered|amused|pleased|הערות גסות → נפגעה.

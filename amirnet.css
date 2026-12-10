@@ -911,4 +911,5 @@
 .fc-ask{margin:14px 0 0;font-weight:700}
 .fc-hint{margin:12px 0 0;color:var(--muted,#888);font-size:.8rem}
 .button.is-locked{opacity:.6}
+.storage-message{cursor:pointer}
 .storage-message.ok{border-color:var(--ok-line,#bfe3cc);background:var(--ok-bg,#e8f7ee);color:var(--ok,#167a3f)}

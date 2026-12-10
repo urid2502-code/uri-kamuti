@@ -157,9 +157,14 @@
     }
   }
 
+  // A short message bar: green for good news (✓), red otherwise; it closes by itself after a few seconds.
+  var noticeTimer = 0;
   function showNotice(message) {
     notice.textContent = message;
+    notice.classList.toggle('ok', /^\s*(✓|🎉|🎁)/.test(String(message)));
     notice.hidden = false;
+    clearTimeout(noticeTimer);
+    noticeTimer = setTimeout(function () { notice.hidden = true; }, /^\s*✓/.test(String(message)) ? 3500 : 6000);
   }
 
   function esc(value) {
@@ -315,7 +320,7 @@
   // Reading questions show the passage beside the question (like the exam screen), paragraphs numbered.
   function passageParagraphs(text) {
     return String(text || '').split(/\n\s*\n/).map(function (part) { return part.trim(); }).filter(Boolean).map(function (part, i, all) {
-      return '<p>' + (all.length > 1 ? '<span class="pn" aria-label="פסקה ' + (i + 1) + '">' + (i + 1) + '</span>' : '') + esc(part) + '</p>';
+      return '<p>' + (all.length > 1 ? '<span class="rc-pn" aria-label="פסקה ' + (i + 1) + '">' + (i + 1) + '</span>' : '') + esc(part) + '</p>';
     }).join('');
   }
 

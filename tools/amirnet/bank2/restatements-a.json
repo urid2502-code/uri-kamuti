@@ -33,7 +33,7 @@
     "difficulty": 3,
     "prompt": "Many medieval towns were built on hills, not only for defense but also because the higher ground was less likely to flood.",
     "options": [
-      "In the Middle Ages, numerous towns were placed on elevated sites so that they could be protected more easily from attack.",
+      "In the Middle Ages, a great many of the towns in the region were deliberately built on hills and other elevated sites so that they could be defended more easily against attack.",
       "Because many medieval towns were built on hills, the higher ground around them became less likely to flood.",
       "Only a handful of medieval towns were located on high ground, both for protection and because such land seldom flooded.",
       "In the Middle Ages, numerous towns were placed on elevated sites partly so that they could be protected from attack and partly because raised land faced a smaller risk of flooding."
@@ -61,7 +61,7 @@
     "prompt": "The explorer kept a detailed diary during the voyage, but it was not published until nearly fifty years after his death.",
     "options": [
       "The explorer's careful journal of the voyage was printed almost fifty years before his death.",
-      "A detailed diary of the voyage was kept by a member of the crew and published nearly fifty years after the explorer died.",
+      "A detailed diary describing the whole voyage was kept by one member of the crew and was eventually published almost fifty years after the explorer died.",
       "Although the explorer carefully recorded the journey in a journal, it only appeared in print almost half a century after he died.",
       "The explorer kept a detailed record of the voyage, which was never published, even fifty years after his death."
     ],
@@ -115,7 +115,7 @@
     "prompt": "The border between the two countries follows a mountain ridge for most of its length, which has made it relatively easy to defend.",
     "options": [
       "Along its entire length, the boundary between the two states runs along a mountain crest, making it fairly simple to protect.",
-      "For most of its course, the frontier between the two nations follows a mountain crest, which has made it rather hard to protect.",
+      "For most of its length, the frontier between the two nations runs along a high mountain ridge, which has made it rather difficult for either side to defend it properly.",
       "The two countries chose a mountain ridge as their border mainly because such a line would be easy to defend.",
       "For the greater part of its course, the frontier separating the two nations runs along a mountain crest, a feature that has rendered it fairly simple to protect."
     ],
@@ -141,7 +141,7 @@
     "difficulty": 3,
     "prompt": "Few historians doubt that the treaty ended the war, but they still disagree about which side gained more from its terms.",
     "options": [
-      "Many historians doubt that the treaty ended the war, and they also disagree about which side benefited more from its terms.",
+      "Many historians doubt that the treaty actually brought the war to an end, and they also continue to disagree about which of the two sides gained more from its terms.",
       "Historians agree that the treaty ended the war, and they are now certain which side gained more from its terms.",
       "Few historians doubt that the treaty extended the war, but they still disagree about which side gained more from its terms.",
       "Most historians accept that the war was brought to an end by the treaty, although there is still debate over which party benefited more from its provisions."
@@ -168,7 +168,7 @@
     "difficulty": 3,
     "prompt": "The ancient road network allowed soldiers to move quickly across the empire, and it was later used by merchants as well.",
     "options": [
-      "Merchants traveled along the ancient road network before soldiers began moving rapidly across the empire on it.",
+      "Merchants were already traveling along the ancient network of roads well before soldiers began to use it to move quickly from one part of the empire to another.",
       "Thanks to the old system of roads, troops could travel rapidly throughout the empire, and at a subsequent stage traders also came to rely on it.",
       "The ancient road network was built by merchants, and soldiers later used it to move quickly across the empire.",
       "Thanks to the old system of roads, troops could travel rapidly throughout the empire."
@@ -223,7 +223,7 @@
     "prompt": "The court ruled that the old law was still valid, even though it had not been applied for more than a century.",
     "options": [
       "The court decided that, having gone unused for more than a hundred years, the old law was no longer in force.",
-      "The court ruled that the old law was still valid, even though nobody had applied for a permit under it for over a century.",
+      "The court ruled that the old law was still valid, even though nobody at all had applied for a permit under it for more than a century.",
       "The court suggested that the old law might still be valid, even though it had not been enforced for more than a century.",
       "Despite having gone unenforced for over a hundred years, the old law, according to the court's decision, remained in force."
     ],
@@ -306,7 +306,7 @@
       "It required a number of decades to chart the continent's inland regions, mainly owing to thick woodland and the scarcity of rivers that boats could travel on.",
       "The continent's interior was mapped several decades ago, mainly because of the thick forests and the lack of navigable rivers.",
       "Charting the continent's inland regions took several decades, mainly because of its thick forests.",
-      "Mapping the interior of the continent took several decades, largely because of the dense forests and the lack of rivers that had been navigated before."
+      "Mapping the interior of the continent took several decades, largely because of the dense forests there and the lack of rivers that had previously been navigated by anyone."
     ],
     "answer": 0,
     "explanation": "המשפט אומר שמיפוי פנים היבשת נמשך כמה עשורים, בעיקר בגלל היערות הצפופים והיעדר נהרות שניתן לשוט בהם. רכיבי המשמעות: משך – כמה עשורים; שתי סיבות עיקריות (largely) – יערות צפופים ומחסור בנהרות עבירים. תשובה (1) נכונה: a number of decades = several decades, mainly owing to = largely because of, ו-rivers that boats could travel on = navigable rivers. בשאר התשובות: (2) 'several decades ago' מציין מועד במקום את משך העבודה; (3) משמיטה את הסיבה השנייה – המחסור בנהרות שניתן לשוט בהם; (4) 'navigated' (שכבר שטו בהם) דומה ל-navigable (שניתן לשוט בהם) אך שונה במשמעות.",
@@ -331,7 +331,7 @@
     "prompt": "The parliament building was rebuilt after a fire in the nineteenth century, and its new design became a model for many other buildings.",
     "options": [
       "The parliament building was rebuilt in the nineteenth century in a design copied from many other buildings.",
-      "After being destroyed by fire in the eighteenth century, the parliament building was rebuilt, and its new design was imitated by many other buildings.",
+      "After it had been destroyed by fire in the eighteenth century, the parliament building was rebuilt, and its new design was later imitated by many other public buildings.",
       "The parliament building was reconstructed after a nineteenth-century fire, and many small-scale models of its new design were later produced.",
       "Following a nineteenth-century fire, the parliament building was reconstructed, and numerous other structures were later designed to imitate its new appearance."
     ],
@@ -386,7 +386,7 @@
     "options": [
       "Because small island nations rely heavily on fishing and tourism, they have little land left for large-scale farming.",
       "Because they have so little territory, agriculture on a big scale is unfeasible for small island states, which therefore frequently rely greatly on fishing and tourism.",
-      "Small island nations often depend only slightly on fishing and tourism, since their limited land makes large-scale farming impractical.",
+      "Small island nations usually depend only slightly on fishing and tourism for their income, since the limited amount of land they have makes large-scale farming impractical.",
       "Small island states frequently rely greatly on fishing and tourism."
     ],
     "answer": 1,
@@ -414,7 +414,7 @@
       "A farmer who was excavating a well happened to hit the upper part of an underground wall, which led to the chance rediscovery of the ancient city.",
       "While excavating the buried wall of an ancient city, archaeologists accidentally found an old farmer's well.",
       "A farmer digging a well hit a buried wall, but the ancient city was not rediscovered until several decades later.",
-      "The ancient city was rediscovered by accident when a farmer digging a well struck the top of a buried wall decorated with gold."
+      "The ancient city was rediscovered entirely by accident when a local farmer who was digging a well struck the top of a buried stone wall that was decorated with gold."
     ],
     "answer": 0,
     "explanation": "המשפט אומר שהעיר העתיקה התגלתה מחדש במקרה, כאשר חקלאי שחפר באר פגע בראש חומה קבורה. רכיבי המשמעות: אופן – במקרה (by accident); מי – חקלאי שחפר באר; מה – פגיעה בחומה קבורה שהובילה לגילוי. תשובה (1) נכונה: happened to ו-chance מקבילים ל-by accident, excavating = digging, underground wall = buried wall, והגילוי נשאר תוצאה ישירה של הפגיעה. בשאר התשובות: (2) מחליפה תפקידים – ארכיאולוגים מגלים באר של חקלאי במקום חקלאי שמגלה את העיר; (3) מוסיפה פער של עשורים בין הפגיעה בחומה לגילוי העיר; (4) מוסיפה פרט על עיטורי זהב שאינו במקור.",
@@ -439,7 +439,7 @@
     "prompt": "In many legal systems, a person accused of a crime is presumed innocent until the prosecution proves otherwise beyond reasonable doubt.",
     "options": [
       "In many legal systems, a person accused of a crime must prove his innocence beyond reasonable doubt.",
-      "In all legal systems, a defendant is regarded as not guilty unless the prosecution establishes guilt beyond reasonable doubt.",
+      "In every single legal system, a defendant is regarded as not guilty unless the prosecution manages to establish guilt beyond reasonable doubt.",
       "Numerous legal systems regard a defendant as not guilty unless the prosecution manages to establish guilt beyond reasonable doubt.",
       "Numerous legal systems regard a defendant as not guilty if the prosecution cannot present any evidence at all."
     ],
@@ -494,7 +494,7 @@
     "options": [
       "Some local guides relied on early explorers, without whom they would almost certainly have become lost in unfamiliar terrain.",
       "Had it not been for the local guides on whom they depended, some early explorers would very probably have lost their way in unknown landscapes.",
-      "Some early explorers depended on local guides, although they could probably have found their way through unknown land without them.",
+      "Some of the early explorers depended on local guides, although they could probably have found their way through the unknown land perfectly well without them.",
       "All early explorers relied on local guides, without whom they would almost certainly have become lost in unfamiliar terrain."
     ],
     "answer": 1,
@@ -519,7 +519,7 @@
     "difficulty": 3,
     "prompt": "The election law was changed so that citizens living abroad could vote by mail instead of traveling back to their country.",
     "options": [
-      "The election law was changed so that citizens living abroad could no longer vote by mail and had to travel back to their country.",
+      "The election law was changed so that citizens who were living abroad could no longer vote by mail and instead had to travel back to their own country.",
       "An amendment to the electoral law allowed citizens residing overseas to cast postal ballots rather than having to return home to vote.",
       "The electoral law was amended so that foreigners living in the country could vote by mail instead of in person.",
       "An amendment to the electoral law allowed citizens residing overseas to vote by mail or online rather than returning home."
@@ -547,7 +547,7 @@
     "prompt": "Trade along the coast increased sharply once the pirates who had long threatened merchant ships were finally defeated.",
     "options": [
       "The pirates were finally defeated because trade along the coast had increased sharply.",
-      "Trade along the coast increased sharply shortly before the pirates who had long threatened merchant ships were defeated.",
+      "Trade along the coast increased sharply in the period shortly before the pirates who had long threatened merchant ships were finally defeated.",
       "The final defeat of the pirates that had menaced trading vessels for a long time led to a steep rise in coastal commerce.",
       "Coastal commerce grew only slightly after the pirates that had long menaced trading vessels were finally defeated."
     ],
@@ -600,7 +600,7 @@
     "difficulty": 3,
     "prompt": "Even today, the exact location of the battle remains uncertain, as contemporary accounts describe the landscape in very different ways.",
     "options": [
-      "Contemporary accounts describe the landscape in very different ways, yet the precise site of the battle has now been firmly established.",
+      "Contemporary accounts describe the landscape in very different ways, yet the precise site where the battle took place has by now been firmly established.",
       "Because sources from that time give widely differing descriptions of the terrain, it is still unclear precisely where the battle took place.",
       "Because the location of the battle remains uncertain, contemporary accounts describe the landscape in very different ways.",
       "Until recently, the exact location of the battle was uncertain, as sources from that time described the terrain in very different ways."
@@ -630,7 +630,7 @@
       "The new constitution divided power between two branches of government to prevent any single official from becoming too powerful.",
       "Because one official had already become too powerful, the new constitution divided power among three branches of government.",
       "To ensure that no one official could gain excessive power, the new constitution distributed authority across three branches of government.",
-      "To ensure that no one official became too powerful, the new constitution spread authority among three regional offices of the government."
+      "To ensure that no single official became too powerful, the new constitution spread the government's authority among three separate regional offices."
     ],
     "answer": 2,
     "explanation": "המשפט אומר שהחוקה החדשה חילקה את הכוח בין שלוש רשויות שלטון כדי למנוע מפקיד יחיד כלשהו להפוך לחזק מדי. רכיבי המשמעות: פעולה – חלוקת כוח; כמות – שלוש רשויות; מטרה – מניעת ריכוז כוח (to prevent). תשובה (3) נכונה: distributed authority = divided power, ו-To ensure that no one official could gain excessive power משמר את המטרה המונעת. בשאר התשובות: (1) 'two branches' משנה את מספר הרשויות; (2) הופכת את המטרה (למנוע) לסיבה שכבר התרחשה; (4) משתמשת ב-branch במובן 'סניף משרדי' במקום 'רשות שלטונית'.",
@@ -654,7 +654,7 @@
     "difficulty": 3,
     "prompt": "Although the desert seems empty, it was crossed for centuries by caravans carrying salt, gold and other valuable goods.",
     "options": [
-      "Although the desert seems empty, caravans carrying salt, gold and other valuable goods have only recently begun to cross it.",
+      "Although the desert appears to be completely empty, caravans carrying salt, gold and other valuable goods have only quite recently begun to make their way across it.",
       "Caravans transporting salt, gold and other precious goods traveled through the desert for hundreds of years, despite its apparently deserted appearance.",
       "Although the desert seems empty, it contains caverns in which salt, gold and other valuable goods were stored for centuries.",
       "Since the desert appears empty, it was rarely crossed by caravans carrying salt, gold and other valuable goods."
@@ -683,7 +683,7 @@
     "options": [
       "Finding only a small number of farming implements alongside a large quantity of foreign goods led the archaeologists to judge that the settlement had been a commercial hub and not an agricultural one.",
       "The archaeologists concluded that the settlement had been a center of farming rather than of trade, since many agricultural tools but few imported goods were uncovered there.",
-      "The archaeologists concluded that the settlement had been a commercial hub rather than a farming village, since no agricultural tools whatsoever but many imported goods were found there.",
+      "The archaeologists concluded that the settlement had been a commercial hub rather than a farming village, since no agricultural tools whatsoever, but a great many imported goods, were found there.",
       "The archaeologists concluded that the settlement had been a trading center rather than a farming one and that it had been abandoned during a long drought."
     ],
     "answer": 0,
@@ -708,7 +708,7 @@
     "difficulty": 4,
     "prompt": "It was only after the railway finally reached the remote region in the 1880s that its mineral resources could be exploited on a commercial scale.",
     "options": [
-      "The remote region's mineral resources had been exploited on a commercial scale long before the railway reached it in the 1880s.",
+      "The remote region's mineral resources had already been exploited on a commercial scale for a long time before the railway finally reached it in the 1880s.",
       "The commercial exploitation of the remote region's mineral wealth became possible only once the railway arrived there in the 1880s.",
       "The railway reached the remote region in the 1880s because its minerals were already being mined there on a commercial scale.",
       "It was only once the railway arrived in the 1880s that the remote region's mineral springs could be developed commercially."
@@ -737,7 +737,7 @@
     "options": [
       "The judge accepted the appeal, noting that the new evidence presented by the defense cast serious doubt on the original verdict reached by the jury.",
       "In dismissing the appeal, the judge remarked that the jury's initial decision was not seriously undermined by the defense's fresh evidence, however intriguing it was.",
-      "The judge rejected the appeal, noting that the new evidence presented by the prosecution, while interesting, did not cast serious doubt on the jury's verdict.",
+      "The judge rejected the appeal, noting that the new evidence that had been presented by the prosecution, while interesting, did not cast any serious doubt on the jury's verdict.",
       "In dismissing the appeal, the judge remarked that the defense's new evidence raised no doubt whatsoever about the jury's original verdict."
     ],
     "answer": 1,
@@ -762,7 +762,7 @@
     "difficulty": 4,
     "prompt": "Before satellite imagery became available, many glaciers in remote mountain ranges had never been measured, so scientists could only estimate how quickly they were shrinking.",
     "options": [
-      "Ever since satellite images became available, many glaciers in remote mountain ranges have not been measured, so scientists can only estimate how fast they are shrinking.",
+      "Ever since satellite images became widely available, many glaciers in remote mountain ranges have not been measured at all, so scientists can only estimate how quickly they are shrinking.",
       "Because scientists could only estimate how quickly glaciers were shrinking, satellite imagery of remote mountain ranges was developed.",
       "Before satellite images were available, researchers could only guess how fast glaciers were retreating.",
       "Since numerous glaciers in isolated mountain chains had not been surveyed prior to the arrival of satellite images, researchers were limited to approximations of the rate at which they were retreating."
@@ -792,7 +792,7 @@
       "Most of the old kingdom's substantial riches derived from its command over a slender sea passage that virtually every ship in the region was forced to use.",
       "The ancient kingdom's considerable wealth came largely from its control of a narrow strait through which some of the region's ships passed.",
       "The ancient kingdom gained control of a narrow strait used by almost all of the region's ships because of its considerable wealth.",
-      "The ancient kingdom's considerable wealth came largely from its control of a narrow street through which almost all of the region's trade had to pass."
+      "The ancient kingdom's considerable wealth came largely from its control over a narrow street through which almost all of the trade in the region was forced to pass."
     ],
     "answer": 0,
     "explanation": "המשפט אומר שעושרה הרב של הממלכה העתיקה נבע במידה רבה משליטתה במצר צר שדרכו נאלצה לעבור כמעט כל התנועה הימית באזור. רכיבי המשמעות: מקור העושר – בעיקר (largely) השליטה במצר; היקף – כמעט כל הספינות (almost all); חובה – had to pass. תשובה (1) נכונה: Most of… derived from = came largely from, slender sea passage = narrow strait, ו-virtually every ship… was forced to use = almost all… had to pass. בשאר התשובות: (2) 'some of the region's ships' מצמצם את ההיקף – במקור almost all; (3) הופכת את הסיבה והתוצאה – העושר מוצג כסיבה לשליטה במצר; (4) 'street' (רחוב) דומה ל-strait (מצר ים) אך שונה במשמעות.",
@@ -816,7 +816,7 @@
     "difficulty": 4,
     "prompt": "Many legal historians argue that the principle of trial by jury developed gradually over several centuries rather than being introduced by a single royal decree.",
     "options": [
-      "Many legal historians argue that trial by jury was introduced by a single royal decree rather than developing gradually over several centuries.",
+      "Many legal historians argue that trial by jury was introduced all at once by a single royal decree rather than developing gradually over the course of several centuries.",
       "Legal historians have conclusively proven that trial by jury developed gradually over several centuries rather than by a single royal decree.",
       "Many legal historians argue that trial by jury developed rapidly within a few decades rather than being introduced by a single royal decree.",
       "According to numerous scholars of legal history, jury trials emerged slowly across a span of hundreds of years instead of being established all at once by one king's order."
@@ -872,7 +872,7 @@
     "options": [
       "In the city-state, women, foreigners and slaves could vote, whereas adult male citizens had no direct say in public decisions.",
       "Voting rights in the city-state were restricted to adult male citizens, which meant that women had no direct say in public decisions.",
-      "Since voting in the city-state was limited to adult male citizens, women, foreigners and slaves had only a limited direct say in public decisions.",
+      "Since voting in the city-state was limited to adult male citizens, women, foreigners and slaves had only a rather limited direct say in the decisions that were made in public life.",
       "Because only grown men holding citizenship could vote in the city-state, public affairs were decided without the direct participation of women, foreign residents or slaves."
     ],
     "answer": 3,
@@ -900,7 +900,7 @@
       "The high mountain pass is usually blocked by heavy snow from April until November, so travelers in earlier centuries had to plan their crossings carefully.",
       "Since deep snow typically closes the lofty pass between November and April, people journeying in past centuries needed to time their passage through it with great care.",
       "The high mountain pass is always blocked by heavy snow from November until April, so travelers in earlier centuries had to plan their crossings carefully.",
-      "Since deep snow typically closes the pass from November to April, travelers in earlier centuries planned their crossings carefully and usually hired local guides."
+      "Since deep snow typically closes the pass from November to April, travelers in earlier centuries planned their crossings carefully and usually hired experienced local guides to lead them."
     ],
     "answer": 1,
     "explanation": "המשפט אומר שמעבר ההרים הגבוה חסום בדרך כלל בשלג כבד מנובמבר עד אפריל, ולכן נוסעים במאות קודמות נאלצו לתכנן את מעבריהם בקפידה רבה. רכיבי המשמעות: תדירות – usually; תקופה – נובמבר עד אפריל; תוצאה – תכנון קפדני של נוסעים בעבר. תשובה (2) נכונה: typically = usually, closes = is blocked, between November and April = from November until April, ו-time their passage with great care = plan their crossings very carefully. בשאר התשובות: (1) מחליפה את חודשי החסימה – מאפריל עד נובמבר; (3) 'always' מחליף את usually והופך נטייה לוודאות; (4) מוסיפה שכירת מדריכים מקומיים, מידע שאינו במקור.",
@@ -926,7 +926,7 @@
     "options": [
       "While some of the colony's first laws were taken directly from the home country, a number were written on the spot to deal with difficulties that did not exist in Europe.",
       "All of the colony's early laws were simply imported from the mother country, including those that addressed problems unknown in Europe.",
-      "Not all of the colony's early laws came from the mother country; several local residents were drafted to deal with problems that were unknown in Europe.",
+      "Not all of the colony's early laws came from the mother country; several of the local residents were drafted in order to deal with problems that had been unknown in Europe.",
       "Not all of the colony's early laws were imported from the mother country; most were drafted locally to address problems unknown in Europe."
     ],
     "answer": 0,
@@ -952,7 +952,7 @@
     "prompt": "The historian's account of the revolution is valuable mainly because she interviewed dozens of participants who had never before spoken publicly about their own experiences.",
     "options": [
       "The historian's account of the revolution is valuable mainly because she interviewed a few participants who had never before spoken publicly about their experiences.",
-      "The historian's account of the revolution is valuable mainly because she interviewed dozens of participants who had often spoken publicly about their experiences before.",
+      "The historian's account of the revolution is valuable mainly because she interviewed dozens of participants who had already spoken publicly about their experiences many times before.",
       "What gives the historian's description of the revolution most of its worth is that she spoke with scores of people involved in it who had previously kept silent in public about what they had gone through.",
       "The historian's account of the revolution is valuable mainly because dozens of people who took part in it interviewed her about her own experiences."
     ],
@@ -981,7 +981,7 @@
       "The ruins of the temple were preserved remarkably well because volcanic ash gradually buried them over a few centuries.",
       "Volcanic ash buried the temple within a few hours because its ruins had already been sealed off from air and moisture.",
       "The temple's remains survived in unusually good condition owing to volcanic ash that covered them in just a few hours, shutting out both air and moisture.",
-      "The ruins of the temple were only partly preserved, even though volcanic ash buried them within a few hours and sealed them off from air and moisture."
+      "The ruins of the temple were only partly preserved, even though volcanic ash buried them within a few hours and sealed them off completely from the air and from moisture."
     ],
     "answer": 2,
     "explanation": "המשפט אומר שחורבות המקדש השתמרו היטב באופן יוצא דופן משום שאפר וולקני כיסה אותן תוך שעות ספורות ואטם אותן מפני אוויר ולחות. רכיבי המשמעות: תוצאה – שימור מצוין; סיבה – אפר וולקני; זמן – תוך שעות ספורות; מנגנון – אטימה מאוויר ולחות. תשובה (3) נכונה: survived in unusually good condition = preserved remarkably well, owing to = because, ו-shutting out = sealed them off. בשאר התשובות: (1) 'over a few centuries' משנה את משך הכיסוי – במקור תוך שעות ספורות; (2) הופכת את הקשר – האטימה מוצגת כסיבה לכיסוי באפר; (4) 'only partly preserved' סותר את remarkably well.",
@@ -1005,7 +1005,7 @@
     "difficulty": 4,
     "prompt": "In the early modern period, several European states hired privately owned ships to attack enemy vessels, an arrangement that blurred the line between warfare and piracy.",
     "options": [
-      "In the early modern period, private ship-owners hired the navies of several European states to attack enemy vessels, blurring the line between warfare and piracy.",
+      "In the early modern period, private ship-owners regularly hired the navies of several European states to attack enemy vessels for them, which blurred the line between warfare and piracy.",
       "In the early modern period, several European states hired privately owned ships to attack enemy vessels, a practice that made their maritime borders unclear.",
       "In ancient times, several states hired privately owned ships to attack enemy vessels, an arrangement that blurred the line between warfare and piracy.",
       "Some European governments of the early modern era employed vessels owned by private individuals to raid the ships of their enemies, a practice that made it hard to distinguish war from piracy."
@@ -1034,7 +1034,7 @@
     "options": [
       "For hundreds of years, the eastern provinces of the empire conducted their government, trade and cultural life chiefly in Greek, even though Latin was the official language of the empire overall.",
       "Although Greek was the official language of the empire as a whole, Latin remained the main language of administration, commerce and culture in its eastern provinces.",
-      "Although Latin was the official language of the empire, Greek remained the main language of administration, commerce and culture in its eastern provinces for only a few decades.",
+      "Although Latin was the official language of the empire, Greek remained the main language of administration, commerce and culture in its eastern provinces, but only for a few decades.",
       "Although Latin was the empire's official language, Greek remained the main language of culture in its eastern provinces for many centuries."
     ],
     "answer": 0,
@@ -1059,7 +1059,7 @@
     "difficulty": 4,
     "prompt": "The treaty granted the island to the larger kingdom on the condition that its existing inhabitants be allowed to keep their own laws and local customs.",
     "options": [
-      "The treaty granted the island to the larger kingdom regardless of whether its existing inhabitants would be allowed to keep their own laws and customs.",
+      "The treaty handed the island over to the larger kingdom regardless of whether the people who already lived there would be allowed to keep their own laws and customs.",
       "The treaty granted the island to the larger kingdom on condition that its inhabitants keep their own laws and customs and pay no taxes.",
       "Under the treaty, the larger kingdom received the island, provided that the people already living there could retain their own legal system and traditions.",
       "The treaty granted the island to the larger kingdom on condition that its existing inhabitants give up their own laws and local customs."
@@ -1086,7 +1086,7 @@
     "difficulty": 4,
     "prompt": "Explorers who reached the river's source in the nineteenth century were surprised to find that it lay much farther south than earlier geographers had assumed.",
     "options": [
-      "Explorers who reached the river's source in the nineteenth century were surprised to find that it lay slightly farther south than earlier geographers had assumed.",
+      "Explorers who reached the source of the river in the nineteenth century were surprised to discover that it lay only slightly farther south than earlier geographers had assumed it did.",
       "To their astonishment, nineteenth-century explorers arriving at the source of the river discovered that it was situated considerably further south than geographers had previously supposed.",
       "Explorers who reached the river's source in the nineteenth century found, as expected, that it lay exactly where earlier geographers had assumed.",
       "Explorers in the nineteenth century were surprised to find that the river's course lay much farther south than earlier geographers had assumed."
@@ -1141,7 +1141,7 @@
     "prompt": "Few written records survive from the period, so much of what is known about daily life comes from the study of tools, pottery and household waste.",
     "options": [
       "Since hardly any documents from that time have been preserved, our knowledge of everyday existence then derives largely from examining implements, ceramics and domestic refuse.",
-      "Although numerous documents from the period have survived, most of what is known about daily life comes from tools, pottery and household waste.",
+      "Although a great number of documents from the period have survived to this day, most of what is known about daily life comes from tools, pottery and household waste.",
       "Because so much is known about daily life from tools, pottery and household waste, few written records were kept during the period.",
       "Few written records survive from the period, so much of what is known about daily life comes from the study of pottery."
     ],
@@ -1167,7 +1167,7 @@
     "difficulty": 4,
     "prompt": "The supreme court's ruling did not abolish the long-standing practice outright, but instead required that from then on it be carried out only under strict judicial supervision.",
     "options": [
-      "The supreme court's ruling abolished the long-standing practice outright, so that from then on it could not be carried out even under judicial supervision.",
+      "The supreme court's ruling abolished the long-standing practice outright, so that from then on it could no longer be carried out, not even under judicial supervision.",
       "The supreme court's ruling did not abolish the practice but allowed it to be carried out freely unless judges specifically objected.",
       "Instead of banning the long-established practice entirely, the supreme court's decision permitted it to continue thereafter solely when closely overseen by judges.",
       "The supreme court's ruling did not abolish the long-standing practice but required that judges themselves carry it out from then on."
@@ -1196,7 +1196,7 @@
     "options": [
       "Because a number of medieval villages sank beneath the sea, the soft coastline has been steadily eroding for several centuries.",
       "Because the soft coastline began eroding only a few years ago, a number of medieval villages that once stood on the shore now lie beneath the sea.",
-      "Because the soft coastline has been steadily eroding for several centuries, a number of medieval villages that once stood on the shore now lie beside the sea.",
+      "Because the soft coastline has been steadily eroding for several centuries, a number of medieval villages that once stood on the shore now lie right beside the sea.",
       "Owing to centuries of gradual erosion along the soft coast, various villages from the Middle Ages that were formerly located at the water's edge are now submerged."
     ],
     "answer": 3,
@@ -1222,7 +1222,7 @@
     "prompt": "Unlike his predecessors, the new governor actively encouraged immigration, believing that a larger population would strengthen both the colony's economy and its ability to defend itself.",
     "options": [
       "The new governor, in contrast to those who had held the post before him, promoted immigration energetically because he was convinced that more inhabitants would make the colony both richer and better able to protect itself.",
-      "Like his predecessors, the new governor actively encouraged immigration, believing that a larger population would strengthen the colony's economy and defense.",
+      "Like the governors who had come before him, the new governor actively encouraged immigration to the colony, in the belief that a larger population would strengthen both its economy and its defense.",
       "Unlike his predecessors, the new governor actively encouraged immigration, believing that a stronger economy and defense would attract a larger population.",
       "Unlike his predecessors, the new governor energetically promoted immigration, believing that more inhabitants would make the colony richer."
     ],
@@ -1251,7 +1251,7 @@
       "An ancient writing system that had baffled scholars for more than a hundred years was at last deciphered thanks to the accidental find of one bilingual stone inscription.",
       "The discovery of several stone inscriptions written in two languages finally enabled scholars to decipher an ancient script that had puzzled them for over a century.",
       "The chance discovery of a bilingual stone inscription finally enabled scholars to decipher an ancient script that had puzzled them for nearly a decade.",
-      "The chance discovery of a single bilingual stone inscription finally enabled scholars to interpret an ancient theatrical script that had puzzled them for over a century."
+      "The chance discovery of a single bilingual stone inscription finally enabled scholars to interpret an ancient theatrical script that had puzzled them for more than a hundred years."
     ],
     "answer": 0,
     "explanation": "המשפט אומר שגילוי מקרי של כתובת אבן אחת שנכתבה בשתי שפות איפשר סוף סוף לחוקרים לפענח כתב עתיק שהתמיהם במשך הרבה יותר ממאה שנה. רכיבי המשמעות: גילוי מקרי; כמות – כתובת אחת; תוצאה – פענוח הכתב; משך התעלומה – יותר ממאה שנה. תשובה (1) נכונה: accidental find = chance discovery, bilingual = written in two languages, was at last deciphered = finally enabled… to decipher, ו-more than a hundred years = well over a century. בשאר התשובות: (2) 'several' משנה את הכמות – במקור כתובת אחת; (3) 'nearly a decade' משנה את פרק הזמן – במקור יותר ממאה שנה; (4) מפרשת את script כ'תסריט מחזה' במקום 'כתב/מערכת כתיבה'.",
@@ -1302,7 +1302,7 @@
     "difficulty": 4,
     "prompt": "The polar expedition's eventual success owed as much to careful planning and reliable equipment as it did to the courage and endurance of its members.",
     "options": [
-      "The polar expedition's eventual success owed far more to the courage and endurance of its members than to careful planning and reliable equipment.",
+      "The polar expedition's eventual success owed far more to the courage and endurance shown by its members than it did to careful planning and the use of reliable equipment.",
       "The polar expedition's eventual success owed a great deal to careful planning and reliable equipment.",
       "Thorough preparation and dependable gear contributed no less to the polar expedition's ultimate achievement than the bravery and stamina of the people taking part.",
       "The polar expedition's eventual success owed little to planning and equipment and depended mainly on the courage and endurance of its members."
@@ -1331,7 +1331,7 @@
     "options": [
       "In a number of countries, judges are protected from political pressure, and for that reason they can be appointed for life.",
       "Several countries grant judges lifetime appointments so that they will be shielded from political influence whenever they must issue rulings that the public dislikes.",
-      "In most countries, judges are appointed for life in order to protect them from political pressure when they have to make unpopular decisions.",
+      "In most countries, judges are appointed for life in order to protect them from political pressure in those situations in which they have to make decisions that are unpopular.",
       "In a number of countries, judges are appointed for life only if they have already made unpopular decisions despite political pressure."
     ],
     "answer": 1,
@@ -1358,7 +1358,7 @@
     "options": [
       "The volcanic island was inhabited when European sailors first sighted it, and stone tools found there show that people had lived on it for centuries.",
       "The volcanic island was uninhabited when European sailors first sighted it, although stone tools found there show that people visited it many centuries later.",
-      "The volcanic island was uninhabited when it was first sighted, although stone tools found there show that European sailors had visited it many centuries earlier.",
+      "The volcanic island was uninhabited when it was first sighted, although stone tools that were found there show that European sailors had already visited it many centuries earlier.",
       "Nobody was living on the volcanic island at the time European seamen first saw it, yet stone implements subsequently found there indicate that humans had come to it hundreds of years before."
     ],
     "answer": 3,
@@ -1386,7 +1386,7 @@
       "It was the size of the army, not its ability to move rapidly along roads, that allowed the empire to control such a vast territory.",
       "The empire built well-maintained roads along which its army could move rapidly because it already controlled such a vast territory.",
       "The empire managed to hold its enormous territory thanks to the speed with which its forces could travel on well-kept roads rather than to the number of its soldiers.",
-      "It was not the size of the army but its ability to move rapidly along well-maintained roads that allowed the empire to control a relatively modest territory."
+      "It was not the size of the army but its ability to move rapidly along well-maintained roads that allowed the empire to keep control of what was a relatively modest territory."
     ],
     "answer": 2,
     "explanation": "המשפט אומר שלא גודל הצבא אלא יכולתו לנוע במהירות על דרכים מתוחזקות היטב היא שאפשרה לאימפריה לשלוט בשטח עצום כל כך. רכיבי המשמעות: משפט מדגיש (It was… that); הגורם – ניידות על דרכים, ולא (not… but) גודל הצבא; תוצאה – שליטה בשטח עצום. תשובה (3) נכונה: thanks to the speed… rather than to the number of its soldiers משמר את ההדגשה והשלילה, ו-enormous = vast. בשאר התשובות: (1) הופכת את הטענה – גודל הצבא הוא הגורם המכריע; (2) הופכת את הסיבה והתוצאה – השליטה בשטח מוצגת כסיבה לסלילת הדרכים; (4) 'a relatively modest territory' משנה את גודל השטח – במקור vast.",
@@ -1412,7 +1412,7 @@
     "options": [
       "The national archive contains thousands of letters written home by senior officers, which offer a perspective on the war that official military reports rarely provide.",
       "The national archive contains a few dozen letters written home by ordinary soldiers, which offer a perspective on the war rarely found in official reports.",
-      "The national archive contains thousands of letters written home by ordinary soldiers, which offer a perspective on the war that official military reports frequently provide.",
+      "The national archive contains thousands of letters that ordinary soldiers wrote home, and they offer a perspective on the war that official military reports also frequently provide.",
       "Among the national archive's holdings are thousands of letters that rank-and-file soldiers sent to their families, and these give a view of the war seldom found in formal military reports."
     ],
     "answer": 3,
@@ -1467,7 +1467,7 @@
       "Although the land reform was passed by a narrow parliamentary majority, it was rarely enforced in rural areas, where local officials often ignored it.",
       "Although the land reform was passed by a large parliamentary majority, it was strictly enforced in rural areas, where local officials seldom ignored it.",
       "The land reform was approved by a wide margin in parliament, yet in the countryside it was seldom put into practice because officials there frequently disregarded it.",
-      "Although the land reform was passed by a large parliamentary majority, it was rarely enforced in rural areas, where local farmers often chose to ignore it."
+      "Although the land reform was passed by a large parliamentary majority, it was rarely enforced in the rural areas, where the local farmers often simply chose to ignore it."
     ],
     "answer": 2,
     "explanation": "המשפט אומר שאף שהרפורמה בקרקעות עברה ברוב פרלמנטרי גדול, היא נאכפה לעתים רחוקות באזורים הכפריים, שבהם פקידים מקומיים בחרו לעתים קרובות להתעלם ממנה. רכיבי המשמעות: ויתור (Although) – רוב גדול; אכיפה נדירה (rarely) בכפר; מי התעלם – פקידים מקומיים. תשובה (3) נכונה: by a wide margin = by a large majority, seldom put into practice = rarely enforced, ו-officials there frequently disregarded it = local officials often chose to ignore it. בשאר התשובות: (1) 'narrow majority' משנה את גודל הרוב – במקור large; (2) 'strictly enforced' הופך את rarely enforced; (4) מחליפה את מי שהתעלם – חקלאים במקום פקידים מקומיים.",
@@ -1492,7 +1492,7 @@
     "prompt": "The kingdom's first census was conducted not to understand the population but primarily to determine how much tax each of its districts could be expected to pay.",
     "options": [
       "The kingdom's first census was conducted mainly to understand the population rather than to determine how much tax each district could pay.",
-      "The kingdom's most recent census was conducted not to understand the population but primarily to determine how much tax each district could pay.",
+      "The kingdom's most recent census was carried out not in order to understand the population but mainly in order to determine how much tax each of its districts would be able to pay.",
       "The kingdom's first census was conducted primarily to determine how much tax each district could pay and how many soldiers it could supply.",
       "The main purpose of the kingdom's initial count of its people was to assess the tax that every district could reasonably be asked for, rather than to learn about the population."
     ],
@@ -1575,7 +1575,7 @@
       "Courts in that period treated debt as a serious offense, and people who could not repay what they owed were always imprisoned until their families paid.",
       "At that time, failing to pay one's debts was regarded by the courts as a grave matter, and debtors unable to settle their accounts were occasionally jailed until relatives covered the sum.",
       "Courts in that period treated debt as a serious offense, and the families of debtors were sometimes imprisoned until the debtors themselves paid.",
-      "Courts in that period treated debt as a serious offense, and people who could not repay what they owed were sometimes imprisoned unless their families paid."
+      "Courts in that period treated debt as a serious offense, and people who were unable to repay what they owed were sometimes sent to prison unless their families paid the debt for them."
     ],
     "answer": 1,
     "explanation": "המשפט אומר שבתי המשפט באותה תקופה ראו בחוב עבירה חמורה, ואנשים שלא יכלו להחזיר את חובם נכלאו לעתים עד שמשפחותיהם שילמו. רכיבי המשמעות: יחס לחוב – עבירה חמורה; תדירות – sometimes; מי נכלא – החייבים; עד מתי – until המשפחה שילמה. תשובה (2) נכונה: a grave matter = a serious offense, occasionally jailed = sometimes imprisoned, ו-until relatives covered the sum = until their families paid. בשאר התשובות: (1) 'always' משנה את התדירות – במקור sometimes; (3) מחליפה תפקידים – בני המשפחה נכלאו והחייבים שילמו; (4) 'unless' יוצר תנאי מוקדם למאסר, במקום 'until' שמציין את סיומו.",
@@ -1627,7 +1627,7 @@
     "prompt": "Diplomats attending the peace conference eventually managed to agree on new borders, but the difficult question of financial compensation for the war was postponed indefinitely.",
     "options": [
       "The diplomats at the peace conference finally reached an agreement on the new frontiers, whereas the thorny issue of war reparations was deferred with no date set.",
-      "Diplomats attending the peace conference agreed on new borders, but the difficult question of compensation for the war was postponed for exactly one year.",
+      "The diplomats who attended the peace conference agreed on new borders, but the difficult question of compensation for the war was postponed for a period of exactly one year.",
       "Diplomats attending the peace conference failed to agree on new borders, and the difficult question of war compensation was also postponed indefinitely.",
       "Diplomats attending the peace conference agreed on new borders, but the difficult question of their own salaries was postponed indefinitely."
     ],
@@ -1656,7 +1656,7 @@
       "Because many ancient harbors were moved several kilometers inland, nearby rivers deposited so much sediment that the coastline moved outward.",
       "Many ancient harbors are now several kilometers inland, because nearby rivers deposited so much sediment that the coastline suddenly moved outward.",
       "Owing to the vast amounts of silt carried by nearby rivers over the years, the shoreline slowly advanced seaward, leaving numerous old harbors kilometers away from the water.",
-      "Many ancient harbors are now several kilometers inland, because so many settlements grew up along nearby rivers that the coastline moved outward into the sea."
+      "Many ancient harbors now lie several kilometers inland, because so many settlements grew up along the nearby rivers that the coastline gradually moved outward into the sea."
     ],
     "answer": 2,
     "explanation": "המשפט אומר שנמלים עתיקים רבים נמצאים כיום כמה קילומטרים בתוך היבשה, משום שנהרות סמוכים הרבידו כל כך הרבה משקעים לאורך זמן שקו החוף התקדם בהדרגה אל הים. רכיבי המשמעות: תוצאה – נמלים בפנים היבשה; סיבה – משקעים של נהרות; קצב – בהדרגה (gradually). תשובה (3) נכונה: vast amounts of silt = so much sediment, slowly advanced seaward = gradually moved outward into the sea, והסדר סיבה ← תוצאה נשמר. בשאר התשובות: (1) הופכת את הסיבה והתוצאה – הזזת הנמלים מוצגת כגורם להרבדה; (2) 'suddenly' משנה את קצב התהליך – במקור gradually; (4) 'settlements' (יישובים) דומה ל-sediment (משקעים) אך שונה במשמעות.",
@@ -1680,7 +1680,7 @@
     "difficulty": 4,
     "prompt": "The new law required all public documents to be published in both official languages, a measure that was intended to ensure equal access to information for every community in the country.",
     "options": [
-      "The new law required some public documents to be published in both official languages, a measure intended to ensure equal access to information for every community.",
+      "The new law required some of the country's public documents to be published in both of its official languages, a measure that was intended to ensure equal access to information for every community.",
       "The new law allowed, but did not require, public documents to be published in both official languages in order to ensure equal access to information.",
       "With the aim of guaranteeing that all of the country's communities could obtain information equally, the new legislation obliged authorities to issue every public document in each of the two official languages.",
       "The new law required all public and private documents to be published in both official languages, a measure intended to ensure equal access to information."
@@ -1709,7 +1709,7 @@
     "options": [
       "The explorer's reports were largely rejected by the people of his own time, but subsequent expeditions verified that the large inland lake he had written about was real.",
       "Although the explorer's claims were widely accepted by his contemporaries, later expeditions showed that the great inland lake he had described did not exist.",
-      "Although the explorer's claims were widely dismissed by his contemporaries, earlier expeditions had already confirmed that the inland lake he described existed.",
+      "Although the explorer's claims were widely dismissed by the people of his own time, earlier expeditions had in fact already confirmed that the inland lake he described really existed.",
       "Although the explorer widely dismissed the claims of his contemporaries, later expeditions confirmed that the great inland lake he had described really existed."
     ],
     "answer": 0,
@@ -1736,7 +1736,7 @@
     "options": [
       "Monarchs in the region frequently moved their courts from one castle to another in order to supervise distant lands.",
       "Monarchs in the region rarely moved their courts from one castle to another, partly to supervise distant lands and partly because of food shortages.",
-      "Monarchs in the region frequently moved their law courts from castle to castle so that legal cases in distant lands could be judged, and because food was scarce.",
+      "Monarchs in the region frequently moved their law courts from one castle to another so that legal cases in distant parts of their lands could be judged there, and also because food was scarce.",
       "Rulers in that area often relocated their royal households between castles, both to oversee remote territories and because no one location could supply enough food for the court over an extended period."
     ],
     "answer": 3,
@@ -1763,7 +1763,7 @@
     "options": [
       "Long before reliable marine chronometers were invented in the eighteenth century, navigators could already determine longitude at sea with real precision.",
       "Navigators were unable to calculate longitude accurately while at sea before dependable marine chronometers were developed in the 1700s, and for hundreds of years this shortcoming had led numerous vessels to go astray.",
-      "Not until reliable marine chronometers were invented in the eighteenth century could navigators determine longitude precisely, a limitation that had caused only occasional ships to lose their way.",
+      "Not until reliable marine chronometers were invented in the eighteenth century could navigators determine longitude precisely, a limitation that had caused only an occasional ship here and there to lose its way.",
       "Not until the invention of reliable marine chronometers in the eighteenth century could navigators determine latitude at sea with any real precision."
     ],
     "answer": 1,
@@ -1791,7 +1791,7 @@
       "Although the senate was still officially empowered to pass legislation, it effectively did scarcely anything beyond endorsing choices that the emperor and his inner circle had previously made.",
       "While the emperor formally retained his authority to approve laws, in practice his role had been reduced to confirming decisions already taken by the senate.",
       "While the senate formally lost its authority to approve laws, in practice it still shaped most decisions taken by the emperor and his advisers.",
-      "While the senate formally retained its authority to approve laws, its role had been reduced to confirming the emperor's decisions, and it was soon abolished altogether."
+      "While the senate formally kept its authority to approve laws, its role had in practice been reduced to confirming the emperor's decisions, and not long afterwards it was abolished altogether."
     ],
     "answer": 0,
     "explanation": "המשפט אומר שאף שהסנאט שמר באופן רשמי על סמכותו לאשר חוקים, בפועל תפקידו צומצם לכדי מעט יותר מאישור החלטות שכבר קיבלו הקיסר ויועציו הקרובים. רכיבי המשמעות: ניגוד בין רשמי (formally) למעשי (in practice); מי מחליט – הקיסר ויועציו; תפקיד הסנאט – אישור בלבד (little more than). תשובה (1) נכונה: officially empowered = formally retained its authority, effectively = in practice, scarcely anything beyond endorsing = little more than confirming, ו-inner circle = closest advisers. בשאר התשובות: (2) מחליפה בין הסנאט לקיסר; (3) הופכת את המצב – אובדן סמכות רשמית לצד השפעה ממשית; (4) מוסיפה את ביטול הסנאט, מידע שאינו במקור.",
@@ -1818,7 +1818,7 @@
       "According to historians, what chiefly deterred lasting settlement in the northern lands until a considerable part of the nineteenth century had passed was the lack of dependable commercial routes rather than the severity of the weather.",
       "It was, historians argue, less the absence of reliable trade routes than the harshness of the climate that discouraged permanent settlement in the northern territories.",
       "Historians have proven beyond doubt that the absence of reliable trade routes, rather than the harsh climate, discouraged permanent settlement in the northern territories.",
-      "It was, historians argue, less the harsh climate than the absence of trade routes that discouraged permanent settlement in the northern territories until the late seventeenth century."
+      "It was, historians argue, less the harsh climate than the absence of trade routes that discouraged people from settling permanently in the northern territories until as late as the end of the seventeenth century."
     ],
     "answer": 0,
     "explanation": "המשפט אומר שלטענת היסטוריונים, לא חומרת האקלים אלא בעיקר היעדרם של נתיבי סחר אמינים הם שהרתיעו התיישבות קבע בשטחים הצפוניים עד שלב מאוחר במאה ה-19. רכיבי המשמעות: מקור – טענת היסטוריונים; השוואה (less… than) – נתיבי סחר חשובים מהאקלים; זמן – עד well into המאה ה-19. תשובה (1) נכונה: According to historians שומר על רמת הוודאות, the lack of dependable commercial routes rather than the severity of the weather משמר את ההשוואה, ו-until a considerable part of the nineteenth century had passed = until well into the nineteenth century. בשאר התשובות: (2) מחליפה בין שני הגורמים – האקלים הופך לגורם העיקרי; (3) 'proven beyond doubt' הופך טענה (argue) לוודאות; (4) 'the late seventeenth century' משנה את התקופה – במקור עד תוך המאה ה-19.",
@@ -1844,7 +1844,7 @@
     "options": [
       "In the history of the region, legal reforms have often had similarly far-reaching consequences, such as the abolition of hereditary land ownership.",
       "Few legal changes in the region's past have been as momentous as this one, because ending the inheritance of land transformed both economic life and the structure of social rank.",
-      "Rarely in the history of the region has a single legal reform had such far-reaching consequences, since abolishing hereditary land ownership altered the economy.",
+      "Rarely in the history of the region has a single legal reform had such far-reaching consequences, since the abolition of hereditary land ownership altered the economy of the whole region.",
       "Because the region's economy and social hierarchy had already changed, hereditary land ownership was abolished in one far-reaching legal reform."
     ],
     "answer": 1,
@@ -1869,7 +1869,7 @@
     "difficulty": 5,
     "prompt": "Despite having been compiled from second-hand accounts, the medieval geographer's description of distant lands proved, in several respects, more accurate than many of those produced by travelers who had actually visited them in person.",
     "options": [
-      "Despite having been compiled from second-hand accounts, the medieval geographer's description of distant lands proved more accurate in every respect than those of travelers who had visited them.",
+      "Despite having been put together from second-hand accounts, the medieval geographer's description of distant lands turned out to be more accurate in every single respect than those of the travelers who had actually visited them.",
       "Although the medieval geographer had visited distant lands in person, his description proved less accurate in several respects than the second-hand accounts compiled by others.",
       "Despite having been compiled from handwritten accounts, the medieval geographer's description of distant lands proved, in several respects, more accurate than many travelers' reports.",
       "Although it was based on other people's reports, the medieval geographer's portrait of faraway countries turned out to be more precise in some ways than numerous accounts written by people who had personally been there."
@@ -1896,7 +1896,7 @@
     "difficulty": 5,
     "prompt": "No sooner had the small colony formally declared its independence than several neighboring powers began competing for influence over it, each of them hoping to secure privileged access to its valuable deep-water ports.",
     "options": [
-      "Long before the small colony declared its independence, several neighboring powers had been competing for influence over it in the hope of using its deep-water ports.",
+      "Long before the small colony declared its independence, several of the neighboring powers had been competing with one another for influence over it, in the hope of being able to use its deep-water ports.",
       "Immediately after the small colony officially proclaimed independence, a number of nearby states started vying to gain sway over it, as every one of them wished to obtain special use of its prized deep-water harbors.",
       "No sooner had the small colony declared its independence than it began competing for influence over several neighboring powers in order to gain access to their ports.",
       "The small colony declared its independence because several neighboring powers were already competing for influence over its valuable deep-water ports."
@@ -1924,7 +1924,7 @@
     "prompt": "Although the ruins had been known to local shepherds for generations, it was not until an aerial survey in the 1930s that their full extent, covering several square kilometers, was properly appreciated by scholars.",
     "options": [
       "Local shepherds first learned of the ruins in the 1930s, when an aerial survey revealed to scholars that they covered several square kilometers.",
-      "Although the ruins had been known to local shepherds for generations, an aerial survey in the 1930s revealed that they covered only a few hundred square meters.",
+      "Although the ruins had been known to the local shepherds for many generations, an aerial survey carried out in the 1930s revealed that they covered an area of only a few hundred square meters in total.",
       "Although scholars had known of the ruins for generations, it was not until an aerial survey in the 1930s that local shepherds appreciated their full extent.",
       "Local herders had been aware of the ruins for many generations, yet scholars only grasped how large the site actually was, extending over a number of square kilometers, once it was surveyed from the air in the 1930s."
     ],
@@ -1953,7 +1953,7 @@
       "The rule forbidding a second trial for an identical crime is not a recent creation; its origins lie, to some extent at least, in legal ideas that were already accepted in ancient times.",
       "The doctrine that no one may be tried twice for the same offense first appeared in the modern era and has no roots in ancient legal principles.",
       "The doctrine that no one may be tried twice for the same offense can be traced back entirely to legal principles recognized in antiquity.",
-      "The principle that no one should attempt the same crime twice, far from being a modern idea, can be traced back in part to ancient legal thinking."
+      "The principle that no one should attempt to commit the same crime a second time, far from being a modern idea, can in fact be traced back, at least in part, to ancient legal thinking."
     ],
     "answer": 0,
     "explanation": "המשפט אומר שהעיקרון שאין להעמיד אדם לדין פעמיים על אותה עבירה, רחוק מלהיות המצאה מודרנית, וניתן לייחס אותו, לפחות בחלקו, לעקרונות משפטיים שהוכרו בעת העתיקה. רכיבי המשמעות: tried = הועמד לדין; far from – שלילת המודרניות; הסתייגות – at least in part; מקור – העת העתיקה. תשובה (1) נכונה: forbidding a second trial for an identical crime = no one may be tried twice for the same offense, is not a recent creation = far from being a modern invention, ו-to some extent at least = at least in part. בשאר התשובות: (2) ממקמת את המקור בעת החדשה, בניגוד ל-far from being a modern invention; (3) 'entirely' מבטל את ההסתייגות at least in part; (4) מפרשת את try כ'לנסות' במקום 'להעמיד לדין'.",
@@ -2006,7 +2006,7 @@
     "options": [
       "All of the explorers who set out to cross the continent were motivated by scientific curiosity rather than by the hope of finding gold or fertile land.",
       "Scientific interest was far from the sole motive of those explorers who attempted to traverse the continent, since a large number were impelled no less by the prospect of discovering gold or rich farmland.",
-      "By no means all of the explorers who crossed the continent were driven by curiosity; a few were also driven, though far less, by the hope of finding gold or land.",
+      "By no means all of the explorers who crossed the continent were driven by curiosity alone; a few of them were also driven, though to a far lesser extent, by the hope of finding gold or land for themselves.",
       "By no means all of the explorers who set out to cross the continent were motivated by scientific curiosity; many hoped at least as much to find gold."
     ],
     "answer": 1,
@@ -2032,7 +2032,7 @@
     "prompt": "Scarcely had the new national legal code been introduced when judges throughout the country began to complain that many of its provisions were too vague to be applied consistently in the courts.",
     "options": [
       "Almost immediately after the new national code of law came into effect, judges across the country started objecting that a lot of its clauses lacked the clarity needed for uniform application in court.",
-      "Years after the new national legal code had been introduced, judges throughout the country began to complain that many of its provisions were too vague to be applied consistently.",
+      "Several years after the new national legal code had been introduced, judges throughout the country began to complain that many of its provisions were too vague to be applied in a consistent way.",
       "Scarcely had the new legal code been introduced when lawyers throughout the country began to complain that judges were applying its provisions inconsistently.",
       "The new national legal code was introduced because judges throughout the country had complained that the old provisions were too vague to be applied consistently."
     ],
@@ -2060,7 +2060,7 @@
     "options": [
       "It was a single military defeat, rather than the slow decline of the river trade, that undermined the prosperity of the once powerful city-state in the fifteenth century.",
       "Over the fifteenth century, the formerly mighty city-state lost its wealth little by little mainly because commerce along the river steadily diminished, not as a result of one particular defeat in war.",
-      "It was the decline of the river trade, rather than any military defeat, that undermined the prosperity of the once powerful city-state within a single year in the fifteenth century.",
+      "It was the decline of the river trade, rather than any defeat on the battlefield, that undermined the prosperity of the once powerful city-state, and it did so within a single year in the fifteenth century.",
       "The declining prosperity of the once powerful city-state during the fifteenth century gradually caused its river trade to collapse."
     ],
     "answer": 1,
@@ -2088,7 +2088,7 @@
       "Despite its frequent reputation as unsuccessful, the expedition produced maps of more than two thousand kilometers of coast that had never been charted, and subsequent seafarers were quick to take advantage of this achievement.",
       "Although the expedition is often remembered as a failure, its members mapped over two thousand kilometers of uncharted coastline, a contribution that later navigators were slow to use.",
       "Although the expedition is often remembered as a failure, its members mapped about two hundred kilometers of previously uncharted coastline, which later navigators quickly exploited.",
-      "Although the expedition is often remembered as a failure, its members mapped over two thousand kilometers of coastline previously chartered by merchants, which later navigators quickly exploited."
+      "Although the expedition is often remembered as a failure, its members mapped more than two thousand kilometers of coastline that had previously been chartered by merchants, which later navigators quickly went on to exploit."
     ],
     "answer": 0,
     "explanation": "המשפט אומר שאף שהמשלחת נזכרת לעתים קרובות ככישלון, חבריה מיפו יותר מאלפיים קילומטרים של קו חוף שלא מופה קודם לכן, תרומה שנווטים מאוחרים יותר כלל לא היססו לנצל. רכיבי המשמעות: ויתור (Although) – מוניטין של כישלון; הישג – מיפוי מעל 2,000 ק״מ; uncharted – לא ממופה; by no means slow – ניצול מהיר. תשובה (1) נכונה: Despite its frequent reputation as unsuccessful = Although… often remembered as a failure, had never been charted = previously uncharted, ו-were quick to take advantage = were by no means slow to exploit. בשאר התשובות: (2) 'were slow to use' הופך את 'by no means slow to exploit'; (3) 'two hundred' משנה את הכמות – במקור יותר מאלפיים; (4) 'chartered' (שנשכר/הוחכר) דומה ל-charted (מופה) אך שונה במשמעות.",
@@ -2115,7 +2115,7 @@
       "It was fairly common for medieval monarchs to award towns the right to govern themselves in return for considerable funds, a deal that, in the short run at least, clearly offered advantages to rulers and towns alike.",
       "Medieval rulers rarely granted towns charters of self-government in exchange for financial support, an arrangement from which both parties stood to benefit in the short term.",
       "Not uncommonly, medieval rulers granted towns charters of self-government in exchange for substantial financial support, an arrangement from which only the rulers benefited.",
-      "Not uncommonly, medieval rulers granted towns charters of self-government in exchange for financial support, an arrangement from which both parties benefited mainly in the long term."
+      "Not uncommonly, medieval rulers granted towns charters of self-government in return for financial support, an arrangement from which both of the parties involved benefited, though mainly only in the long term."
     ],
     "answer": 0,
     "explanation": "המשפט אומר שלא פעם העניקו שליטים בימי הביניים לערים כתבי זכויות לשלטון עצמי תמורת תמיכה כספית ניכרת, הסדר ששני הצדדים עמדו להרוויח ממנו בבירור, לפחות בטווח הקצר. רכיבי המשמעות: שלילה כפולה (Not uncommonly) – תופעה נפוצה; עסקה – שלטון עצמי תמורת כסף; מי הרוויח – שני הצדדים; הסתייגות – at least in the short term. תשובה (1) נכונה: fairly common = Not uncommonly, in return for considerable funds = in exchange for substantial financial support, ו-in the short run at least… rulers and towns alike משמר את ההסתייגות ואת שני הצדדים. בשאר התשובות: (2) 'rarely' הופך את 'Not uncommonly'; (3) 'only the rulers' מצמצם את מספר הצדדים שהרוויחו – במקור שניהם; (4) 'in the long term' משנה את טווח הזמן – במקור לפחות בטווח הקצר.",
@@ -2140,7 +2140,7 @@
     "prompt": "That the rare manuscript survived at all is largely attributable to a monastery librarian who, in defiance of explicit orders, hid it during the great fire that destroyed most of the library's collection.",
     "options": [
       "That the manuscript survived at all is largely attributable to a monastery librarian who, in accordance with explicit orders, hid it during the great fire.",
-      "That the manuscript survived at all is largely attributable to a monastery librarian who hid it during the fire that destroyed a small part of the collection.",
+      "That the manuscript survived at all is largely due to a librarian at the monastery who hid it during the fire, a fire that in the end destroyed only a small part of the monastery's collection.",
       "That the manuscript survived at all is largely attributable to a monastery librarian who, in defiance of explicit orders, hid it shortly after the great fire.",
       "The manuscript owes its very survival mainly to a monastic librarian who disobeyed clear instructions and concealed it while a great fire consumed the majority of the collection."
     ],
@@ -2168,7 +2168,7 @@
     "options": [
       "Recent researchers are inclined to see the treaty as a shaky settlement that merely delayed the basic territorial conflicts between the two states instead of settling them, unlike previous historians, who depicted it as a diplomatic success.",
       "Whereas recent historians portray the treaty as a triumph of diplomacy, earlier scholarship tended to regard it as a fragile compromise that merely postponed the disputes.",
-      "Whereas earlier historians portrayed the treaty as a triumph of diplomacy, recent scholarship regards it as a fragile compromise that resolved rather than postponed the territorial disputes.",
+      "Whereas earlier historians portrayed the treaty as a triumph of diplomacy, more recent scholarship regards it as a fragile compromise which, far from merely postponing the territorial disputes between the parties, actually resolved them once and for all.",
       "Whereas earlier historians portrayed the treaty as a diplomatic triumph, recent scholarship has proven that it was a fragile compromise that postponed the underlying disputes."
     ],
     "answer": 0,
@@ -2193,7 +2193,7 @@
     "difficulty": 5,
     "prompt": "Contrary to popular belief, the ancient frontier wall was probably not intended to stop large invading armies; it served chiefly to control trade, collect customs duties and regulate the movement of people across the border.",
     "options": [
-      "Contrary to popular belief, the ancient frontier wall was certainly not intended to stop large invading armies; it served chiefly to control trade and the movement of people.",
+      "Contrary to what most people believe, the ancient frontier wall was certainly not intended to stop large invading armies; there is no doubt at all that it served chiefly to control trade and the movement of people across the frontier.",
       "As is commonly believed, the ancient frontier wall was intended mainly to stop large invading armies rather than to control trade or the movement of people.",
       "Although many people assume otherwise, the old border wall was likely built not as a barrier against major invasions but mainly as a means of supervising commerce, levying customs and managing the passage of people over the frontier.",
       "Contrary to popular belief, the ancient frontier wall was probably not intended to stop large invading armies; it served chiefly to collect customs duties."
@@ -2222,7 +2222,7 @@
     "options": [
       "Only in cases where no confession had been obtained were courts in the reformed system obliged to seek independent evidence, in order to discourage investigators from using pressure.",
       "Under the reformed system, the courts had to look for corroborating evidence from other sources even when the accused had already confessed, chiefly so that investigators would be deterred from depending on coercion instead of evidence.",
-      "Even in cases where a confession had been obtained, investigators in the reformed system were obliged to seek independent evidence, a requirement designed to discourage courts from relying on pressure.",
+      "Even in cases where a confession had already been obtained, investigators working within the reformed system were obliged to look for independent evidence, a requirement that was designed to discourage the courts from relying on pressure.",
       "Even where a confession had been obtained, courts in the reformed system had to seek independent evidence, a rule designed to discourage pressure and to impose heavier penalties on those who confessed."
     ],
     "answer": 1,
@@ -2248,7 +2248,7 @@
     "prompt": "The mountain kingdom's long isolation, while protecting it from foreign conquest for several centuries, also left it technologically far behind its neighbors by the time it finally chose to open its borders to outsiders.",
     "options": [
       "For several hundred years, its prolonged seclusion shielded the mountain kingdom against invasion from abroad, but by the point at which it at last decided to admit foreigners, this same seclusion had caused it to lag well behind neighboring states in technology.",
-      "The mountain kingdom's long isolation did not protect it from foreign conquest, and it also left the kingdom technologically far behind its neighbors by the time it opened its borders.",
+      "The mountain kingdom's long isolation did not protect it from being conquered by foreign powers, and in addition it left the kingdom far behind its neighbors in terms of technology by the time it finally decided to open its borders to the outside world.",
       "The mountain kingdom's long isolation protected it from foreign conquest for centuries, but left it only slightly behind its neighbors technologically when it opened its borders.",
       "The mountain kingdom chose to isolate itself for centuries because it had already fallen technologically far behind its neighbors."
     ],
@@ -2276,7 +2276,7 @@
     "options": [
       "Since the majority of pre-1800 colonial maps were drawn from rough sketches by travelers rather than from methodical surveying, which only a small number employed, their portrayal of inland rivers and lakes is often mistaken.",
       "About half of the colonial maps produced before 1800 were based on systematic surveys, which largely explains the errors in their depiction of inland rivers and lakes.",
-      "Few of the colonial maps produced after 1800 were based on systematic surveys, which largely explains the frequent errors in their depiction of inland rivers and lakes.",
+      "Few of the colonial maps that were produced after the year 1800 were based on systematic surveys of the land, and this largely explains the frequent errors that can be found in the way they depict the inland rivers and lakes of the territory.",
       "Because inland rivers and lakes were frequently depicted wrongly, colonial mapmakers before 1800 turned to travelers' sketches instead of systematic surveys."
     ],
     "answer": 0,
@@ -2301,7 +2301,7 @@
     "difficulty": 5,
     "prompt": "Although the national assembly could, in theory, remove the reigning king, it did so only once in four centuries, and even then only after he had openly violated the kingdom's most fundamental laws.",
     "options": [
-      "Although the assembly could, in theory, remove the king, it did so several times in four centuries, usually after he had openly violated the kingdom's fundamental laws.",
+      "Although in theory the assembly had the power to remove the king, it actually did so on several occasions over a period of four centuries, usually after he had openly violated the fundamental laws of the kingdom on which its constitution rested.",
       "Although the assembly could, in theory, remove the king, it did so only once in four centuries, even though he had not violated any of the kingdom's laws.",
       "In principle the assembly had the power to depose the monarch, yet over a period of four hundred years it exercised this power on a single occasion, and then solely after the king had flagrantly broken the realm's most basic laws.",
       "Although the king could, in theory, dissolve the assembly, he did so only once in four centuries, after it had openly violated the kingdom's most fundamental laws."
@@ -2330,7 +2330,7 @@
     "options": [
       "The empire generally imposed a single legal system on the conquered provinces, allowing local courts to apply traditional law only in cases involving their own residents.",
       "Instead of forcing one uniform code of law on the provinces it had conquered, the empire as a rule let local tribunals go on using customary law, stepping in solely when matters concerned imperial citizens or the safety of the state.",
-      "Rather than imposing a single legal system on the conquered provinces, the empire allowed local courts to apply traditional law, intervening only in cases involving its own citizens.",
+      "Rather than imposing one single legal system on all of the conquered provinces, the empire allowed the local courts to go on applying traditional law, and it intervened only in those cases in which its own citizens were involved in some way.",
       "Rather than imposing a single legal system, the empire allowed local courts in the conquered provinces to apply traditional law, intervening whenever it considered it useful."
     ],
     "answer": 1,
@@ -2357,7 +2357,7 @@
     "options": [
       "The decision to relocate the capital inland, though justified on grounds of security, owed far less to the ruler's desire to distance himself from the coastal merchant families.",
       "The decision to relocate the capital inland, though justified on grounds of security, owed at least as much to the merchant families' desire to distance themselves from the ruler.",
-      "The decision to relocate the capital inland was justified on grounds of security only decades later, although it owed much to the ruler's desire to distance himself from the coastal merchants.",
+      "The decision to move the capital away from the coast was justified on grounds of security only several decades after it had been taken, although in reality it owed a great deal to the ruler's wish to distance himself from the coastal merchants.",
       "When the ruler moved the capital away from the coast, the official reason given was safety, but his wish to put distance between himself and the influential coastal trading families played no smaller a part in the decision."
     ],
     "answer": 3,
@@ -2383,7 +2383,7 @@
     "prompt": "Archaeologists now believe that the site was occupied not continuously but in a series of short phases, each separated by long periods during which the settlement appears to have been largely or entirely abandoned.",
     "options": [
       "Archaeologists now believe that the site was occupied continuously, with only short periods during which parts of the settlement were abandoned.",
-      "Archaeologists now believe that the site was occupied in a series of long phases, each separated by short periods during which the settlement was abandoned.",
+      "Archaeologists now believe that the site was occupied in a series of long phases, each of which was separated from the next by a short period during which the settlement was abandoned, so that the place was inhabited for most of its history but not continuously, with the gaps lasting only a few years each.",
       "According to current archaeological thinking, people lived at the site in several brief episodes rather than without interruption, and between these episodes there were extended intervals when the settlement seems to have been mostly or completely deserted.",
       "Archaeologists have proven that the site was occupied not continuously but in short phases separated by long periods during which it was abandoned."
     ],
@@ -2412,7 +2412,7 @@
       "Historians frequently have to revise their long-held assumptions about the emergence of the region's earliest states after the findings of a single excavation.",
       "Seldom have the findings of a single excavation forced historians to revise so fundamentally their assumptions about how the earliest states in the region emerged.",
       "It is rare for the results of one dig to make historians rethink so profoundly what they had long assumed about both the manner and the timing of the earliest regional states' development out of dispersed agricultural villages.",
-      "Seldom have the findings of a single excavation forced historians to revise so fundamentally their assumptions about how scattered farming communities emerged from the region's earliest states."
+      "Seldom have the findings of a single excavation forced historians to revise so fundamentally the assumptions that they had held for a long time about the way in which scattered farming communities emerged out of the earliest states in the region."
     ],
     "answer": 2,
     "explanation": "המשפט אומר שלעתים נדירות אילצו ממצאיה של חפירה אחת את ההיסטוריונים לשנות באופן יסודי כל כך את הנחותיהם הוותיקות בשאלה כיצד, ואף מתי, צמחו המדינות הקדומות ביותר באזור מתוך קהילות חקלאיות מפוזרות. רכיבי המשמעות: היפוך (Seldom have) – ייחוד; עומק השינוי – so fundamentally; שתי שאלות – איך ומתי; כיוון – ממדינות מקהילות חקלאיות. תשובה (3) נכונה: It is rare = Seldom, rethink so profoundly = revise so fundamentally, both the manner and the timing = how, and indeed when, ו-out of dispersed agricultural villages = from scattered farming communities. בשאר התשובות: (1) 'frequently' הופך את 'Seldom' ומבטל את ייחוד החפירה; (2) משמיטה את שאלת התזמון (and indeed when); (4) הופכת את כיוון ההתפתחות – כפרים שצמחו ממדינות.",
@@ -2438,7 +2438,7 @@
     "options": [
       "The court held that the company was liable for the damage, since the severe flood had been both foreseeable and preventable with the technology then available.",
       "According to the court's ruling, the company bore no legal responsibility for the damage, because with the engineering means it had at the time the flood, serious as it was, could neither have been predicted nor stopped.",
-      "The court held that the company could not be held liable for the damage, since the flood could not have been foreseen or prevented even with today's engineering technology.",
+      "The court held that the company could not be held liable for the damage, on the grounds that the flood could not have been foreseen or prevented, not even with the help of the engineering technology that is available to builders today.",
       "The court held that the company could not be held liable for the damage, since the flood could have been prevented only if the company had invested in better technology."
     ],
     "answer": 1,
@@ -2466,7 +2466,7 @@
       "There is nothing ironic in the fact that the explorer, celebrated for charting vast stretches of unknown ocean, spent his final years in a small inland village far from the coast.",
       "It is not without irony that the explorer, celebrated for charting vast stretches of unknown ocean, spent his early years in a small inland village far from the coast.",
       "Somewhat ironically, the explorer, who was famous all his life for mapping huge areas of uncharted sea, decided to live out his last years in a little village located hundreds of kilometers inland.",
-      "It is not without irony that the explorer, celebrated for charting vast stretches of unknown ocean, chose to spend his final years in a village just a few kilometers from the coast."
+      "It is not without irony that the explorer, who was celebrated for charting vast stretches of unknown ocean, chose to spend the final years of his life in a village only a few kilometers away from the coast."
     ],
     "answer": 2,
     "explanation": "המשפט אומר שיש אירוניה בכך שהחוקר, שהתפרסם כל חייו במיפוי מרחבים עצומים של אוקיינוס לא ידוע, בחר לבלות את שנותיו האחרונות בכפר קטן בפנים הארץ, מאות קילומטרים מהחוף הקרוב. רכיבי המשמעות: שלילה כפולה (not without irony) = יש אירוניה; תהילה במיפוי ים; זמן – שנותיו האחרונות; מרחק – מאות קילומטרים. תשובה (3) נכונה: Somewhat ironically = not without irony, famous all his life = celebrated throughout his lifetime, ו-live out his last years = spend his final years. בשאר התשובות: (1) 'nothing ironic' הופך את 'not without irony'; (2) 'early years' משנה את התקופה – במקור שנותיו האחרונות; (4) 'a few kilometers' משנה את המרחק – במקור מאות קילומטרים.",
@@ -2492,7 +2492,7 @@
     "options": [
       "The shift from oral to written law instantly benefited ordinary people, since they could now consult the texts on which judgments were based.",
       "The shift from oral to written law eventually favored those who could read, although at first it benefited ordinary people.",
-      "Those who could read favored the shift from oral to written law, and it was because of their support that written texts came to be used in judgments.",
+      "It was the people who could read who favored the move from oral to written law, and it was precisely because of the support they gave it that written texts eventually came to be used by the courts when judgments were made, rather than the other way around, since the use of texts came first and support followed it.",
       "When law moved from being transmitted orally to being written down, ordinary people did not gain at once; at first the advantage lay with literate individuals, who were the only ones able to examine the texts underlying court decisions."
     ],
     "answer": 3,
@@ -2518,7 +2518,7 @@
     "prompt": "So severe were the winters in the northern provinces that the government, rather than collect taxes in grain, accepted payment in animal furs, which could be stored almost indefinitely and transported easily over snow.",
     "options": [
       "So severe were the winters in the northern provinces that the government, rather than accept payment in furs, collected taxes in grain, which could be stored indefinitely.",
-      "So severe were the winters in the northern provinces that the government, rather than collect taxes in grain, accepted payment in fir timber, which could be stored and transported easily.",
+      "So severe were the winters in the northern provinces that the government, instead of collecting taxes in the form of grain, accepted payment in fir timber, which could be stored and transported from place to place easily.",
       "Because winters in the northern provinces were extremely harsh, the authorities took animal pelts instead of grain as tax, since furs could be kept nearly forever and moved without difficulty across snow.",
       "In the northern provinces, the government accepted taxes in animal furs instead of grain only in years when the grain harvest failed."
     ],
@@ -2547,7 +2547,7 @@
       "Although it is commonly attributed to a single visionary architect, the city's grid plan was in fact the product of several months of negotiation among landowners, engineers and officials.",
       "As is commonly believed, the city's grid plan was indeed the creation of a single visionary architect rather than of negotiation among landowners, engineers and officials.",
       "The city's grid layout is often credited to one far-sighted architect, yet it actually resulted mostly from decades of frequently hard bargaining between private property owners, civil engineers and city officials.",
-      "Although it is commonly attributed to a single visionary architect, the city's grid plan was in fact largely the product of decades of negotiation between private landowners and civil engineers."
+      "Although it is commonly attributed to a single visionary architect, the city's grid plan was in fact largely the result of decades of negotiation between the private owners of the land and the civil engineers who worked for the city."
     ],
     "answer": 2,
     "explanation": "המשפט אומר שאף שתוכנית הרשת של העיר מיוחסת בדרך כלל לאדריכל חזון אחד, היא הייתה למעשה בעיקר תוצר של כמה עשורים של משא ומתן, קשה לא פעם, בין בעלי קרקעות פרטיים, מהנדסים אזרחיים ופקידי עירייה. רכיבי המשמעות: ויתור (Although) – הייחוס הרווח; במציאות – בעיקר (largely) משא ומתן; משך – עשורים; שלושה צדדים. תשובה (3) נכונה: is often credited to = is commonly attributed to, resulted mostly from = was largely the product of, ו-frequently hard bargaining between… = often difficult negotiation among… עם שלושת הצדדים. בשאר התשובות: (1) 'several months' משנה את משך הזמן – במקור כמה עשורים; (2) מאשרת את האמונה הרווחת שהמקור מפריך; (4) משמיטה את פקידי העירייה מבין הצדדים למשא ומתן.",
@@ -2571,7 +2571,7 @@
     "difficulty": 5,
     "prompt": "Had the expedition's ship not been trapped in the ice for an entire winter, its crew would probably never have gathered the detailed observations that later transformed scientific understanding of polar ocean currents.",
     "options": [
-      "Even if the expedition's ship had not been trapped in the ice for a winter, its crew would probably still have gathered the observations that transformed the understanding of polar currents.",
+      "Even if the expedition's ship had not been trapped in the ice for an entire winter, its crew would probably still have collected the observations that went on to transform the scientific understanding of polar currents.",
       "The crew's observations, which went on to change scientific views of polar currents, would most likely not have been made if the expedition's vessel had not been held fast in the ice for a whole winter.",
       "Had the expedition's ship not been trapped in the ice for a few days, its crew would probably never have gathered the observations that transformed the understanding of polar currents.",
       "The crew's observations of polar currents caused the expedition's ship to become trapped in the ice for an entire winter."
@@ -2601,7 +2601,7 @@
       "The kingdom's eighteenth-century reforms made taxation far less complicated and, since they greatly limited officials' chances to take bribes, also went a long way toward gradually rebuilding the people's trust in the royal government.",
       "The eighteenth-century reforms considerably simplified the kingdom's tax system and sharply reduced opportunities for bribery among officials.",
       "Because public confidence in the royal administration had been restored, opportunities for bribery among officials fell sharply during the eighteenth century.",
-      "Not only did the eighteenth-century reforms simplify the kingdom's tax system, but by reducing bribery among officials they also did little to restore public confidence in the administration."
+      "Not only did the eighteenth-century reforms make the kingdom's tax system simpler, but by reducing the amount of bribery among its officials they also did rather little to restore the confidence that the public had in the administration."
     ],
     "answer": 0,
     "explanation": "המשפט אומר שהרפורמות של המאה ה-18 לא רק פישטו במידה ניכרת את מערכת המסים של הממלכה, אלא גם, באמצעות צמצום חד של הזדמנויות לשוחד בקרב פקידים, תרמו רבות, לאורך זמן, להשבת אמון הציבור במנהל המלכותי. רכיבי המשמעות: היפוך (Not only did… but also) – שתי תוצאות; אמצעי – צמצום השוחד; מידה – did much; זמן – over time. תשובה (1) נכונה: made taxation far less complicated = considerably simplify the tax system, greatly limited officials' chances to take bribes = sharply reducing opportunities for bribery, ו-went a long way toward gradually rebuilding = did much, over time, to restore. בשאר התשובות: (2) משמיטה את התוצאה המרכזית – שיקום אמון הציבור; (3) הופכת את הסיבה והתוצאה – האמון גרם לירידת השוחד; (4) 'did little' ממעיט – במקור did much.",
@@ -2628,7 +2628,7 @@
       "While it is tempting to view the ancient trade network as a precursor of modern globalization, such comparisons inevitably obscure how slow and fragmented it was.",
       "Seeing the ancient commercial network as an early form of today's globalization may be appealing, but doing so can hide the fact that, in practice, it was sluggish, divided into separate segments and reliant on local middlemen.",
       "Although the ancient trade network was fast, unified and independent of local intermediaries, it should not be viewed as a precursor of modern globalization.",
-      "While it is tempting to view the ancient trade network as a precursor of globalization, such comparisons risk obscuring how slow, fragmented and dependent on intermediaries modern globalization actually is."
+      "While it is tempting to view the ancient trade network as a forerunner of globalization, such comparisons risk hiding from view just how slow, fragmented and dependent on intermediaries modern globalization in fact actually is today."
     ],
     "answer": 1,
     "explanation": "המשפט אומר שאף שמפתה לראות ברשת הסחר העתיקה מבשרת של הגלובליזציה המודרנית, השוואות כאלה עלולות לטשטש עד כמה הרשת הייתה בפועל איטית, מפוצלת ותלויה במתווכים מקומיים. רכיבי המשמעות: ויתור (While it is tempting); ודאות – risk (סיכון, לא ודאות); שלוש תכונות של הרשת העתיקה – איטית, מפוצלת, תלויה במתווכים. תשובה (2) נכונה: may be appealing = it is tempting, an early form of = a precursor of, can hide = risk obscuring, ו-sluggish, divided into separate segments and reliant on local middlemen משמר את שלוש התכונות. בשאר התשובות: (1) 'inevitably' הופך סיכון (risk) לוודאות; (3) הופכת את תכונות הרשת – מהירה, מאוחדת ועצמאית; (4) מייחסת את התכונות לגלובליזציה המודרנית במקום לרשת העתיקה.",
@@ -2653,7 +2653,7 @@
     "prompt": "The landmark ruling, which applied only to disputes arising after the new law came into force, left thousands of earlier cases to be decided under the old and widely criticized rules instead.",
     "options": [
       "The landmark ruling, which applied only to disputes arising before the new law came into force, left thousands of later cases to be decided under the old rules.",
-      "The landmark ruling, which applied only to disputes arising after the new law came into force, left a few dozen earlier cases to be decided under the old and widely criticized rules.",
+      "The landmark ruling, which applied only to disputes that arose after the new law had come into force, left just a few dozen of the earlier cases to be decided under the old rules, which had been widely criticized.",
       "The landmark ruling applied only to disputes arising after the new law came into force, leaving thousands of earlier cases under the old rules, which were abolished a year later.",
       "Because the landmark decision covered solely conflicts that began once the new legislation took effect, thousands of previous cases still had to be resolved according to the much-criticized former regulations."
     ],

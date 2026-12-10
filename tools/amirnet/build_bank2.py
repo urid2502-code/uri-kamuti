@@ -142,6 +142,14 @@ def main():
             questions.append(q)
         if errors:
             break
+    # The correct option must not give itself away by being the longest one.
+    # By chance it is the longest about 25% of the time; refuse a bank type that drifts well above that.
+    for qtype in ('restatement', 'reading'):
+        group = [q for q in questions if q.get('type') == qtype and q.get('options')]
+        longest = [q['id'] for q in group if len(q['options'][q['answer']]) > max(len(o) for k, o in enumerate(q['options']) if k != q['answer'])]
+        if group and len(longest) > 0.3 * len(group):
+            errors.append('%s: the correct option is the longest in %d of %d items (max 30%%); lengthen a wrong option, e.g. %s'
+                          % (qtype, len(longest), len(group), ', '.join(longest[:8])))
     if errors:
         print('\n'.join(errors[:60]))
         sys.exit(1)

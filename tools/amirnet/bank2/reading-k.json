@@ -67,7 +67,7 @@
       "qtype": "main-idea",
       "prompt": "The passage is mainly about -",
       "options": [
-        "the history of the Arabic word \"mancala\"",
+        "the history of the Arabic word \"mancala\" and its meaning",
         "a family of board games and the features they share",
         "the differences between oware and bao",
         "the way chess developed from older games"
@@ -139,7 +139,7 @@
         "argue that mancala is older than chess",
         "explain why mancala is used in schools",
         "show that mancala also requires planning several moves ahead",
-        "suggest that chess players prefer mancala"
+        "suggest that most chess players actually prefer playing mancala"
       ],
       "answer": 2,
       "explanation": "בפסקה 3 נכתב: \"plan several moves ahead, much as in chess\" – השחמט מובא כהשוואה כדי להראות שגם במנקלה נדרש תכנון מראש, כאמור ב-(3). אפשרות (2) מפתה כי השימוש בבתי ספר מופיע מיד אחר כך, אך הוא מוסבר בכך שהמשחק דורש ספירה, ולא באמצעות ההשוואה לשחמט.",
@@ -183,7 +183,7 @@
       "prompt": "Which of the following is the best title for the passage?",
       "options": [
         "How to Draw a Comic Strip",
-        "Comics and Film: A Shared History",
+        "Comics and Film: A Long Shared History",
         "The Hidden Role of the Empty Space",
         "Scott McCloud: A Life in Comics"
       ],
@@ -207,7 +207,7 @@
       "options": [
         "the blank area that separates two panels",
         "the frame drawn around each picture",
-        "a picture that has been left unfinished",
+        "a picture that has been left unfinished by the artist",
         "the words that appear inside a panel"
       ],
       "answer": 0,
@@ -253,7 +253,7 @@
       "options": [
         "add a large jump in time between panels",
         "show only small changes from one panel to the next",
-        "leave out most of the events of the scene",
+        "leave out most of the important events of the scene",
         "use fewer panels on each page"
       ],
       "answer": 1,
@@ -299,7 +299,7 @@
       "options": [
         "show how recording formats influenced the length and form of popular music",
         "compare the sound quality of shellac and vinyl records",
-        "describe the competition between Columbia Records and RCA Victor",
+        "describe the long competition between Columbia Records and RCA Victor",
         "argue that albums are artistically superior to singles"
       ],
       "answer": 0,
@@ -343,7 +343,7 @@
       "qtype": "vocabulary",
       "prompt": "In paragraph 2, the word \"album\" originally referred to -",
       "options": [
-        "a long record containing many songs",
+        "one long record containing a large number of songs",
         "a set of sleeves holding several separate records",
         "a book of photographs of musicians",
         "a collection of hit singles"
@@ -390,7 +390,7 @@
       "prompt": "Which of the following can be inferred from paragraph 4?",
       "options": [
         "Many songs may still be short partly because of a limitation that no longer exists.",
-        "The LP soon replaced the single as the main format for young buyers.",
+        "The LP very soon replaced the single as the main format bought by young people.",
         "Musicians in the 1960s stopped recording singles altogether.",
         "Jukeboxes were designed to play LPs as well as singles."
       ],
@@ -413,7 +413,7 @@
       "prompt": "Which of the following is the best title for the passage?",
       "options": [
         "The Origins of the Paper Crane",
-        "Why Japanese Ceremonies Use Paper",
+        "Why Traditional Japanese Ceremonies Use Paper",
         "Satellites and Solar Energy",
         "Folding as Art, Mathematics and Engineering"
       ],
@@ -438,7 +438,7 @@
         "helped Yoshizawa invent thousands of new models",
         "allowed designs to be shared in books regardless of language",
         "replaced the traditional crane with new designs",
-        "was the first system invented by Western authors"
+        "was the very first system to be invented by Western authors"
       ],
       "answer": 1,
       "explanation": "בפסקה 2 נאמר שהשיטה \"made it possible to share designs in books that could be followed regardless of the reader's language\", כאמור ב-(2). אפשרות (1) מפתה כי Yoshizawa אכן יצר אלפי דגמים, אך הקטע אינו אומר שהשיטה עזרה לו להמציא אותם. אפשרות (4) שגויה, כי לפי הקטע Yoshizawa פיתח את השיטה והכותבים המערביים רק אימצו והרחיבו אותה.",
@@ -484,7 +484,7 @@
         "the mathematical findings about folding described in paragraph 3",
         "the new models created by Akira Yoshizawa",
         "the uses of folded paper in Japanese ceremonies",
-        "the experiments carried out on a Japanese satellite"
+        "the experiments that were carried out on board a Japanese satellite"
       ],
       "answer": 0,
       "explanation": "הביטוי \"These discoveries\" פותח את פסקה 4 ומתייחס למה שתואר ממש לפניו בפסקה 3: מתמטיקאים \"showed that folding follows strict geometric rules\". לכן (1) נכונה. אפשרות (4) מפתה כי הלוויין מופיע בפסקה 4, אך הוא מוזכר רק אחרי הביטוי, כאחד היישומים המעשיים של אותן תגליות.",
@@ -529,7 +529,7 @@
       "options": [
         "the technical development of camera lenses",
         "two opposing approaches to establishing photography as an art",
-        "the influence of Baudelaire on early photographers",
+        "the influence that Baudelaire had on the early photographers",
         "the career of Alfred Stieglitz as a publisher"
       ],
       "answer": 1,
@@ -574,7 +574,7 @@
       "prompt": "According to paragraph 2, the Pictorialists manipulated their prints in order to -",
       "options": [
         "show that photographers, like painters, could transform reality",
-        "correct technical faults caused by soft-focus lenses",
+        "correct the technical faults that were caused by soft-focus lenses",
         "make their photographs cheaper to reproduce",
         "record their subjects with greater accuracy"
       ],
@@ -599,7 +599,7 @@
         "marked the end of Paul Strand's career",
         "was devoted to Pictorialist paintings",
         "reflected a change in Stieglitz's own views about photography",
-        "was published by the members of Group f/64"
+        "was published by the members of the group known as Group f/64"
       ],
       "answer": 2,
       "explanation": "בפסקה 2 נאמר שכתב העת של Stieglitz קידם את ה-Pictorialism, ובפסקה 3 נאמר ש-\"it was Stieglitz himself who helped steer photography in a different direction\" והגיליון האחרון הוקדש לתצלומים החדים של Strand. מכאן שהגיליון שיקף שינוי בעמדותיו, כאמור ב-(3). אפשרות (1) מפתה כי מדובר ב-\"final issue\", אך הסיום נוגע לכתב העת ולא ל-Strand, שמתואר כ-\"young photographer\".",
@@ -645,7 +645,7 @@
         "trace the history of the Iranian city of Yazd",
         "compare different materials used in desert homes",
         "describe a traditional cooling method and explain its renewed relevance",
-        "argue that air conditioners should be banned in hot countries"
+        "argue that air conditioners should be banned completely in hot countries"
       ],
       "answer": 2,
       "explanation": "פסקאות 1-3 מתארות את ה-windcatcher ואת אופן פעולתו, ופסקה 4 מסבירה מדוע אדריכלים חוקרים אותו כיום \"with renewed interest\". לכן (3) נכונה. אפשרות (4) מפתה כי בפסקה 4 מוזכרת צריכת החשמל של מזגנים, אך הכותב אינו קורא לאסור אותם ואף מודה ש-\"Traditional methods cannot satisfy every modern need\".",
@@ -667,7 +667,7 @@
       "options": [
         "can still help cool the house by letting warm air rise out of it",
         "stops working until the wind returns",
-        "brings dusty air from the street into the house",
+        "brings dusty air from the street outside into the house",
         "must be combined with a pool in order to work"
       ],
       "answer": 0,
@@ -714,7 +714,7 @@
         "be impossible to cool at all",
         "be somewhat less cool than a similar home that combined the two",
         "need thinner walls to release heat more quickly",
-        "receive air that is cooler than the outside air at night"
+        "receive air that is cooler than the outside air during the night"
       ],
       "answer": 1,
       "explanation": "בפסקה 3 נאמר שהשילוב עם מים \"enhanced\" את אפקט הקירור, ושהאוויר שעבר ליד המים היה \"noticeably cooler\". מכאן שבית ללא מים יהיה מעט פחות קריר, אך עדיין ייהנה מהמגדל, כאמור ב-(2). אפשרות (1) מפתה, אך היא קיצונית מדי: לפי פסקה 2 המגדל מקרר גם בלי מים, והמים רק מגבירים את האפקט.",
@@ -759,7 +759,7 @@
       "options": [
         "Dating Folk Tales with the Tools of Biology",
         "The Brothers Grimm and Their Sources",
-        "Why Folk Tales Change in Oral Transmission",
+        "Why Folk Tales Change When They Are Passed On Orally",
         "The Origins of the Indo-European Languages"
       ],
       "answer": 0,
@@ -780,7 +780,7 @@
       "qtype": "detail",
       "prompt": "According to paragraph 1, many later folklorists believed that the tales ____ .",
       "options": [
-        "were fragments of a heritage shared across countless generations",
+        "were fragments of a heritage that had been shared across countless generations",
         "had left physical traces that could be used to date them",
         "may have spread orally from relatively recent written collections",
         "were invented by the Brothers Grimm themselves"
@@ -829,7 +829,7 @@
         "must have been invented by a single storyteller",
         "might be wrongly treated as inherited when it was in fact borrowed",
         "could not have been classified into a discrete type",
-        "would have been excluded by the researchers from the start"
+        "would have been excluded by the researchers right from the start"
       ],
       "answer": 1,
       "explanation": "בפסקה 4 המבקרים טוענים ש-\"stories are readily borrowed between neighbouring communities irrespective of linguistic kinship\", וכי הדבר עלול ליצור \"spurious patterns\". לכן סיפור משותף לשכנים קרובים לשונית עלול להתפרש בטעות כירושה מאב קדמון משותף, כאמור ב-(2). אפשרות (4) מפתה כי התומכים טוענים שהוציאו סיפורים כאלה, אך זו תשובתם למבקרים, ולא החשש של המבקרים עצמם.",
@@ -852,7 +852,7 @@
         "show that folk tales evolve in the same way as species",
         "list the tales that are shared by Indo-European peoples",
         "explain how a method from another field was adapted to the study of tales",
-        "criticize biologists for ignoring the history of literature"
+        "criticize biologists for ignoring the history of literature altogether"
       ],
       "answer": 2,
       "explanation": "בפסקה 2 מתואר כיצד \"Phylogenetic methods, originally devised to reconstruct the relationships among species\" הותאמו לחקר האגדות, תוך התייחסות לסוגי סיפורים \"as analogous to inherited traits\". לכן (3) נכונה. אפשרות (1) מפתה, אך הפסקה מציגה אנלוגיה שהחוקרים משתמשים בה, ואינה טוענת שהסיפורים באמת מתפתחים כמו מינים – ובפסקה 4 אף מודגש ההבדל: \"unlike genes\".",
@@ -874,7 +874,7 @@
       "options": [
         "the differences between court dances and modern ballet",
         "the life and work of the theorist Rudolf Laban",
-        "the reasons why video has replaced written records of dance",
+        "the reasons why video recordings have replaced written records of dance",
         "efforts to preserve choreography in written form and their limitations"
       ],
       "answer": 3,
@@ -897,7 +897,7 @@
       "options": [
         "was written on a five-line staff",
         "was intended to record virtually any human movement",
-        "was adopted by several major ballet companies",
+        "was adopted by several of the major ballet companies of the time",
         "recorded the floor patterns of court dances"
       ],
       "answer": 1,
@@ -919,7 +919,7 @@
       "prompt": "In paragraph 2, the phrase \"this ephemerality\" refers to -",
       "options": [
         "the tendency of dance works to disappear over time",
-        "the short careers of most professional dancers",
+        "the short careers of most of the professional dancers",
         "the rapid changes in fashionable court dances",
         "the brief duration of each symbol in a score"
       ],
@@ -966,7 +966,7 @@
       "options": [
         "is too expensive for most archives",
         "records one performance rather than the work as intended",
-        "cannot show the movements of individual dancers",
+        "cannot show the movements of each of the individual dancers",
         "has replaced the need for trained notators"
       ],
       "answer": 1,

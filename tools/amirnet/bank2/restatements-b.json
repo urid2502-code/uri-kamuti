@@ -7,7 +7,7 @@
     "prompt": "Because bats use echoes to locate insects in the dark, they can hunt successfully even on nights when there is no moonlight at all.",
     "options": [
       "Bats rely on echoes to find insects because they usually hunt on nights when there is no moonlight at all.",
-      "Although bats use echoes to locate insects in the dark, they cannot hunt successfully on nights without any moonlight.",
+      "Although bats use echoes in order to locate insects in the dark, they are not able to hunt successfully on nights when there is no moonlight at all.",
       "Since bats find insects by means of echoes, they hunt more successfully on moonless nights than on bright ones.",
       "Even when the moon is completely absent, bats are able to catch insects effectively, since they find their prey by means of echoes."
     ],
@@ -33,7 +33,7 @@
     "difficulty": 3,
     "prompt": "Vaccines protect people by training the immune system to recognize a specific germ before the person is ever exposed to it.",
     "options": [
-      "Vaccines protect people by training the immune system to recognize a specific germ after the person has already been infected by it.",
+      "Vaccines protect people by training the immune system to recognize a particular germ only after the person has already been infected with it.",
       "Vaccines protect people by training the immune system to recognize a wide range of germs before any exposure to them occurs.",
       "Vaccines may protect some people if their immune system happens to recognize a specific germ before they are exposed to it.",
       "The protection that vaccines offer comes from teaching the body's defenses to identify a particular germ in advance of any contact with it."
@@ -61,7 +61,7 @@
     "prompt": "During photosynthesis, green plants use energy from sunlight to turn carbon dioxide and water into sugar, releasing oxygen as a by-product.",
     "options": [
       "During photosynthesis, green plants use energy from sunlight to turn oxygen and water into sugar, releasing carbon dioxide as a by-product.",
-      "During photosynthesis, green plants use energy from sunlight to turn carbon dioxide and water into sugar, which they then store mainly in their roots.",
+      "During photosynthesis, green plants use energy that comes from sunlight to turn carbon dioxide and water into sugar, which they then store mainly in their roots.",
       "In the process of photosynthesis, sugar is produced by green plants from water and carbon dioxide with the help of solar energy, and oxygen is given off along the way.",
       "During photosynthesis, green plants turn carbon dioxide and water into sugar and oxygen without needing any outside source of energy."
     ],
@@ -87,7 +87,7 @@
     "difficulty": 3,
     "prompt": "Most earthquakes occur along the boundaries of tectonic plates, where huge sections of the Earth's crust grind past or push against each other.",
     "options": [
-      "Every earthquake takes place along a plate boundary, where huge sections of the Earth's crust grind past or push against each other.",
+      "Every single earthquake takes place along a plate boundary, where enormous sections of the Earth's crust grind past one another or push against each other.",
       "The majority of earthquakes take place at the edges of tectonic plates, where enormous pieces of the Earth's crust rub alongside or press into one another.",
       "Huge sections of the Earth's crust grind past each other along plate boundaries because earthquakes occur there.",
       "Most earthquakes occurred along plate boundaries in the distant past, when sections of the crust used to grind against each other."
@@ -115,7 +115,7 @@
     "prompt": "Antibiotics are effective against bacterial infections, but they have no effect on illnesses caused by viruses, such as the common cold.",
     "options": [
       "Antibiotics are effective against both bacterial infections and illnesses caused by viruses, such as the common cold.",
-      "Antibodies are effective against bacterial infections, but they have no effect on illnesses caused by viruses, such as the common cold.",
+      "Antibodies are effective against infections caused by bacteria, but they have no effect on illnesses that are caused by viruses, such as the common cold.",
       "Antibiotics are effective against viral infections, but they have no effect on illnesses caused by bacteria, such as the common cold.",
       "While bacterial infections can be treated successfully with antibiotics, these drugs are useless against viral diseases like the common cold."
     ],
@@ -143,7 +143,7 @@
     "options": [
       "When corals turn white, they expel the tiny algae living in their tissues, and the ocean water around them becomes too warm.",
       "When ocean water becomes too warm, corals simply turn white.",
-      "When ocean water becomes too warm, corals expel the tiny algae living in their tissues, turn white and die within a few days.",
+      "When the water of the ocean becomes too warm, corals expel the tiny algae that live in their tissues, turn completely white and die within just a few days.",
       "Excessively high sea temperatures cause corals to eject the microscopic algae that inhabit their tissues, which leads to the corals losing their color."
     ],
     "answer": 3,
@@ -197,7 +197,7 @@
     "options": [
       "In the coming century, many mountain glaciers will shrink considerably, largely as a result of rising average temperatures around the world.",
       "Over the past century, many mountain glaciers have shrunk considerably, entirely as a result of rising average temperatures around the world.",
-      "Over the past century, the considerable shrinking of mountain glaciers has been the main cause of rising average temperatures around the world.",
+      "Over the past century, the considerable shrinking of mountain glaciers has been the main cause of the rise in average temperatures all around the world.",
       "Global warming is mainly responsible for the significant shrinking that numerous mountain glaciers have undergone during the last hundred years."
     ],
     "answer": 3,
@@ -223,7 +223,7 @@
     "prompt": "Penicillin, the first widely used antibiotic, was discovered by accident when Alexander Fleming noticed that a mould had killed bacteria in a dish.",
     "options": [
       "Penicillin, the first widely used antibiotic, was discovered by accident when Alexander Fleming noticed that bacteria had killed a mould in a dish.",
-      "Penicillin, the first widely used antibiotic, was discovered by accident when Fleming noticed a mould killing bacteria in a dish he had left near an open window.",
+      "Penicillin, the first widely used antibiotic, was discovered by accident when Fleming noticed that a mould was killing the bacteria in a dish he had left beside an open window.",
       "Penicillin, the first widely used antibiotic, was discovered when Alexander Fleming suggested that a mould might be able to kill bacteria in a dish.",
       "Alexander Fleming came upon penicillin, the earliest antibiotic to be used on a large scale, unintentionally, after observing that bacteria in a dish had been destroyed by a mould."
     ],
@@ -276,7 +276,7 @@
     "difficulty": 3,
     "prompt": "Volcanic eruptions can temporarily cool the planet, because the ash and gases they release block part of the sunlight reaching the surface.",
     "options": [
-      "Volcanic eruptions can permanently cool the planet, because the ash and gases they release block part of the sunlight reaching the surface.",
+      "Volcanic eruptions can cool the planet permanently, because the ash and gases they release block part of the sunlight reaching the surface.",
       "Volcanic eruptions can temporarily cool the planet, because the ash and gases they release block all of the sunlight reaching the surface.",
       "The ash and gases emitted by volcanoes may lower global temperatures for a while by preventing some of the sun's rays from reaching the ground.",
       "Volcanoes release ash and gases because the planet cools temporarily whenever part of the sunlight is blocked."
@@ -306,7 +306,7 @@
       "Rather than being transmitted straight between people, malaria reaches humans when they are bitten by mosquitoes that carry the disease.",
       "Malaria is passed directly from one person to another, as well as through the bites of infected mosquitoes.",
       "Malaria is not passed directly from one person to another.",
-      "Malaria is probably not passed directly between people; it may instead be spread by the bites of infected mosquitoes."
+      "Malaria is probably not passed directly from one person to another; it may instead be spread by the bites of mosquitoes that are infected with it."
     ],
     "answer": 0,
     "explanation": "המשפט אומר שמלריה אינה עוברת ישירות מאדם לאדם, אלא מופצת באמצעות עקיצות של יתושים נגועים. הרכיבים: שלילת הדבקה ישירה, החלופה (instead) ודרך ההפצה (עקיצת יתושים). תשובה (1) ממירה את not … instead במבנה Rather than ומחליפה passed ב-transmitted, והמשמעות זהה. (2) מבטלת את השלילה וטוענת שהמחלה כן עוברת ישירות בין בני אדם; (3) משמיטה את דרך ההפצה – היתושים – שהיא מידע מרכזי; (4) מוסיפה הסתייגות (probably, may) והופכת עובדה ודאית להשערה.",
@@ -357,7 +357,7 @@
     "difficulty": 3,
     "prompt": "By counting the rings in a tree trunk, scientists can estimate the age of the tree, since one ring usually forms each year.",
     "options": [
-      "By counting the rings in a tree trunk, scientists can determine the exact age of any tree, since one ring always forms each year.",
+      "By counting the rings in the trunk of a tree, scientists can determine the exact age of any tree at all, since exactly one new ring always forms every year.",
       "Since scientists count the rings in tree trunks, one new ring forms in each tree every year.",
       "Because a single ring is generally added to a tree's trunk annually, researchers are able to work out roughly how old the tree is by counting them.",
       "By counting the rings in a tree trunk, scientists can estimate the age of the tree, since several rings usually form each year."
@@ -384,7 +384,7 @@
     "difficulty": 3,
     "prompt": "Most scientists now believe that a huge asteroid striking the Earth about 66 million years ago led to the extinction of the dinosaurs.",
     "options": [
-      "Scientists have now proven beyond any doubt that a huge asteroid striking the Earth about 66 million years ago led to the extinction of the dinosaurs.",
+      "Scientists have by now proven beyond any possible doubt that a huge asteroid which struck the Earth about 66 million years ago was what led to the extinction of the dinosaurs.",
       "According to the view currently held by the majority of scientists, the dinosaurs died out as a consequence of an enormous asteroid's impact on Earth roughly 66 million years ago.",
       "A few scientists now believe that a huge asteroid striking the Earth about 66 million years ago led to the extinction of the dinosaurs.",
       "Most scientists once believed that a huge asteroid striking the Earth about 66 million years ago wiped out the dinosaurs, but they no longer do."
@@ -492,7 +492,7 @@
     "difficulty": 3,
     "prompt": "At high altitudes, water boils at a lower temperature than at sea level, because the air pressure there is lower.",
     "options": [
-      "At high altitudes, water boils at a higher temperature than at sea level, because the air pressure there is lower.",
+      "At high altitudes, water boils at a higher temperature than it does at sea level, because the pressure of the air up there is lower.",
       "The reduced air pressure found high above sea level means that water reaches its boiling point at a lower temperature there.",
       "At high altitudes, the air pressure is lower than at sea level because water boils at a lower temperature there.",
       "At high latitudes, water boils at a lower temperature than at sea level, because the air pressure there is lower."
@@ -549,7 +549,7 @@
       "The cheetah is the fastest land animal, and it can keep up its top speed over long distances without needing to rest.",
       "The cheetah is the fastest land animal, but it can keep up with its prey for only a short distance before it must rest.",
       "Although no other animal on land can run as fast as the cheetah, it is able to maintain its maximum speed over just a brief stretch before needing a break.",
-      "The cheetah is one of the fastest land animals, but it can keep up its top speed for only a short distance before it must rest."
+      "The cheetah is one of the fastest of all land animals, but it can keep up its top speed for only a short distance before it has to stop and rest for a while."
     ],
     "answer": 2,
     "explanation": "המשפט אומר שהברדלס הוא בעל החיים היבשתי המהיר ביותר, אך הוא מסוגל לשמור על מהירותו המרבית רק למרחק קצר לפני שעליו לנוח. הרכיבים: העליונות (the fastest), המגבלה (only a short distance) והצורך במנוחה. תשובה (3) מבטאת את the fastest במבנה שלילי-השוואתי (no other animal … as fast as) ואת keep up ב-maintain, והמשמעות נשמרת. (1) שוללת את המגבלה; (2) משתמשת ב-keep up with במשמעות אחרת – 'לעמוד בקצב של' הטרף – ובכך משנה את הנאמר; (4) משנה את המידה – אחד המהירים במקום המהיר ביותר.",
@@ -602,7 +602,7 @@
     "options": [
       "Washing hands with soap is the only simple and cheap way to prevent the spread of many infectious diseases.",
       "Among the easiest and least expensive means of stopping numerous contagious illnesses from spreading is cleaning one's hands with soap.",
-      "Washing hands with soup is one of the simplest and cheapest ways to prevent the spread of many infectious diseases.",
+      "Washing your hands with soup is one of the simplest and cheapest ways of preventing the spread of a great many infectious diseases.",
       "Washing hands with soap prevents the spread of many infectious diseases, but only if it is done in hot water."
     ],
     "answer": 1,
@@ -630,7 +630,7 @@
       "The stars we see at night appear tiny only because they are extremely far away; many of them are actually smaller than the Sun.",
       "The stars we see at night are extremely far away only because they appear tiny; many of them are actually larger than the Sun.",
       "It is their enormous distance from us that makes the stars visible at night look so small, even though a large number of them exceed the Sun in size.",
-      "The stars we see at night appear tiny because they are far away; many are actually larger and hotter than the Sun and will soon explode."
+      "The stars that we see at night appear tiny because they are so far away; many of them are actually larger and hotter than the Sun and will explode soon."
     ],
     "answer": 2,
     "explanation": "המשפט אומר שהכוכבים שאנו רואים בלילה נראים זעירים רק משום שהם רחוקים מאוד, ורבים מהם גדולים למעשה מהשמש. הרכיבים: המראה (tiny), הסיבה היחידה (only because – המרחק) והעובדה (רבים גדולים מהשמש). תשובה (3) משתמשת במשפט מודגש (It is … that) ומבטאת larger than ב-exceed … in size. (1) הופכת את כיוון ההשוואה – קטנים מהשמש; (2) הופכת סיבה ותוצאה – המרחק נובע מהמראה הזעיר; (4) מוסיפה מידע שאינו במקור (חמים יותר, יתפוצצו בקרוב).",
@@ -656,7 +656,7 @@
     "options": [
       "Burning fossil fuels such as coal and oil releases carbon monoxide, a gas that traps heat in the atmosphere and warms the planet.",
       "When coal, oil and other fossil fuels are burned, carbon dioxide is given off, and this gas contributes to global warming by holding heat in the air.",
-      "Burning fossil fuels such as coal and oil releases carbon dioxide, a gas that lets heat escape from the atmosphere and cools the planet.",
+      "Burning fossil fuels such as coal and oil releases carbon dioxide, a gas that allows heat to escape from the atmosphere and in this way cools the planet down.",
       "Burning fossil fuels such as coal and oil releases a gas into the atmosphere."
     ],
     "answer": 1,
@@ -682,7 +682,7 @@
     "prompt": "Unlike most fish, which lay large numbers of eggs and then abandon them, male seahorses carry the fertilized eggs in a pouch until the young are ready to emerge.",
     "options": [
       "Whereas the majority of fish species leave their numerous eggs unattended after laying them, in seahorses it is the father that keeps the fertilized eggs in a pouch until the offspring are able to come out.",
-      "Unlike most fish, which lay large numbers of eggs and then abandon them, female seahorses carry the fertilized eggs in a pouch until the young are ready to emerge.",
+      "Unlike most fish, which lay large numbers of eggs and then simply abandon them, it is the female seahorses that carry the fertilized eggs around in a special pouch until the young are ready to emerge from it.",
       "Like most fish, which lay large numbers of eggs and then abandon them, male seahorses leave their fertilized eggs once they have been laid.",
       "Unlike most fish, male seahorses carry the fertilized eggs in a pouch for a short time and release them long before the young are ready to emerge."
     ],
@@ -710,7 +710,7 @@
     "options": [
       "Because many bacteria have developed resistance to antibiotics, the drugs have been overused in both medicine and farming, making some infections difficult to cure.",
       "The excessive use of antibiotics in agriculture as well as in healthcare has led numerous bacteria to become resistant, so that certain infections which used to be simple to treat are now hard to cure.",
-      "Because antibiotics have been overused in medicine and farming, many bacteria have developed resistance, so infections that are difficult to cure today will become easily treatable in the future.",
+      "Because antibiotics have been overused in both medicine and farming, many bacteria have developed resistance to them, so infections that are difficult to cure today will become easily treatable in the future.",
       "Because antibiotics have been overused in both medicine and farming, all bacteria have developed resistance to them, making every infection difficult to cure."
     ],
     "answer": 1,
@@ -763,7 +763,7 @@
     "prompt": "Although the human appendix was long regarded as useless, some researchers now suggest that it may serve as a safe storehouse for beneficial gut bacteria.",
     "options": [
       "Although the human appendix was long regarded as useless, researchers have now proved that it serves as a safe storehouse for beneficial gut bacteria.",
-      "Although the human appendix is now regarded as useless, some researchers once suggested that it might serve as a safe storehouse for beneficial gut bacteria.",
+      "Although the human appendix is today regarded as useless, some researchers once suggested in the past that it might serve as a safe storehouse for the beneficial bacteria found in the gut.",
       "Although the human appendix was long regarded as useless, most researchers now suggest that it may serve as a safe storehouse for beneficial gut bacteria.",
       "For a long time the appendix in humans was thought to have no function, but according to certain scientists today, it might act as a secure reserve of helpful intestinal bacteria."
     ],
@@ -792,7 +792,7 @@
       "It is believed that birds which migrate find their way across vast distances by relying on a number of signals, among them the Sun's location, star patterns and the planet's magnetism.",
       "Migratory birds are thought to navigate over thousands of kilometres using a single cue, the Earth's magnetic field, rather than the Sun or the stars.",
       "Migratory birds have been proven to navigate over thousands of kilometres using several cues, including the Sun, the stars and the Earth's magnetic field.",
-      "Migratory birds are taught to navigate over thousands of kilometres using several cues, including the position of the Sun, the stars and the Earth's magnetic field."
+      "Migratory birds are taught how to navigate over thousands of kilometres by using several different cues, including the position of the Sun, the stars and the Earth's magnetic field."
     ],
     "answer": 0,
     "explanation": "המשפט אומר שעל פי ההשערה, ציפורים נודדות מנווטות למרחקים של אלפי קילומטרים בעזרת כמה סימנים, ובהם מיקום השמש, דפוסי הכוכבים והשדה המגנטי של כדור הארץ. הרכיבים: מעמד הטענה (are thought – סבורים), הכמות (several cues) ורשימת הסימנים. תשובה (1) ממירה את are thought ב-It is believed ואת cues ב-signals, ושומרת על כל הרשימה. (2) משנה את הכמות לסימן יחיד; (3) הופכת השערה לעובדה מוכחת; (4) מחליפה את thought במילה הדומה taught, כך שנטען שמלמדים את הציפורים לנווט.",
@@ -845,7 +845,7 @@
     "options": [
       "Venus, rather than Mercury, is the hottest planet, even though Mercury orbits nearer to the Sun, because the dense atmosphere of Venus holds in a vast quantity of heat.",
       "Because Mercury is the planet closest to the Sun, it is the hottest, although Venus's thick atmosphere also traps an enormous amount of heat.",
-      "Although Venus is the planet closest to the Sun, it is not the hottest; that distinction belongs to Mercury, whose thick atmosphere traps an enormous amount of heat.",
+      "Although Venus is the planet that is closest to the Sun, it is not the hottest; that distinction belongs to Mercury, whose thick atmosphere traps an enormous amount of heat.",
       "Although Mercury is closest to the Sun, Venus is the hottest planet, and it is this extreme heat that makes the atmosphere of Venus so thick."
     ],
     "answer": 0,
@@ -872,7 +872,7 @@
     "options": [
       "Public health experts note that in many developing countries, single medical treatments have done more to reduce child mortality than providing clean drinking water.",
       "Public health experts note that in many developing countries, providing clean drinking water will do more to reduce child mortality than almost any medical treatment.",
-      "Public health experts note that in many developing countries, providing clean drinking water has done more to improve children's morality than almost any single medical treatment.",
+      "Public health experts point out that in many developing countries, providing clean drinking water has done more to improve the morality of children than almost any single medical treatment has.",
       "According to specialists in public health, few individual medical treatments have lowered death rates among children in numerous developing nations as much as the supply of safe drinking water has."
     ],
     "answer": 3,
@@ -897,7 +897,7 @@
     "difficulty": 4,
     "prompt": "Scientists warn that if global temperatures continue to rise at the current rate, rising sea levels could flood many low-lying coastal cities by the end of the century.",
     "options": [
-      "Scientists warn that rising sea levels will certainly flood many low-lying coastal cities by the end of the century, however quickly global temperatures rise.",
+      "Scientists warn that rising sea levels will certainly flood a great many low-lying coastal cities by the end of the century, no matter how quickly or how slowly global temperatures happen to rise.",
       "According to warnings from scientists, should the world keep warming at today's pace, numerous coastal cities situated at low elevations may be submerged by higher seas before the century is over.",
       "Scientists warn that because global temperatures have risen at the current rate, rising sea levels have already flooded many low-lying coastal cities.",
       "Scientists warn that if ocean currents continue to raise global temperatures, sea levels could flood many low-lying coastal cities by the end of the century."
@@ -927,7 +927,7 @@
       "Since they are unable to escape threats as animals do, numerous plants have developed bitter or poisonous substances and other chemical means of deterring insects that feed on them.",
       "Because many plants have evolved chemical defences against insects, they no longer need to move away from danger as animals do.",
       "Unlike animals, plants cannot move away from danger, so many plant-eating insects have evolved chemical defences to protect themselves from plants.",
-      "Unlike animals, plants cannot move away from danger, so all of them have evolved chemical defences, such as bitter or toxic compounds, to discourage insects."
+      "Unlike animals, plants are unable to move away from danger, so every single one of them has evolved chemical defences, such as bitter or toxic compounds, in order to discourage insects."
     ],
     "answer": 0,
     "explanation": "המשפט אומר שבניגוד לבעלי חיים, צמחים אינם יכולים להתרחק מסכנה, ולכן רבים מהם פיתחו אמצעי הגנה כימיים, כמו חומרים מרים או רעילים, כדי להרתיע חרקים אוכלי צמחים. הרכיבים: הסיבה (חוסר יכולת לברוח), התוצאה (הגנה כימית), הכמות (many) והמטרה (הרתעת חרקים). תשובה (1) מקדימה את הסיבה ב-Since ומחליפה evolved ב-developed ו-discourage ב-deterring. (2) הופכת סיבה ותוצאה – ההגנה הכימית היא שמייתרת את התנועה; (3) מחליפה תפקידים – החרקים פיתחו הגנה מפני הצמחים; (4) משנה את הכמות מ'רבים' ל'כולם'.",
@@ -954,7 +954,7 @@
       "The discovery of X-rays in 1895 transformed medicine gradually over many decades, allowing doctors to see inside the body without cutting it open.",
       "The discovery of X-rays in 1895 transformed medicine, although doctors had already been able to see inside the body without cutting it open.",
       "When X-rays were discovered in 1895, medicine changed very rapidly, since physicians were suddenly able, as never before, to view the body's interior without performing surgery.",
-      "The discovery of X-rays in 1895 let doctors see inside the body without surgery, although the first machines exposed patients to dangerous doses of radiation."
+      "The discovery of X-rays in 1895 allowed doctors to see inside the body without surgery, although the very first machines exposed patients to dangerous doses of radiation."
     ],
     "answer": 2,
     "explanation": "המשפט אומר שגילוי קרני הרנטגן ב-1895 שינה את הרפואה כמעט בן לילה, משום שאפשר לרופאים לראשונה לראות את פנים הגוף בלי לנתח אותו. הרכיבים: השנה, מהירות השינוי (almost overnight), החידוש (for the first time) והדרך (ללא ניתוח). תשובה (3) עוברת לסביל (were discovered), מבטאת overnight ב-very rapidly ו-for the first time ב-as never before. (1) משנה את קצב השינוי להדרגתי לאורך עשורים; (2) שוללת את החידוש וטוענת שהרופאים כבר יכלו לעשות זאת קודם; (4) מוסיפה מידע על מינוני קרינה מסוכנים שאינו במקור.",
@@ -981,7 +981,7 @@
       "Penguins can fly short distances, and their wings have also become flippers that make them excellent swimmers, able to dive deep in search of fish.",
       "Penguins cannot fly, but their wings have become flippers that make them good swimmers, able to dive just below the surface in search of fish.",
       "Although they are flightless, penguins are highly skilled in the water, since their wings have evolved into flippers that let them plunge to great depths when hunting fish.",
-      "Penguins cannot fly, but their flippers make them excellent swimmers, able to dive deep in search of fish, which they share with the rest of the colony."
+      "Penguins cannot fly, but their flippers make them excellent swimmers that are able to dive deep in search of fish, which they then share with the rest of the colony."
     ],
     "answer": 2,
     "explanation": "המשפט אומר שפינגווינים אינם יכולים לעוף, אך כנפיהם הפכו לסנפירים ההופכים אותם לשחיינים מצוינים, המסוגלים לצלול עמוק בחיפוש אחר דגים. הרכיבים: השלילה (cannot fly), השינוי בכנפיים, איכות השחייה ועומק הצלילה. תשובה (3) ממירה cannot fly ב-flightless, את but ב-Although, ואת dive deep ב-plunge to great depths. (1) שוללת את השלילה וטוענת שהם עפים למרחקים קצרים; (2) משנה את המידה – צלילה ממש מתחת לפני המים; (4) מוסיפה מידע על חלוקת המזון במושבה שאינו במקור.",
@@ -1006,7 +1006,7 @@
     "prompt": "Earth's magnetic field, generated by the movement of molten iron in the outer core, shields the planet from many of the charged particles streaming from the Sun.",
     "options": [
       "Earth's magnetic field, generated by charged particles streaming from the Sun, shields the outer core from the movement of molten iron.",
-      "Earth's magnetic field, generated by the movement of molten iron in the outer core, shields the planet from all of the charged particles streaming from the Sun.",
+      "Earth's magnetic field, which is generated by the movement of molten iron in the outer core, shields the planet from all of the charged particles that stream from the Sun.",
       "Earth's magnetic field, which was once generated by molten iron in the outer core, used to shield the planet from many of the Sun's charged particles.",
       "The planet is protected from a large proportion of the Sun's flow of charged particles by its magnetic field, which is produced by liquid iron moving in the outer core."
     ],
@@ -1034,7 +1034,7 @@
     "options": [
       "Certain kinds of microorganisms can live in intensely hot places like vents on the deep ocean floor, in which water temperatures may rise above 100 degrees Celsius.",
       "All species of microbes are able to survive in extremely hot environments, such as deep-sea vents, where the water can be hotter than 100 degrees Celsius.",
-      "Some species of microbes are unable to survive in extremely hot environments, such as deep-sea vents, where the water can be hotter than 100 degrees Celsius.",
+      "Some species of microbes are unable to survive in extremely hot environments, such as the vents in the deep sea, where the water can be hotter than 100 degrees Celsius.",
       "Some species of microbes are able to survive at deep-sea vents, where the water is always hotter than 100 degrees Celsius."
     ],
     "answer": 0,
@@ -1059,7 +1059,7 @@
     "difficulty": 4,
     "prompt": "Doctors recommend that adults engage in regular physical activity, as even moderate exercise, such as brisk walking, can significantly lower the risk of heart disease.",
     "options": [
-      "Doctors recommend that adults engage in regular physical activity, as only intense exercise, rather than brisk walking, can significantly lower the risk of heart disease.",
+      "Doctors recommend that adults take part in regular physical activity, because only intense exercise, and not brisk walking, is able to lower the risk of heart disease to any significant degree.",
       "Doctors recommend that adults engage in regular physical activity, as moderate exercise, such as brisk walking, always prevents heart disease.",
       "Physicians advise adults to be physically active on a regular basis, since the danger of developing heart disease can be considerably reduced by exercise that is no more than moderate, like walking quickly.",
       "Doctors recommend regular physical activity because adults who have a lower risk of heart disease tend to enjoy brisk walking."
@@ -1088,7 +1088,7 @@
     "options": [
       "Jupiter has a solid surface beneath its hydrogen and helium, so a spacecraft could land on it after passing through layers of gas.",
       "Because Jupiter is composed largely of hydrogen and helium and lacks firm ground, any spacecraft trying to touch down there would just descend through increasingly thick gas.",
-      "Rather than having a solid surface, Jupiter consists mostly of hydrogen and helium, so a spacecraft that attempted to land on it sank into ever denser layers of gas.",
+      "Rather than having a solid surface, Jupiter consists mostly of hydrogen and helium, so a spacecraft that attempted to land on it sank down into layers of gas that became denser and denser.",
       "Rather than having a solid surface, Jupiter consists mostly of gas, so a spacecraft attempting to land on it would sink and be crushed within seconds."
     ],
     "answer": 1,
@@ -1113,7 +1113,7 @@
     "difficulty": 4,
     "prompt": "Although they are often confused, weather refers to short-term atmospheric conditions, whereas climate describes the average pattern of such conditions in a region over many years.",
     "options": [
-      "Although they are often confused, climate refers to short-term atmospheric conditions, whereas weather describes the average pattern of such conditions in a region over many years.",
+      "Although the two are often confused, climate refers to the short-term conditions of the atmosphere, whereas weather describes the average pattern of such conditions in a particular region over many years.",
       "Weather and climate are seldom confused, since weather refers to short-term conditions, whereas climate describes their average pattern over many years.",
       "Although they are often confused, weather refers to short-term atmospheric conditions, whereas climate describes the average pattern of such conditions in a region over a few days.",
       "Weather and climate are frequently mixed up, but the former denotes the state of the atmosphere over brief periods, while the latter is the typical long-term pattern of that state in a given area."
@@ -1195,7 +1195,7 @@
     "prompt": "Researchers studying elephants have observed that these animals appear to recognise themselves in a mirror, an ability once thought to be limited to humans and great apes.",
     "options": [
       "Researchers studying elephants have proved that these animals recognise themselves in a mirror, an ability once thought to be limited to humans and great apes.",
-      "Researchers studying elephants have observed that these animals appear to recognise themselves in a mirror, an ability that is now thought to be limited to humans and great apes.",
+      "Researchers who study elephants have observed that these animals appear to recognise themselves in a mirror, an ability that is now thought to be limited only to humans and great apes.",
       "Researchers studying great apes have observed that they appear to recognise themselves in a mirror, an ability once thought to be limited to humans and elephants.",
       "Scientists who study elephants have noticed that these animals seem able to identify their own reflection, a skill that was previously believed to exist only in humans and great apes."
     ],
@@ -1222,7 +1222,7 @@
     "prompt": "Light from the Sun takes about eight minutes to reach the Earth, so when we look at the Sun, we see it as it was slightly in the past.",
     "options": [
       "Since sunlight needs roughly eight minutes to travel to our planet, the image of the Sun that we observe shows it as it appeared a short time earlier.",
-      "Light from the Sun takes about eight seconds to reach the Earth, so when we look at the Sun, we see it almost exactly as it is at that moment.",
+      "Light from the Sun takes about eight seconds to reach the Earth, so when we look at the Sun, what we see is almost exactly what it looks like at that very moment.",
       "Light from the Sun takes about eight minutes to reach the Earth, so when we look at the Sun, we see it as it will be slightly in the future.",
       "Because we see the Sun as it was slightly in the past, its light takes about eight minutes to reach the Earth."
     ],
@@ -1251,7 +1251,7 @@
       "According to researchers, the return of wolves to Yellowstone National Park in the 1990s was followed by a drop in the elk population, which consequently let certain riverside trees that had been heavily grazed grow back.",
       "Researchers have reported that after elk were reintroduced to Yellowstone National Park in the 1990s, wolf numbers declined, which allowed some trees along rivers to recover.",
       "Researchers have reported that after wolves were reintroduced to Yellowstone in the 1990s, elk numbers declined because some overgrazed trees along rivers had recovered.",
-      "Researchers have reported that after wolves were reintroduced to Yellowstone National Park in the 1990s, elk numbers declined, which allowed all the trees in the park to recover."
+      "Researchers have reported that after wolves were brought back to Yellowstone National Park in the 1990s, the number of elk declined, and this in turn allowed every single one of the trees in the park to recover."
     ],
     "answer": 0,
     "explanation": "המשפט אומר שלפי דיווחי חוקרים, אחרי שזאבים הוחזרו לפארק ילוסטון בשנות ה-90, מספר האיילים ירד, ובעקבות זאת חלק מהעצים לאורך הנהרות, שנאכלו יתר על המידה, התאוששו. הרכיבים: שרשרת אירועים (זאבים ← פחות איילים ← התאוששות עצים), הזמן והכמות (some). תשובה (1) הופכת את החזרת הזאבים לשם עצם (the return of wolves), מחליפה declined ב-a drop ו-in turn ב-consequently. (2) מחליפה בין תפקידי הזאבים והאיילים; (3) הופכת את הסיבה והתוצאה – התאוששות העצים גרמה לירידה באיילים; (4) משנה את הכמות – כל העצים בפארק.",
@@ -1276,7 +1276,7 @@
     "prompt": "The human body contains trillions of bacteria, most of which are harmless and many of which actually help us digest food and fight off disease.",
     "options": [
       "The human body contains trillions of bacteria, a few of which are harmless and some of which help us digest food and fight off disease.",
-      "The human body contains trillions of bacteria, most of which are harmful, although many of them help us digest food and fight off disease.",
+      "The human body contains trillions of bacteria, the majority of which are harmful to us, although a large number of them help us to digest food and to fight off disease.",
       "Of the trillions of bacteria living in our bodies, the majority do no harm, and a large number in fact assist us in breaking down food and resisting illness.",
       "Because we digest food and fight off disease, the human body contains trillions of bacteria, most of which are harmless."
     ],
@@ -1329,7 +1329,7 @@
     "difficulty": 4,
     "prompt": "Coffee and tea contain caffeine, a stimulant that can improve alertness in small doses but may cause anxiety and sleeplessness when consumed in large amounts.",
     "options": [
-      "Coffee and tea contain caffeine, a stimulant that can improve alertness in large doses but may cause anxiety and sleeplessness when consumed in small amounts.",
+      "Coffee and tea contain caffeine, a stimulant that can make people more alert when taken in large doses but may cause anxiety and sleeplessness when it is consumed in small amounts.",
       "The caffeine found in coffee and tea is a stimulant which, taken in moderation, may make people more alert, though heavy consumption of it can lead to nervousness and insomnia.",
       "Coffee and tea contain caffeine, a stimulant that can improve alertness in small doses but always causes anxiety and sleeplessness when consumed regularly.",
       "Coffee and tea contain caffeine, a stimulant that can improve alertness in small doses but may cause anxiety and sleepiness when consumed in large amounts."
@@ -1383,7 +1383,7 @@
     "difficulty": 4,
     "prompt": "Smallpox, which killed hundreds of millions of people over the centuries, is so far the only human disease to have been eradicated worldwide through vaccination.",
     "options": [
-      "Smallpox, which killed hundreds of millions of people over the centuries, is one of several human diseases to have been eradicated worldwide through vaccination.",
+      "Smallpox, which killed hundreds of millions of people over the centuries, is one of several human diseases that have been wiped out all over the world through vaccination.",
       "Smallpox, which killed hundreds of millions of people over the centuries, will soon become the only human disease to be eradicated worldwide through vaccination.",
       "Vaccination has to date wiped out just one disease affecting humans across the globe, namely smallpox, which had caused hundreds of millions of deaths throughout history.",
       "Smallpox, which killed hundreds of millions of people over the centuries, is so far the only human disease to have been eradicated worldwide."
@@ -1411,7 +1411,7 @@
     "prompt": "The Amazon rainforest produces much of its own rainfall, since moisture released by its trees forms clouds that later fall as rain over the forest.",
     "options": [
       "The Amazon rainforest produces much of its own rainfall, since rain falling over the forest causes its trees to release moisture.",
-      "The Amazon rainforest produces all of its own rainfall, since moisture released by its trees forms clouds that later fall as rain over the forest.",
+      "The Amazon rainforest produces every bit of its own rainfall, since the moisture that its trees release forms clouds which later fall back as rain over the forest itself, without any water coming from the ocean.",
       "Although moisture released by its trees forms clouds, the Amazon rainforest does not produce any of its own rainfall.",
       "A large part of the rain in the Amazon rainforest is generated by the forest itself, because water vapour given off by the trees creates clouds that eventually return to it as rain."
     ],
@@ -1437,7 +1437,7 @@
     "difficulty": 4,
     "prompt": "Tsunamis are usually triggered by undersea earthquakes that suddenly displace large volumes of water, sending powerful waves racing across the ocean at speeds comparable to that of a jet plane.",
     "options": [
-      "Tsunamis are always triggered by undersea earthquakes that suddenly displace large volumes of water, sending powerful waves racing across the ocean as fast as a jet plane.",
+      "Tsunamis are always triggered by earthquakes under the sea that suddenly displace large volumes of water, sending powerful waves racing across the ocean at the speed of a jet plane.",
       "Undersea earthquakes are usually triggered by tsunamis that suddenly displace large volumes of water, sending powerful waves racing across the ocean.",
       "In most cases, a tsunami is set off when an earthquake beneath the sea abruptly shifts a huge mass of water, causing strong waves to speed through the ocean about as fast as a jet aircraft.",
       "Tsunamis are usually triggered by undersea earthquakes that displace large volumes of water, sending waves that take several weeks to cross the ocean."
@@ -1464,7 +1464,7 @@
     "difficulty": 4,
     "prompt": "Many medicines in use today were originally derived from plants; aspirin, for example, is related to a compound first found in the bark of willow trees.",
     "options": [
-      "Many medicines in use today were originally produced in chemical plants; aspirin, for example, was first manufactured in a factory that processed willow bark.",
+      "A large number of the medicines in use today were originally produced in chemical plants; aspirin, for example, was first manufactured in a factory that processed the bark of willow trees.",
       "All medicines in use today were originally derived from plants; aspirin, for example, is related to a compound first found in the bark of willow trees.",
       "A large number of present-day drugs have their origins in plants, as can be seen in the case of aspirin, which is linked to a substance originally discovered in willow bark.",
       "Many medicines in use today were originally derived from plants; willow trees, for example, are related to a compound first found in aspirin."
@@ -1493,7 +1493,7 @@
     "options": [
       "As is popularly believed, lightning never strikes the same place more than once, although tall structures such as the Empire State Building are often hit.",
       "Contrary to popular belief, lightning can strike the same place more than once; tall structures such as the Empire State Building are hit once or twice every decade.",
-      "Contrary to popular belief, lightning can strike the same place more than once; tall structures such as the Empire State Building are hit many times a year, each time suffering serious damage.",
+      "Contrary to popular belief, lightning can strike the same place more than once; tall structures such as the Empire State Building are hit many times every year, and each time they suffer serious damage.",
       "Although many people assume otherwise, a single location may be struck by lightning repeatedly, as shown by the frequent strikes that tall structures like the Empire State Building receive annually."
     ],
     "answer": 3,
@@ -1519,7 +1519,7 @@
     "prompt": "Volcanic soils are often extremely fertile, which explains why farmers continue to live and grow crops on the slopes of active volcanoes despite the obvious danger.",
     "options": [
       "Volcanic soils are often extremely fertile because farmers continue to grow crops on the slopes of active volcanoes despite the obvious danger.",
-      "Volcanic soils are often extremely fertile; nevertheless, farmers refuse to live and grow crops on the slopes of active volcanoes because of the obvious danger.",
+      "Volcanic soils are often extremely fertile; nevertheless, farmers refuse to live on the slopes of active volcanoes and to grow crops there, because of the obvious danger involved in doing so.",
       "The fact that soils of volcanic origin are frequently very rich accounts for farmers' willingness to remain on the sides of active volcanoes and cultivate them, in spite of the clear risks.",
       "Volcanic soils are often extremely fertile, which explains why farmers have recently begun to live and grow crops on the slopes of active volcanoes."
     ],
@@ -1546,7 +1546,7 @@
     "prompt": "Measles is one of the most contagious diseases known; a single infected person can spread it to as many as nine out of ten unvaccinated people nearby.",
     "options": [
       "Measles is one of the most contagious diseases known; a single infected person can spread it to as many as one out of ten unvaccinated people nearby.",
-      "Measles is one of the most contagious diseases known; a single unvaccinated person can spread it to as many as nine out of ten infected people nearby.",
+      "Measles is one of the most contagious diseases known to medicine; a single unvaccinated person can spread it to as many as nine out of ten infected people nearby.",
       "Measles is one of the most contagious diseases known; a single infected person always spreads it to every unvaccinated person nearby.",
       "Few diseases are as easily transmitted as measles: up to 90 percent of people without vaccination who are close to one infected individual may catch it."
     ],
@@ -1574,7 +1574,7 @@
     "options": [
       "Although Pluto was classified as a planet for over seventy years, astronomers reclassified it in 2006, long before similar objects were discovered beyond Neptune.",
       "Pluto had been regarded as a planet for more than seven decades when, in 2006, the discovery of comparable bodies past Neptune led astronomers to designate it a dwarf planet instead.",
-      "Although Pluto was classified as a planet for about seven years, astronomers reclassified it as a dwarf planet in 2006 after similar objects were discovered beyond Neptune.",
+      "Although Pluto was classified as a planet for only about seven years, astronomers reclassified it as a dwarf planet in 2006 after similar objects had been discovered beyond Neptune.",
       "Although Neptune was classified as a planet for over seventy years, astronomers reclassified it as a dwarf planet in 2006 after objects similar to Pluto were discovered."
     ],
     "answer": 1,
@@ -1601,7 +1601,7 @@
     "options": [
       "Fatigue and weakness, the most common nutritional disorders in the world, can cause iron deficiency because the body cannot produce enough haemoglobin.",
       "Lacking sufficient iron, which is the most widespread nutritional problem globally, may leave people tired and weak, since without it the body fails to make the haemoglobin it needs to transport oxygen.",
-      "Iron deficiency, one of the rarest nutritional disorders in the world, can cause fatigue and weakness because the body cannot produce enough haemoglobin to carry oxygen.",
+      "Iron deficiency, which is one of the rarest nutritional disorders anywhere in the world, can cause tiredness and weakness, because the body is then unable to produce enough haemoglobin to carry oxygen.",
       "Iron deficiency, the most common nutritional disorder in the world, does not cause fatigue or weakness, even though the body cannot produce enough haemoglobin."
     ],
     "answer": 1,
@@ -1627,7 +1627,7 @@
     "prompt": "The faster a star burns its nuclear fuel, the shorter its life; consequently, massive stars, which burn fuel rapidly, live for far less time than smaller stars like the Sun.",
     "options": [
       "Since a star's lifespan shortens as the rate at which it consumes its fuel increases, large stars, whose fuel is used up quickly, survive much more briefly than lesser stars such as the Sun.",
-      "The faster a star burns its nuclear fuel, the shorter its life; consequently, smaller stars like the Sun, which burn fuel rapidly, live for far less time than massive stars.",
+      "The faster a star burns its nuclear fuel, the shorter its life will be; as a result, smaller stars like the Sun, which burn their fuel rapidly, live for a far shorter time than massive stars do.",
       "The shorter a star's life, the faster it burns its nuclear fuel; consequently, massive stars live for far less time than smaller stars like the Sun.",
       "The faster a star burns its fuel, the shorter its life, so massive stars live for less time than smaller stars like the Sun and end their lives as black holes."
     ],
@@ -1680,7 +1680,7 @@
     "difficulty": 4,
     "prompt": "Even though the Earth is closest to the Sun in early January, the Northern Hemisphere experiences winter at that time, because the seasons are caused by the tilt of the planet's axis.",
     "options": [
-      "Even though the Earth is closest to the Sun in early January, the Southern Hemisphere experiences winter at that time, because the seasons are caused by the tilt of the planet's axis.",
+      "Even though the Earth is closest to the Sun in early January, it is the Southern Hemisphere that experiences winter at that time of year, because the seasons are caused by the tilt of the planet's axis.",
       "Even though the Earth is closest to the Sun in early July, the Northern Hemisphere experiences winter at that time, because the seasons are caused by the tilt of the planet's axis.",
       "It is the tilt of the Earth's axis that produces the seasons, which is why winter occurs in the Northern Hemisphere in early January despite the fact that the planet is then at its nearest point to the Sun.",
       "The Northern Hemisphere experiences winter in early January, when the Earth is closest to the Sun."
@@ -1709,7 +1709,7 @@
     "options": [
       "According to certain researchers, the shrinking number of honeybees results from several factors acting together, namely pesticides, parasites, illness and disappearing habitats, rather than from any one of them.",
       "Some scientists argue that the decline of honeybee populations is due mainly to pesticides, rather than to parasites, disease or loss of habitat.",
-      "Scientists have shown conclusively that the decline of honeybee populations is due not to a single cause but to a combination of pesticides, parasites, disease and loss of habitat.",
+      "Scientists have by now shown conclusively and beyond any doubt that the decline of honeybee populations is due not to one single cause but to a combination of pesticides, parasites, disease and the loss of their habitat.",
       "Some scientists argue that honeybees decline to visit flowers because of a combination of pesticides, parasites, disease and loss of habitat."
     ],
     "answer": 0,
@@ -1791,7 +1791,7 @@
       "It was only once seawater chemistry was being measured in a systematic way that researchers realised the oceans were slowly growing more acidic as a result of taking up about one fourth of humanity's carbon dioxide emissions.",
       "Long before scientists began systematically measuring seawater chemistry, it was clear that the oceans, by absorbing a quarter of human carbon dioxide emissions, were becoming more acidic.",
       "Not until scientists began systematically measuring seawater chemistry did it become clear that the oceans, by absorbing nearly all of the carbon dioxide emitted by human activity, were becoming more acidic.",
-      "Not until scientists began systematically measuring seawater chemistry did it become clear that the oceans, by gradually becoming more acidic, were absorbing roughly a quarter of human carbon dioxide emissions."
+      "Not until scientists began systematically measuring the chemistry of seawater did it become clear that the oceans, by gradually becoming more acidic, were in this way absorbing roughly a quarter of human carbon dioxide emissions."
     ],
     "answer": 0,
     "explanation": "המשפט אומר שרק כשמדענים החלו למדוד באופן שיטתי את כימיית מי הים התברר שהאוקיינוסים, הסופגים כרבע מהפחמן הדו-חמצני שבני האדם פולטים, הולכים ונעשים חומציים יותר. הרכיבים: ההיפוך Not until (ההבנה הגיעה רק אחרי המדידות), הכמות (roughly a quarter), המנגנון (ספיגה ← חומציות) וההדרגתיות. תשובה (1) ממירה את ההיפוך במשפט מודגש (It was only once … that) ומחליפה a quarter ב-one fourth ו-absorbing ב-taking up. (2) הופכת את סדר הזמנים – הדבר היה ידוע עוד לפני המדידות; (3) משנה את הכמות – כמעט כל הפחמן הדו-חמצני; (4) הופכת סיבה ותוצאה – החומציות היא שגורמת לספיגה.",
@@ -1844,7 +1844,7 @@
     "options": [
       "It was a trained scientist, rather than the Dutch draper Antonie van Leeuwenhoek, who in the 1670s first described bacteria, which he observed through lenses of Leeuwenhoek's making.",
       "The first descriptions of bacteria and other microorganisms consisting of one cell were produced in the 1670s not by a professional scientist but by Antonie van Leeuwenhoek, a cloth merchant from Holland who viewed them through lenses he had made himself.",
-      "It was the Dutch draper Antonie van Leeuwenhoek, rather than a trained scientist, who in the 1770s first described bacteria and other single-celled organisms, which he observed through his own lenses.",
+      "It was the Dutch cloth merchant Antonie van Leeuwenhoek, rather than a trained scientist, who in the 1770s, roughly a hundred years later than is usually believed, first described bacteria and other single-celled organisms, which he observed through lenses that he had made himself.",
       "It was the Dutch draper Antonie van Leeuwenhoek who in the 1670s first described single-celled organisms through lenses of his own making, which he later sold to universities across Europe."
     ],
     "answer": 1,
@@ -1869,7 +1869,7 @@
     "difficulty": 5,
     "prompt": "In the year or so following the 1991 eruption of Mount Pinatubo, which sent millions of tonnes of sulphur dioxide into the stratosphere, global average temperatures fell by roughly half a degree Celsius, a cooling attributed largely to the resulting haze of sulphate particles.",
     "options": [
-      "In the year or so before the 1991 eruption of Mount Pinatubo, which sent millions of tonnes of sulphur dioxide into the stratosphere, global average temperatures had already fallen by roughly half a degree Celsius.",
+      "In the year or so before Mount Pinatubo erupted in 1991, sending millions of tonnes of sulphur dioxide high up into the stratosphere, average temperatures around the world had already dropped by roughly half a degree Celsius, before the eruption had any chance to affect them.",
       "In the year or so following the 1991 eruption of Mount Pinatubo, global average temperatures fell by roughly five degrees Celsius, a cooling attributed largely to the resulting haze of sulphate particles.",
       "In the year or so following the 1991 eruption of Mount Pinatubo, global average temperatures fell by roughly half a degree Celsius, although the eruption itself played no part in this cooling.",
       "After Mount Pinatubo erupted in 1991 and released millions of tonnes of sulphur dioxide high into the atmosphere, the world's average temperature dropped by about 0.5°C for around a year, mainly because of the sulphate haze that the eruption produced."
@@ -1899,7 +1899,7 @@
       "Predators often kill healthy adult animals in their prime rather than the young, the old and the sick, which, paradoxically, can help maintain the health of prey populations.",
       "Since predators tend to hunt young, elderly or diseased animals much more frequently than strong adults at their peak, they may, surprisingly, contribute to keeping populations of their prey in good condition.",
       "Rarely do predators kill healthy adult animals; because prey populations are generally healthy, predators are forced to target the young, the old and the sick.",
-      "Rarely do predators kill healthy adult animals in their prime; they target the young, the old and the sick, which, as has been conclusively proven, always ensures the health of prey populations."
+      "Rarely do predators kill healthy adult animals in their prime; instead they target the young, the old and the sick, which, as has been conclusively proven by research, always ensures that prey populations remain healthy."
     ],
     "answer": 1,
     "explanation": "המשפט אומר שטורפים ממעטים להרוג בעלי חיים בוגרים ובריאים בשיא כוחם; לעתים קרובות הרבה יותר הם תוקפים את הצעירים, הזקנים והחולים, ובאופן פרדוקסלי הדבר עשוי לסייע בשמירה על בריאות אוכלוסיות הטרף. הרכיבים: ההיפוך Rarely, ההשוואה (far more often), התוצאה המפתיעה (paradoxically) ומידת הוודאות (can help). תשובה (2) ממירה את ההיפוך בהשוואה (much more frequently than), את paradoxically ב-surprisingly ואת can help ב-may contribute. (1) שוללת את Rarely וטוענת שהטורפים הורגים לעתים קרובות בוגרים בריאים; (3) הופכת סיבה ותוצאה – בריאות האוכלוסייה היא שגורמת לבחירת הטרף; (4) הופכת אפשרות (can) לוודאות מוכחת (always).",
@@ -1925,7 +1925,7 @@
     "options": [
       "Although the human genome contains roughly 20,000 protein-coding genes, it is the sheer number of these genes, rather than their regulation, that underlies much of our biological complexity.",
       "Although the human genome contains roughly 20,000 protein-coding genes, far more than some simpler organisms, it is the complex regulation of these genes that underlies much of our complexity.",
-      "Although the human genome contains roughly 20,000 genes, it is the complex government regulation of genetic research, rather than the number of genes, that underlies much of our biological knowledge.",
+      "Although the human genome contains roughly 20,000 genes, it is the complex regulation of genetic research by the government, rather than the number of genes themselves, that lies behind much of what we now know about biology and the way in which living things develop.",
       "Much of the biological sophistication of humans derives not from how many genes we have but from the intricate control of those genes, given that our approximately 20,000 protein-coding genes barely outnumber those of certain much less complex organisms."
     ],
     "answer": 3,
@@ -1978,7 +1978,7 @@
     "prompt": "Not uncommonly, patients who feel better after a few days stop taking their prescribed antibiotics, a practice that, by allowing the hardiest bacteria to survive, may contribute to the spread of resistance.",
     "options": [
       "It frequently happens that patients discontinue the antibiotics they were prescribed once they start to feel better after several days, and this habit might help resistance spread, since the toughest bacteria are left alive.",
-      "Patients who feel better after a few days rarely stop taking their prescribed antibiotics, a practice that, by allowing the hardiest bacteria to survive, may contribute to resistance.",
+      "Patients who start to feel better after a few days rarely stop taking the antibiotics that their doctors prescribed for them, a practice which, by allowing the hardiest of the bacteria to survive the treatment, may well contribute to the spread of resistance.",
       "Not uncommonly, patients who feel better stop taking their antibiotics, a practice that, by allowing the hardiest bacteria to survive, is certain to cause the spread of resistance.",
       "Not uncommonly, because the hardiest bacteria survive, patients feel better after a few days and stop taking their prescribed antibiotics."
     ],
@@ -2034,7 +2034,7 @@
       "Because the 1987 Montreal Protocol succeeded so well in eliminating chemicals that destroy ozone, the ozone layer, which has not yet fully healed, is predicted to regain its 1980 state in the coming decades.",
       "So effective was the 1987 Montreal Protocol in phasing out ozone-depleting chemicals that the ozone layer has already returned to its 1980 condition.",
       "So rapidly did the ozone layer recover after 1980 that the Montreal Protocol was signed in 1987 to phase out ozone-depleting chemicals.",
-      "So effective was the 1987 Montreal Protocol in phasing in ozone-depleting chemicals that the ozone layer, though still damaged, is expected to return to its 1980 condition within decades."
+      "So effective was the 1987 Montreal Protocol in phasing in the chemicals that deplete the ozone layer that the layer, though it is still damaged, is expected to return to its 1980 condition within a few decades."
     ],
     "answer": 0,
     "explanation": "המשפט אומר שפרוטוקול מונטריאול מ-1987 היה יעיל כל כך בהוצאה הדרגתית משימוש של כימיקלים הפוגעים באוזון, עד ששכבת האוזון, אף שהיא עדיין פגועה, צפויה לחזור למצבה של 1980 בעשורים הקרובים. הרכיבים: מבנה ההיפוך So … that, הוויתור (though still damaged), הציפייה (expected – תחזית) והזמן (בעשורים הקרובים). תשובה (1) ממירה את ההיפוך ב-Because … so well, את phasing out ב-eliminating ואת though still damaged ב-which has not yet fully healed. (2) משנה את הזמן – השכבה כבר החלימה; (3) הופכת סיבה ותוצאה – החלמת השכבה היא שהביאה לחתימת הפרוטוקול; (4) מחליפה את phasing out (הוצאה משימוש) בצירוף הדומה phasing in (הכנסה לשימוש), שמשמעותו הפוכה.",
@@ -2060,7 +2060,7 @@
     "options": [
       "Contrary to what is widely assumed, nearly all of the oxygen generated by photosynthesis on Earth is thought to come not from forests but from phytoplankton near the ocean surface.",
       "Although many people believe otherwise, scientists estimate that about 50 percent of the oxygen photosynthesis produces worldwide is released by tiny organisms floating close to the surface of the sea, called phytoplankton, rather than by forests.",
-      "Contrary to what is widely assumed, roughly half of the oxygen generated by photosynthesis on Earth is thought to come not from phytoplankton but from forests, which grow near the ocean.",
+      "Contrary to what is widely assumed, roughly half of all the oxygen produced by photosynthesis on Earth is thought to come not from phytoplankton but from forests, and in particular from the forests that grow close to the ocean, whose trees produce more oxygen than those found inland.",
       "Contrary to what is widely assumed, it has been proven that exactly half of the oxygen generated by photosynthesis on Earth comes from phytoplankton rather than from forests."
     ],
     "answer": 1,
@@ -2086,7 +2086,7 @@
     "prompt": "Although the link between smoking and lung cancer is now regarded as beyond dispute, it was not until the 1950s that large-scale studies provided convincing evidence of the connection, and even then many doctors were slow to accept it.",
     "options": [
       "Today no one seriously questions that smoking is linked to lung cancer, yet persuasive proof of this connection came only from large studies in the 1950s, and numerous physicians took a long time to be convinced even after that.",
-      "Although the link between smoking and lung cancer is now regarded as beyond dispute, large-scale studies had already provided convincing evidence of it long before the 1950s.",
+      "Although the link between smoking and lung cancer is now regarded as being beyond any dispute, it is a fact that large-scale studies had already provided convincing evidence for it long before the 1950s, decades before most doctors were prepared to accept that the link was real.",
       "Although it was not until the 1950s that large-scale studies provided convincing evidence of the link between smoking and lung cancer, most doctors accepted it immediately.",
       "Although large-scale studies in the 1950s provided evidence of a link between smoking and lung cancer, the connection is still widely disputed today."
     ],
@@ -2115,7 +2115,7 @@
       "Human influence has reached almost every corner of the planet; pollutants originating in far-off industrial regions have been transported by air and sea currents to isolated places such as the poles, where small amounts of them can now be found.",
       "Much of the Earth's surface remains untouched by human activity, although even remote polar regions now contain traces of pollutants carried there from distant industrial areas.",
       "Scarcely any part of the Earth's surface remains untouched by human activity, and even remote polar regions now contain large quantities of pollutants from distant industrial areas.",
-      "Scarcely any part of the Earth's surface remains untouched by human activity, and pollutants from remote polar regions are now carried by winds and ocean currents to distant industrial areas."
+      "Hardly any part of the Earth's surface remains untouched by human activity, and pollutants from remote polar regions are now carried by winds and ocean currents all the way to distant industrial areas, where they settle in the soil and water and affect the people who live there."
     ],
     "answer": 0,
     "explanation": "המשפט אומר שכמעט אין חלק בפני כדור הארץ שלא הושפע מפעילות אנושית, ואפילו באזורי הקטבים המרוחקים יש כיום שרידים של מזהמים שהגיעו ברוחות ובזרמי ים מאזורי תעשייה רחוקים. הרכיבים: Scarcely any (כמעט אף חלק), הכמות (traces – כמויות זעירות), המקור (אזורי תעשייה) והיעד (הקטבים). תשובה (1) ממירה Scarcely any … remains untouched ב-has reached almost every corner, ואת traces ב-small amounts. (2) הופכת את המשמעות – חלק גדול מכדור הארץ לא נפגע; (3) משנה את הכמות לכמויות גדולות; (4) מחליפה בין המקור ליעד – המזהמים עוברים מהקטבים לאזורי התעשייה.",
@@ -2141,7 +2141,7 @@
     "options": [
       "The idea that diseases can be spread by invisible agents was proposed as early as the sixteenth century, and germ theory gained wide acceptance long before the work of Pasteur and Koch in the nineteenth century.",
       "The idea that diseases can be spread by invisible agents was a modern discovery, first proposed by Pasteur and Koch in the nineteenth century, when germ theory gained wide acceptance.",
-      "The idea that diseases are spread by invisible agents was proposed in the sixteenth century, but germ theory gained acceptance only in the nineteenth century, largely because Pasteur invented the first microscope.",
+      "The idea that diseases are spread by invisible agents was first proposed in the sixteenth century, but germ theory came to be widely accepted only in the nineteenth century, largely because it was Pasteur who invented the first microscope.",
       "Germ theory became broadly accepted only after Pasteur and Koch carried out their research in the 1800s, even though the notion that unseen agents could transmit illness had already been put forward some three hundred years before."
     ],
     "answer": 3,
@@ -2169,7 +2169,7 @@
       "In addition to taking up carbon dioxide, forests affect the climate around them through the shade they cast and the water vapour they give off, which means that cutting them down may leave nearby regions warmer as well as drier.",
       "Trees absorb carbon dioxide, so the removal of forests can make the surrounding areas both hotter and drier.",
       "Not only do trees absorb carbon dioxide, but forests also release water vapour and provide shade, so hotter and drier conditions in the surrounding areas can lead to their removal.",
-      "Not only do trees absorb carbon dioxide, but forests also influence local climate by releasing water vapour and providing shade, so their removal will inevitably turn surrounding areas into deserts."
+      "Not only do trees absorb carbon dioxide, but forests also influence the local climate by releasing water vapour and providing shade, so that removing them will inevitably and in every case turn the surrounding areas into deserts."
     ],
     "answer": 0,
     "explanation": "המשפט אומר שעצים לא רק סופגים פחמן דו-חמצני, אלא שיערות גם משפיעים על האקלים המקומי בכך שהם משחררים אדי מים ומספקים צל, ולכן כריתתם עלולה להפוך את הסביבה לחמה ויבשה יותר. הרכיבים: המבנה Not only … but also, שתי דרכי ההשפעה (אדי מים, צל), התוצאה והאפשרות (can). תשובה (1) ממירה Not only ב-In addition to, removal ב-cutting them down ו-both … and ב-as well as. (2) משמיטה את המנגנון המרכזי – אדי המים והצל – ומייחסת את התוצאה לספיגת הפחמן הדו-חמצני בלבד; (3) הופכת סיבה ותוצאה – החום והיובש הם שגורמים לכריתה; (4) הופכת אפשרות לוודאות קיצונית (will inevitably).",
@@ -2196,7 +2196,7 @@
       "Although Einstein's theory of general relativity was published in 1915, it took detectors only a few years to confirm one of its boldest predictions: the existence of gravitational waves.",
       "Although Einstein's theory of general relativity was published in 1915, detectors have still not been able to confirm one of its boldest predictions: the existence of gravitational waves.",
       "A full century passed between the publication of Einstein's general theory of relativity in 1915 and the moment in 2015 when instruments at last verified one of its most daring forecasts, namely that gravitational waves, or ripples in space-time, exist.",
-      "Although Einstein's theory of general relativity was published in 1915, it was only in 2015 that detectors confirmed one of its boldest predictions: that gravity can produce huge waves in the oceans."
+      "Although Einstein's theory of general relativity was published in 1915, it was only in 2015 that detectors finally confirmed one of the boldest predictions it made: that gravity is capable of producing huge waves in the oceans, waves large enough to be measured from the coast."
     ],
     "answer": 2,
     "explanation": "המשפט אומר שאף שתורת היחסות הכללית של איינשטיין פורסמה ב-1915, רק ב-2015 אישרו גלאים אחת מתחזיותיה הנועזות ביותר – קיומם של גלי כבידה, אדוות במרקם המרחב-זמן. הרכיבים: הוויתור, שני התאריכים (פער של מאה שנה), only … finally והתחזית עצמה. תשובה (3) מבטאת את הפער במפורש (A full century passed), ממירה boldest predictions ב-most daring forecasts ו-confirmed ב-verified. (1) משנה את משך הזמן לשנים ספורות; (2) שוללת את האישור – התחזית טרם אושרה; (4) מפרשת את waves כגלי ים, משמעות אחרת לגמרי מאדוות במרחב-זמן.",
@@ -2220,7 +2220,7 @@
     "difficulty": 5,
     "prompt": "It is not so much the total amount of rain that determines whether crops thrive as its timing; a season with average rainfall can still lead to poor harvests if the rain falls at the wrong stage of growth.",
     "options": [
-      "It is not so much the timing of rain that determines whether crops thrive as its total amount; a season with average rainfall can still lead to poor harvests if the rain falls at the wrong stage of growth.",
+      "It is not so much the timing of the rain that determines whether crops thrive as the total amount of rain that falls; a season with average rainfall can still lead to poor harvests if the rain falls at the wrong stage of the crops' growth.",
       "When rain falls matters more to the success of crops than how much falls altogether, so that even a normal quantity of rainfall may result in a bad harvest if it comes at an unsuitable point in the plants' development.",
       "It is not so much the total amount of rain that determines whether crops thrive as its timing; a season with average rainfall will inevitably lead to poor harvests.",
       "It is not so much the total amount of rain that matters to crops as its timing; average rainfall can lead to poor harvests if it falls at the wrong stage of growth, which happens in most years."
@@ -2250,7 +2250,7 @@
       "Because illnesses find it hard to spread in a population where the majority are immune, vaccination programmes shield even those unable to receive vaccines, like very young babies, in addition to the people who are vaccinated.",
       "Vaccination campaigns protect only those who receive the vaccine, not people who cannot be vaccinated, such as newborns, even when most of a community is immune.",
       "Vaccination campaigns protect not only those who receive the vaccine but also newborns, since a disease has difficulty spreading when a few members of a community are immune.",
-      "Vaccination campaigns rely on people who cannot be vaccinated, such as newborns, to protect those who receive the vaccine, since a disease spreads poorly when most people are immune."
+      "Vaccination campaigns rely on the people who cannot be vaccinated, such as newborn babies, to protect those who do receive the vaccine, since a disease spreads poorly in a population in which most people are immune to it, and newborns form the largest part of any such population."
     ],
     "answer": 0,
     "explanation": "המשפט אומר שמבצעי חיסונים מגינים לא רק על המתחסנים אלא גם על מי שאינם יכולים להתחסן, כמו תינוקות, משום שמחלה מתקשה להתפשט כשרוב הקהילה מחוסנת. הרכיבים: המבנה not only … but also, הדוגמה (תינוקות), הסיבה והכמות (most). תשובה (1) מקדימה את הסיבה, ממירה protect ב-shield ו-most ב-the majority, ושומרת על שתי הקבוצות המוגנות. (2) שוללת את ההגנה על מי שאינם מתחסנים; (3) משנה את הכמות מ'רוב' ל'מעטים'; (4) מחליפה את התפקידים – הלא-מחוסנים מגינים על המחוסנים.",
@@ -2275,7 +2275,7 @@
     "prompt": "Although Mars is now cold and dry, features such as dried-up river channels and minerals that form only in water suggest that liquid water once flowed across its surface, perhaps for millions of years.",
     "options": [
       "Despite the cold, arid conditions on Mars today, evidence such as ancient riverbeds and minerals that can be created only in the presence of water indicates that the planet's surface may have had flowing water in the past, possibly over a period of millions of years.",
-      "Although Mars is now cold and dry, features such as dried-up river channels and minerals that form only in water prove that liquid water definitely flowed across its surface for millions of years.",
+      "Although Mars is now cold and dry, features such as river channels that have dried up and minerals that form only in water prove beyond any doubt that liquid water definitely flowed across its surface for millions of years, and scientists no longer consider any other explanation for these features.",
       "Although Mars is cold and dry on its surface, features such as river channels and minerals suggest that liquid water still flows beneath its surface today.",
       "Although Mars is now cold and dry, minerals that form only in water have been found on its surface."
     ],
@@ -2301,7 +2301,7 @@
     "difficulty": 5,
     "prompt": "Much as a thermostat switches a heater on and off to keep a room at a steady temperature, the body relies on feedback mechanisms to maintain a stable internal environment despite changes in external conditions.",
     "options": [
-      "Unlike a thermostat, which switches a heater on and off to keep a room at a steady temperature, the body does not rely on feedback mechanisms to maintain a stable internal environment.",
+      "Unlike a thermostat, which switches a heater on and off in order to keep a room at a steady temperature, the human body does not rely on feedback mechanisms of this kind to maintain a stable internal environment, but on other processes that work in a completely different way.",
       "Much as a thermostat switches a heater on and off, the body relies on a stable internal environment to maintain its feedback mechanisms despite changes in external conditions.",
       "The body keeps its internal conditions constant even when its surroundings change by using feedback systems, in a way similar to how a thermostat turns heating on and off so that a room's temperature stays the same.",
       "Much as a thermostat keeps a room at a steady temperature, the body relies on feedback from doctors to maintain a stable internal environment despite changes in external conditions."
@@ -2357,7 +2357,7 @@
     "options": [
       "Although they are often lumped together, venomous and poisonous animals differ: the former release their toxins only when they are touched or eaten, whereas the latter inject toxins through bites or stings.",
       "Although they are often lumped together, venomous and poisonous animals differ: the former infect their victims through bites or stings, whereas the latter release toxins only when touched or eaten.",
-      "Although they are often lumped together, venomous and poisonous animals differ: the former inject toxins through bites, whereas the latter, which are usually more dangerous, release toxins when touched or eaten.",
+      "Although they are often lumped together, venomous and poisonous animals differ from one another: the former inject toxins through their bites, whereas the latter, which are usually the more dangerous of the two, release toxins when they are touched or eaten.",
       "Poisonous animals, whose toxins take effect only if the animal is eaten or touched, should be distinguished from venomous ones, which deliver toxins by biting or stinging, although the two groups are frequently confused."
     ],
     "answer": 3,
@@ -2385,7 +2385,7 @@
       "Nowhere is the impact of climate change more visible than in the Arctic, where temperatures have been rising slightly more slowly than the global average, although summer sea ice has shrunk.",
       "The impact of climate change is less visible in the Arctic than anywhere else, even though temperatures there have been rising faster than the global average.",
       "The effects of climate change are more apparent in the Arctic than anywhere else: there, temperatures have been climbing much more quickly than those of the world as a whole and its summer sea ice has diminished sharply over the past few decades.",
-      "Nowhere is the impact of climate change more visible than in the Antarctic, where temperatures have been rising considerably faster than the global average and summer sea ice has shrunk dramatically."
+      "Nowhere is the impact of climate change more visible than in the Antarctic, where temperatures have been rising considerably faster than the global average and where the sea ice that forms in summer has shrunk dramatically, as much as anywhere else on the planet."
     ],
     "answer": 2,
     "explanation": "המשפט אומר שבשום מקום אין השפעת שינוי האקלים ניכרת יותר מאשר באזור הארקטי, שבו הטמפרטורות עולות מהר בהרבה מהממוצע העולמי וקרח הים בקיץ הצטמק באופן דרמטי בעשורים האחרונים. הרכיבים: ההיפוך Nowhere … more (יותר מכל מקום אחר), המקום (הארקטי), מידת העלייה (considerably faster) והזמן. תשובה (3) ממירה את ההיפוך במבנה השוואתי ישיר (more apparent … than anywhere else) ואת shrunk dramatically ב-diminished sharply. (1) משנה את המידה – עלייה איטית מעט מהממוצע; (2) הופכת את ההשוואה – ההשפעה פחות ניכרת שם מבכל מקום; (4) מחליפה את Arctic (הקוטב הצפוני) במילה הדומה Antarctic (אנטארקטיקה), ומשנה את המקום.",
@@ -2410,7 +2410,7 @@
     "prompt": "Not without reason do researchers include a placebo group in clinical trials: patients who unknowingly receive an inactive substance frequently report real improvements, which must be distinguished from the genuine effects of the drug being tested.",
     "options": [
       "Researchers include a placebo group in clinical trials for no good reason, since patients who receive an inactive substance rarely report any real improvement.",
-      "Not without reason do researchers include a placebo group in clinical trials: patients who unknowingly receive the drug being tested report improvements, which must be distinguished from the effects of the inactive substance.",
+      "Not without reason do researchers include a placebo group in clinical trials: patients who unknowingly receive the drug that is being tested report improvements, and these improvements must be distinguished from the effects of the inactive substance, which the other group of patients receives instead.",
       "Researchers have good grounds for including a placebo group in clinical trials, since people given an inactive substance without realising it often say they feel genuinely better, and such improvements have to be separated from the true effects of the drug under examination.",
       "Not without reason do researchers include a placebo group in clinical trials: patients who unknowingly receive an inactive substance are always cured, just as if they had received the drug."
     ],
@@ -2438,7 +2438,7 @@
     "options": [
       "Although extinction is a natural process, biologists estimate that species are currently disappearing at a rate only slightly higher than the background rate seen in the fossil record.",
       "Extinction occurs naturally, yet according to biologists' estimates, the present loss of species is proceeding much faster than the normal rate indicated by fossils, mainly because habitats are being destroyed.",
-      "Although extinction is a natural process, biologists estimate that species are currently disappearing at a very high rate, and that this loss of species is largely responsible for the destruction of habitats.",
+      "Although extinction is a natural process, biologists estimate that species are currently disappearing at a very high rate, and that it is this loss of species that is largely responsible for the destruction of the habitats in which they live.",
       "Although extinction is a natural process, biologists estimate, on the basis of the fossil record, that species disappeared far faster in the distant past than they do today."
     ],
     "answer": 1,
@@ -2491,7 +2491,7 @@
     "prompt": "Type 2 diabetes, once regarded as a disease of older adults, is now being diagnosed increasingly often in children and adolescents, a trend that doctors attribute at least partly to rising rates of obesity.",
     "options": [
       "Type 2 diabetes, once regarded as a disease of older adults, is now being diagnosed increasingly often in children and adolescents, a trend that doctors attribute entirely to rising rates of obesity.",
-      "Type 2 diabetes, once regarded as a disease of older adults, is now being diagnosed more often in children and adolescents, a trend that doctors believe is partly responsible for rising rates of obesity.",
+      "Type 2 diabetes, which was once regarded as a disease of older adults, is now being diagnosed more and more often in children and adolescents, a trend that doctors believe is at least partly responsible for the rising rates of obesity found among young people today.",
       "Type 2 diabetes, now regarded as a disease of older adults, was once diagnosed increasingly often in children and adolescents, a trend that doctors attribute partly to obesity.",
       "Doctors believe that the growing incidence of obesity is one of the reasons why young people are being found to have type 2 diabetes more and more frequently, although the illness used to be considered one that affected older adults."
     ],
@@ -2520,7 +2520,7 @@
       "Only a few cells in the human body contain an internal clock, and it is the coordination of these clocks by a small region of the brain that keeps sleep and digestion on a 24-hour cycle.",
       "Virtually every cell in the human body contains an internal clock, and it is the coordination of a small region of the brain by these clocks that keeps sleep and digestion on a roughly 24-hour cycle.",
       "Nearly all the body's cells have their own internal timekeepers, and processes like digestion and sleep follow an approximately daily rhythm because a small part of the brain synchronises these timekeepers.",
-      "Virtually every cell in the human body contains an internal clock, and a small region of the brain coordinates these clocks so that processes such as sleep and digestion run on a roughly weekly cycle."
+      "Practically every cell in the human body contains its own internal clock, and a small region of the brain coordinates all of these clocks so that processes such as sleep and digestion run on a roughly weekly cycle."
     ],
     "answer": 2,
     "explanation": "המשפט אומר שכמעט בכל תא בגוף האדם יש שעון פנימי, ודווקא תיאום השעונים האלה על ידי אזור קטן במוח הוא ששומר על תהליכים כמו שינה ועיכול במחזור של כ-24 שעות. הרכיבים: הכמות (virtually every), המשפט המודגש (it is … that), מי מתאם את מי (המוח את השעונים) ואורך המחזור. תשובה (3) ממירה Virtually every ב-Nearly all, את coordination בפועל synchronises ואת roughly 24-hour ב-approximately daily. (1) משנה את הכמות לתאים מעטים; (2) מחליפה את התפקידים – השעונים מתאמים את המוח; (4) משנה את משך המחזור לשבועי.",
@@ -2545,7 +2545,7 @@
     "prompt": "As the Arctic warms, thawing permafrost may release vast quantities of methane and carbon dioxide that have been locked in frozen soil for thousands of years, potentially accelerating the very warming that caused the thaw.",
     "options": [
       "As the Arctic warms, thawing permafrost will certainly release vast quantities of methane and carbon dioxide, and this will definitely accelerate the warming that caused the thaw.",
-      "As the Arctic warms, thawing permafrost may release vast quantities of methane and carbon dioxide locked in frozen soil for thousands of years, potentially slowing the warming that caused the thaw.",
+      "As the Arctic grows warmer, thawing permafrost may release enormous quantities of methane and carbon dioxide that have been locked in the frozen soil for thousands of years, which could potentially slow down the very warming that caused the permafrost to thaw in the first place, and so protect the region from further change.",
       "Rising Arctic temperatures could cause the thawing of permafrost to free huge amounts of carbon dioxide and methane trapped in the frozen ground for millennia, which might in turn speed up the warming responsible for the thaw in the first place.",
       "As the Arctic warms, thawing permafrost may release vast quantities of methane and carbon dioxide that have been locked in frozen soil for a few decades, potentially accelerating the warming."
     ],
@@ -2573,7 +2573,7 @@
     "options": [
       "It was largely by observing differences among closely related animals on the Galápagos Islands that Darwin proved conclusively that species change gradually over many generations.",
       "Darwin's suspicion that species, rather than being unchangeable, could slowly develop across numerous generations arose mainly from the differences he noticed between similar animals on the Galápagos Islands.",
-      "It was largely by observing differences among closely related animals on the Galápagos Islands that Darwin came to suspect that species might change suddenly within a single generation.",
+      "It was largely by observing the differences among closely related animals on the Galápagos Islands that Darwin came to suspect that species might be able to change suddenly, within the space of a single generation.",
       "It was largely by observing differences among closely related animals on the Galápagos Islands that Darwin came to believe that species were fixed and could not change over time."
     ],
     "answer": 1,
@@ -2599,7 +2599,7 @@
     "prompt": "By analysing air bubbles trapped in ancient Antarctic ice, scientists have been able to reconstruct atmospheric carbon dioxide levels stretching back some 800,000 years, a record that reveals how closely these levels have tracked temperature.",
     "options": [
       "Analysis of air bubbles preserved in old Antarctic ice has allowed researchers to work out the concentrations of carbon dioxide in the atmosphere over roughly the last 800,000 years, and this record shows a close correspondence between those concentrations and temperature.",
-      "By analysing air bubbles trapped in ancient Antarctic ice, scientists have been able to reconstruct atmospheric carbon dioxide levels stretching back some 800 years, a record that shows how closely they have tracked temperature.",
+      "By analysing the air bubbles that have been trapped in ancient Antarctic ice, scientists have been able to reconstruct the levels of carbon dioxide in the atmosphere going back some 800 years, a record that shows just how closely those levels have followed changes in temperature over the centuries since then.",
       "By analysing air bubbles trapped in ancient Antarctic ice, scientists have reconstructed carbon dioxide levels over some 800,000 years, a record that reveals that these levels have had little connection with temperature.",
       "By analysing air bubbles trapped in ancient Antarctic ice, scientists have drilled back some 800,000 years, setting a world record for the deepest ice drilling ever carried out."
     ],
@@ -2627,7 +2627,7 @@
     "options": [
       "So confident was Mendeleev in the logic of his periodic table that he left gaps for elements that had already been discovered long before, and several of these matched his predictions.",
       "Mendeleev trusted the reasoning behind his periodic table so fully that he kept spaces in it for undiscovered elements, a number of which were subsequently identified and turned out to have very nearly the properties he had foreseen.",
-      "So confident was Mendeleev in the logic of his periodic table that he left gaps for undiscovered elements, and all of these were later found with exactly the properties he had predicted.",
+      "So confident was Mendeleev in the logic of his periodic table that he deliberately left gaps in it for elements that had not yet been discovered, and every single one of these elements was later found with exactly the properties that he had predicted for it many years before.",
       "So confident was Mendeleev in his textbook that he left gaps in its table of contents for chapters on elements not yet discovered, several of which he later wrote as he had planned."
     ],
     "answer": 1,

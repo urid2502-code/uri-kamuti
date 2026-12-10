@@ -65,7 +65,7 @@
         "the history of the American trucking industry",
         "how a simple change in handling cargo transformed shipping",
         "the difficult working conditions of dockworkers",
-        "the reasons cargo ships became larger after 1956"
+        "the reasons why cargo ships became so much larger after the year 1956"
       ],
       "answer": 1,
       "explanation": "הקטע מתאר את הבעיה בטעינת סחורות (פסקה 1), את הרעיון של McLean להעביר \"the entire box\" (פסקה 2), את הקשיים בהפצתו (פסקה 3) ואת התוצאות \"dramatic\" (פסקה 4). לכן התשובה הנכונה היא (2). אפשרות (3) מפתה, אך הפועלים נזכרים רק בקצרה בפסקאות 1 ו-3 ואינם הנושא המרכזי. אפשרות (1) שגויה, כי McLean הוא בעל חברת משאיות, אך הקטע אינו עוסק בתעשיית המשאיות.",
@@ -93,7 +93,7 @@
         "very large",
         "high-quality",
         "fixed and shared by all",
-        "easy to change"
+        "easy to change at any time"
       ],
       "answer": 2,
       "explanation": "בפסקה 3 נאמר שהחברות היו צריכות להסכים על \"standard sizes\" כדי שמכולה ממדינה אחת \"would fit on ships, trains and trucks in another\" – כלומר גדלים אחידים ומוסכמים על כולם. לכן התשובה הנכונה היא (3). אפשרות (2) מפתה, כי standard יכול להתקשר לרמת איכות, אך בהקשר זה המטרה היא התאמה בין מדינות ולא איכות. אפשרות (4) הפוכה למשמעות.",
@@ -120,7 +120,7 @@
       "options": [
         "the goods were handled openly by many people",
         "ships spent less time in port",
-        "ports were smaller and harder to guard",
+        "the ports were smaller and much harder to guard at night",
         "the goods were too heavy to lock away"
       ],
       "answer": 0,
@@ -133,7 +133,7 @@
       "prompt": "Which of the following is the most suitable title for the passage?",
       "options": [
         "How Plants Spread Their Seeds",
-        "Why Fashion Designers Reject New Materials",
+        "Why Fashion Designers Have Always Rejected New Materials",
         "The Life of a Swiss Engineer",
         "From a Walk in the Mountains to a Worldwide Invention"
       ],
@@ -175,7 +175,7 @@
       "prompt": "The author's attitude toward de Mestral's behaviour in paragraph 1 can best be described as -",
       "options": [
         "critical",
-        "indifferent",
+        "completely indifferent",
         "appreciative",
         "amused"
       ],
@@ -188,7 +188,7 @@
       "id": "rd3010", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pd2", "qtype": "inference",
       "prompt": "Which of the following can be inferred from paragraphs 2 and 3?",
       "options": [
-        "De Mestral's first cotton version was immediately successful.",
+        "De Mestral's first version, made of cotton, was successful from the very start.",
         "De Mestral's invention copied a method that a plant uses in nature.",
         "Burrs can stick only to animal hair, not to cloth.",
         "The weavers agreed at once that the idea would work."
@@ -202,7 +202,7 @@
       "id": "rd3011", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pd3", "qtype": "main-idea",
       "prompt": "The main purpose of the passage is to describe ____ .",
       "options": [
-        "why the telegraph was more important than newspapers",
+        "why the telegraph turned out to be far more important than the newspapers of the time",
         "the scientific career of William Thomson",
         "how a lasting communication link across the Atlantic was finally achieved",
         "the growth of trade between Britain and America"
@@ -246,7 +246,7 @@
       "options": [
         "based on a misunderstanding of how long underwater cables behave",
         "a sensible way to make messages travel faster",
-        "necessary because sensitive instruments did not yet exist",
+        "necessary because sensitive enough instruments did not yet exist at the time",
         "less harmful than the poor insulation of the cable"
       ],
       "answer": 0,
@@ -303,7 +303,7 @@
         "explain why passengers often missed their connections",
         "describe how railway timetables were printed",
         "show that confusion about time could be dangerous, not only inconvenient",
-        "argue that railway companies should have built more tracks"
+        "argue that the railway companies should have built many more tracks than they did"
       ],
       "answer": 2,
       "explanation": "בפסקה 2 הכותב מזכיר תחילה בעיות של אי-נוחות (לוחות זמנים מבלבלים, החמצת רכבות), ואז עובר לבעיה חמורה יותר: \"More seriously... a mistake about the time could lead to accidents\". לכן התשובה הנכונה היא (3). אפשרות (1) מפתה, כי החמצת קשרים מוזכרת באותה פסקה, אך היא מופיעה לפני הדוגמה של המסילה הבודדת ושייכת לבעיית אי-הנוחות. אפשרות (4) אינה נטענת בקטע.",
@@ -345,7 +345,7 @@
         "the history of the first artificial satellites",
         "the growing problem of debris in orbit and ways of dealing with it",
         "the design of the International Space Station",
-        "a comparison between crewed and uncrewed space missions"
+        "a comparison between the space missions that carry crews and those that do not"
       ],
       "answer": 1,
       "explanation": "הקטע מתאר את היווצרות ענן הפסולת (פסקה 1), את הסכנה שבה (פסקה 2), את תרחיש שרשרת ההתנגשויות (פסקה 3) ואת התגובות האפשריות: \"Responses have so far focused mainly on prevention\" (פסקה 4). לכן התשובה הנכונה היא (2). אפשרות (1) מפתה, כי הקטע נפתח בשיגור הלוויין הראשון ב-1957, אך זו רק נקודת פתיחה. אפשרות (3) שגויה, כי תחנת החלל מוזכרת רק כדוגמה בפסקה 2.",
@@ -401,7 +401,7 @@
         "lowering old satellites so that they burn up",
         "moving satellites to rarely used orbits",
         "covering new satellites with thick protective shields",
-        "catching old satellites with nets or robotic arms"
+        "catching old satellites with the help of nets or robotic arms"
       ],
       "answer": 2,
       "explanation": "פסקה 4 מזכירה הנמכת לוויינים כך ש-\"they burn up in the atmosphere\", העברתם ל-\"graveyard orbits\" ולכידתם \"with nets, harpoons or robotic arms\". מיגון לוויינים חדשים אינו מוזכר, ולכן התשובה הנכונה היא (3). אפשרות (2) מפתה, כי המונח graveyard orbits אינו מפורש, אך \"little-used\" פירושו בדיוק מסלולים שבהם משתמשים לעתים רחוקות.",
@@ -414,7 +414,7 @@
       "options": [
         "QWERTY and Lock-In: Questioning a Famous Example",
         "Why Early Typewriters Jammed",
-        "How to Type Faster with the Dvorak Layout",
+        "How to Type Much Faster with the Dvorak Layout",
         "The Decline of the Typewriter Industry"
       ],
       "answer": 0,
@@ -426,7 +426,7 @@
       "id": "rd3027", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pd6", "qtype": "detail",
       "prompt": "According to paragraph 2, Paul David believed that QWERTY survived mainly because -",
       "options": [
-        "it allowed much faster typing than any other layout",
+        "it allowed much faster typing than any of the other layouts did",
         "computers were designed to work only with it",
         "Dvorak's layout had not yet been patented",
         "the costs of switching to another layout were too high"
@@ -440,7 +440,7 @@
       "id": "rd3028", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pd6", "qtype": "inference",
       "prompt": "The phrase \"hardly a neutral party\" in paragraph 3 suggests that Dvorak -",
       "options": [
-        "did not know how to conduct a scientific experiment",
+        "did not know how a proper scientific experiment should be conducted",
         "had a personal interest in showing that his layout was better",
         "refused to take part in any studies of his design",
         "was a member of a political organization"
@@ -470,7 +470,7 @@
       "options": [
         "the QWERTY case may be a much weaker example of lock-in than people think",
         "lock-in can never happen in real markets",
-        "Dvorak's layout is in fact slower than QWERTY",
+        "Dvorak's layout is in fact a good deal slower to type on than the QWERTY layout",
         "stories about technology are always false"
       ],
       "answer": 0,
@@ -482,7 +482,7 @@
       "id": "rd3031", "skill": "reading", "type": "reading", "difficulty": 5, "passageId": "pd7", "qtype": "main-idea",
       "prompt": "The passage as a whole is best described as ____ .",
       "options": [
-        "a celebration of graphene as a material that has already transformed electronics",
+        "a celebration of graphene as a material that has already completely transformed electronics",
         "a technical guide to producing graphene in the laboratory",
         "a criticism of the decision to award a Nobel Prize for graphene",
         "a balanced account of graphene's discovery, early promise and practical limitations"
@@ -496,7 +496,7 @@
       "id": "rd3032", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pd7", "qtype": "detail",
       "prompt": "According to paragraph 1, the isolation of graphene astonished scientists because -",
       "options": [
-        "adhesive tape had never before been used in a laboratory",
+        "adhesive tape had never before been used in a scientific laboratory for any purpose",
         "it had been widely thought that such a thin sheet could not remain stable",
         "graphite had been considered too rare to experiment with",
         "the researchers had not been trained as physicists"
@@ -525,7 +525,7 @@
       "prompt": "The author mentions aluminium in paragraph 4 in order to -",
       "options": [
         "compare the strength of aluminium with that of graphene",
-        "suggest that graphene will one day be cheaper than aluminium",
+        "suggest that graphene will one day become cheaper than aluminium to produce",
         "show that a long delay between discovery and wide use is not unusual",
         "explain how graphene is extracted from graphite"
       ],
@@ -539,7 +539,7 @@
       "prompt": "The last sentence of the passage suggests that the disappointment surrounding graphene -",
       "options": [
         "proves that the material has no practical value",
-        "was caused mainly by products falsely sold as graphene",
+        "was caused mainly by products that were falsely sold to customers as being made of graphene",
         "will disappear once a band gap is added to graphene",
         "reflects, at least in part, unrealistic expectations rather than the material alone"
       ],
@@ -555,7 +555,7 @@
         "automation should be abandoned in aviation and driving",
         "automation can create new difficulties for the people who work with it",
         "human operators are always more reliable than machines",
-        "partially automated cars are safer than fully automated ones"
+        "cars that are only partially automated are safer than those that are fully automated"
       ],
       "answer": 1,
       "explanation": "הקטע מציג את ה-\"ironies\" של Bainbridge: האוטומציה משאירה לאדם את המשימות הקשות (פסקה 1), פוגעת ביכולת הניטור (פסקה 2) ובמיומנות (פסקה 3), ובפסקה 4 נאמר ש-\"systems must be designed so that people remain meaningfully engaged\". לכן התשובה הנכונה היא (2). אפשרות (1) מפתה, כי הקטע מבקר את האוטומציה, אך בפסקה 4 נאמר במפורש: \"None of this implies that automation should be abandoned\".",
@@ -568,7 +568,7 @@
       "options": [
         "unusual, unpredictable and especially difficult",
         "simple and repetitive",
-        "the tasks that machines perform most reliably",
+        "the tasks that machines are able to perform most reliably",
         "mainly concerned with designing new systems"
       ],
       "answer": 0,
@@ -611,7 +611,7 @@
         "enthusiastic and uncritical",
         "generally positive but concerned about how humans are included",
         "openly hostile",
-        "undecided because there is no evidence of its benefits"
+        "undecided, because there is so far no evidence at all of its benefits"
       ],
       "answer": 1,
       "explanation": "בפסקה 4 הכותב מכיר בכך ש-\"its benefits in many domains are well documented\", אך מדגיש ש-\"the human component cannot be treated as an afterthought\". זו עמדה חיובית בעיקרה, המלווה בדאגה לגבי מקומו של האדם, ולכן התשובה הנכונה היא (2). אפשרות (3) מפתה, כי רוב הקטע מציג בעיות של אוטומציה, אך הכותב קובע במפורש שאין לנטוש אותה. אפשרות (4) סותרת את הטענה שהיתרונות \"well documented\".",

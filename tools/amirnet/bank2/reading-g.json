@@ -61,7 +61,7 @@
     {
       "id": "rg3001", "skill": "reading", "type": "reading", "difficulty": 2, "passageId": "pg1", "qtype": "main-idea",
       "prompt": "The passage is mainly about -",
-      "options": ["the political rivalry between France and Britain in Egypt", "the life and career of Jean-François Champollion", "how an inscribed stone helped scholars learn to read hieroglyphs", "the main differences between Greek and Egyptian writing"],
+      "options": ["the political rivalry between France and Britain in Egypt at that time", "the life and career of Jean-François Champollion", "how an inscribed stone helped scholars learn to read hieroglyphs", "the main differences between Greek and Egyptian writing"],
       "answer": 2,
       "explanation": "הקטע מתאר את מציאת האבן (פסקה 1), את הטקסט המשולש שעליה, שהיווה “a key that might unlock the other two scripts” (פסקה 2), ואת פענוח ההירוגליפים (פסקה 3). לכן התשובה הנכונה היא (3). אפשרות (2) מפתה, אך Champollion מוזכר רק בפסקה 3 כחלק מסיפור הפענוח, והקטע אינו עוסק בחייו.",
       "terms": ["decipher", "inscription", "hieroglyphs"], "source": "URI Learning original practice content"
@@ -69,7 +69,7 @@
     {
       "id": "rg3002", "skill": "reading", "type": "reading", "difficulty": 1, "passageId": "pg1", "qtype": "detail",
       "prompt": "According to paragraph 2, the message on the stone was ____.",
-      "options": ["an official decree honoring a king, repeated in three scripts", "a poem describing the beauty of the Egyptian landscape", "a letter from Ptolemy V written only in Greek", "a guide explaining how to read Egyptian hieroglyphs"],
+      "options": ["an official decree honoring a king, repeated in three scripts", "a poem describing the beauty of the landscape of Egypt", "a letter from Ptolemy V written only in Greek", "a guide explaining how to read Egyptian hieroglyphs"],
       "answer": 0,
       "explanation": "בפסקה 2 נאמר: “The same message appeared on it three times” וגם “an ordinary decree, written by priests in 196 BCE to honor the king Ptolemy V”. לכן התשובה היא (1). אפשרות (4) מפתה כי האבן אכן עזרה לפענח את הכתב, אך הטקסט עצמו היה צו רגיל ולא מדריך קריאה.",
       "terms": ["decree", "script", "honor"], "source": "URI Learning original practice content"
@@ -77,7 +77,7 @@
     {
       "id": "rg3003", "skill": "reading", "type": "reading", "difficulty": 2, "passageId": "pg1", "qtype": "except",
       "prompt": "According to paragraph 3, all of the following are true EXCEPT -",
-      "options": ["many people thought that each hieroglyph stood for an idea", "Thomas Young identified signs that spelled royal names", "Champollion knew a late form of the Egyptian language", "the hieroglyphs were deciphered soon after the stone was found"],
+      "options": ["many people believed that each hieroglyph stood for an idea", "Thomas Young identified signs that spelled royal names", "Champollion knew a late form of the Egyptian language", "the hieroglyphs were deciphered soon after the stone was found"],
       "answer": 3,
       "explanation": "פסקה 3 נפתחת במשפט “Unlocking them, however, took more than twenty years”, ולכן הטענה שהפענוח היה מהיר אינה נכונה, והתשובה היא (4). אפשרות (1) מפתה כי התברר שהאמונה הזו שגויה, אך הקטע אכן מוסר שאנשים רבים האמינו בה: “Many people believed that hieroglyphs were pure symbols”.",
       "terms": ["decisive", "progress", "Coptic"], "source": "URI Learning original practice content"
@@ -85,7 +85,7 @@
     {
       "id": "rg3004", "skill": "reading", "type": "reading", "difficulty": 2, "passageId": "pg1", "qtype": "inference",
       "prompt": "It can be inferred from paragraph 2 that the Greek text was especially valuable because -",
-      "options": ["it was carved more clearly than the other two texts", "scholars could read it and compare it with the unknown scripts", "it was written personally by King Ptolemy V", "it was the oldest of the three texts on the stone"],
+      "options": ["it had been carved much more clearly than the other two texts", "scholars could read it and compare it with the unknown scripts", "it was written personally by King Ptolemy V", "it was the oldest of the three texts on the stone"],
       "answer": 1,
       "explanation": "בפסקה 2 נאמר “Because scholars could still read Greek, they finally had a key”, ומכיוון שאותו מסר הופיע בשלושת הכתבים, אפשר היה להשוות ביניהם. לכן התשובה היא (2). אפשרות (3) מפתה, אך לפי הפסקה את הצו כתבו כוהנים (“written by priests”) לכבוד המלך, ולא המלך עצמו.",
       "terms": ["key", "compare", "unlock"], "source": "URI Learning original practice content"
@@ -93,7 +93,7 @@
     {
       "id": "rg3005", "skill": "reading", "type": "reading", "difficulty": 2, "passageId": "pg1", "qtype": "vocabulary",
       "prompt": "In paragraph 4, calling something “a Rosetta Stone” means that it ____.",
-      "options": ["helps people understand something that was hard to understand before", "is an old object displayed in a famous museum", "contains the same message written several times", "was discovered by accident during building work"],
+      "options": ["helps people understand something that was hard to understand before", "is an old object displayed in a famous museum", "contains exactly the same message written down several times", "was discovered by accident during building work"],
       "answer": 0,
       "explanation": "פסקה 4 מגדירה את הביטוי: “anything that helps people understand something that was closed to them before”, ולכן התשובה היא (1). אפשרות (2) מפתה כי האבן אכן מוצגת ב-British Museum (פסקה 1), אך זו עובדה על האבן עצמה ולא משמעות הביטוי.",
       "terms": ["phrase", "closed to", "understand"], "source": "URI Learning original practice content"
@@ -117,7 +117,7 @@
     {
       "id": "rg3008", "skill": "reading", "type": "reading", "difficulty": 2, "passageId": "pg2", "qtype": "detail",
       "prompt": "According to paragraph 3, Fröbel's “gifts” were ____.",
-      "options": ["prizes given to children who behaved well", "books that taught children to read and count", "simple objects through which children explored color, number and form", "young plants that children took home to care for"],
+      "options": ["prizes given to children who behaved well", "books that taught children to read and count", "simple objects through which children explored color, number and form", "young plants that the children took home with them to care for"],
       "answer": 2,
       "explanation": "בפסקה 3 נאמר שה-gifts היו “simple toys”, כמו כדורים וקוביות עץ, ו-“Through these objects, children explored color, number and form”. לכן התשובה היא (3). אפשרות (1) מפתה בגלל המשמעות היומיומית של המילה gift, אך בקטע אין כל קשר לפרס על התנהגות טובה.",
       "terms": ["gifts", "blocks", "explore"], "source": "URI Learning original practice content"
@@ -133,7 +133,7 @@
     {
       "id": "rg3010", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pg2", "qtype": "attitude",
       "prompt": "The author's attitude toward Fröbel's ideas can best be described as -",
-      "options": ["mocking", "suspicious", "appreciative", "indifferent"],
+      "options": ["mocking", "suspicious", "appreciative", "largely indifferent"],
       "answer": 2,
       "explanation": "המחבר מציג את רעיונותיו של Fröbel באור חיובי: משחק הוא “not a waste of time but the most important way” ללמידה, והרעיון התפשט “far beyond Germany”. גם ההערה החותמת, שמעטים זוכרים את “the gardener's image”, מבטאת הערכה לרעיון. לכן התשובה היא (3). אפשרות (4) מפתה כי הקטע כתוב בטון מסביר, אך המחבר אינו אדיש לרעיון אלא מציג אותו כחשוב.",
       "terms": ["attitude", "central idea", "image"], "source": "URI Learning original practice content"
@@ -141,7 +141,7 @@
     {
       "id": "rg3011", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pg3", "qtype": "main-idea",
       "prompt": "The main purpose of the passage is to -",
-      "options": ["argue that silent films were artistically superior to talking films", "describe how the arrival of sound changed filmmaking both artistically and commercially", "explain the technical process used to make The Jazz Singer", "compare Hollywood studios with European film studios"],
+      "options": ["argue that silent films were artistically superior to the talking films that came to replace them", "describe how the arrival of sound changed filmmaking both artistically and commercially", "explain the technical process used to make The Jazz Singer", "compare Hollywood studios with European film studios"],
       "answer": 1,
       "explanation": "הקטע מתאר את המעבר לסרטים מדברים (פסקה 2), את הבעיות האמנותיות והטכניות (פסקה 3) ואת “an unexpected economic challenge” (פסקה 4). לכן התשובה היא (2). אפשרות (1) מפתה כי בפסקה 3 נאמר שהסרטים המדברים המוקדמים “look stiff”, אך זו נקודה אחת בלבד ולא טענה כללית על עליונות הסרט האילם.",
       "terms": ["talkies", "convert", "commercial"], "source": "URI Learning original practice content"
@@ -149,7 +149,7 @@
     {
       "id": "rg3012", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pg3", "qtype": "purpose",
       "prompt": "The author mentions pianists, organists and orchestras in paragraph 1 in order to -",
-      "options": ["explain why early cinemas were so expensive to run", "suggest that music mattered more to audiences than images", "show that intertitles were not really necessary", "show that “silent” films were not actually watched in silence"],
+      "options": ["explain why early cinemas were so expensive to run", "suggest that the music mattered more to audiences than the images did", "show that intertitles were not really necessary", "show that “silent” films were not actually watched in silence"],
       "answer": 3,
       "explanation": "המוזיקאים מוזכרים מיד אחרי המשפט “They were rarely silent in the theater, though”, כדי להראות שהסרטים ה“אילמים” לוו בצליל. לכן התשובה היא (4). אפשרות (3) מפתה כי המוזיקה והכתוביות מוזכרות באותו משפט, אך הקטע מציג את ה-intertitles ככלי שסיפר לקהל מה הדמויות אומרות, ולא כמיותרות.",
       "terms": ["intertitles", "accompany", "silent"], "source": "URI Learning original practice content"
@@ -165,7 +165,7 @@
     {
       "id": "rg3014", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pg3", "qtype": "vocabulary",
       "prompt": "The word “stiff” in paragraph 3 is closest in meaning to -",
-      "options": ["very loud", "hard to follow", "lacking natural movement", "full of emotion"],
+      "options": ["very loud", "hard to follow", "lacking natural movement", "full of strong emotion"],
       "answer": 2,
       "explanation": "הסרטים נראו “stiff” משום שקשה היה להזיז את המצלמות והשחקנים נאלצו להישאר ליד המיקרופונים, והם מושווים ל-“elegant silent films”. מכאן שהמשמעות היא חוסר תנועה טבעית, והתשובה היא (3). אפשרות (1) מפתה כי ההקשר הוא סאונד, אך המילה מתארת את מראה הסרטים ולא את עוצמת הקול.",
       "terms": ["stiff", "elegant", "compared with"], "source": "URI Learning original practice content"
@@ -173,7 +173,7 @@
     {
       "id": "rg3015", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pg3", "qtype": "inference",
       "prompt": "It can be inferred from paragraph 4 that the Spanish version of Dracula ____.",
-      "options": ["was filmed before the English-language version", "used the same actors as the English-language version", "was a silent film with Spanish intertitles", "was made to reach audiences who did not understand English"],
+      "options": ["was filmed before the English-language version", "used exactly the same actors as the English-language version", "was a silent film with Spanish intertitles", "was made to reach audiences who did not understand English"],
       "answer": 3,
       "explanation": "פסקה 4 מסבירה שסרט מדבר היה “locked into a single language”, ושהאולפנים צילמו את אותו סרט בכמה שפות כדי לפתור זאת; Dracula בספרדית מובא כדוגמה. לכן התשובה היא (4). אפשרות (2) מפתה כי נעשה שימוש באותן תפאורות, אך הצילום בלילה, אחרי “the English-language cast”, מלמד שהשחקנים היו אחרים.",
       "terms": ["dubbing", "subtitling", "version"], "source": "URI Learning original practice content"
@@ -181,7 +181,7 @@
     {
       "id": "rg3016", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pg4", "qtype": "main-idea",
       "prompt": "The passage mainly describes ____.",
-      "options": ["the gradual change of collections from private display to public education", "the most valuable objects held by European museums", "the reasons wealthy Europeans collected shells and fossils", "the competition between British and French museums"],
+      "options": ["the gradual change of collections from private display to public education", "the most valuable objects held by European museums", "the reasons why wealthy Europeans used to collect shells and fossils", "the competition between British and French museums"],
       "answer": 0,
       "explanation": "הקטע עובר מאוספים פרטיים (פסקה 1) דרך פתיחה הדרגתית לציבור (“developed slowly”, פסקאות 2-3) ועד למוזיאון כמקום חינוכי (“places of education rather than private display”, פסקה 4). לכן התשובה היא (1). אפשרות (3) מפתה כי פסקה 1 מונה צדפים ומאובנים, אך הקטע אינו מסביר מדוע אספו אותם.",
       "terms": ["cabinet of curiosities", "public", "display"], "source": "URI Learning original practice content"
@@ -197,7 +197,7 @@
     {
       "id": "rg3018", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pg4", "qtype": "except",
       "prompt": "According to paragraphs 2 and 3, all of the following are true EXCEPT -",
-      "options": ["the Ashmolean was largely based on a collection from the Tradescant family", "early visitors to the British Museum could tour the rooms freely whenever they wished", "Sloane's collection included more than 70,000 objects", "the British Museum was created by Parliament to house Sloane's collection"],
+      "options": ["the Ashmolean was based largely on a collection that had belonged to the Tradescant family", "early visitors to the British Museum could tour the rooms freely whenever they wished", "Sloane's collection included more than 70,000 objects", "the British Museum was created by Parliament to house Sloane's collection"],
       "answer": 1,
       "explanation": "בפסקה 3 נאמר שהמבקרים הראשונים “had to apply for tickets in advance and were led through the rooms quickly in small groups”, כך שלא יכלו לסייר בחופשיות. לכן התשובה היא (2). אפשרות (4) עלולה להיראות כפרט שאינו מופיע, אך היא נכונה: “Parliament created the British Museum to house it”.",
       "terms": ["bequest", "apply for", "in advance"], "source": "URI Learning original practice content"
@@ -205,7 +205,7 @@
     {
       "id": "rg3019", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pg4", "qtype": "inference",
       "prompt": "The words “in practice” in paragraph 2 suggest that the Ashmolean ____.",
-      "options": ["was mainly used for training gardeners", "did not charge any of its visitors", "was the largest museum in Britain at the time", "was less open to the general public than its reputation suggests"],
+      "options": ["was mainly used for training gardeners", "did not charge any of its visitors", "was the largest museum of any kind in all of Britain at the time", "was less open to the general public than its reputation suggests"],
       "answer": 3,
       "explanation": "הביטוי “in practice” יוצר ניגוד בין התדמית, “the first public museum in Britain”, לבין המציאות, שבה המבקרים היו “mainly scholars and paying gentlemen”. לכן התשובה היא (4). אפשרות (2) סותרת את הפסקה, שכן נאמר במפורש שהמבקרים שילמו (“paying”).",
       "terms": ["in practice", "public", "scholars"], "source": "URI Learning original practice content"
@@ -213,7 +213,7 @@
     {
       "id": "rg3020", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pg4", "qtype": "purpose",
       "prompt": "The last sentence of the passage serves mainly to -",
-      "options": ["argue that modern museums should return to the older model", "connect the modern museum to its origins while noting how its purpose changed", "criticize cabinets of curiosities for their lack of labels", "introduce a new topic that the author will discuss next"],
+      "options": ["argue that the museums of today should return to the older model of collecting", "connect the modern museum to its origins while noting how its purpose changed", "criticize cabinets of curiosities for their lack of labels", "introduce a new topic that the author will discuss next"],
       "answer": 1,
       "explanation": "המשפט האחרון מתאר את המוזיאון המודרני כ-“a descendant of the cabinet of curiosities, but one that has changed its purpose”, כלומר מקשר בין ההווה למקור ומדגיש את השינוי. לכן התשובה היא (2). אפשרות (3) מפתה כי מוזכרים “labels”, אך הם מתארים את המוזיאון המודרני ואין במשפט ביקורת על האוספים הישנים.",
       "terms": ["descendant", "purpose", "labels"], "source": "URI Learning original practice content"
@@ -221,7 +221,7 @@
     {
       "id": "rg3021", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pg5", "qtype": "title",
       "prompt": "Which of the following is the most suitable title for the passage?",
-      "options": ["The Life of a Turkish Sponge Diver", "How the Ancients Invented Bronze", "What a Sunken Ship Reveals About Bronze Age Trade", "Diplomatic Letters Between Ancient Kings"],
+      "options": ["The Life of a Turkish Sponge Diver", "How the Ancients Invented Bronze", "What a Sunken Ship Reveals About Bronze Age Trade", "Diplomatic Letters Between the Kings of the Ancient World"],
       "answer": 2,
       "explanation": "הקטע עוסק בספינה הטבועה מ-Uluburun, שהיא “one of the most informative sites for the study of trade in the Late Bronze Age” (פסקה 1), במטען שלה, בשאלת שולחיה ובחפצי הצוות. לכן התשובה היא (3). אפשרות (4) מפתה, אך המכתבים הדיפלומטיים מוזכרים רק בפסקה 3 כרקע לאחת הפרשנויות.",
       "terms": ["shipwreck", "cargo", "Bronze Age"], "source": "URI Learning original practice content"
@@ -229,7 +229,7 @@
     {
       "id": "rg3022", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pg5", "qtype": "vocabulary",
       "prompt": "The word “protruding” in paragraph 1 is closest in meaning to -",
-      "options": ["sticking out", "broken off", "decorated", "rounded"],
+      "options": ["sticking out", "broken off completely", "decorated", "rounded"],
       "answer": 0,
       "explanation": "המטילים תוארו כ-“biscuits with ears”, והפינות הבולטות “made them easier to carry”, כלומר אלה פינות שיוצאות החוצה ומשמשות כמעין ידיות. לכן התשובה היא (1). אפשרות (2) אינה מתאימה, כי פינה שבורה לא הייתה מקלה על הנשיאה.",
       "terms": ["protruding", "ingot", "slab"], "source": "URI Learning original practice content"
@@ -237,7 +237,7 @@
     {
       "id": "rg3023", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pg5", "qtype": "detail",
       "prompt": "According to paragraph 2, the quantities of copper and tin on the ship are significant because they ____.",
-      "options": ["show that tin was more valuable than copper", "prove that the ship had sailed from Cyprus", "were the only raw materials on board", "correspond to the proportion needed to make bronze"],
+      "options": ["show that tin was a great deal more valuable than copper", "prove that the ship had sailed from Cyprus", "were the only raw materials on board", "correspond to the proportion needed to make bronze"],
       "answer": 3,
       "explanation": "בפסקה 2 נאמר שהיו כעשרה טונות נחושת וכטון בדיל, “approximately the proportion needed to produce bronze”. לכן התשובה היא (4). אפשרות (2) מפתה כי Cyprus מוזכרת, אך רק כמקור אפשרי של הנחושת (“apparently”), ולא כהוכחה לנמל המוצא של הספינה; אפשרות (3) סותרת את “ingots of blue glass”.",
       "terms": ["proportion", "raw material", "tin"], "source": "URI Learning original practice content"
@@ -245,7 +245,7 @@
     {
       "id": "rg3024", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pg5", "qtype": "attitude",
       "prompt": "Which of the following best describes the author's attitude in paragraph 3 toward the question of who sent the ship?",
-      "options": ["confident that the ship carried a royal gift", "cautious, recognizing that the evidence allows more than one interpretation", "dismissive of the idea that merchants were involved", "uninterested, since the question cannot be answered"],
+      "options": ["confident that the ship carried a royal gift", "cautious, recognizing that the evidence allows more than one interpretation", "dismissive of the idea that merchants were involved in any way", "uninterested, since the question cannot be answered"],
       "answer": 1,
       "explanation": "המחבר כותב שזו שאלה “that the wreck cannot answer conclusively”, מציג שתי פרשנויות ומסיים בהשערה זהירה: “Many now suspect that the two systems were not entirely separate”. לכן התשובה היא (2). אפשרות (4) מפתה בגלל המילה conclusively, אך המחבר מקדיש לשאלה פסקה שלמה, כך שאינו אדיש לה.",
       "terms": ["conclusively", "gift exchange", "suspect"], "source": "URI Learning original practice content"
@@ -253,7 +253,7 @@
     {
       "id": "rg3025", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pg5", "qtype": "inference",
       "prompt": "It can be inferred from paragraph 4 that the author values the crew's everyday objects because they ____.",
-      "options": ["were more expensive than the main cargo", "prove that the entire crew came from Egypt", "may shed light on the people aboard, not only on the goods", "were found far away from the rest of the wreck"],
+      "options": ["were more expensive than the main cargo", "prove that the entire crew came from Egypt", "may shed light on the people aboard, not only on the goods", "were found a long way away from the rest of the wreck"],
       "answer": 2,
       "explanation": "לפי פסקה 4, “Personal items of varied origin suggest that the people on board may themselves have come from different cultures”, כלומר החפצים מלמדים על האנשים שבספינה ולא רק על הסחורה. לכן התשובה היא (3). אפשרות (2) סותרת את הפסקה, שמדברת על מוצא מגוון ולא על צוות מצרי בלבד.",
       "terms": ["revealing", "varied origin", "contact"], "source": "URI Learning original practice content"
@@ -261,7 +261,7 @@
     {
       "id": "rg3026", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pg6", "qtype": "main-idea",
       "prompt": "The passage is mainly concerned with -",
-      "options": ["the life and philosophical career of Friedrich Schleiermacher", "the reasons English-speaking readers avoid translated books", "the special difficulties of translating technical manuals", "a long-standing distinction between two approaches to translation"],
+      "options": ["the life and philosophical career of Friedrich Schleiermacher as a whole", "the reasons English-speaking readers avoid translated books", "the special difficulties of translating technical manuals", "a long-standing distinction between two approaches to translation"],
       "answer": 3,
       "explanation": "הקטע מציג את ההבחנה של Schleiermacher משנת 1813 (פסקאות 1-2), את חידושה בידי Venuti (“revived this distinction”, פסקה 3) ואת הביקורת עליה (פסקה 4). לכן התשובה היא (4). אפשרות (1) מפתה, אך Schleiermacher מוזכר רק בהקשר של הרצאתו על תרגום ולא של חייו.",
       "terms": ["distinction", "approach", "translation"], "source": "URI Learning original practice content"
@@ -277,7 +277,7 @@
     {
       "id": "rg3028", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pg6", "qtype": "detail",
       "prompt": "According to paragraph 2, a translation that follows the second method -",
-      "options": ["reads as though it had been written in the reader's own language", "keeps the sentence rhythms of the original text", "was the method that Schleiermacher preferred", "requires readers to make a special effort"],
+      "options": ["reads as though it had been written in the reader's own language", "keeps the sentence rhythms of the original text exactly as they were", "was the method that Schleiermacher preferred", "requires readers to make a special effort"],
       "answer": 0,
       "explanation": "בפסקה 2 נאמר: “The second method makes the text read as though it had been written in the reader's own language”. לכן התשובה היא (1). אפשרות (3) מפתה, אך Schleiermacher “clearly preferred the first approach”; גם אפשרויות (2) ו-(4) מתארות את השיטה הראשונה.",
       "terms": ["smooth away", "stumble", "preserve"], "source": "URI Learning original practice content"
@@ -285,7 +285,7 @@
     {
       "id": "rg3029", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pg6", "qtype": "inference",
       "prompt": "It can be inferred from paragraph 3 that, according to Venuti, readers of a highly “fluent” translation -",
-      "options": ["understand the foreign culture better than other readers", "appreciate the translator's work more than other readers", "may not realize how much the work has been adapted to their own culture", "are reading a text full of factual errors"],
+      "options": ["understand the foreign culture much better than other readers do", "appreciate the translator's work more than other readers", "may not realize how much the work has been adapted to their own culture", "are reading a text full of factual errors"],
       "answer": 2,
       "explanation": "לפי פסקה 3, תרגום “fluent” גורם לקוראים לשכוח שהם קוראים תרגום, ו-“it can quietly reshape foreign works to fit the expectations of the receiving culture”; המילה quietly מרמזת שהקוראים אינם מבחינים בשינוי. לכן התשובה היא (3). אפשרות (4) מפתה, אך Venuti מדבר על התאמה תרבותית ולא על טעויות עובדתיות, ולכן היא קיצונית מדי.",
       "terms": ["fluent", "invisibility", "reshape"], "source": "URI Learning original practice content"
@@ -293,7 +293,7 @@
     {
       "id": "rg3030", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pg6", "qtype": "purpose",
       "prompt": "The author mentions “a safety manual and a classic novel” in paragraph 4 in order to -",
-      "options": ["illustrate that the appropriate strategy depends on the type of text", "show that manuals are harder to translate than novels", "support Schleiermacher's claim that there is no middle path", "argue that novels should always be domesticated"],
+      "options": ["illustrate that the appropriate strategy depends on the type of text", "show that manuals are harder to translate than novels", "support Schleiermacher's claim that there is no middle path of any kind", "argue that novels should always be domesticated"],
       "answer": 0,
       "explanation": "הדוגמה באה מיד אחרי הטענה ש-“the right balance depends on the text and its purpose”, ולכן היא ממחישה שהאסטרטגיה תלויה בסוג הטקסט. התשובה היא (1). אפשרות (3) הפוכה לכוונת הפסקה: המבקרים רואים בשתי השיטות “the ends of a spectrum”, כלומר דווקא מאפשרים דרך ביניים.",
       "terms": ["spectrum", "dichotomy", "balance"], "source": "URI Learning original practice content"
@@ -301,7 +301,7 @@
     {
       "id": "rg3031", "skill": "reading", "type": "reading", "difficulty": 5, "passageId": "pg7", "qtype": "main-idea",
       "prompt": "The main point of the passage is that -",
-      "options": ["Mercator's projection should be replaced everywhere by equal-area maps", "Mercator's projection, like every projection, serves some purposes while distorting other properties", "Edward Wright, rather than Mercator, deserves credit for the projection", "digital technology has finally solved the problem of map distortion"],
+      "options": ["Mercator's projection should be replaced everywhere by equal-area maps", "Mercator's projection, like every projection, serves some purposes while distorting other properties", "Edward Wright, rather than Mercator himself, deserves to be given the credit for the projection", "digital technology has finally solved the problem of map distortion"],
       "answer": 1,
       "explanation": "הקטע נפתח בקביעה ש-“Every flat map of the world is... a compromise” ומסתיים במסקנה ש-“each is appropriate only to particular purposes”; דרכו של Mercator משמשת דוגמה לכך. לכן התשובה היא (2). אפשרות (1) מפתה, אך זו עמדתו של Peters (פסקה 4), והמחבר מציין שהמפה של Mercator מתאימה דווקא למפות רחוב דיגיטליות (פסקה 5).",
       "terms": ["projection", "compromise", "distortion"], "source": "URI Learning original practice content"
@@ -309,7 +309,7 @@
     {
       "id": "rg3032", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pg7", "qtype": "detail",
       "prompt": "According to paragraph 2, Mercator's projection was especially useful to navigators because -",
-      "options": ["it showed the true distances between ports", "it was based on Edward Wright's mathematical tables", "it was the first map to show the poles accurately", "a course of constant compass bearing appears on it as a straight line"],
+      "options": ["it showed the true distances between ports", "it was based on the mathematical tables that Edward Wright produced", "it was the first map to show the poles accurately", "a course of constant compass bearing appears on it as a straight line"],
       "answer": 3,
       "explanation": "בפסקה 2 נאמר שההיטל הוא conformal, “so that a line of constant compass bearing... appears as a straight line”, ולכן נווט יכול לשרטט קו בסרגל ולשמור על כיוון קבוע. התשובה היא (4). אפשרות (2) מפתה, אך הטבלאות של Wright פורסמו רק ב-1599, שלושים שנה אחרי המפה, ו-Mercator עצמו השתמש ב-“geometric approximation”; אפשרות (3) סותרת את “The poles themselves cannot be shown at all” (פסקה 3).",
       "terms": ["conformal", "rhumb line", "bearing"], "source": "URI Learning original practice content"
@@ -317,7 +317,7 @@
     {
       "id": "rg3033", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pg7", "qtype": "vocabulary",
       "prompt": "The word “contentious” in paragraph 4 is closest in meaning to -",
-      "options": ["accurate", "fashionable", "controversial", "outdated"],
+      "options": ["accurate", "very fashionable", "controversial", "outdated"],
       "answer": 2,
       "explanation": "המשפט מנגיד בין “arguably harmless at sea” לבין מצב שבו העיוותים הפכו ל-“more contentious”, ומיד אחר כך מתואר הוויכוח בין Peters לקרטוגרפים. לכן המשמעות היא “שנוי במחלוקת”, והתשובה היא (3). אפשרות (4) מפתה, אך פסקה 5 מראה שההיטל לא התיישן אלא חווה “a renaissance”.",
       "terms": ["contentious", "harmless", "migrate"], "source": "URI Learning original practice content"
@@ -333,7 +333,7 @@
     {
       "id": "rg3035", "skill": "reading", "type": "reading", "difficulty": 5, "passageId": "pg7", "qtype": "inference",
       "prompt": "It can be inferred from paragraph 5 that online street maps use a form of Mercator's projection because their users ____.",
-      "options": ["need to compare the true areas of continents", "prefer maps that include the poles", "are mostly sailors planning long routes", "care more about accurate local shapes than about global area"],
+      "options": ["need to compare the true areas of the continents with one another", "prefer maps that include the poles", "are mostly sailors planning long routes", "care more about accurate local shapes than about global area"],
       "answer": 3,
       "explanation": "בפסקה 5 נאמר שההיטל נבחר “precisely because conformality keeps local shapes, such as the angles of street intersections, undistorted”. מכאן שלמשתמשים חשובה צורה מקומית מדויקת יותר מגודל יבשות. לכן התשובה היא (4). אפשרות (1) הפוכה: ההיטל מעוות שטחים (פסקה 3), ולכן אינו מתאים להשוואת שטחי יבשות.",
       "terms": ["renaissance", "zoom in", "undistorted"], "source": "URI Learning original practice content"
@@ -341,7 +341,7 @@
     {
       "id": "rg3036", "skill": "reading", "type": "reading", "difficulty": 5, "passageId": "pg8", "qtype": "main-idea",
       "prompt": "The passage mainly discusses -",
-      "options": ["a tension between a principle of moral judgment and the way people actually judge", "Kant's theory of the good will and its influence on later philosophy", "the legal punishment of careless drivers", "the argument that luck has no place in moral thought"],
+      "options": ["a tension between a principle of moral judgment and the way people actually judge", "Kant's theory of the good will and the influence it had on later philosophy", "the legal punishment of careless drivers", "the argument that luck has no place in moral thought"],
       "answer": 0,
       "explanation": "פסקה 1 מציגה את העיקרון שיש לשפוט רק את מה שבשליטתנו, ופסקה 2 מראה שהוא “persistently contradicted by our actual practices of judgment”; פסקאות 3-4 מפרטות את סוגי המזל ואת התגובות לבעיה. לכן התשובה היא (1). אפשרות (4) מפתה, אך זו העמדה הקאנטיאנית שהקטע מציג כדי לערער עליה, ולא נושא הקטע כולו.",
       "terms": ["moral luck", "intuition", "judgment"], "source": "URI Learning original practice content"
@@ -349,7 +349,7 @@
     {
       "id": "rg3037", "skill": "reading", "type": "reading", "difficulty": 5, "passageId": "pg8", "qtype": "purpose",
       "prompt": "The example of the two drivers in paragraph 2 is used to -",
-      "options": ["prove that Kant's view of the good will is correct", "argue that careless drivers should receive equal punishment", "show that judgments of blame are often affected by outcomes beyond a person's control", "illustrate what Nagel called constitutive luck"],
+      "options": ["prove that Kant's view of the good will is correct", "argue that careless drivers should all receive exactly the same punishment, whatever happens", "show that judgments of blame are often affected by outcomes beyond a person's control", "illustrate what Nagel called constitutive luck"],
       "answer": 2,
       "explanation": "הנהגים רשלניים באותה מידה, אך “we tend to blame the second driver far more severely”, אף שההבדל ביניהם הוא “entirely a matter of luck”. הדוגמה ממחישה אפוא שתוצאות שאינן בשליטת האדם משפיעות על השיפוט, והתשובה היא (3). אפשרות (2) מפתה, אך זו אחת התגובות לבעיה בפסקה 4, ולא מטרת הדוגמה; אפשרות (4) שגויה כי הדוגמה מתאימה ל-resultant luck.",
       "terms": ["careless", "blame", "illustration"], "source": "URI Learning original practice content"
@@ -357,7 +357,7 @@
     {
       "id": "rg3038", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pg8", "qtype": "detail",
       "prompt": "According to paragraph 3, constitutive luck concerns ____.",
-      "options": ["the way a person's actions happen to turn out", "the temperament and inclinations a person did not choose", "the situations a person happens to face", "the regret an unlucky person feels after an accident"],
+      "options": ["the way a person's actions happen to turn out", "the temperament and inclinations a person did not choose", "the situations a person happens to face", "the regret that an unlucky person feels after an accident"],
       "answer": 1,
       "explanation": "בפסקה 3 נאמר: “constitutive luck concerns the temperament and inclinations one did not choose”. לכן התשובה היא (2). אפשרויות (1) ו-(3) מפתות כי הן מופיעות באותה פסקה, אך הן מגדירות את resultant luck ואת circumstantial luck בהתאמה.",
       "terms": ["constitutive", "temperament", "inclination"], "source": "URI Learning original practice content"
@@ -365,7 +365,7 @@
     {
       "id": "rg3039", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pg8", "qtype": "vocabulary",
       "prompt": "The phrase “bite the bullet” in paragraph 4 most nearly means -",
-      "options": ["reject the problem as meaningless", "change one's position under pressure", "attack opposing views aggressively", "accept a difficult or uncomfortable conclusion"],
+      "options": ["reject the problem as meaningless", "change one's position as soon as one comes under pressure", "attack opposing views aggressively", "accept a difficult or uncomfortable conclusion"],
       "answer": 3,
       "explanation": "הפילוסופים האלה “insisting that the two drivers are equally culpable and that our differential reactions are simply irrational”, כלומר הם מקבלים מסקנה הסותרת את האינטואיציות הרגילות שלנו. לכן הביטוי פירושו לקבל מסקנה קשה, והתשובה היא (4). אפשרות (1) מפתה, אך הם אינם מבטלים את הבעיה אלא נותנים לה תשובה מפורשת.",
       "terms": ["bite the bullet", "culpable", "irrational"], "source": "URI Learning original practice content"

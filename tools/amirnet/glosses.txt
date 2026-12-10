@@ -1,0 +1,2536 @@
+# Extra Hebrew glosses for words that appear in answer options and are missing from the word bank and the dictionary.
+# word|translation
+aback|מופתע (taken aback = נדהם)
+abduct|לחטוף
+abiding|מתמשך, נצחי
+abstruse|סתום, קשה להבנה
+abusive|פוגעני, מתעלל
+acceptable|מקובל, קביל
+acceptance|קבלה, הסכמה
+accession|עלייה לשלטון, הצטרפות
+account|חשבון; דיווח
+accounted|הסביר; היווה
+accounts|חשבונות; דיווחים
+accustomed|רגיל ל־
+acquitted|זוכה (במשפט)
+across|לרוחב, מעבר ל־
+actor|שחקן
+addicted|מכור
+adjoining|סמוך, צמוד
+admirers|מעריצים
+adroit|מיומן, זריז
+adventurous|הרפתקני
+advice|עצה
+advices|עצות
+affordable|במחיר סביר
+afraid|מפחד
+agile|זריז, גמיש
+ahead|קדימה, לפני
+ailing|חולה, כושל
+airbags|כריות אוויר
+airtight|אטום; חסין טיעונים
+allay|להרגיע, להפיג
+allowance|קצבה, דמי כיס
+already|כבר
+altruism|אלטרואיזם, זולתנות
+altruist|אלטרואיסט, דואג לזולת
+amateur|חובבן
+amenable|נוח, מוכן לשתף פעולה
+amply|בשפע, במידה מספקת
+analytical|אנליטי
+and|ו־
+anecdotal|אנקדוטלי, מבוסס סיפורים
+anecdote|אנקדוטה, סיפור קצר
+anecdotes|אנקדוטות
+anesthetic|חומר הרדמה
+annulled|בוטל
+anonymized|הפך לאנונימי
+another|עוד אחד, אחר
+antidote|תרופת נגד
+antonym|הפכי (מילה)
+appalling|מזעזע, נורא
+appease|לפייס
+appreciative|מעריך, אסיר תודה
+approval|אישור, הסכמה
+arable|ראוי לעיבוד חקלאי
+archetypal|ארכיטיפי, טיפוסי
+are|הם/הנם (be)
+ate|אכל (eat)
+auditory|שמיעתי
+auspices|חסות
+author|מחבר, סופר
+averse|מתנגד, סולד מ־
+averted|נמנע, נמנע ממנו
+avoidable|שניתן להימנע ממנו
+awaited|צפוי, שחיכו לו
+backlash|תגובת נגד חריפה
+bail|ערבות (משפטית)
+banned|נאסר
+baptized|הוטבל
+barring|למעט, אלא אם
+basic|בסיסי
+basis|בסיס
+became|הפך ל־ (become)
+been|היה (be)
+beforehand|מראש
+began|התחיל (begin)
+beginner|מתחיל
+behest|בקשה, פקודה
+belligerent|תוקפני, לוחמני
+bilingual|דו־לשוני
+bird|ציפור
+birds|ציפורים
+blameless|חף מאשמה
+blew|נשב, פוצץ (blow)
+blight|פגע, מכה
+blond|בלונדיני
+blown|נשב, פוצץ (blow)
+blueprint|תוכנית אב
+bluff|בלוף, הטעיה
+blurry|מטושטש
+boisterous|רעשני, עליז
+both|שניהם
+bought|קנה (buy)
+brew|לבשל (בירה, תה)
+brightened|האיר, השתפר
+brought|הביא (bring)
+brunt|עיקר הפגיעה
+buffer|חיץ, מגן
+built|בנה (build)
+buoyant|צף; אופטימי
+bureaucrat|ביורוקרט, פקיד
+bystander|עובר אורח
+calligraphy|כתיבה תמה, קליגרפיה
+came|בא (come)
+cannot|לא יכול
+capable|מסוגל
+capped|הוגבל, הוגבל בתקרה
+carefree|חסר דאגות
+careless|רשלני
+carelessly|ברשלנות
+carelessness|רשלנות
+caricature|קריקטורה
+carnal|גשמי, גופני
+carpet|שטיח
+cast|השליך; צוות שחקנים
+castigated|נזף בחריפות
+ceremonial|טקסי
+champollion|שמפוליון (חוקר)
+cheapened|הוזל, זלזל
+chimerical|דמיוני, לא מציאותי
+chopped|קצוץ
+chronology|סדר כרונולוגי
+circular|מעגלי
+circumstantial|נסיבתי
+clearness|בהירות
+clipped|קוצץ, גזור
+coast|חוף
+coercive|כופה, של כפייה
+collisions|התנגשויות
+colloquial|דיבורי, עממי
+competition|תחרות
+compilation|לקט, אוסף
+complacency|שאננות
+complaint|תלונה
+complaints|תלונות
+compliance|ציות
+complimentary|מחמיא; חינמי
+composure|קור רוח
+computed|חושב
+conciliatory|מפייס
+conduit|צינור, מעבר
+confidence|ביטחון
+conjunction|מילת חיבור; צירוף
+considerate|מתחשב
+contention|מחלוקת; טענה
+contraception|אמצעי מניעה
+contributive|תורם
+controlled|נשלט, מבוקר
+cordial|לבבי
+couple|זוג
+courier|שליח
+covert|חשאי
+cried|בכה, צעק
+crowds|המונים
+culprit|האשם
+curable|ניתן לריפוי
+cursory|שטחי, חטוף
+curt|קצר וגס
+cutting-edge|חדשני, מתקדם
+cynic|ציניקן
+damning|מרשיע, מפליל
+days|ימים
+deals|עסקאות; עוסק ב־
+debatable|שנוי במחלוקת
+debilitating|מתיש, מחליש
+debunked|הופרך
+decision|החלטה
+decoy|פיתיון
+decree|צו
+dedication|מסירות
+deft|מיומן
+defusing|נטרול, הרגעה
+delete|למחוק
+deleted|נמחק
+deletes|מוחק
+democratic|דמוקרטי
+demonstration|הפגנה; הדגמה
+demoted|הורד בדרגה
+dental|של שיניים
+dentist|רופא שיניים
+departure|יציאה, עזיבה
+dependable|אמין
+derogatory|מזלזל
+despotic|רודני
+destitute|חסר כל
+deviant|סוטה מהנורמה
+devoid|חסר, נטול
+devout|אדוק
+dexterity|זריזות ידיים
+did|עשה (do)
+diminutive|זעיר
+dint|(by dint of = בזכות)
+dipped|טבל; ירד
+directions|הוראות; כיוונים
+discharged|שוחרר; פוטר
+disclosure|חשיפה, גילוי
+discussed|נדון
+dishonest|לא ישר
+dismissive|מבטל, מזלזל
+dispel|להפיג
+dispelled|הופג
+disproven|הופרך
+disruptive|משבש
+diversify|לגוון
+done|נעשה (do)
+donor|תורם
+doomed|נידון לכישלון
+doorbell|פעמון דלת
+downplay|להמעיט בחשיבות
+downplaying|המעטה בחשיבות
+doze|לנמנם
+dozed|נמנם
+dragged|נגרר
+drank|שתה (drink)
+dreary|משמים, קודר
+drew|צייר; משך (draw)
+driver|נהג
+dubbed|כונה
+dug|חפר (dig)
+duty|חובה; מכס
+eclectic|אקלקטי, מגוון
+economy|כלכלה
+elevate|להעלות
+elevated|מוגבה
+eloquence|רהיטות
+else|אחר, עוד
+emigrant|מהגר (שעזב)
+emitted|נפלט
+endowment|הקדש, תרומה
+energetically|במרץ
+enforceable|ניתן לאכיפה
+enthusiastically|בהתלהבות
+epilogue|אחרית דבר
+epitaph|כתובת מצבה
+equipment|ציוד
+errand|שליחות, סידור
+erroneous|שגוי
+escape|לברוח; בריחה
+escorts|מלווים
+ethnocentrism|אתנוצנטריות
+euphemistic|מעודן, מייפה
+eve|ערב (לפני אירוע)
+even-handed|הוגן, לא משוחד
+everything|הכול
+evict|לפנות (דייר)
+evicted|פונה
+exam|מבחן
+exams|מבחנים
+exchanged|הוחלף
+exclusion|הדרה
+excursion|טיול
+exhaustive|ממצה, מקיף
+exodus|יציאה המונית
+exonerated|נוקה מאשמה
+expended|הוצא
+expert|מומחה
+expiration|תפוגה
+explosive|נפיץ
+expressive|מבטא, אקספרסיבי
+extolled|שיבח
+facade|חזית; מראית עין
+fallen|נפל (fall)
+fallible|עלול לטעות
+falsified|זויף
+fan|מעריץ; מאוורר
+faulted|הואשם, נמצא אשם
+fed|האכיל (feed)
+feedback|משוב
+fell|נפל (fall)
+feud|סכסוך ממושך
+finalized|הושלם סופית
+fitted|הותאם
+flag|דגל
+flamboyance|ראוותנות
+flashy|ראוותני
+flimsy|רעוע
+flowery|מליצי
+foolish|טיפשי
+foolproof|חסין טעויות
+footnote|הערת שוליים
+footnotes|הערות שוליים
+forage|ללקט מזון
+forbade|אסר (forbid)
+forbidding|מאיים, מרתיע
+forensic|משפטי, פורנזי
+foresight|ראיית הנולד
+forgave|סלח (forgive)
+forgetting|שכחה
+forgot|שכח (forget)
+fought|נלחם (fight)
+found|מצא; ייסד
+founded|נוסד
+fragrant|ריחני
+fraudulent|הונאתי
+frowned|הזעיף פנים
+froze|קפא (freeze)
+fuss|מהומה
+garnered|צבר
+garrulous|פטפטן
+gate|שער
+gave|נתן (give)
+gentleness|עדינות
+gently|בעדינות
+glad|שמח
+glossary|מילון מונחים
+got|קיבל (get)
+grace|חן; חסד
+grand|גדול, מפואר
+grandiose|גרנדיוזי, מנופח
+grew|גדל (grow)
+groomed|מטופח; הוכשר
+grown|גדל (grow)
+growth|צמיחה
+guild|גילדה, איגוד
+guise|מסווה
+had|היה ל־ (have)
+half-hearted|בחצי לב
+halfhearted|בחצי לב
+hammered|הלם, היכה
+handout|דף מידע; נדבה
+handover|העברה
+hangover|הנגאובר
+haphazard|אקראי, לא מסודר
+has|יש ל־ (have)
+haste|חיפזון
+haunted|רדוף
+have|יש ל־
+haven|מקלט
+hazy|מעורפל
+headlock|חניקה (בהיאבקות)
+heartfelt|כן, מכל הלב
+helpful|מועיל
+helpless|חסר אונים
+herbivorous|אוכל צמחים
+hiatus|הפסקה
+hid|הסתיר (hide)
+hijacked|נחטף
+hindsight|חוכמה בדיעבד
+hood|ברדס; מכסה מנוע
+hopeful|מלא תקווה
+hostage|בן ערובה
+hot|חם
+hours|שעות
+hung|תלה (hang)
+husky|צרוד
+idealist|אידיאליסט
+ill-advised|לא נבון
+illegible|לא קריא
+illegitimate|לא לגיטימי
+illogical|לא הגיוני
+imbued|חדור
+impatient|חסר סבלנות
+imperceptible|בלתי מורגש
+imperial|קיסרי
+impervious|אטום, חסין
+impound|להחרים, לעקל
+improbable|לא סביר
+inadvertent|בשוגג, לא מכוון
+inappropriate|לא הולם
+inaugurated|נחנך; הושבע
+incisive|חד, נוקב
+incoherent|לא קוהרנטי, מבולבל
+inconceivable|בלתי נתפס
+incremental|הדרגתי
+incriminated|הופלל
+indebted|חייב, אסיר תודה
+indecision|היסוס
+indecisive|הססן
+indelible|בלתי נמחק
+independent|עצמאי
+indisputably|ללא עוררין
+ineligible|לא זכאי
+inept|לא כשיר, מגושם
+inert|אדיש, חסר תנועה
+infamous|ידוע לשמצה
+inflaming|מלבה
+infringe|להפר
+inland|פנים הארץ
+insatiable|שאינו יודע שובע
+insensitive|לא רגיש
+insightful|בעל תובנה
+insincere|לא כן
+insomuch|עד כדי כך ש־
+insured|מבוטח
+intangible|לא מוחשי
+intelligible|מובן
+invert|להפוך
+investigative|חוקר, תחקירי
+invisible|בלתי נראה
+ironically|באופן אירוני
+irrevocable|בלתי הפיך
+irrigate|להשקות
+irrigated|מושקה
+is|הוא/היא (be)
+issue|נושא; בעיה; גיליון
+issues|נושאים; בעיות
+its|שלו/שלה (לא אדם)
+journalism|עיתונאות
+jurisprudence|תורת המשפט
+kept|שמר (keep)
+kindness|טוב לב
+knack|כישרון
+knew|ידע (know)
+knitted|סרוג
+lab|מעבדה
+laconic|לקוני, קצר
+laid|הניח (lay)
+landlord|בעל בית
+lantern|פנס
+large|גדול
+latent|סמוי
+later|מאוחר יותר
+latitude|חופש פעולה; קו רוחב
+laundry|כביסה
+lax|רופף
+league|ליגה
+least|הכי פחות
+led|הוביל (lead)
+ledger|פנקס חשבונות
+lent|השאיל (lend)
+let|הרשה, נתן (let)
+librarian|ספרן
+lifeless|חסר חיים
+limpid|צלול
+linear|ליניארי
+lit|הדליק; מואר (light)
+livelihood|פרנסה
+local|מקומי
+location|מיקום
+long-established|ותיק
+long-winded|ארכני
+looted|נבזז
+lottery|הגרלה
+lucky|בר מזל
+lukewarm|פושר
+lull|רגיעה זמנית
+lumber|עצים
+mainstream|הזרם המרכזי
+makeover|מהפך
+manifesto|מניפסט
+maximize|למקסם
+member|חבר
+menace|איום
+menu|תפריט
+mercenaries|שכירי חרב
+messy|מבולגן
+met|פגש (meet)
+meteoric|מטאורי
+military|צבאי
+misguided|מוטעה
+mismatch|אי התאמה
+mistake|טעות
+mistakes|טעויות
+moribund|גוסס
+morning|בוקר
+motif|מוטיב
+motivate|להניע
+motivated|בעל מוטיבציה
+mow|לכסח
+muddled|מבולבל
+muddy|בוצי
+multitude|המון
+museum|מוזיאון
+mutant|מוטנט
+neat|מסודר
+neither|אף אחד מהשניים
+nipped|נקטע
+nod|הנהון
+nominated|מועמד
+nor|וגם לא
+obese|שמן מאוד
+off|כבוי; מ־
+often|לעיתים קרובות
+ominous|מבשר רעות
+one-sided|חד־צדדי
+open-ended|פתוח
+openness|פתיחות
+opposition|התנגדות; אופוזיציה
+optimist|אופטימיסט
+or|או
+ordained|הוסמך (לכהונה)
+out|החוצה
+outburst|התפרצות
+outflow|זרימה החוצה
+outlandish|מוזר
+outlet|שקע; פורקן
+overjoyed|מאושר מאוד
+overrepresented|מיוצג יתר על המידה
+overslept|התעורר מאוחר מדי
+overthrew|הפיל (שלטון)
+owners|בעלים
+padlock|מנעול
+paid|שילם (pay)
+panned|קטל; הזיז מצלמה
+panofsky|פנופסקי (חוקר)
+par|רמה (on par = שווה)
+partnership|שותפות
+patenting|רישום פטנט
+penalize|להעניש
+penalized|נענש
+people|אנשים
+perceptible|מורגש
+perceptive|חד הבחנה
+perfunctory|פורמלי, שטחי
+perk|הטבה
+permissive|מתירני
+permitted|מותר
+permitting|התרה
+personable|נעים הליכות
+phenomenal|פנומנלי
+phosphorus|זרחן
+photo|תמונה
+physique|מבנה גוף
+picture|תמונה
+pinpoint|לאתר במדויק
+plagiarized|הועתק (גניבה ספרותית)
+playground|מגרש משחקים
+plumber|שרברב
+pluralism|פלורליזם
+poignant|נוגע ללב
+poisonous|רעיל
+poke|לתקוע, לנעוץ
+posthumously|לאחר המוות
+precept|עיקרון, כלל
+precipitous|תלול
+precisenessly|במדויק
+precursor|מבשר, קודם
+predictably|כצפוי
+prefix|תחילית
+prescient|רואה את הנולד
+pretext|תירוץ
+preventable|ניתן למניעה
+price|מחיר
+prices|מחירים
+proactive|יוזם
+proven|מוכח
+prudence|זהירות
+punitive|עונשי
+purchase|רכישה
+purchased|נרכש
+purge|טיהור
+purpose|מטרה
+quantity|כמות
+queue|תור
+quiet|שקט
+quietly|בשקט
+radiant|קורן
+rainwater|מי גשם
+rampant|משתולל
+ran|רץ (run)
+rapport|קרבה, יחסים טובים
+rapturous|נלהב
+rarity|נדירות
+rattle|לטלטל
+ravenous|רעב מאוד
+reason|סיבה
+reasons|סיבות
+rebate|החזר
+rebelled|מרד
+recede|לסגת
+redrawn|שורטט מחדש
+reflective|מהורהר
+refreshed|רענן
+refreshing|מרענן
+refutation|הפרכה
+regressive|נסוג
+regretted|התחרט
+rein|מושכה; לרסן
+relationship|מערכת יחסים
+reliability|אמינות
+relish|להתענג על
+remain|להישאר
+remained|נשאר
+remaining|הנותר
+remains|שרידים; נשאר
+remit|תחום אחריות
+renewal|חידוש
+rent|שכירות
+rented|שכר
+rents|שכר דירה
+rephrase|לנסח מחדש
+reprehensible|ראוי לגינוי
+request|בקשה
+requested|התבקש
+residents|תושבים
+resistant|עמיד
+resort|אתר נופש; מוצא אחרון
+resounding|מהדהד
+result|תוצאה
+resulted|נבע
+results|תוצאות
+resurfaced|צף מחדש
+reticence|שתקנות
+retirement|פרישה
+retrace|לשחזר
+retract|לחזור בו
+retracted|חזר בו
+retreat|נסיגה
+retreated|נסוג
+review|סקירה
+reviewed|נבדק
+reviewing|בדיקה
+rigidity|נוקשות
+rigor|קפדנות
+risen|עלה (rise)
+road|כביש
+roomy|מרווח
+rosy|ורוד; אופטימי
+rowdy|פרוע
+rubble|הריסות
+rude|גס רוח
+rudimentary|בסיסי
+rupture|קרע
+russian|רוסי
+said|אמר (say)
+same|אותו
+sang|שר (sing)
+sanitized|מעוקר
+sank|שקע (sink)
+sardonic|לגלגני
+sat|ישב (sit)
+scent|ריח
+scepticism|ספקנות
+schleiermacher|שליירמאכר (פילוסוף)
+score|ציון
+scrapped|בוטל
+scuttled|סוכל
+sedentary|יושבני
+seen|ראה (see)
+sends|שולח
+senile|סנילי
+sensational|מרעיש
+sent|שלח (send)
+serendipity|מזל טוב מקרי
+service|שירות
+setting|תפאורה
+shaky|רעוע
+shortsighted|קצר רואי
+should|צריך
+shutdown|השבתה
+shy|ביישן
+simpleness|פשטות
+singled|נבחר (singled out)
+skip|לדלג
+slammed|טרק
+slept|ישן (sleep)
+slim|דק
+sloppy|רשלני
+snatched|חטף
+snugly|בנוחות
+sold|מכר (sell)
+solemn|רציני
+solicited|התבקש
+solitary|בודד
+solvent|ממס; סולבנטי
+source|מקור
+spare|רזרבי; לחסוך
+spared|נחסך
+spares|חלקי חילוף
+sparingly|במשורה
+spent|בילה (spend)
+spewed|פלט
+spiky|דוקרני
+splashed|נותז
+sponsor|נותן חסות
+spun|סובב (spin)
+spurious|כוזב
+stall|דוכן; לעכב
+stamina|כושר סיבולת
+stampede|מנוסה בבהלה
+startup|סטארט־אפ
+statistical|סטטיסטי
+stave|להדוף (stave off)
+steepness|תלילות
+stellar|כוכבי
+stemmed|נבע
+sternly|בחומרה
+stifle|לדכא
+stingy|קמצן
+stole|גנב (steal)
+stone|אבן
+stood|עמד (stand)
+stopped|עצר
+stopping|עצירה
+stormy|סוער
+stranded|תקוע
+strategic|אסטרטגי
+strident|צורם
+stripped|הופשט
+struck|היכה (strike)
+student|תלמיד
+substantive|מהותי
+subtext|משמעות סמויה
+success|הצלחה
+successes|הצלחות
+successor|יורש
+sunken|שקוע
+superb|מעולה
+sweet|מתוק
+swore|נשבע (swear)
+synonym|מילה נרדפת
+tabloid|צהובון
+taken|לקח (take)
+talkative|פטפטן
+tandem|ביחד
+taught|לימד (teach)
+tearfully|בדמעות
+technophobe|פוחד מטכנולוגיה
+temperate|ממוזג
+temptation|פיתוי
+tenderly|ברוך
+testable|ניתן לבדיקה
+testament|עדות
+textile|טקסטיל
+the|ה־
+their|שלהם
+them|אותם
+though|אף על פי
+thoughtful|מתחשב
+threw|זרק (throw)
+throes|עיצומו של
+throwback|חזרה לעבר
+thrown|זרק (throw)
+tidal|גאות ושפל
+toe|בוהן
+took|לקח (take)
+tools|כלים
+top|ראש
+tore|קרע (tear)
+transmitted|שודר
+trapped|לכוד
+trenchant|חריף
+trimmed|נגזם
+trivia|טריוויה
+trophy|גביע
+truism|אמת מובנת מאליה
+turgid|מנופח
+umbrella|מטרייה
+unable|לא מסוגל
+unaccountable|לא מוסבר
+unaffected|לא מושפע
+unarmed|לא חמוש
+unchanged|ללא שינוי
+unconscious|מחוסר הכרה
+uncontroversial|לא שנוי במחלוקת
+unconvincing|לא משכנע
+underlined|הודגש
+underpinned|נתמך
+underrepresented|מיוצג בחסר
+understood|הבין (understand)
+undertaken|נעשה
+undertook|לקח על עצמו
+underwritten|מגובה
+unexplored|לא נחקר
+unfalsifiable|לא ניתן להפרכה
+unfold|להתגלות
+unforeseeable|בלתי צפוי
+unimportant|לא חשוב
+uninformed|לא מעודכן
+units|יחידות
+unknown|לא ידוע
+unnecessary|מיותר
+unpopular|לא פופולרי
+unproductive|לא יעיל
+unquestionably|ללא ספק
+unsold|לא נמכר
+unsustainable|לא בר קיימא
+unverifiable|לא ניתן לאימות
+upheld|אושר
+upkeep|תחזוקה
+uproar|מהומה
+upshot|התוצאה
+useless|חסר תועלת
+vacancy|משרה פנויה
+vacuous|ריק מתוכן
+venerable|נערץ
+venomous|ארסי
+verbatim|מילה במילה
+verdant|ירוק, מוריק
+verge|סף
+vessel|כלי שיט
+veterinary|וטרינרי
+visually|חזותית
+vogue|אופנה
+volatile|הפכפך
+voucher|שובר
+waived|ויתר
+was|היה (be)
+wasteful|בזבזני
+wavy|גלי
+web|רשת
+wedlock|נישואין
+well-paid|משתלם
+went|הלך (go)
+were|היו (be)
+whiten|להלבין
+whom|את מי
+whose|של מי
+willingness|נכונות
+wily|ערמומי
+window|חלון
+withdrew|נסוג; משך (withdraw)
+withstood|עמד ב־ (withstand)
+woke|התעורר (wake)
+won|ניצח (win)
+woo|לחזר אחרי
+wore|לבש (wear)
+work|עבודה
+worse|גרוע יותר
+worshipped|סגד
+would|היה (would)
+wrote|כתב (write)
+xenophobe|שונא זרים
+xenophobia|שנאת זרים
+yet|עדיין; אך
+young|צעיר
+# Phrasal verbs (base form; "gave up", "took it off" and so on are found through the base form)
+account for|להסביר; להוות
+add up to|להסתכם ב־
+apply for|להגיש מועמדות ל־
+ask after|לשאול לשלום
+back up|לגבות, לתמוך
+bail out|לחלץ (מקשיים)
+bear the brunt of|לספוג את עיקר הפגיעה
+blow away|להעיף; להדהים
+blow out|לכבות (בנשיפה)
+blow over|לחלוף, לשכוך
+blow up|לפוצץ; להתפוצץ
+break down|להתקלקל; לקרוס
+break down in|לפרוץ בבכי
+break in|לפרוץ פנימה
+break into|לפרוץ ל־
+break off|לנתק, להפסיק
+break out|לפרוץ (מלחמה, מגפה)
+break out of|לברוח מ־
+break through|לפרוץ דרך
+break up|להיפרד; להתפרק
+break up with|להיפרד מ־
+bring about|לגרום ל־
+bring back|להחזיר
+bring down to|להוריד ל־
+bring in from|להביא מ־
+bring out|להוציא; להבליט
+bring to an end|לשים קץ ל־
+bring to light|לחשוף
+bring up|לגדל; להעלות (נושא)
+build up|לבנות בהדרגה, לצבור
+call for|לדרוש
+call in|להזעיק
+call into question|להטיל ספק ב־
+call off|לבטל
+call on|לקרוא ל־; לבקר
+call up|לגייס; להתקשר
+come about|לקרות
+come across|להיתקל ב־
+come across as|להיראות כ־
+come down to|להסתכם ב־
+come down with|לחלות ב־
+come in for|לספוג (ביקורת)
+come into|לרשת; להיכנס ל־
+come into effect|להיכנס לתוקף
+come over|לבוא לבקר
+come round to|להשתכנע
+come to terms with|להשלים עם
+come up with|להמציא, להעלות (רעיון)
+campaign against|לפעול נגד
+carry away|לסחוף
+carry off|להצליח ב־; לקחת
+carry on with|להמשיך ב־
+carry out|לבצע
+catch on|להפוך לפופולרי; להבין
+catch up on|להשלים (פער)
+catch up with|להדביק
+cheer on|לעודד
+cheer up|לעודד, לשמח
+clear off|לפנות; להסתלק
+crack down on|לפעול ביד קשה נגד
+cut in|להתפרץ לדברי
+cut out of|להוציא מ־
+cut out to|מתאים ל־ (cut out to be)
+cut up|לחתוך לחתיכות
+deal away|למסור
+deal in|לסחור ב־
+deal out|לחלק
+depend on|להיות תלוי ב־
+do away with|לבטל
+do over|לעשות מחדש
+do up|לשפץ; לרכוס
+do in|להתיש; לחסל
+do without|להסתדר בלי
+doze off|להירדם
+drag off|לגרור משם
+drag on|להימשך זמן רב
+draw attention to|למשוך תשומת לב ל־
+draw back|לסגת
+draw in|למשוך פנימה
+draw on|להסתמך על
+draw out|להאריך
+draw up|לנסח, להכין (מסמך)
+drop out of|לנשור מ־
+drown out|להחריש, להשתיק ברעש
+dry up|להתייבש; להיגמר
+die down|לשכוך, לדעוך
+differ in|להיות שונה ב־
+disagree on|לא להסכים על
+fall out|לריב
+fall back|לסגת
+fall behind|לפגר
+fall for|להתאהב ב־; ליפול בפח
+fall short of|לא לעמוד ב־
+fall through|להיכשל, לא לצאת לפועל
+figure in|להיכלל ב־
+figure out|להבין, לפענח
+fill in|למלא
+force on|לכפות על
+get along|להסתדר
+get away|לברוח
+get off|לרדת (מרכב)
+get on|לעלות (לרכב); להסתדר
+get over|להתגבר על
+get up|לקום
+get the better of|לגבור על
+give away|למסור; לחשוף
+give back|להחזיר
+give in|להיכנע
+give in to|להיכנע ל־
+give off|לפלוט
+give out|לחלק; להיגמר
+give out to|לחלק ל־
+give rise to|לגרום ל־
+give up|לוותר
+give up on|לוותר על
+give way|לקרוס; לפנות מקום
+give way to|לפנות מקום ל־
+go back|לחזור
+go beyond|לחרוג מ־
+go down|לרדת
+go off|להתפוצץ; לצלצל
+go on|להמשיך
+go out|לצאת; לכבות
+go over|לעבור על
+go through|לעבור (חוויה)
+go up|לעלות
+hand down|להוריש
+hand in|להגיש
+hold back|לרסן
+hold off|לדחות
+hold on|להחזיק מעמד; לחכות
+hold out|להחזיק מעמד
+hold up|לעכב; להחזיק
+insist on|להתעקש על
+iron out|ליישב (בעיות)
+join in|להצטרף
+keep back|לעצור, להסתיר
+keep off|להתרחק מ־
+keep out|למנוע כניסה
+keep pace with|לעמוד בקצב של
+keep up|לשמור על
+keep up with|לעמוד בקצב של
+kick off|להתחיל
+kick out|לגרש
+knock down|להפיל; להרוס
+lay off|לפטר
+lead away|להוביל משם
+lead off|לפתוח
+lead on|להוליך שולל
+leave out|להשמיט
+let down|לאכזב
+let in|להכניס
+let off|לפטור מעונש
+let out|לשחרר
+level off|להתייצב
+live up to|לעמוד בציפיות
+log off|להתנתק
+look after|לטפל ב־
+look for|לחפש
+look forward to|לצפות בקוצר רוח ל־
+look into|לחקור
+look out|להיזהר
+look out for|לשים לב ל־
+look over|לבדוק בחטף
+look through|לעיין
+look up|לחפש (מידע)
+look up to|להעריץ
+look down on|להתנשא מעל
+lose interest in|לאבד עניין ב־
+lose sight of|לאבד מעיניו
+lose track of|לאבד קשר, לא לעקוב
+make fun of|ללעוג ל־
+make it up|להשלים; להמציא
+make light of|להקל ראש ב־
+make out of|לעשות מ־
+make room for|לפנות מקום ל־
+make sense of|להבין
+make sure of|לוודא
+make up|להמציא; להוות; להתפייס
+make up for|לפצות על
+make use of|לנצל
+make allowance for|להתחשב ב־
+mix up|לבלבל
+nod off|להירדם
+open up to|להיפתח בפני
+pay for|לשלם על
+pay off|להשתלם
+peel off|לקלף
+phase in|להכניס בהדרגה
+phase out|להוציא משימוש בהדרגה
+pick out|לבחור
+pick up|להרים; לאסוף; ללמוד
+place emphasis on|להדגיש
+play off|להפעיל זה נגד זה
+play out|להתרחש
+play up|להדגיש, להגזים
+play down|להמעיט בחשיבות
+point away|להצביע הרחק
+point out|להצביע על, לציין
+point up|להדגיש
+put an end to|לשים קץ ל־
+put away|להחזיר למקום
+put back|להחזיר; לדחות
+put down|להניח; לדכא
+put down to|לייחס ל־
+put in charge|למנות לאחראי
+put in for|להגיש בקשה ל־
+put into effect|להוציא לפועל
+put into practice|ליישם
+put on hold|להשהות
+put out|לכבות
+put to use|להשתמש ב־
+put up|להקים; לארח
+put up for|להציע ל־ (מכירה)
+put up with|לסבול, להשלים עם
+rattle off|לדקלם מהר
+rely on|לסמוך על
+result in|לגרום ל־
+rule out|לשלול
+rule over|לשלוט על
+run after|לרדוף אחרי
+run away|לברוח
+run away from|לברוח מ־
+run into|להיתקל ב־
+run off|לברוח
+run out|להיגמר
+run out of|להיגמר ל־ (אזל)
+run over|לדרוס
+save for later|לשמור להמשך
+seal off|לחסום
+set aside|להפריש, להניח בצד
+set back|לעכב
+set off|לצאת לדרך; להפעיל
+set up|להקים
+shoot up|לזנק
+show off|להשוויץ
+shut down|לסגור, להשבית
+sign up for|להירשם ל־
+single out|לייחד, לבחור מתוך
+sell out|לאזול
+spell out|להסביר בפירוט
+stake out|לסמן; לעקוב
+stamp out|למגר
+stand for|לסמל; לייצג
+stand in|למלא מקום
+stand in for|למלא את מקומו של
+stand out|לבלוט
+stand up|לקום; לעמוד
+start over|להתחיל מחדש
+start up|להפעיל; להקים
+stave off|להדוף, למנוע
+stay away from|להתרחק מ־
+stay in|להישאר בבית
+stay up|להישאר ער
+step up|להגביר
+stick out|לבלוט
+switch on|להדליק
+take in|לקלוט; לרמות
+take out|להוציא
+take part|להשתתף
+take part in|להשתתף ב־
+take place|להתרחש
+take place in|להתרחש ב־
+take turns|להתחלף בתורות
+take aback|להדהים
+take advantage of|לנצל
+take issue with|לחלוק על
+take over|להשתלט על
+take up|להתחיל (תחביב); לתפוס (מקום)
+take after|לדמות ל־ (הורה)
+take off|להמריא; להוריד
+take on|לקבל על עצמו
+take care of|לטפל ב־
+take into account|להביא בחשבון
+throw out|לזרוק
+trade off|להתפשר בין
+treat unfairly|להתייחס בחוסר הוגנות
+try on|למדוד (בגד)
+try out|לנסות
+turn its back on|להפנות עורף ל־
+turn over|להפוך; למסור
+turn over to|למסור ל־
+turn up|להופיע; להגביר
+turn down|לדחות; להנמיך
+turn into|להפוך ל־
+turn off|לכבות
+turn on|להדליק
+turn out|להתברר
+use to work|נהג לעבוד
+ward off|להדוף
+wash away|לסחוף
+wash off|לשטוף
+watch out|להיזהר
+wipe out|למחוק, להשמיד
+wake up|להתעורר
+win over to|לשכנע לעבור ל־
+work up|לעורר; לבנות
+write down|לרשום
+write off|למחוק (חוב); לוותר על
+zone out|לשקוע במחשבות
+# Phrases and expressions
+a far cry from|רחוק מאוד מ־
+a number of people|מספר אנשים
+the number of people|מספר האנשים
+numbers of people|מספרים של אנשים
+a team member|חבר צוות
+a relative few|מעטים יחסית
+relatively few|מעטים יחסית
+relatively little|מעט יחסית
+absorb sunlight|לספוג אור שמש
+after another event|אחרי אירוע אחר
+all of them|כולם
+most of them|רובם
+already destroys|כבר הורס
+has already destroyed|כבר הרס
+had already destroyed|כבר הרס (לפני כן)
+amused indifference|אדישות משועשעת
+annual meeting|פגישה שנתית
+daily meeting|פגישה יומית
+weekly meeting|פגישה שבועית
+monthly meeting|פגישה חודשית
+area code|קידומת
+arrived early|הגיע מוקדם
+at face value|כפשוטו
+at one with|בהרמוניה עם
+at the same time|באותו זמן, במקביל
+attract more tourists|למשוך יותר תיירים
+author's name|שם המחבר
+be highly qualified|להיות מוסמך מאוד
+being highly qualified|היותו מוסמך מאוד
+to be highly qualified|להיות מוסמך מאוד
+she was highly qualified|היא הייתה מוסמכת מאוד
+became warmer|נעשה חם יותר
+before everything else|לפני כל דבר אחר
+bilingual people|אנשים דו־לשוניים
+bright green|ירוק בוהק
+broken off completely|נותק לגמרי
+but also|אלא גם
+not only|לא רק
+but for|אלמלא
+by dint of|בזכות, באמצעות
+by the same token|באותו אופן
+car airbags|כריות אוויר ברכב
+caring for the gardens|טיפול בגינות
+cause to explode|לגרום לפיצוץ
+cautious skepticism|ספקנות זהירה
+qualified scepticism|ספקנות מסויגת
+cautiously hopeful|אופטימי בזהירות
+close the garden permanently|לסגור את הגינה לצמיתות
+collect rainwater|לאסוף מי גשם
+complete acceptance|קבלה מלאה
+complete rejection|דחייה מוחלטת
+complete uncertainty|אי ודאות מוחלטת
+completely dismissive|מבטל לגמרי
+completely indifferent|אדיש לגמרי
+completely pessimistic|פסימי לגמרי
+completely stopped|נעצר לגמרי
+computer screens|מסכי מחשב
+considerable progress|התקדמות ניכרת
+considerably fewer|הרבה פחות (בספירה)
+considerably less|הרבה פחות
+cool the air|לקרר את האוויר
+cutting and carrying leaves|חיתוך ונשיאת עלים
+depending on|בהתאם ל־
+difficult to remember|קשה לזכור
+drops sharply|יורד בחדות
+will drop sharply|ירד בחדות
+would drop sharply|היה יורד בחדות
+had dropped sharply|ירד בחדות (לפני כן)
+easily broken|נשבר בקלות
+easily measurable|קל למדידה
+english speakers|דוברי אנגלית
+russian speakers|דוברי רוסית
+enthusiastic acceptance|קבלה נלהבת
+entirely neutral|ניטרלי לגמרי
+excessively eager|להוט יתר על המידה
+explained clearly|הוסבר בבהירות
+far fewer|הרבה פחות (בספירה)
+far less|הרבה פחות
+fear of crowds|פחד מהמונים
+fear of dogs|פחד מכלבים
+fear of heights|פחד גבהים
+fear of water|פחד ממים
+few of whom|מעטים מהם
+finding a lab partner|מציאת שותף למעבדה
+for all that|למרות כל זאת
+for the first time|בפעם הראשונה
+full of strong emotion|מלא רגש עז
+fully aware|מודע לגמרי
+they were fully aware|הם היו מודעים לגמרי
+garage door|דלת מוסך
+grew dirty|התלכלך
+grow quickly|לגדול מהר
+guarding the nest|שמירה על הקן
+hard to bend|קשה לכופף
+hard to determine|קשה לקבוע
+hard to follow|קשה לעקוב
+hard to measure|קשה למדוד
+have been|היו, היה
+having leaked|לאחר שדלף
+heat the ground|לחמם את האדמה
+highly optimistic|אופטימי מאוד
+highly valuable|בעל ערך רב
+humorous and informal|הומוריסטי ולא רשמי
+if anything|אם כבר
+impatient with both sides|חסר סבלנות כלפי שני הצדדים
+impossible to defend|בלתי אפשרי להגן עליו
+in full swing|בעיצומו
+in practical terms|מבחינה מעשית
+in that|בכך ש־
+in the short term|בטווח הקצר
+into account|בחשבון
+into custody|למעצר
+is largely due to|נובע בעיקר מ־
+is largely free of|נקי ברובו מ־
+is largely opposed to|מתנגד ברובו ל־
+is largely unaware of|לא מודע ברובו ל־
+largely indifferent|אדיש ברובו
+is used to sitting|רגיל לשבת
+used to sitting|רגיל לשבת
+used to working|רגיל לעבוד
+are used to working|רגילים לעבוד
+used to sit|נהג לשבת
+lack of interest|חוסר עניין
+lacking natural movement|חסר תנועה טבעית
+last page|העמוד האחרון
+learn to speak|ללמוד לדבר
+learning to speak|לומד לדבר
+you learn to speak|אתה לומד לדבר
+light bulbs|נורות
+made higher in pitch|הוגבה בטון
+made less clear|נעשה פחות ברור
+made louder|הוגבר
+made worse|הוחמר
+make more complicated|לסבך
+main character|הדמות הראשית
+main point|הנקודה העיקרית
+measure exactly|למדוד במדויק
+measured and even-handed|מאוזן והוגן
+medical devices|מכשירים רפואיים
+might have been prevented|אולי היה אפשר למנוע
+more than 100 units|יותר מ־100 יחידות
+morning sun|שמש הבוקר
+much as|ככל ש־, אף ש־
+must be copied|חייב להיות מועתק
+not so much|לא כל כך
+old enough|מבוגר מספיק
+too young|צעיר מדי
+only to|רק כדי ל־ (ואז...)
+open hostility toward economists|עוינות גלויה כלפי כלכלנים
+openly admiring|מעריץ בגלוי
+openly hostile to panofsky|עוין בגלוי לפנופסקי
+openly reject|לדחות בגלוי
+out of control|יצא משליטה
+under control|בשליטה
+partly rephrase|לנסח מחדש בחלקו
+partly sympathetic|אוהד בחלקו
+physically difficult|קשה פיזית
+planting seeds|שתילת זרעים
+produce seeds|לייצר זרעים
+portable shelters|מחסות ניידים
+preparing for the exams|הכנה למבחנים
+price tag|תג מחיר
+protection from insects|הגנה מחרקים
+proven to be accurate|הוכח כמדויק
+rarely discussed|נדון לעיתים רחוקות
+rarely needed|נדרש לעיתים רחוקות
+rather expensive|יקר למדי
+reach the road|להגיע לכביש
+recently made|נעשה לאחרונה
+recently proposed|הוצע לאחרונה
+reflect noise|להחזיר רעש
+reflect off|להשתקף מ־
+remain unchanged|להישאר ללא שינוי
+remove all flowers|להסיר את כל הפרחים
+rose higher|עלה גבוה יותר
+shades of blue|גוונים של כחול
+show to be justified|להראות שמוצדק
+simple and ordinary|פשוט ורגיל
+small size|גודל קטן
+socially acceptable|מקובל חברתית
+soft and thin|רך ודק
+stop sharing tools|להפסיק לחלוק כלים
+strictly forbidden|אסור בהחלט
+still less|ובוודאי שלא
+suggested politely|הציע בנימוס
+the british museum|המוזיאון הבריטי
+the more|ככל ש־ (the more... the more)
+the most|הכי, ביותר
+the wire on land|הכבל ביבשה
+to be had|להשיג
+to have|שיש לו
+today, however|אולם היום
+twice as many participants|פי שניים משתתפים
+under the auspices of|בחסות
+under way|בעיצומו
+understanding the lectures|הבנת ההרצאות
+very dangerous to eat|מסוכן מאוד לאכילה
+very easy to measure|קל מאוד למדידה
+visitors are permitted|מבקרים מורשים
+washed away|נסחף
+went beyond|חרג מ־
+what is more|יתרה מזאת
+widely accepted|מקובל בהרחבה
+widely debated|שנוי במחלוקת רחבה
+widespread presence|נוכחות נרחבת
+will be|יהיה
+would be|היה (בתנאי)
+were there|אילו היו
+had there been|אילו היו (בעבר)
+without a clear cause|בלי סיבה ברורה
+woke early|התעורר מוקדם
+writing lab reports|כתיבת דוחות מעבדה
+forced on people|נכפה על אנשים
+# Connectors and fixed expressions
+in agreement|מסכים, בהסכמה
+for instance|לדוגמה
+for this reason|מסיבה זו
+this is why|זו הסיבה ש־
+in charge of|אחראי על
+in charge|אחראי
+in view of|לאור
+in view|בעין, בראש
+in proportion to|ביחס ל־
+on account of|בגלל
+in order that|כדי ש־
+in order|כדי; בסדר
+in order not to|כדי לא ל־
+as soon as|ברגע ש־
+such as|כגון
+such that|כך ש־
+as such|כשלעצמו
+in practice|בפועל
+in reality|במציאות
+as well|גם
+and either|וגם לא (בשלילה)
+even so|ובכל זאת
+and yet|ובכל זאת
+and moreover|ויתרה מזאת
+along with|יחד עם
+unlike this|בניגוד לזה
+in contrast to this|לעומת זאת
+in contrast to|בניגוד ל־
+instead of this|במקום זה
+for one thing|ראשית
+in others|באחרים
+or rather|או ליתר דיוק
+no accident|לא מקרי
+no sooner|לא הספיק... ו־
+in force|בתוקף; בהמוניהם
+by means|באמצעות (by means of)
+by surprise|בהפתעה
+for granted|כמובן מאליו
+in the event that|במקרה ש־
+in anticipation of|לקראת, בציפייה ל־
+in the absence of|בהיעדר
+on the eve of|ערב (לפני)
+in keeping with|בהתאם ל־
+despair of|להתייאש מ־
+approve of|לאשר, לתמוך ב־
+consist of|להיות מורכב מ־
+now that|עכשיו ש־
+all the same|בכל זאת
+at any rate|בכל מקרה
+so long as|כל עוד
+not least|ובמיוחד
+that said|עם זאת
+in return|בתמורה
+except that|אלא ש־
+short of|חוץ מ־; חסר
+as if to|כאילו כדי ל־
+to the extent that|במידה ש־
+seeing that|מאחר ש־
+on the basis of|על סמך
+in tandem with|במקביל ל־
+on a par with|שקול ל־
+to the detriment of|על חשבון, לרעת
+on the strength of|על סמך
+with a view to|במטרה ל־
+at the behest of|לבקשת
+in conjunction with|בשילוב עם
+by way of|דרך, כ־
+in defiance of|בניגוד ל־, בהתרסה
+in the throes of|בעיצומו של
+at the mercy of|נתון לחסדי
+to the exclusion of|תוך הוצאת
+at the outset|בהתחלה
+for the most part|לרוב
+at odds|במחלוקת
+at large|בכללותו; חופשי
+at hand|בהישג יד; על הפרק
+in the interests of|לטובת
+with respect to|בנוגע ל־
+in compliance with|בהתאם ל־
+in breach of|תוך הפרת
+at the hands of|בידי
+in the vicinity of|בסביבת
+in the hope that|בתקווה ש־
+to the effect that|שתוכנו ש־
+in the guise of|במסווה של
+on the heels of|מיד אחרי
+in pursuit of|במרדף אחר
+to heart|ללב
+make the most of|להפיק את המרב מ־
+turn to|לפנות ל־
+object to|להתנגד ל־
+averse to|סולד מ־
+immune to|חסין מפני
+opposed to|מתנגד ל־
+prone to|נוטה ל־
+belong to|להשתייך ל־
+apply to|לחול על
+collect from|לאסוף מ־
+sell to|למכור ל־
+consist|להיות מורכב
+account to|לתת דין וחשבון ל־
+result from|לנבוע מ־
+stem from|לנבוע מ־
+derive from|לנבוע מ־
+in progress|בתהליך
+in common|במשותף
+in favor|בעד
+in need of|זקוק ל־
+on behalf|בשם (on behalf of)
+on purpose|בכוונה
+on duty|בתפקיד, במשמרת
+on top of|בנוסף ל־; מעל
+in front of|מול
+on hold|בהמתנה
+on fire|בוער
+in danger|בסכנה
+escape from|לברוח מ־
+add to|להוסיף ל־
+suffer from|לסבול מ־
+ahead of|לפני
+considering that|בהתחשב בכך ש־
+stand by|לתמוך; לעמוד מהצד
+although the|אף שה־
+despite the|למרות ה־
+in spite the|למרות ה־ (חסר of)
+only if|רק אם
+if there were|אילו היו
+should there be|אם יהיו
+a few|כמה, מעט
+few|מעטים
+very few|מעטים מאוד
+a little|קצת
+little|מעט; קטן
+very little|מעט מאוד
+a great many|רבים מאוד
+only a few|רק מעטים
+only a few of|רק מעטים מ־
+only a little of|רק מעט מ־
+few of them|מעטים מהם
+the longer|ככל שארוך יותר
+the longest|הארוך ביותר
+more accurate|מדויק יותר
+the more accurate|ככל שמדויק יותר
+the most accurate|המדויק ביותר
+the more accurately|ככל שבדיוק רב יותר
+twice as many|פי שניים
+only occasionally|רק מדי פעם
+# Corrections where the dictionary's first translation is wrong for the answer
+crowd|קהל, המון
+station|תחנה
+harbor|נמל
+border|גבול
+law|חוק
+honest|כן, ישר
+angry|כועס
+reader|קורא
+name|שם
+signal|אות
+current|זרם; נוכחי
+rose|עלה (rise); ורד
+store|לאחסן; חנות
+offering|הצעה; מציע
+offered|הציע
+need|צורך; להזדקק
+needed|נדרש
+waiting|מחכה
+tend|לנטות
+tends|נוטה
+close|לסגור; קרוב
+closed|סגור
+come|לבוא
+meeting|פגישה
+displayed|הוצג
+reaches|מגיע
+copy|להעתיק; עותק
+changed|השתנה
+teaching|הוראה
+handle|לטפל ב־
+handling|טיפול
+fully|במלואו
+optional|לא חובה, רשות
+balanced|מאוזן
+lavish|מפואר, בזבזני
+luxurious|מפואר
+surprise|הפתעה
+patient|מטופל; סבלני
+pair|זוג
+might|ייתכן ש־, עשוי
+may|ייתכן ש־, רשאי
+happen|לקרות
+happened|קרה
+wait|לחכות
+waited|חיכה
+rise|לעלות; עלייה
+lost|איבד (lose); אבוד
+eaten|אכל (eat)
+written|כתב (write)
+devoted|מסור; הקדיש
+go by|לחלוף
+# Common words where the dictionary's translation is unreliable
+abandoned|נטוש
+abandonment|נטישה, זניחה
+absent-minded|פזור דעת
+accept|לקבל, להסכים
+accepted|מקובל
+accidental|מקרי
+according to|לפי
+acronym|ראשי תיבות
+active|פעיל
+add|להוסיף
+adopted|אומץ, מאומץ
+affiliated|קשור, מסונף
+after|אחרי
+against|נגד
+age|גיל
+aging|הזדקנות
+agree with|להסכים עם
+agree|להסכים
+air|אוויר
+airport|נמל תעופה
+alien|זר; חייזר
+allow|לאפשר, להרשות
+allowed|מותר
+also|גם
+altitude|גובה (מעל פני הים)
+always|תמיד
+amazed|נדהם
+amount|כמות
+analysis|ניתוח
+anchor|עוגן
+and also|וגם
+anger|כעס
+annoy|להציק, לעצבן
+anonymity|אלמוניות
+answer|תשובה; לענות
+antenna|אנטנה
+apologize|להתנצל
+appear|להופיע; להיראות
+arch|קשת
+architecture|אדריכלות
+argument|טיעון; ויכוח
+armed|חמוש
+army|צבא
+artist|אמן
+as long as|כל עוד
+ask|לשאול; לבקש
+assigned|הוקצה
+at most|לכל היותר
+at|ב־, אצל
+attack|התקפה; לתקוף
+attention|תשומת לב
+audience|קהל
+audit|ביקורת חשבונות
+authoritative|סמכותי
+availability|זמינות
+available|זמין
+aversion|סלידה
+awake|ער
+award|פרס; להעניק
+bad|רע
+bag|תיק, שקית
+bake|לאפות
+balance|איזון
+ball|כדור
+bank|בנק; גדה
+base|בסיס
+battle|קרב
+beat|להכות; לנצח
+beautiful|יפה
+beauty|יופי
+because|כי, מפני ש־
+begin|להתחיל
+beginning|התחלה
+behind|מאחורי
+bent|כפוף
+beside|ליד
+bestseller|רב מכר
+between|בין
+bill|חשבון; הצעת חוק
+binding|מחייב
+blame|להאשים
+blanket|שמיכה
+blind|עיוור
+blindness|עיוורון
+blister|שלפוחית
+block|לחסום
+blocked|חסום
+blush|להסמיק
+board|לוח; ועד
+boils|רותח
+bonfire|מדורה
+book|ספר; להזמין
+bore|לשעמם
+boredom|שעמום
+boring|משעמם
+borrow|ללוות, לשאול
+borrowed|שאול
+boss|בוס, מנהל
+bottom|תחתית
+box|קופסה
+break|לשבור; הפסקה
+bridge|גשר
+bright|בהיר, מבריק
+bring in|להכניס, להביא
+bring|להביא
+brochure|עלון
+broke|שבר (break); מרושש
+broken|שבור
+bruise|חבורה
+build|לבנות
+building|בניין
+busy|עסוק
+but|אבל
+buy|לקנות
+by all means|בהחלט
+by|על ידי; ליד
+cable|כבל
+camouflage|הסוואה
+cancelled|בוטל
+canopy|חופה; צמרת
+car|מכונית
+carry|לשאת
+carved|מגולף
+cat|חתול
+catch|לתפוס
+caught|נתפס (catch)
+cause|סיבה; לגרום
+ceiling|תקרה
+center|מרכז
+central|מרכזי
+century|מאה (שנים)
+certain|בטוח; מסוים
+certainly|בהחלט
+certainty|ודאות
+chair|כיסא
+chance|סיכוי; מקרה
+change|שינוי; לשנות
+chapter|פרק
+charge|לחייב; אשמה
+chase|לרדוף
+cheap|זול
+check|לבדוק
+choose|לבחור
+chosen|נבחר
+cinema|קולנוע
+city|עיר
+class|כיתה; מעמד
+claustrophobia|פחד ממקומות סגורים
+clean|נקי; לנקות
+cleaner|מנקה; נקי יותר
+clear|ברור
+clearly|בבירור
+climb|לטפס
+clothes|בגדים
+cold|קר
+color|צבע
+comfortable|נוח
+coming|מגיע, בא
+command|פקודה
+comment|הערה
+common|נפוץ, משותף
+compare|להשוות
+comparison|השוואה
+complain|להתלונן
+complete|שלם; להשלים
+complicated|מסובך
+computer|מחשב
+conception|תפיסה; הפריה
+condense|לדחוס, לתמצת
+confession|הודאה, וידוי
+connect|לחבר
+connected|מחובר
+connection|קשר, חיבור
+consider|לשקול
+consistency|עקביות
+console|לנחם
+construction|בנייה
+consul|קונסול
+contaminated|מזוהם
+continue|להמשיך
+contract|חוזה
+control|שליטה
+cook|לבשל; טבח
+cooked|מבושל
+cool|קריר
+correct|נכון; לתקן
+correction|תיקון
+cost|עלות
+counsel|ייעוץ; עורך דין
+count|לספור
+country|מדינה; כפר
+court|בית משפט
+cover|לכסות
+covered|מכוסה
+cracked|סדוק
+crash|התרסקות
+create|ליצור
+cross|לחצות
+crowded|צפוף
+cruelty|אכזריות
+cuisine|מטבח (סגנון בישול)
+cultural|תרבותי
+culture|תרבות
+curfew|עוצר
+customer|לקוח
+cut down|לצמצם; לכרות
+cut off|לנתק
+cut out|להפסיק; לגזור
+cut|לחתוך
+damage|נזק
+dance|לרקוד
+dangerous|מסוכן
+dark|חשוך
+darkness|חושך
+dead|מת
+debtor|חייב, בעל חוב
+decide|להחליט
+declared|הוכרז
+dedicated|מסור
+deep|עמוק
+deepen|להעמיק
+defend|להגן
+defense|הגנה
+degrade|להשפיל; להידרדר
+delayed|מתעכב
+deported|גורש
+depth|עומק
+description|תיאור
+design|עיצוב
+desire|תשוקה, רצון
+desolate|שומם
+detailed|מפורט
+determine|לקבוע
+develop|לפתח
+diary|יומן
+die|למות
+difference|הבדל
+different|שונה
+difficult|קשה
+diluted|מדולל
+dim|עמום
+direct|ישיר
+disappointing|מאכזב
+discount|הנחה
+disease|מחלה
+display|תצוגה; להציג
+distance|מרחק
+disturbed|מוטרד
+diurnal|פעיל ביום
+divided|מחולק
+division|חלוקה
+do|לעשות
+dock|רציף, מעגן
+doctor|רופא
+dog|כלב
+door|דלת
+double|כפול
+doubt|ספק
+download|להוריד (קובץ)
+draft|טיוטה
+draw|לצייר; למשוך
+drawer|מגירה
+dress|שמלה; להתלבש
+drink|לשתות
+drive|לנהוג
+driven|מונע; נהג (drive)
+driving|נהיגה
+drop|לרדת; טיפה
+dropped|ירד, הופל
+drove|נהג (drive)
+dry|יבש
+eagerness|להיטות
+early|מוקדם
+ease|קלות
+easy|קל
+eat|לאכול
+echo|הד
+edge|קצה
+edition|מהדורה
+education|חינוך
+effect|השפעה, תוצאה
+effectiveness|יעילות
+either|אחד מהשניים
+elder|מבוגר, זקן
+emotional|רגשי
+emphatic|נחרץ
+employed|מועסק
+encouraging|מעודד
+end|סוף
+ending|סיום
+enemy|אויב
+energetic|נמרץ
+engrave|לחרוט
+enjoy|ליהנות
+enlarged|מוגדל
+enlist|לגייס; להתגייס
+equal|שווה
+erase|למחוק
+estate|אחוזה; נכס
+everyone|כולם
+exaggerated|מוגזם
+excavating|חפירה
+excellent|מצוין
+except|חוץ מ־
+exclusively|באופן בלעדי
+exercise|תרגיל; להתאמן
+exhausted|מותש
+expected|צפוי
+expensive|יקר
+experience|ניסיון; חוויה
+explain|להסביר
+explained|הסביר
+explode|להתפוצץ
+exposition|הצגה; תערוכה
+express|לבטא
+extended|מורחב
+extinguish|לכבות
+extracted|הופק, חולץ
+fabric|בד
+fabricated|מפוברק
+face|פנים; להתמודד
+fact|עובדה
+faded|דהוי
+fail|להיכשל
+failed|נכשל
+failure|כישלון
+fall|ליפול
+false|שקרי
+familiar|מוכר
+family|משפחה
+famous|מפורסם
+far|רחוק
+fashion|אופנה
+fast|מהיר
+fatten|להשמין, לפטם
+fear|פחד
+feed|להאכיל
+fertility|פוריות
+fever|חום (מחלה)
+field|שדה; תחום
+fight|להילחם; מאבק
+file|קובץ; תיק
+fill|למלא
+film|סרט
+final|סופי
+financial|כספי
+fine|קנס; בסדר
+finish|לסיים
+fir|אשוח
+fire|אש; לפטר
+fish|דג
+fitness|כושר
+fixed|קבוע; מתוקן
+flare up|להתלקח
+flat|שטוח; דירה
+flatten|לשטח
+floor|רצפה; קומה
+flower|פרח
+fluent|שוטף
+fly|לעוף
+foam|קצף
+focus|מיקוד; להתמקד
+fog|ערפל
+follow|לעקוב; ללכת אחרי
+following|הבא, בעקבות
+food|אוכל
+for|בשביל, עבור
+forbidden|אסור
+force|כוח; לכפות
+forced|נאלץ, כפוי
+foreign|זר
+forest|יער
+forget|לשכוח
+forgetful|שכחן
+forgotten|נשכח
+fork|מזלג
+form|טופס; צורה
+founding|ייסוד
+free|חופשי; חינם
+freezing|קפוא
+fresh|טרי
+friendly|ידידותי
+friendship|חברות
+fright|בהלה
+frozen|קפוא
+full|מלא
+fun|כיף
+fund|קרן; לממן
+funny|מצחיק
+gain|להשיג; רווח
+gamble|להמר
+gap|פער
+garage|מוסך
+garden|גינה
+gaze|מבט; להביט
+generalize|להכליל
+gentle|עדין
+geography|גאוגרפיה
+geology|גאולוגיה
+get out|לצאת
+gift|מתנה
+give|לתת
+given|נתון; נתן (give)
+gloom|קדרות
+glow|זוהר
+glue|דבק
+go|ללכת
+goal|מטרה; שער
+gone|הלך; נעלם
+good|טוב
+government|ממשלה
+grade|ציון; כיתה
+grass|דשא
+green|ירוק
+grow|לגדול
+growing|גדל, הולך וגדל
+guard|שומר; לשמור
+guest|אורח
+hair|שיער
+hall|אולם
+hand|יד
+happy|שמח
+hard|קשה
+harden|להתקשות
+hat|כובע
+hated|שנוא
+having|שיש לו
+health|בריאות
+healthy|בריא
+hear|לשמוע
+heat wave|גל חום
+heat|חום
+heavy|כבד
+held|החזיק (hold)
+help|עזרה; לעזור
+hidden|מוסתר
+hire|להעסיק
+history|היסטוריה
+hit|להכות; להיט
+hobby|תחביב
+hold|להחזיק
+holiday|חג; חופשה
+homework|שיעורי בית
+honor|כבוד
+hop|לקפץ
+hopeless|חסר תקווה
+hospital|בית חולים
+host|מארח
+house|בית
+huge|ענק
+hunger|רעב
+hurry|למהר
+hurt|לפגוע; כאב
+hysterical|היסטרי
+icy|קפוא
+idea|רעיון
+if not|אם לא
+if|אם
+ignorance|בורות
+ignorant|בור
+ignoring|התעלמות
+imagine|לדמיין
+immigrate|להגר (לארץ)
+impossible|בלתי אפשרי
+improve|לשפר
+in addition to|בנוסף ל־
+in advance|מראש
+in case|למקרה ש־
+in fact|למעשה
+in honor of|לכבוד
+in lieu of|במקום
+in place|במקום; קיים
+in vain|לשווא
+in|ב־
+include|לכלול
+included|כלול
+increase|עלייה; להגדיל
+indictment|כתב אישום
+industrial|תעשייתי
+industry|תעשייה
+infest|לשרוץ, להשתלט
+inflate|לנפח
+influence|השפעה
+inform|ליידע
+inside|בתוך
+instead of|במקום
+integration|שילוב
+intent|כוונה
+interdisciplinary|בין־תחומי
+interest|עניין; ריבית
+interested|מתעניין
+interrupted|הופרע
+interview|ראיון
+into|לתוך
+invested|הושקע
+invited|מוזמן
+join|להצטרף
+joke|בדיחה
+journey|מסע
+judge|שופט; לשפוט
+jump|לקפוץ
+keep|לשמור
+kick|לבעוט
+kind|סוג; אדיב
+kitchen|מטבח
+knead|ללוש
+knight|אביר
+knock|לדפוק
+know|לדעת
+known|ידוע
+language|שפה
+last|אחרון; להימשך
+late|מאוחר
+laugh|לצחוק
+lawyer|עורך דין
+lay down|להניח; לקבוע
+lazy|עצלן
+leak|דליפה; לדלוף
+learned|למד; מלומד
+leave|לעזוב
+left|שמאל; עזב (leave)
+leg|רגל
+legible|קריא
+leisure|פנאי
+length|אורך
+lengthen|להאריך
+less|פחות
+letter|מכתב; אות
+level|רמה
+leverage|מינוף
+library|ספרייה
+lie|לשקר; לשכב
+light|אור; קל
+lighthouse|מגדלור
+like|כמו; לאהוב
+limit|גבול
+limited|מוגבל
+line|קו; שורה
+link|קישור
+listen|להקשיב
+live|לחיות; חי
+lively|תוסס
+livestock|בעלי חיים במשק
+loaded|טעון
+lonely|בודד
+long|ארוך
+look|להסתכל
+loom|לרחף באיום
+loophole|פרצה
+loose|רופף
+lose|לאבד; להפסיד
+loser|מפסיד
+loss|הפסד; אובדן
+love|אהבה
+lower|להוריד; נמוך יותר
+made|עשה (make)
+make|לעשות
+manager|מנהל
+manual|ידני; מדריך
+map|מפה
+marked|מסומן; ניכר
+market|שוק
+match|משחק; גפרור; להתאים
+matter|עניין; חומר
+mattress|מזרן
+mean|להתכוון; קמצן
+meaning|משמעות
+measure|למדוד; צעד
+medicine|תרופה; רפואה
+meet|לפגוש
+memory|זיכרון
+mercy|רחמים
+middle|אמצע
+migratory|נודד
+milk|חלב
+misanthrope|שונא בני אדם
+miss|להחמיץ; להתגעגע
+mixed|מעורב
+moderation|מתינות
+modern|מודרני
+money|כסף
+mood|מצב רוח
+moon|ירח
+more|יותר
+most|רוב; הכי
+mouth|פה
+move|לזוז; לעבור
+moving|נוגע ללב; זז
+much|הרבה
+music|מוזיקה
+musical|מחזמר; מוזיקלי
+must|חייב
+mute|אילם
+near|קרוב
+necessary|הכרחי
+needing|זקוק
+never|אף פעם
+new|חדש
+news|חדשות
+noise|רעש
+noisy|רועש
+nose|אף
+number|מספר
+ocean|אוקיינוס
+offer|הצעה; להציע
+office|משרד
+official|רשמי; פקיד
+old|ישן; זקן
+on condition that|בתנאי ש־
+on time|בזמן
+on|על
+once|פעם; ברגע ש־
+open|פתוח; לפתוח
+opening|פתיחה
+operation|ניתוח; פעולה
+opposite|הפוך
+or else|אחרת
+orally|בעל פה
+origin|מקור
+original|מקורי
+oscillate|לנוע הלוך ושוב
+out of order|מקולקל
+outlook|השקפה
+outside|בחוץ
+over|מעל; נגמר
+overflow|לעלות על גדותיו
+own|עצמי; להחזיק
+pack|לארוז
+painted|צבוע
+pale|חיוור
+pamper|לפנק
+paper|נייר; מאמר
+park|פארק; לחנות
+parking lot|חניון
+part|חלק
+partner|שותף
+party|מסיבה; מפלגה
+pass|לעבור
+passport|דרכון
+pastry|מאפה
+path|שביל
+pattern|דפוס
+pause|הפסקה
+pay|לשלם
+payment|תשלום
+penance|כפרה
+pending|ממתין
+pensioner|גמלאי
+perfect|מושלם
+perfection|שלמות
+perform|לבצע; להופיע
+periodical|כתב עת
+permanence|קביעות
+permissible|מותר
+pet|חיית מחמד
+phone|טלפון
+photography|צילום
+pick|לבחור; לקטוף
+pillow|כרית
+pilot|טייס
+place|מקום
+plan|תוכנית
+planned|מתוכנן
+plant|צמח; מפעל
+play|לשחק; מחזה
+please|בבקשה; לרצות
+plowed|חרוש
+pluck|לתלוש
+point at|להצביע על
+pointless|חסר טעם
+politely|בנימוס
+poor|עני
+populated|מיושב
+population|אוכלוסייה
+post office|דואר
+pottery|קדרות
+pour|למזוג
+preferred|מועדף
+prepared|מוכן
+present|הווה; מתנה; נוכח
+pretty|יפה; די
+print|להדפיס
+printed|מודפס
+printing|דפוס, הדפסה
+prison|כלא
+prisoner|אסיר
+problem|בעיה
+produce|לייצר
+product|מוצר
+profit|רווח
+progress|התקדמות
+promise|הבטחה
+pronounce|לבטא
+proof|הוכחה
+protect|להגן
+protected|מוגן
+protection|הגנה
+proud|גאה
+prove|להוכיח
+public|ציבורי; הציבור
+publicly|בפומבי
+pull|למשוך
+pure|טהור
+purify|לטהר
+put on|ללבוש; להעלות (הצגה)
+put|לשים
+quarrel|מריבה
+quarry|מחצבה; טרף
+question|שאלה
+quick|מהיר
+quickly|במהירות
+quote|ציטוט; לצטט
+radio|רדיו
+rain|גשם
+raise|להעלות; לגדל
+raised|הועלה; גודל
+ransom|כופר
+rather|די; דווקא
+reach|להגיע
+read|לקרוא
+readiness|מוכנות
+ready|מוכן
+receive|לקבל
+record|שיא; להקליט
+recorded|מוקלט, מתועד
+recycling|מיחזור
+reduce|להפחית
+refer to|להתייחס ל־
+referee|שופט (בספורט)
+refereeing|שיפוט
+refined|מעודן; מזוקק
+regular|רגיל, קבוע
+regularly|באופן קבוע
+relaxed|רגוע
+religion|דת
+remember|לזכור
+remind|להזכיר
+remove|להסיר
+renewed|מחודש
+renovated|משופץ
+repair|תיקון; לתקן
+report|דוח; לדווח
+required|נדרש
+reserve|מילואים; לשריין
+respect|כבוד
+response|תגובה
+rest|מנוחה; השאר
+return|לחזור; להחזיר
+rich|עשיר
+ride|לרכוב
+ridiculous|מגוחך
+riot|מהומות
+ripen|להבשיל
+risk|סיכון
+rite|טקס
+river|נהר
+road sign|תמרור
+room|חדר; מקום
+rotten|רקוב
+round|עגול; סיבוב
+rouse|לעורר
+rule|כלל; לשלוט
+rumor|שמועה
+run|לרוץ; לנהל
+rusty|חלוד
+sad|עצוב
+safe|בטוח; כספת
+safety|בטיחות
+sale|מכירה
+save|להציל; לחסוך
+saving|חיסכון
+say|לומר
+scale|קנה מידה; מאזניים
+scalp|קרקפת
+schedule|לוח זמנים
+scheme|תוכנית; מזימה
+school|בית ספר
+scissors|מספריים
+season|עונה
+seat|מושב
+secret|סוד
+see|לראות
+seed|זרע
+selfish|אנוכי
+sell|למכור
+sense|חוש; היגיון
+separate|נפרד; להפריד
+sergeant|סמל
+serious|רציני
+set|קבוצה; לקבוע
+shape|צורה
+share|לחלוק; מניה
+shared|משותף
+shelter|מחסה
+shirt|חולצה
+shocked|המום
+short|קצר
+shout|לצעוק
+show|להראות; מופע
+shrinking|מצטמק
+sick|חולה
+sign|סימן; שלט; לחתום
+similar|דומה
+simple|פשוט
+since|מאז; מכיוון ש־
+sit|לשבת
+size|גודל
+sleep|לישון
+slogan|סיסמה
+slow|איטי
+slowly|לאט
+small|קטן
+smash|לנפץ
+smile|חיוך
+snow|שלג
+snowman|איש שלג
+so|לכן; כל כך
+soft|רך
+solidify|להתמצק
+solution|פתרון
+solved|נפתר
+song|שיר
+sorry|מצטער
+space|חלל; מקום
+speak|לדבר
+speed|מהירות
+spend|לבזבז; לבלות
+spicy|חריף
+split|לפצל
+spoon|כף
+sport|ספורט
+spread|להפיץ; להתפשט
+spreading|התפשטות
+staff|צוות
+stand|לעמוד
+standard|תקן; רגיל
+star|כוכב
+start|להתחיל
+stay|להישאר
+steal from|לגנוב מ־
+steel|פלדה
+still|עדיין; דומם
+stir|לערבב
+stolen|גנוב
+stop|לעצור
+storm|סערה
+story|סיפור
+straight|ישר
+strange|מוזר
+strength|כוח
+strike|שביתה; להכות
+strong|חזק
+struggle|מאבק
+study|ללמוד; מחקר
+style|סגנון
+subject|נושא; מקצוע
+succeeded|הצליח
+sudden|פתאומי
+sue|לתבוע
+suffix|סופית
+sugar|סוכר
+suggest|להציע
+summary|סיכום
+summer|קיץ
+sun|שמש
+support|תמיכה; לתמוך
+supported|נתמך
+suppose|להניח
+surface|פני השטח
+swollen|נפוח
+take|לקחת
+tame|מאולף; לאלף
+taste|טעם
+tasty|טעים
+teach|ללמד
+teacher|מורה
+team|צוות; קבוצה
+technical|טכני
+temperature|טמפרטורה
+tenant|דייר
+tenor|טנור; רוח הדברים
+tenure|קביעות; כהונה
+terrible|נורא
+test|מבחן
+than|מאשר
+thank|להודות
+thanks to|בזכות
+that|ש־; ההוא
+then|אז
+thermometer|מדחום
+thief|גנב
+thirsty|צמא
+thread|חוט
+through|דרך
+throw away|לזרוק
+throw|לזרוק
+ticket|כרטיס
+time|זמן; פעם
+tired|עייף
+title page|שער (ספר)
+title|כותרת
+to analyze|לנתח
+to extend|להאריך, להרחיב
+to leak|לדלוף
+to raise|להעלות
+to try|לנסות
+token|אסימון; סמל
+total|סך הכול
+touch|לגעת
+tough|קשוח
+tour|סיור
+tow|לגרור
+track|מסלול; לעקוב
+trade|סחר
+traffic|תנועה (כבישים)
+train|רכבת; לאמן
+trained|מאומן
+translated|מתורגם
+translation|תרגום
+translator|מתרגם
+transport|תחבורה; להוביל
+true|נכון, אמיתי
+truly|באמת
+trust|אמון
+try|לנסות
+turn|לסובב; תור
+twisted|מעוות
+type|סוג; להקליד
+ugly|מכוער
+under|מתחת
+understand|להבין
+understandable|מובן
+unify|לאחד
+united|מאוחד
+unravel|לפרום; לפענח
+until|עד
+update|עדכון
+upgrade|שדרוג
+upset|נסער
+use|שימוש; להשתמש
+useful|שימושי
+vacation|חופשה
+vaccinated|מחוסן
+value|ערך
+varied|מגוון
+variety|מגוון
+vehicle|כלי רכב
+velvet|קטיפה
+venom|ארס
+veterinarian|וטרינר
+view|נוף; דעה
+village|כפר
+visit|ביקור; לבקר
+voice|קול
+void|בטל; ריק
+volunteer|מתנדב
+vote|הצבעה
+waiter|מלצר
+wake|להתעורר
+walk|ללכת
+wander|לשוטט
+warm|חם
+warning|אזהרה
+washed|נשטף
+waste|בזבוז; פסולת
+watch|לצפות; שעון
+water|מים
+wave|גל
+way|דרך
+weak|חלש
+weapon|נשק
+wear|ללבוש
+weather|מזג אוויר
+weed out|לסנן
+weed|עשב שוטה
+weighed|שקל
+weight|משקל
+welcome|ברוך הבא
+wet|רטוב
+when|מתי; כאשר
+where|איפה
+wherever|בכל מקום ש־
+which|איזה; אשר
+whisper|לחישה
+wide|רחב
+width|רוחב
+wild|פראי
+win|לנצח
+wind|רוח
+windfall|רווח בלתי צפוי
+wine|יין
+wing|כנף
+winner|מנצח
+winter|חורף
+wise|חכם
+wish|משאלה
+with|עם
+withdrawn|מופנם; נסוג
+word|מילה
+worker|עובד
+worried|מודאג
+worsen|להחמיר
+write|לכתוב
+writer|סופר

@@ -362,6 +362,10 @@
         var k = w.word.toLowerCase();
         if (!glossIndex[k]) glossIndex[k] = {id:w.id, word:w.word, gloss:String(w.translation || '').split(/[;,]/)[0].trim(), bank:w};
       });
+      var extra = window.AMIRNET_GLOSSES || {};
+      Object.keys(extra).forEach(function (k) {
+        if (!glossIndex[k]) glossIndex[k] = {id:'wiktionary:' + k, word:k, gloss:extra[k], bank:null};
+      });
       wiktionaryEntries.forEach(function (e) {
         var k = String(e.term || '').toLowerCase();
         if (k && !glossIndex[k] && e.translations && e.translations.length) {
@@ -371,7 +375,7 @@
         }
       });
     }
-    var t = String(text || '').toLowerCase().trim().replace(/^[^a-z]+|[^a-z]+$/g, '');
+    var t = String(text || '').toLowerCase().trim().replace(/[\u2019']s$/, '').replace(/^[^a-z]+|[^a-z]+$/g, '');
     if (!t) return null;
     if (glossIndex[t]) return glossIndex[t];
     var rules = [['ies','y'],['ied','y'],['es',''],['s',''],['ed',''],['ed','e'],['d',''],['ing',''],['ing','e'],['ly',''],['ily','y'],['ier','y'],['iest','y'],['er',''],['est','']];
@@ -379,9 +383,39 @@
       var suf = rules[i][0], base = t.slice(0, -suf.length) + rules[i][1];
       if (t.length > suf.length + 2 && t.slice(-suf.length) === suf && glossIndex[base]) return glossIndex[base];
     }
+    // A phrasal verb in any form ("gave up", "took it off", "carrying away") is found through its base form.
+    var words = t.split(/\s+/);
+    if (words.length > 1 && words.length < 6) {
+      var rest = words.slice(1).filter(function (w, k) { return !(k < words.length - 2 && /^(it|him|her|them|you|me|us)$/.test(w)); }).join(' ');
+      var first = words[0], bases = [IRREGULAR[first] || first];
+      rules.forEach(function (r) {
+        if (first.length > r[0].length + 2 && first.slice(-r[0].length) === r[0]) bases.push(first.slice(0, -r[0].length) + r[1]);
+      });
+      var dbl = first.match(/^(.*([bdgklmnprt]))\2(ed|ing)$/);   // stemmed, dragged, cutting
+      if (dbl) bases.push(dbl[1]);
+      for (var j = 0; j < bases.length; j++) if (glossIndex[bases[j] + ' ' + rest]) return glossIndex[bases[j] + ' ' + rest];
+    }
     return null;
   }
-  function glossFor(text) { var w = lookupWord(text); return w ? w.gloss : ''; }
+  var IRREGULAR = {broke:'break', broken:'break', brought:'bring', came:'come', gave:'give', given:'give', got:'get', gotten:'get',
+    held:'hold', kept:'keep', laid:'lay', led:'lead', made:'make', ran:'run', rose:'rise', risen:'rise', stood:'stand', took:'take',
+    taken:'take', went:'go', gone:'go', wrote:'write', written:'write', drew:'draw', drawn:'draw', fell:'fall', fallen:'fall',
+    blew:'blow', blown:'blow', bore:'bear', borne:'bear', did:'do', done:'do', does:'do', paid:'pay', woke:'wake', won:'win',
+    lost:'lose', sold:'sell', built:'build', spent:'spend', sent:'send', left:'leave', felt:'feel', set:'set', put:'put', cut:'cut', let:'let', sat:'sit', saw:'see', seen:'see', threw:'throw', thrown:'throw', tore:'tear', torn:'tear',
+    caught:'catch', fought:'fight', thought:'think', spoke:'speak', spoken:'speak', shook:'shake', shot:'shoot', hung:'hang', dug:'dig'};
+  // A word's translation; a short phrase ("recently made") is translated word by word.
+  function glossFor(text) {
+    var w = lookupWord(text);
+    if (w) return w.gloss;
+    // Otherwise only "a/the/has + one word" is safe to translate word by word.
+    var parts = String(text || '').toLowerCase().split(/\s+/).map(function (p) { return p.replace(/[^a-z'-]/g, ''); }).filter(Boolean);
+    if (parts.length < 2 || parts.length > 4) return '';
+    if (parts.some(function (p) { return /^(to|of|in|on|at|by|for|from|with|as|that|than|if|so|such|which|who|whom|off|up|out|down|over|away|back|into)$/.test(p); })) return '';
+    var content = parts.filter(function (p) { return !EASY_WORDS.test(p); });
+    if (content.length !== 1) return '';
+    var hit = lookupWord(content[0]);
+    return hit ? hit.gloss : '';
+  }
 
   // Harder words inside a long option, with their translation ("x = y"), for the feedback list.
   var EASY_WORDS = /^(the|a|an|and|or|but|of|to|in|on|at|by|for|with|from|as|is|are|was|were|be|been|it|its|this|that|these|those|they|their|them|he|she|his|her|we|our|you|not|no|do|did|does|has|have|had|can|could|will|would|more|most|than|then|there|which|who|what|when|while|only|also|so|very|all|some|any|many|much|one|two)$/;

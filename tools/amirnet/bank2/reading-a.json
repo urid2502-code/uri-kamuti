@@ -67,7 +67,7 @@
       "qtype": "main-idea",
       "prompt": "The main purpose of the passage is to -",
       "options": [
-        "describe the life cycle of Pacific salmon from birth to death",
+        "describe the whole life cycle of Pacific salmon, from the moment they hatch until their death",
         "argue that dams are the main threat to salmon populations",
         "explain how salmon are able to find the stream in which they were born",
         "compare the sense of smell of salmon with that of other fish"
@@ -113,7 +113,7 @@
       "qtype": "vocabulary",
       "prompt": "In paragraph 3, the phrase \"its own magnetic 'address'\" means that -",
       "options": [
-        "each coastline is named after its magnetic properties",
+        "each stretch of the coastline has been named after its own particular magnetic properties",
         "salmon leave magnetic marks along the coast",
         "the magnetic field is strongest near the coast",
         "each part of the coast has magnetic features that identify it"
@@ -160,7 +160,7 @@
       "prompt": "Which of the following can be inferred from paragraph 4?",
       "options": [
         "Most salmon populations have already disappeared because of dams.",
-        "Scientists study salmon navigation mainly in order to build better dams.",
+        "Scientists study the navigation of salmon mainly in order to be able to build better dams.",
         "Changes to a river might prevent salmon from returning to it to lay eggs.",
         "Salmon can learn to recognize the smell of a new stream as adults."
       ],
@@ -182,7 +182,7 @@
       "qtype": "detail",
       "prompt": "According to paragraph 2, yellow and orange colours appear in autumn because -",
       "options": [
-        "trees produce carotenoids when temperatures fall",
+        "trees begin to produce carotenoids as soon as the temperatures start to fall",
         "the chlorophyll that covered them is no longer present",
         "nutrients move from the branches into the leaves",
         "leaves absorb less sunlight as days grow shorter"
@@ -206,7 +206,7 @@
       "prompt": "All of the following are mentioned in paragraph 2 as happening when days grow shorter EXCEPT -",
       "options": [
         "trees stop producing chlorophyll",
-        "existing chlorophyll is broken down",
+        "the chlorophyll that already exists is broken down",
         "nitrogen is moved out of the leaves",
         "carotenoids are moved into the roots"
       ],
@@ -230,7 +230,7 @@
       "options": [
         "explain why the production of anthocyanins seemed surprising",
         "show that trees lose most of their energy in autumn",
-        "argue that anthocyanins do not really protect leaves",
+        "argue that anthocyanins do not really protect the leaves in any way at all",
         "explain why red colours vary from year to year"
       ],
       "answer": 0,
@@ -299,7 +299,7 @@
       "options": [
         "they were the oldest fossils Wegener discovered",
         "they showed that ancient glaciers had covered Africa",
-        "they proved that the coastlines of two continents fit together",
+        "they proved that the coastlines of the two continents fit together exactly",
         "the animal could not have travelled between the continents by sea"
       ],
       "answer": 3,
@@ -322,7 +322,7 @@
       "options": [
         "presented more fossil evidence",
         "offered a believable explanation of how continents move",
-        "trained in astronomy rather than geology",
+        "had been trained in astronomy and meteorology rather than in geology",
         "published his idea before 1912"
       ],
       "answer": 1,
@@ -389,7 +389,7 @@
       "qtype": "main-idea",
       "prompt": "Which of the following best expresses the main idea of the passage?",
       "options": [
-        "Wegener was a lone genius whose ideas were rejected only because he was not a geologist.",
+        "Wegener was a lone genius whose ideas were rejected for decades only because he was not a geologist himself.",
         "The theory of plate tectonics was developed in the 1950s and 1960s.",
         "Fossil evidence is more reliable than physical explanations in geology.",
         "Wegener's correct theory was long rejected, partly for good reason, until a mechanism was found."
@@ -438,7 +438,7 @@
         "an error caused by faulty navy equipment",
         "a layer of submarines hiding in deep water",
         "a dense layer of animals that reflected sonar signals",
-        "the real sea floor seen from a different angle"
+        "the real sea floor, as it appeared when seen from a different angle"
       ],
       "answer": 2,
       "explanation": "בפסקה 2 נאמר ש-\"the sonar signals were bouncing off dense layers of living creatures\". כלומר, \"קרקעית הים המדומה\" הייתה שכבה צפופה של בעלי חיים – אפשרות (3). אפשרות (1) מפתה כי הקרקעית מכונה \"false\", אך הטקסט אינו מייחס זאת לתקלה בציוד; האותות שהתקבלו היו אמיתיים.",
@@ -461,7 +461,7 @@
         "Migrating animals find more food in deep water than at the surface.",
         "Animals migrate less in waters where there are few predators that hunt by sight.",
         "Microscopic algae grow faster at night than during the day.",
-        "Animals that migrate are larger than those that stay near the surface."
+        "Animals that migrate every day tend to be larger than those that stay near the surface all the time."
       ],
       "answer": 1,
       "explanation": "בפסקה 3 נאמר שבעלי החיים נודדים משום שפני המים מסוכנים ביום, שכן \"predators that hunt by sight can easily spot their prey\". אם ההסבר נכון, היינו מצפים לנדידה מועטה יותר במקום שבו טורפים כאלה מעטים – אפשרות (2). אפשרות (1) מפתה, אך היא סותרת את הטקסט: \"Most of the ocean's food is produced near the surface\".",
@@ -507,7 +507,7 @@
         "the role of sonar in the Second World War",
         "a daily ocean migration, how it was discovered and why it matters",
         "the effect of warming seas on ocean animals",
-        "the ways in which ocean predators hunt their prey"
+        "the many different ways in which the predators of the ocean hunt for their prey"
       ],
       "answer": 1,
       "explanation": "הקטע מתאר נדידה יומית באוקיינוס (פסקה 1), את גילויה באמצעות סונאר (פסקה 2), את הסיבה לה (פסקה 3) ואת חשיבותה למחזור הפחמן (פסקה 4) – אפשרות (2). אפשרות (1) מפתה כי הסונאר מוזכר, אך הוא רק הדרך שבה התגלתה התופעה, ולכן אפשרות זו צרה מדי. גם אפשרות (3) צרה מדי – היא נוגעת למשפט האחרון בלבד.",
@@ -552,7 +552,7 @@
       "options": [
         "send food to young trees",
         "warn other trees of insect attacks",
-        "recognize trees they are related to",
+        "recognize the trees that they are closely related to in the forest",
         "produce fungi in order to connect with neighbours"
       ],
       "answer": 3,
@@ -575,7 +575,7 @@
       "options": [
         "makes claims that research does not clearly support",
         "is based on evidence that is too old",
-        "is more detailed than the scientific studies",
+        "is far more detailed than the scientific studies on which it is based",
         "has been proven false by new experiments"
       ],
       "answer": 0,
@@ -599,7 +599,7 @@
         "Fungal networks do not exist in natural forests.",
         "Nutrients found in a tree might have reached it without passing through fungi.",
         "The critics have repeated all of the original experiments.",
-        "The original researchers have accepted the reviewers' conclusions."
+        "The original researchers have now accepted the conclusions that the reviewers reached."
       ],
       "answer": 1,
       "explanation": "בפסקה 3 נאמר: \"it is unclear whether nutrients moved between trees through the fungi or simply through the soil\". מכאן שייתכן שחומרי מזון הגיעו לעץ בלי לעבור דרך הפטריות – אפשרות (2). אפשרות (1) מפתה בשל הספקנות שבפסקה, אך היא סותרת את \"fungal networks clearly exist\". אפשרות (4) סותרת את המשפט האחרון בפסקה.",
@@ -621,7 +621,7 @@
       "options": [
         "Underground Networks: Separating Evidence from Story",
         "How Fungi Help Plants Absorb Water",
-        "The Proof That Trees Care for Their Young",
+        "The Final Proof That Trees Really Do Care for Their Young",
         "Pollution and the Decline of Forest Fungi"
       ],
       "answer": 0,
@@ -668,7 +668,7 @@
         "seems to contradict the close link between temperature and carbon dioxide",
         "was discovered by accident",
         "has been confirmed by many independent studies",
-        "was first reported by sceptics of climate science"
+        "was first reported by sceptics of climate science who wished to cast doubt on the link"
       ],
       "answer": 0,
       "explanation": "המילה Paradoxically מציינת ממצא שנראה סותר את המצופה. בתחילת פסקה 3 תואר \"close correspondence\" בין טמפרטורה לפחמן דו-חמצני, ואילו הממצא מראה שההתחממות \"may have begun slightly before carbon dioxide increased\" – ולכן (1). אפשרות (4) מפתה כי הספקנים מוזכרים באותו משפט, אך לא נאמר שהם גילו את הממצא; הם רק \"cited\" אותו.",
@@ -689,7 +689,7 @@
       "prompt": "It can be inferred from paragraph 3 that, according to most climate scientists, -",
       "options": [
         "changes in the Earth's orbit have little effect on climate",
-        "carbon dioxide caused the initial warming at the end of every ice age",
+        "carbon dioxide alone was what caused the initial warming at the end of every single one of the ice ages",
         "the ice-core data on carbon dioxide are unreliable",
         "without the rise in carbon dioxide, the warming at the end of ice ages would have been smaller"
       ],
@@ -735,7 +735,7 @@
       "prompt": "The main purpose of the passage is to -",
       "options": [
         "argue that carbon dioxide does not cause climate change",
-        "describe the techniques used to drill deep into ice sheets",
+        "describe the various techniques that are used to drill deep into the ice sheets",
         "compare ice cores with ocean sediments and cave formations",
         "explain how ice cores reveal past climate and what they show"
       ],
@@ -759,7 +759,7 @@
       "options": [
         "it has lived in caves longer than any other fish",
         "it is the only fish known to have lost its eyes",
-        "its eyes can regrow when it is returned to the light",
+        "its eyes are able to grow back again when it is returned to the light",
         "its river and cave forms are still able to breed with each other"
       ],
       "answer": 3,
@@ -783,7 +783,7 @@
         "prove that eyes are useless in darkness",
         "describe how cave fish find food without eyes",
         "show why eye loss requires an explanation and present two possible ones",
-        "argue that random mutations are the main cause of eye loss"
+        "argue that random mutations are by far the most important cause of eye loss in cave animals"
       ],
       "answer": 2,
       "explanation": "בפסקה 2 הכותב טוען שההסבר האינטואיטיבי \"conceals a genuine puzzle\", ולאחר מכן מציג \"Two principal hypotheses\". לכן (3) היא התשובה הנכונה. אפשרות (4) מפתה כי ההשערה הראשונה עוסקת במוטציות אקראיות, אך בפסקה זו הכותב רק מציג אותה ואינו מעדיף אותה; בפסקה 3 אף נאמר שהראיות נוטות דווקא להשערה השנייה.",
@@ -803,7 +803,7 @@
       "qtype": "except",
       "prompt": "All of the following are presented in the passage as supporting the view that eye loss was advantageous EXCEPT -",
       "options": [
-        "the high energy cost of eyes and visual brain tissue",
+        "the high energy cost of maintaining eyes and the brain tissue needed for vision",
         "the accumulation of random mutations that were not eliminated",
         "the link between eye reduction and more taste buds",
         "the scarcity of food in caves"
@@ -849,7 +849,7 @@
       "qtype": "title",
       "prompt": "Which of the following is the most suitable title for the passage?",
       "options": [
-        "The Mexican Tetra: A Guide to Its Habitat",
+        "The Mexican Tetra: A Complete Guide to Its Habitat and Diet",
         "How Natural Selection Creates New Senses",
         "Losing Sight: Explaining a Case of Regressive Evolution",
         "Why Caves Contain So Little Food"
@@ -875,7 +875,7 @@
         "measuring a slight, repeated decrease in a star's brightness",
         "photographing planets directly as they pass a star",
         "observing changes in a star's colour",
-        "recording light reflected from a planet's atmosphere"
+        "recording the light that is reflected from the atmosphere of a planet"
       ],
       "answer": 0,
       "explanation": "בפסקה 1 נאמר ששיטת המעבר \"registers the minute, periodic dimming of a star as a planet passes in front of it\", כלומר ירידה קלה וחוזרת בבהירות הכוכב – אפשרות (1). אפשרות (2) מפתה כי גם בה כוכב הלכת עובר לפני הכוכב, אך היא סותרת את הטקסט: רוב כוכבי הלכת התגלו \"indirectly\", ולא בצילום ישיר.",
@@ -898,7 +898,7 @@
         "distance",
         "widespread presence",
         "small size",
-        "uncertainty"
+        "complete uncertainty"
       ],
       "answer": 1,
       "explanation": "בפסקה 1 נאמר שכוכבי לכת הם \"more numerous in our galaxy than stars\", ובפסקה 2 הכותב מסיק מכך: \"Given the ubiquity of planets\". ubiquity פירושה אפוא נוכחות נרחבת, בכל מקום – אפשרות (2). אפשרות (1) מפתה כי המרחק מהכוכב הוא נושא מרכזי בפסקה 2, אך אין לו קשר למשמעות המילה.",
@@ -966,7 +966,7 @@
       "options": [
         "Most exoplanets have been discovered using the transit method.",
         "The habitable zone is a helpful but limited guide in the search for life beyond Earth.",
-        "Moons of Jupiter and Saturn are better places to look for life than exoplanets.",
+        "The moons of Jupiter and Saturn are much better places to look for life than any of the exoplanets.",
         "New telescopes will soon prove whether life exists on other planets."
       ],
       "answer": 1,

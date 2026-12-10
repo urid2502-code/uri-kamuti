@@ -70,7 +70,7 @@
         "count all the passes made in the game",
         "describe the clothes worn by the players",
         "count the passes made by the players in white shirts",
-        "report anything unusual that happened in the video"
+        "report anything at all unusual that happened in the video"
       ],
       "answer": 2,
       "explanation": "בפסקה 1 נאמר שהמשימה הייתה \"to count the passes made by the players in white shirts\", ולכן התשובה הנכונה היא (3). אפשרות (1) מפתה כי גם בה מדובר בספירת מסירות, אך היא משמיטה את ההגבלה החשובה – רק המסירות של השחקנים בחולצות הלבנות. אפשרות (4) מפתה גם היא, אך על דברים מוזרים נשאלו המשתתפים רק בסוף הסרטון (פסקה 2), ולא זו הייתה משימתם.",
@@ -93,7 +93,7 @@
         "thought that the researchers had changed the video",
         "still did not notice the gorilla",
         "counted the passes more accurately",
-        "asked to take part in another experiment"
+        "asked to take part in another, quite different experiment"
       ],
       "answer": 0,
       "explanation": "בפסקה 2 נאמר: \"A few were even sure that the researchers had secretly changed the video\", ולכן התשובה הנכונה היא (1). אפשרות (2) מפתה כי הקטע עוסק בכך שהמשתתפים לא ראו את הגורילה, אך בצפייה השנייה הם כן ראו אותה – ולכן התקשו להאמין \"that they had missed something so obvious\".",
@@ -160,7 +160,7 @@
       "prompt": "The main purpose of the passage is to -",
       "options": [
         "explain why people may miss obvious things when their attention is focused elsewhere",
-        "show that most people's eyesight is weaker than they believe",
+        "show that the eyesight of most people is considerably weaker than they themselves believe",
         "argue that phones should be banned in all cars",
         "describe a new method for training basketball players"
       ],
@@ -253,7 +253,7 @@
       "options": [
         "depended on the community agreeing that it existed",
         "was lost as soon as no one could see it",
-        "was higher if the stone was kept underwater",
+        "was higher if the stone was kept underwater for a long time",
         "was decided by the people of Palau"
       ],
       "answer": 0,
@@ -297,7 +297,7 @@
       "qtype": "detail",
       "prompt": "According to paragraph 1, the results of the lighting experiments were puzzling because ____ .",
       "options": [
-        "output fell whenever the lighting was increased",
+        "output fell every time the lighting was increased in the room",
         "the workers refused to take part in them",
         "the managers ended the experiments early",
         "output often rose even when the lighting was reduced"
@@ -322,7 +322,7 @@
       "options": [
         "the particular changes made did not seem to explain the rise in output",
         "the researchers did not record which changes they had made",
-        "the workers disliked having their conditions changed so often",
+        "the workers disliked having their working conditions changed so often",
         "longer rest breaks were more effective than shorter hours"
       ],
       "answer": 0,
@@ -343,7 +343,7 @@
       "qtype": "inference",
       "prompt": "It can be inferred from paragraph 3 that the term \"Hawthorne effect\" -",
       "options": [
-        "was invented by Elton Mayo during the experiments",
+        "was invented by Elton Mayo himself during the experiments",
         "refers mainly to the effect of lighting on output",
         "was not used by the researchers at the time of the studies",
         "was rejected by the human relations movement"
@@ -389,7 +389,7 @@
       "qtype": "main-idea",
       "prompt": "The main purpose of the passage is to ____ .",
       "options": [
-        "argue that lighting has no effect on how well people work",
+        "argue that lighting has no effect whatsoever on how well people do their work",
         "explain how to design a well-controlled experiment",
         "praise the human relations movement in management",
         "describe a famous set of studies and question the strength of their evidence"
@@ -414,7 +414,7 @@
       "options": [
         "tended to prefer the items they had seen more often",
         "learned to read words in a foreign language",
-        "remembered invented words better than real ones",
+        "remembered the invented words better than the real ones",
         "were shown advertisements for new products"
       ],
       "answer": 0,
@@ -435,7 +435,7 @@
       "qtype": "inference",
       "prompt": "It can be inferred from paragraph 2 that the mere exposure effect -",
       "options": [
-        "depends mainly on how well people remember what they saw",
+        "depends mainly on how well people are able to remember what they saw",
         "works only when images are shown for a long time",
         "can occur even when people do not realize they have seen something before",
         "disappears once people know that an image is familiar"
@@ -481,7 +481,7 @@
       "qtype": "except",
       "prompt": "According to paragraph 3, all of the following are possible problems with repeating an advertisement EXCEPT that it may -",
       "options": [
-        "strengthen an existing dislike",
+        "strengthen a dislike of the product that already exists",
         "make people forget the product's name",
         "cause boredom",
         "cause irritation"
@@ -529,7 +529,7 @@
       "options": [
         "show that people know little about geography",
         "introduce the idea that an arbitrary number can influence an estimate",
-        "explain how the size of a population is calculated",
+        "explain how the size of a population is calculated by researchers",
         "prove that common sense is usually reliable"
       ],
       "answer": 1,
@@ -574,7 +574,7 @@
       "prompt": "It can be inferred from paragraph 3 that the estate agents -",
       "options": [
         "were not aware of how much the asking price affected them",
-        "deliberately copied the asking price they were shown",
+        "deliberately copied the asking price that they were shown",
         "were less influenced than inexperienced participants",
         "refused to value a house without seeing it"
       ],
@@ -619,7 +619,7 @@
       "qtype": "main-idea",
       "prompt": "The passage is mainly concerned with -",
       "options": [
-        "the mistakes judges make when deciding on sentences",
+        "the many different mistakes that judges tend to make when they decide on prison sentences",
         "the influence of irrelevant numbers on judgement and attempts to explain and reduce it",
         "the best strategies for winning a negotiation",
         "the role of chance in scientific experiments"
@@ -667,7 +667,7 @@
       "options": [
         "were signed at the sale in Haarlem",
         "promised the delivery of bulbs at a later date",
-        "allowed bulbs to be dug up during the winter",
+        "allowed bulbs to be dug up out of the ground during the winter",
         "were later rejected by the courts"
       ],
       "answer": 1,
@@ -712,7 +712,7 @@
       "prompt": "It can be inferred from paragraph 4 that the fall in tulip prices -",
       "options": [
         "ruined people of every social class",
-        "was caused by the decisions of the courts",
+        "was caused by the decisions of the courts at the time",
         "led to new laws protecting buyers",
         "probably caused less economic damage than is often believed"
       ],
@@ -735,7 +735,7 @@
       "prompt": "The main purpose of the passage is to ____ .",
       "options": [
         "describe a famous financial episode and show how its popular version has been challenged",
-        "explain how a virus changes the colour of flowers",
+        "explain how a virus is able to change the colour of the flowers that it infects",
         "argue that every speculative bubble is rational",
         "compare Dutch trade with Ottoman trade"
       ],
@@ -851,7 +851,7 @@
       "options": [
         "memory works like a recording that occasionally fails",
         "a witness's confidence is never a useful guide to accuracy",
-        "researchers now fully understand how misinformation affects memory",
+        "researchers now fully understand all of the ways in which misinformation is able to affect a person's memory",
         "memory is reconstructive and can be altered by later information, with serious consequences for testimony"
       ],
       "answer": 3,
@@ -873,7 +873,7 @@
       "prompt": "According to paragraph 1, the Price Revolution was remarkable because ____ .",
       "options": [
         "modest yearly increases accumulated into a very large rise over time",
-        "prices rose faster each year than in most modern inflations",
+        "prices rose faster each year than they do in most modern inflations",
         "it affected only the price of grain",
         "people at the time fully understood its causes"
       ],
@@ -918,7 +918,7 @@
       "qtype": "except",
       "prompt": "All of the following are presented in paragraph 3 as weakening the view that American silver alone caused the inflation EXCEPT -",
       "options": [
-        "prices in some regions began rising before much silver arrived",
+        "prices in some regions began to rise before much silver arrived",
         "grain prices rose faster than those of manufactured goods",
         "scholars in Salamanca linked rising prices to more abundant money",
         "much American silver was sent on to Asia"
@@ -944,7 +944,7 @@
         "proves that American silver had no effect on prices",
         "would be difficult to explain if more money had been the only cause",
         "was caused mainly by the debasement of coins",
-        "shows that manufacturing collapsed during the period"
+        "shows that manufacturing collapsed completely during the period"
       ],
       "answer": 1,
       "explanation": "בפסקה 3 נאמר שהדפוס הזה \"more consistent with pressure on scarce land than with a uniform monetary cause\" – גורם כספי היה אמור להעלות את כל המחירים באופן אחיד, ולכן קשה להסביר בעזרתו בלבד את הפער – אפשרות (2). אפשרות (1) מפתה אך קיצונית: הטקסט מסייג את הסבר הכסף ואינו טוען שלא הייתה לו השפעה; בפסקה 4 נאמר שהמהפכה נבעה מ-\"interacting causes\".",

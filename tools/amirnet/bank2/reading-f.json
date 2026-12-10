@@ -97,7 +97,7 @@
     {
       "id": "rf3005", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pf1", "qtype": "inference",
       "prompt": "It can be inferred from paragraph 4 that ____ .",
-      "options": ["young crows probably improve their tool skills by watching adults", "adult crows refuse to share food with their young", "all crows are born knowing how to make hooks", "crows learn faster than chimpanzees do"],
+      "options": ["young crows probably improve their tool skills by watching adults", "adult crows refuse to share any of their food with their own young", "all crows are born knowing how to make hooks", "crows learn faster than chimpanzees do"],
       "answer": 0,
       "explanation": "בפסקה 4 נאמר שהעורבים הצעירים \"watch them closely as they work\" ושהמיומנות \"may be passed from one generation to the next\". מכאן ניתן להסיק שהצעירים לומדים מצפייה במבוגרים, ולכן התשובה הנכונה היא (1). אפשרות (3) סותרת את הפסקה, שנפתחת במשפט \"young crows do not learn everything on their own\".",
       "terms": ["generation", "culture", "watch closely"],
@@ -124,7 +124,7 @@
     {
       "id": "rf3008", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pf2", "qtype": "inference",
       "prompt": "It can be inferred from paragraph 2 that without the fungus, ____ .",
-      "options": ["the leaves would grow back faster", "the ants would build larger nests", "the bacteria would produce more chemicals", "the young ants would have difficulty getting food"],
+      "options": ["the leaves would grow back faster", "the ants would build larger nests", "the bacteria would begin to produce many more chemicals", "the young ants would have difficulty getting food"],
       "answer": 3,
       "explanation": "בפסקה 2 נאמר שהזחלים \"are fed mainly on the fungus\" ושהנמלים והפטרייה \"depend on each other\". מכאן שבלי הפטרייה הצעירים יתקשו לקבל מזון, ולכן התשובה הנכונה היא (4). אפשרות (3) מפתה כי חיידקים מוזכרים בקטע, אך הם שייכים לפסקה 3 ואין שום קשר בין היעדר הפטרייה לכמות החומרים שהם מייצרים.",
       "terms": ["larvae", "depend on", "steady supply"],
@@ -133,7 +133,7 @@
     {
       "id": "rf3009", "skill": "reading", "type": "reading", "difficulty": 2, "passageId": "pf2", "qtype": "purpose",
       "prompt": "The writer mentions \"the medicines that people use\" in paragraph 3 in order to -",
-      "options": ["show that ants can cure human diseases", "compare the role of the bacteria to something familiar", "explain why the fungus grows so quickly", "suggest that people learned about medicine from ants"],
+      "options": ["show that ants can cure human diseases", "compare the role of the bacteria to something familiar", "explain why the fungus grows so quickly", "suggest that people first learned about medicine from watching ants"],
       "answer": 1,
       "explanation": "בפסקה 3 הכותב מתאר חיידקים שעוצרים עובשים מזיקים, \"much like the medicines that people use\". ההשוואה נועדה להמחיש את תפקיד החיידקים באמצעות דבר מוכר לקורא, ולכן התשובה הנכונה היא (2). אפשרות (1) מפתה, אך הקטע אינו טוען שהנמלים או החיידקים שלהן מרפאים בני אדם.",
       "terms": ["bacteria", "mold", "much like"],
@@ -151,7 +151,7 @@
     {
       "id": "rf3011", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pf3", "qtype": "main-idea",
       "prompt": "The main purpose of the passage is to -",
-      "options": ["describe how the Nile's yearly flood shaped life in Egypt and how it came to an end", "argue that the Aswan High Dam should never have been built", "explain how monsoon rains form over the highlands of Ethiopia", "compare Egyptian farming with farming in ancient Greece"],
+      "options": ["describe how the Nile's yearly flood shaped life in Egypt and how it came to an end", "argue that the Aswan High Dam should never have been built", "explain the way in which the monsoon rains form every year over the highlands of Ethiopia", "compare Egyptian farming with farming in ancient Greece"],
       "answer": 0,
       "explanation": "הקטע מתאר את מקור השיטפון (פסקה 2), את חשיבותו לחקלאות ולמיסים (פסקה 3) ואת סופו עם בניית הסכר: \"this ancient rhythm came to an end\" (פסקה 4). לכן התשובה הנכונה היא (1). אפשרות (2) מפתה כי בפסקה 4 מוזכר חיסרון של הסכר, אך הכותב מציין גם את יתרונותיו ואינו טוען שלא היה צריך לבנותו.",
       "terms": ["flood", "silt", "Aswan High Dam"],
@@ -160,7 +160,7 @@
     {
       "id": "rf3012", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pf3", "qtype": "detail",
       "prompt": "According to paragraph 2, the Nile flood was caused by -",
-      "options": ["heavy summer rains in Egypt itself", "melting snow in the mountains of Egypt", "rainfall in a region far to the south of Egypt", "high tides from the Mediterranean Sea"],
+      "options": ["heavy summer rains in Egypt itself", "melting snow in the high mountains of Egypt", "rainfall in a region far to the south of Egypt", "high tides from the Mediterranean Sea"],
       "answer": 2,
       "explanation": "בפסקה 2 נאמר שהשיטפון \"had little to do with the weather in Egypt itself\" ונגרם מגשמי מונסון שירדו על רמות אתיופיה, \"far to the south\". לכן התשובה הנכונה היא (3). אפשרות (1) מפתה כי היא מזכירה גשמי קיץ, אך הפסקה שוללת במפורש את הקשר למזג האוויר במצרים עצמה.",
       "terms": ["monsoon", "highlands", "Blue Nile"],
@@ -178,7 +178,7 @@
     {
       "id": "rf3014", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pf3", "qtype": "inference",
       "prompt": "It can be inferred from paragraph 3 that in a year with a low flood, ____ .",
-      "options": ["new Nilometers would have to be built", "many villages would be destroyed", "farmers would plant more crops than usual", "farmers would probably be expected to pay lower taxes"],
+      "options": ["new Nilometers would have to be built", "many villages would be destroyed", "farmers would plant many more crops than they usually did", "farmers would probably be expected to pay lower taxes"],
       "answer": 3,
       "explanation": "בפסקה 3 נאמר שהפקידים השתמשו ברישומי הגובה כדי להעריך את גודל היבול \"and, consequently, the taxes\". שיטפון נמוך מבשר יבול קטן (\"could mean hunger\"), ולכן סביר שהמס הצפוי יהיה נמוך יותר – תשובה (4). אפשרות (2) מפתה, אך הרס כפרים מיוחס בפסקה דווקא לשיטפון גבוה מאוד: \"a very high one could destroy whole villages\".",
       "terms": ["Nilometer", "estimate", "consequently"],
@@ -196,7 +196,7 @@
     {
       "id": "rf3016", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pf4", "qtype": "title",
       "prompt": "Which of the following is the best title for the passage?",
-      "options": ["Why Chickens Cannot Sing", "The Bird Accents of California", "How Birds Lose Their Hearing", "Learning a Song: Lessons from Young Birds"],
+      "options": ["Why Chickens Cannot Sing", "The Different Bird Accents of California", "How Birds Lose Their Hearing", "Learning a Song: Lessons from Young Birds"],
       "answer": 3,
       "explanation": "הקטע עוסק כולו בתהליך שבו ציפורי שיר צעירות לומדות את שירן: הקשבה, תרגול, תקופה רגישה ושוני אזורי. לכן הכותרת המתאימה היא (4). אפשרות (2) מפתה, אך הניבים של הדרור בקליפורניה הם רק דוגמה אחת בפסקה 4 ואינם הנושא המרכזי של הקטע.",
       "terms": ["songbird", "instinctive", "learn"],
@@ -205,7 +205,7 @@
     {
       "id": "rf3017", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pf4", "qtype": "detail",
       "prompt": "According to paragraph 1, chickens and doves are different from songbirds in that they -",
-      "options": ["learn their calls from their fathers", "do not need to hear others in order to produce their calls", "cannot produce any sounds at all", "sing only during a limited period of their lives"],
+      "options": ["learn their calls from their fathers", "do not need to hear others in order to produce their calls", "cannot produce any sounds at all", "sing only during a limited period of their whole lives"],
       "answer": 1,
       "explanation": "בפסקה 1 נאמר שתרנגולות ויונים \"produce their calls correctly even if they have never heard another member of their species\", כלומר אינן צריכות לשמוע אחרים. לכן התשובה הנכונה היא (2). אפשרות (1) מתארת דווקא את ציפורי השיר (פסקה 2), ולא את התרנגולות והיונים.",
       "terms": ["call", "species", "instinctive"],
@@ -214,7 +214,7 @@
     {
       "id": "rf3018", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pf4", "qtype": "reference",
       "prompt": "In paragraph 2, the word \"them\" in \"gradually refines them\" refers to -",
-      "options": ["adult males", "human babies", "the young bird's own sounds", "weeks or months"],
+      "options": ["adult males", "human babies", "the young bird's own sounds", "a period of several weeks or months"],
       "answer": 2,
       "explanation": "במשפט \"the young bird compares its own sounds with the memorized model and gradually refines them until they match\" הציפור משפרת את הצלילים שלה עד שיתאימו למודל. לכן them מתייחס ל-its own sounds – תשובה (3). אפשרות (1) מפתה כי adult males מוזכרים קודם בפסקה, אך הציפור הצעירה אינה משפרת את הזכרים הבוגרים אלא את הצלילים שלה עצמה.",
       "terms": ["refine", "memorized model", "babbling"],
@@ -223,7 +223,7 @@
     {
       "id": "rf3019", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pf4", "qtype": "inference",
       "prompt": "Which of the following can be inferred from paragraph 3?",
-      "options": ["A young bird that hears adult songs only after the early period may never sing normally.", "Deafened birds can learn songs as long as they heard their fathers early in life.", "Birds raised in isolation sing more complex songs than other birds.", "The early learning period is equally long in all bird species."],
+      "options": ["A young bird that hears adult songs only after the early period may never sing normally.", "Birds that have been deafened can still learn songs, as long as they heard their fathers early in life.", "Birds raised in isolation sing more complex songs than other birds.", "The early learning period is equally long in all bird species."],
       "answer": 0,
       "explanation": "בפסקה 3 נאמר שיש \"a limited period early in life\" שבו ציפור מסוגלת לשנן שירים, ושציפורים שבודדו בתקופה זו \"never develop a normal song\". מכאן שציפור שתשמע שירים רק אחרי תקופה זו עלולה שלא לשיר כרגיל – תשובה (1). אפשרות (2) סותרת את סוף הפסקה: ציפורים שחורשו לפני התרגול \"also fail\", כי הן צריכות לשמוע את עצמן.",
       "terms": ["isolation", "crucial", "deafened"],
@@ -241,7 +241,7 @@
     {
       "id": "rf3021", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pf5", "qtype": "main-idea",
       "prompt": "The passage is mainly concerned with -",
-      "options": ["the life and travels of Lady Mary Wortley Montagu", "the reasons smallpox was so deadly", "the development of early methods of protecting people against smallpox", "the way the World Health Organization organized a global campaign"],
+      "options": ["the life and travels of Lady Mary Wortley Montagu", "the reasons smallpox was so deadly", "the development of early methods of protecting people against smallpox", "the way the World Health Organization organized a worldwide campaign"],
       "answer": 2,
       "explanation": "הקטע מתאר את ההתפתחות מ-variolation (פסקאות 2-3) ועד לשיטה של ג'נר (\"The decisive breakthrough\", פסקה 4), כלומר שיטות מוקדמות להגנה מפני אבעבועות שחורות. לכן התשובה הנכונה היא (3). אפשרות (1) מפתה, אך ליידי מונטגיו מוזכרת רק בפסקה 3 כמי שהביאה את השיטה לבריטניה, ואין זה נושא הקטע כולו.",
       "terms": ["smallpox", "variolation", "vaccine"],
@@ -250,7 +250,7 @@
     {
       "id": "rf3022", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pf5", "qtype": "detail",
       "prompt": "According to paragraph 2, one disadvantage of variolation was that ____ .",
-      "options": ["it gave only short-term protection", "it could be performed only in China", "it required material taken from cattle", "people who underwent it could infect others with smallpox"],
+      "options": ["it gave only short-term protection", "it could be performed only in China", "it required the use of material that had been taken from cattle", "people who underwent it could infect others with smallpox"],
       "answer": 3,
       "explanation": "בסוף פסקה 2 נאמר על המחוסנים בשיטה זו: \"they could also spread the full disease to others\". לכן התשובה הנכונה היא (4). אפשרות (1) סותרת את הפסקה, שבה נאמר שהשיטה \"conferred lasting protection\" – הגנה מתמשכת ולא קצרת טווח.",
       "terms": ["deliberately", "scabs", "nevertheless"],
@@ -277,7 +277,7 @@
     {
       "id": "rf3025", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pf5", "qtype": "inference",
       "prompt": "It can be inferred from paragraph 4 that Jenner's method was safer than variolation partly because it -",
-      "options": ["did not involve giving people smallpox material in order to protect them", "was first tested on milkmaids rather than on children", "was approved by the World Health Organization", "was based on an ancient Latin medical text"],
+      "options": ["did not involve giving people smallpox material in order to protect them", "was first tested on milkmaids rather than on young children in the village", "was approved by the World Health Organization", "was based on an ancient Latin medical text"],
       "answer": 0,
       "explanation": "בפסקה 4 נאמר שג'נר השתמש בחומר מ-cowpox, מחלה ש-\"rarely caused serious illness and did not spread easily\", בעוד ש-variolation חייבה החדרת חומר מחולה אבעבועות שחורות (פסקה 2). מכאן שהבטיחות נבעה מכך שלא הוחדר חומר של המחלה עצמה – תשובה (1). אפשרות (2) מפתה כי חולבות מוזכרות, אך החומר נלקח מחולבת והוחדר לילד, ג'יימס פיפס.",
       "terms": ["cowpox", "intrigued", "breakthrough"],
@@ -295,7 +295,7 @@
     {
       "id": "rf3027", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pf6", "qtype": "detail",
       "prompt": "According to paragraph 2, the sulfur aerosols stayed in the atmosphere for a long time because -",
-      "options": ["there is no rain in the stratosphere to remove them", "they were heavier than volcanic ash", "they absorbed heat from the sun", "they fell back to the ground within weeks"],
+      "options": ["there is no rain in the stratosphere to remove them", "they were heavier than volcanic ash", "they absorbed heat from the sun", "they fell back down to the ground within a few weeks"],
       "answer": 0,
       "explanation": "בפסקה 2 נאמר: \"Because the stratosphere has no rain to wash them out, these aerosols... remained aloft for many months\". לכן התשובה הנכונה היא (1). אפשרות (4) מתארת את האפר (ash), שלפי הפסקה \"falls back to the ground within days or weeks\", ולא את תרסיסי הגופרית.",
       "terms": ["sulfur dioxide", "aloft", "wash out"],
@@ -304,7 +304,7 @@
     {
       "id": "rf3028", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pf6", "qtype": "except",
       "prompt": "According to paragraph 3, all of the following happened in 1816 EXCEPT that -",
-      "options": ["snow fell in New England in June", "crops were destroyed by frost", "food became more expensive in parts of Western Europe", "people immediately blamed the eruption of Tambora for the cold"],
+      "options": ["snow fell in New England in June", "crops were destroyed by frost", "food became more expensive in several parts of Western Europe", "people immediately blamed the eruption of Tambora for the cold"],
       "answer": 3,
       "explanation": "בפסקה 3 נאמר: \"few people at the time connected these events with an eruption\", והקשר הוכח רק במאה העשרים. לכן אנשים לא האשימו מיד את טמבורה, והתשובה הנכונה היא (4). אפשרות (3) עלולה להטעות כי ההתייקרות מתוארת בעקיפין, במילים \"driving up food prices\", אך היא אכן מופיעה בפסקה.",
       "terms": ["frost", "persistent", "driving up"],
@@ -313,7 +313,7 @@
     {
       "id": "rf3029", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pf6", "qtype": "purpose",
       "prompt": "The story about Mary Shelley in paragraph 4 is included in order to -",
-      "options": ["prove that bad weather improves the quality of writing", "explain how scientists discovered the effects of the eruption", "show that the unusual weather had cultural as well as practical effects", "describe the geography of the area around Lake Geneva"],
+      "options": ["prove that bad weather improves the quality of writing", "explain how scientists eventually discovered the effects of the eruption", "show that the unusual weather had cultural as well as practical effects", "describe the geography of the area around Lake Geneva"],
       "answer": 2,
       "explanation": "פסקה 4 נפתחת במשפט \"The gloomy weather also left a mark on literature\" – כלומר, מלבד הנזק לחקלאות (פסקה 3), למזג האוויר הייתה גם השפעה תרבותית. לכן התשובה הנכונה היא (3). אפשרות (1) מפתה, אך הכותב אינו טוען שמזג אוויר גרוע משפר את איכות הכתיבה, אלא רק מתאר מקרה אחד.",
       "terms": ["gloomy", "leave a mark", "contest"],
@@ -322,7 +322,7 @@
     {
       "id": "rf3030", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pf6", "qtype": "inference",
       "prompt": "It can be inferred from paragraph 5 that the eruption of Mount Pinatubo ____ .",
-      "options": ["was larger than the eruption of Tambora", "caused a year without a summer in the Philippines", "led to permanent changes in the global climate", "allowed scientists to observe effects similar to those of Tambora"],
+      "options": ["was larger than the eruption of Tambora", "caused a year without any summer at all in the Philippines", "led to permanent changes in the global climate", "allowed scientists to observe effects similar to those of Tambora"],
       "answer": 3,
       "explanation": "בפסקה 5 נאמר שהתפרצות פינטובו הורידה את הטמפרטורה העולמית ושהתפרצויות כאלה \"have confirmed\" שהתפרצויות גדולות מקררות את כדור הארץ. מכאן שפינטובו אפשרה לחוקרים לראות השפעות דומות לאלה של טמבורה – תשובה (4). אפשרות (3) סותרת את הפסקה: הקירור נמשך \"about a year\" והתפרצויות כאלה מקררות \"temporarily\".",
       "terms": ["case study", "confirm", "temporarily"],
@@ -331,7 +331,7 @@
     {
       "id": "rf3031", "skill": "reading", "type": "reading", "difficulty": 5, "passageId": "pf7", "qtype": "main-idea",
       "prompt": "The passage mainly discusses -",
-      "options": ["a debate over how much of the human genome is actually functional", "the methods used to sequence the human genome", "the reasons onions have larger genomes than humans", "the history of the ENCODE project since its founding"],
+      "options": ["a debate over how much of the human genome is actually functional", "the methods used to sequence the human genome", "the reasons onions have larger genomes than humans", "the history of the ENCODE project since it was first founded"],
       "answer": 0,
       "explanation": "הקטע מציג את מושג \"junk DNA\", את טענת ENCODE ש-80 אחוז מהגנום פעיל, את ביקורת החוקרים ואת העמדה \"intermediate\" בפסקה 5 – כלומר ויכוח על היקף ה-DNA בעל התפקוד. לכן התשובה הנכונה היא (1). אפשרות (3) מפתה, אך \"onion test\" הוא רק טיעון אחד בפסקה 4, והקטע אינו מסביר מדוע לבצל גנום גדול.",
       "terms": ["genome", "junk DNA", "noncoding"],
@@ -340,7 +340,7 @@
     {
       "id": "rf3032", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pf7", "qtype": "detail",
       "prompt": "According to paragraph 2, some noncoding DNA sequences ____ .",
-      "options": ["code for unusually large proteins", "are identical in all species", "control when and where certain genes become active", "were added to the genome only recently"],
+      "options": ["code for unusually large proteins", "are identical in all species", "control when and where certain genes become active", "were added to the human genome only quite recently"],
       "answer": 2,
       "explanation": "בפסקה 2 מתוארים רצפים ש-\"act as switches, determining when and in which tissues particular genes are activated\", כלומר הם קובעים מתי והיכן גנים מופעלים. לכן התשובה הנכונה היא (3). אפשרות (2) מפתה כי בפסקה מוזכרים מינים שונים, אך נאמר שם דווקא שהבדלים במנגנון הבקרה עשויים להסביר הבדלים בין מינים.",
       "terms": ["indispensable", "regulatory", "tissue"],
@@ -367,7 +367,7 @@
     {
       "id": "rf3035", "skill": "reading", "type": "reading", "difficulty": 5, "passageId": "pf7", "qtype": "inference",
       "prompt": "Which of the following can be inferred from paragraph 5?",
-      "options": ["The debate about junk DNA has no relevance outside academic circles.", "ENCODE's conclusions have been fully accepted by most researchers.", "Studying noncoding DNA may help researchers understand some diseases.", "The genome was carefully designed without any unnecessary parts."],
+      "options": ["The debate about junk DNA has no relevance at all outside academic circles.", "ENCODE's conclusions have been fully accepted by most researchers.", "Studying noncoding DNA may help researchers understand some diseases.", "The genome was carefully designed without any unnecessary parts."],
       "answer": 2,
       "explanation": "בפסקה 5 נאמר שלוויכוח יש \"practical implications, since genetic variations linked to disease frequently lie outside protein-coding genes\". מכאן שחקר ה-DNA שאינו מקודד עשוי לסייע בהבנת מחלות – תשובה (3). אפשרות (1) מפתה כי נאמר שהוויכוח \"to some extent, semantic\", אך מיד אחר כך, במילה Nevertheless, מודגשת חשיבותו המעשית.",
       "terms": ["semantic", "implications", "patchwork"],
@@ -376,7 +376,7 @@
     {
       "id": "rf3036", "skill": "reading", "type": "reading", "difficulty": 5, "passageId": "pf8", "qtype": "main-idea",
       "prompt": "The main idea of the passage is that -",
-      "options": ["the Haicheng evacuation proved that earthquakes can be predicted", "early-warning systems have solved the problem of earthquake prediction", "earthquakes occur at regular intervals along most faults", "reliable earthquake prediction has not been achieved, so scientists now focus on forecasting and preparation"],
+      "options": ["the Haicheng evacuation proved that earthquakes can be predicted", "early-warning systems have by now completely solved the problem of predicting earthquakes before they happen", "earthquakes occur at regular intervals along most faults", "reliable earthquake prediction has not been achieved, so scientists now focus on forecasting and preparation"],
       "answer": 3,
       "explanation": "בפסקה 1 נאמר ש-\"no method has yet been shown to meet these criteria reliably\", בפסקה 4 מתואר המעבר ל-\"probabilistic forecasting\", והקטע מסתיים ב-\"prepare rather than to predict\". לכן התשובה הנכונה היא (4). אפשרות (2) סותרת את פסקה 4: מערכות ההתרעה \"do not predict earthquakes\" אלא רק מנצלות שניות ספורות.",
       "terms": ["prediction", "forecasting", "elusive"],
@@ -385,7 +385,7 @@
     {
       "id": "rf3037", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pf8", "qtype": "detail",
       "prompt": "According to paragraph 2, the success at Haicheng was probably due in part to -",
-      "options": ["a new type of instrument developed in China", "a series of smaller tremors that came before the main earthquake", "lessons learned from the Tangshan earthquake", "the unusual strength of the city's buildings"],
+      "options": ["a new type of instrument developed in China", "a series of smaller tremors that came before the main earthquake", "the lessons that were learned from the earlier Tangshan earthquake", "the unusual strength of the city's buildings"],
       "answer": 1,
       "explanation": "בפסקה 2 נאמר שההצלחה \"owed much to the unusually conspicuous foreshocks\", כלומר לרעידות קטנות שקדמו לרעידה הגדולה. לכן התשובה הנכונה היא (2). אפשרות (3) אינה אפשרית מבחינת סדר הזמנים: רעידת טאנגשאן התרחשה ב-1976, שנה אחרי האירוע בהאיצ'נג.",
       "terms": ["foreshocks", "evacuation", "conspicuous"],
@@ -412,7 +412,7 @@
     {
       "id": "rf3040", "skill": "reading", "type": "reading", "difficulty": 5, "passageId": "pf8", "qtype": "attitude",
       "prompt": "In paragraph 5, the author's position on earthquake prediction can best be described as -",
-      "options": ["confident that reliable precursors will soon be found", "cautious, recommending preparation while the question remains open", "dismissive of all further research on the subject", "angry at scientists who made inaccurate predictions"],
+      "options": ["confident that reliable precursors are going to be found very soon", "cautious, recommending preparation while the question remains open", "dismissive of all further research on the subject", "angry at scientists who made inaccurate predictions"],
       "answer": 1,
       "explanation": "בפסקה 5 הכותב מציג את שתי העמדות (\"remains contested\") ואינו מכריע ביניהן, אך ממליץ: \"For now, however, the prudent course is to prepare rather than to predict\". זו עמדה זהירה – תשובה (2). אפשרות (1) מפתה כי מוזכרים חוקרים הסבורים ש-\"improved monitoring might yet reveal subtle precursors\", אך זו עמדתם שלהם, והכותב עצמו אינו מביע ביטחון כזה.",
       "terms": ["contested", "prudent", "chaotic"],

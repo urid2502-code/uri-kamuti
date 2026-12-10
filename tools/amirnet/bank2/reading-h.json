@@ -68,7 +68,7 @@
       "prompt": "According to paragraph 1, flooding and spraying are wasteful because ____.",
       "options": [
         "they require expensive equipment",
-        "they can only be used in dry regions",
+        "they can only be used in regions where the climate is dry",
         "much of the water never reaches the plants' roots",
         "they damage the soil of the field"
       ],
@@ -91,7 +91,7 @@
       "prompt": "It can be inferred from paragraph 2 that the tree near the leaking pipe grew larger because it ____.",
       "options": [
         "received a small but constant amount of water",
-        "was planted earlier than the other trees",
+        "was planted a little earlier than the other trees",
         "received fertilizer from the pipe",
         "was given large amounts of water at once"
       ],
@@ -113,7 +113,7 @@
       "qtype": "vocabulary",
       "prompt": "In paragraph 3, the word \"emitters\" refers to -",
       "options": [
-        "the plastic tubes that run along the rows",
+        "the plastic tubes that run along each of the rows",
         "the farmers who install the system",
         "the nutrients that are added to the water",
         "small devices that let water out drop by drop"
@@ -160,7 +160,7 @@
       "prompt": "Which of the following is the most suitable title for the passage?",
       "options": [
         "The Life of Simcha Blass",
-        "Why Farming in the Desert Is Impossible",
+        "Why Farming in the Desert Will Always Be Impossible",
         "Drip Irrigation: Saving Water One Drop at a Time",
         "The Problem of Blocked Emitters"
       ],
@@ -182,7 +182,7 @@
       "qtype": "detail",
       "prompt": "According to paragraph 1, the \"urban heat island\" refers to the fact that -",
       "options": [
-        "dark roofs can become hot enough to fry an egg",
+        "dark roofs can become hot enough to fry an egg on them",
         "city centres are often warmer than the countryside around them",
         "buildings in cities use more air conditioning",
         "cities have fewer trees than rural areas"
@@ -207,7 +207,7 @@
       "options": [
         "a black roof",
         "any roof in a hot city",
-        "a roof with air conditioning",
+        "a roof that has its own air conditioning system",
         "a roof that reflects much of the sunlight"
       ],
       "answer": 3,
@@ -275,7 +275,7 @@
       "prompt": "The main purpose of the passage is to -",
       "options": [
         "present a simple way of reducing heat in cities and discuss its limits",
-        "explain why cities are warmer than the countryside",
+        "explain the various reasons why cities are warmer than the countryside",
         "argue that all buildings should have white roofs",
         "describe a volunteer programme in New York"
       ],
@@ -322,7 +322,7 @@
       "options": [
         "plastic is heavier than sea water",
         "rotating currents carry them toward its calm centre",
-        "sunlight breaks them into small pieces",
+        "sunlight gradually breaks them into very small pieces",
         "ships dump their rubbish in that area"
       ],
       "answer": 1,
@@ -343,7 +343,7 @@
       "qtype": "vocabulary",
       "prompt": "In paragraph 3, the comparison of the patch to \"a thin soup\" suggests that the plastic is -",
       "options": [
-        "dangerous mainly to animals that eat it",
+        "dangerous mainly to the animals that eat it",
         "slowly dissolving in the water",
         "spread out in small pieces through the water",
         "concentrated in a few thick layers"
@@ -391,7 +391,7 @@
       "options": [
         "Ghost nets are the most serious threat to marine animals today.",
         "The Great Pacific Garbage Patch is real and harmful, but it is not the floating island many people imagine.",
-        "Ocean currents are responsible for most of the plastic in the sea.",
+        "Ocean currents are directly responsible for bringing most of the plastic that is found in the sea into it.",
         "Cleaning up the Great Pacific Garbage Patch will soon be possible."
       ],
       "answer": 1,
@@ -413,7 +413,7 @@
       "prompt": "According to paragraph 1, storing electricity has become more important because ____.",
       "options": [
         "solar and wind power are not always available when they are needed",
-        "coal and gas power stations are becoming less efficient",
+        "coal and gas power stations are gradually becoming less and less efficient",
         "demand for electricity no longer rises and falls",
         "most power stations were built in the twentieth century"
       ],
@@ -553,7 +553,7 @@
         "sudden",
         "insignificant",
         "temporary",
-        "measurable"
+        "easily measurable"
       ],
       "answer": 1,
       "explanation": "בפסקה 2 נאמר \"The change appears trivial, but...\" – השינוי נראה זניח, אך בפועל הוא מבטא עלייה של כ-30 אחוז בחומציות. לכן (2) נכונה. אפשרות (4) מפתה כי מדובר במספרים (8.2 ו-8.1), אך המילה \"but\" מראה ניגוד בין המראה החיצוני של השינוי לבין משמעותו, ולא בין מדיד ללא מדיד.",
@@ -575,7 +575,7 @@
       "options": [
         "fewer carbonate ions are available to the organisms",
         "the water becomes too warm for shell-building",
-        "hydrogen ions attack the organisms' soft tissues",
+        "hydrogen ions attack the soft tissues of the organisms directly",
         "pteropods compete with oysters for calcium"
       ],
       "answer": 0,
@@ -597,7 +597,7 @@
       "prompt": "It can be inferred from paragraph 3 that the oyster die-offs are mentioned as evidence that -",
       "options": [
         "oyster hatcheries were poorly managed in the mid-2000s",
-        "only shell-building animals in the Pacific are affected",
+        "only the shell-building animals that live in the Pacific Ocean are affected by it",
         "deep water is always more corrosive than surface water",
         "the effects of corrosive water can already be observed outside the laboratory"
       ],
@@ -622,7 +622,7 @@
         "a less familiar consequence of carbon dioxide emissions and its effects on marine life",
         "the reasons why the oceans absorb carbon dioxide",
         "the history of oyster farming on the Pacific coast",
-        "the debate over whether the ocean is acidic or alkaline"
+        "the long scientific debate over whether the water of the ocean is acidic or alkaline"
       ],
       "answer": 0,
       "explanation": "הכותרת והפסקה הראשונה מבחינות בין ההתחממות לבין הבעיה \"האחרת\" של CO2, ופסקאות 2-4 מתארות את החמצת האוקיינוס ואת השפעתה על יצורים בונֵי קונכיות. לכן (1) נכונה. אפשרות (4) מפתה כי בפסקה 2 נאמר ש-\"the ocean remains alkaline\", אך זו הבהרה של מונח ולא ויכוח שבו עוסק הקטע.",
@@ -644,7 +644,7 @@
       "options": [
         "had left the park to avoid human hunters",
         "spent much of their time feeding near rivers and streams",
-        "were themselves in danger of disappearing from the park",
+        "were themselves in serious danger of disappearing from the park",
         "fed mainly on the grasses of open areas"
       ],
       "answer": 1,
@@ -665,7 +665,7 @@
       "qtype": "vocabulary",
       "prompt": "In paragraph 2, the word \"cascade\" in the phrase \"trophic cascade\" refers to -",
       "options": [
-        "the change in the course of the rivers",
+        "the change in the course of the rivers that flow through the park",
         "the sudden increase in elk numbers",
         "the return of beavers to the park",
         "a series of effects passing from one level of a food web to the next"
@@ -713,7 +713,7 @@
       "options": [
         "conditions created by the absence of beavers remain in place",
         "elk continue to browse there in large numbers",
-        "wolves have not been able to reach those areas",
+        "the wolves have not yet been able to reach those parts of the park",
         "beavers have eaten most of the young trees"
       ],
       "answer": 0,
@@ -737,7 +737,7 @@
         "Wolves have had no real effect on Yellowstone's ecosystem.",
         "Elk are the main cause of environmental damage in Yellowstone.",
         "The return of wolves to Yellowstone has had a more complex and limited impact than a popular story suggests.",
-        "Beavers, rather than wolves, are the key species in Yellowstone."
+        "Beavers, rather than wolves, are the key species on which the whole Yellowstone ecosystem depends today."
       ],
       "answer": 2,
       "explanation": "הקטע מציג את הסיפור הפופולרי (פסקה 2), מסייג אותו (פסקה 3) ומסיק שמערכות אקולוגיות אינן חוזרות למצבן הקודם \"simply because a missing species is restored\" (פסקה 4). לכן (3) נכונה. אפשרות (1) מפתה בגלל הביקורת על הסיפור, אך היא סותרת את \"None of this means that wolves have had no effect\" בפסקה 4.",
@@ -783,7 +783,7 @@
         "morally offensive",
         "carefully argued",
         "contrary to what one would expect",
-        "politically dangerous"
+        "politically dangerous for those who held it"
       ],
       "answer": 2,
       "explanation": "בפסקה 1 הטענה שיעילות תגדיל את צריכת הפחם \"struck many contemporaries as perverse\" – כלומר נראתה הפוכה להיגיון ולציפייה. לכן (3) נכונה. אפשרות (1) מפתה כי זו משמעות נפוצה אחרת של perverse, אך בהקשר מדובר בטענה כלכלית שנראתה מנוגדת לאינטואיציה, ולא בפגיעה מוסרית.",
@@ -803,7 +803,7 @@
       "qtype": "inference",
       "prompt": "It can be inferred from paragraph 2 that if the combined rebound from an efficiency improvement equals 60 percent of the expected savings, then -",
       "options": [
-        "Jevons's paradox holds in its strict form",
+        "Jevons's paradox holds in its strict form in every single case",
         "total energy use will still fall, though by less than expected",
         "total energy use will rise",
         "no indirect effects have occurred"
@@ -827,7 +827,7 @@
       "prompt": "In paragraph 4, the author's attitude toward the view that efficiency policies are pointless can best be described as -",
       "options": [
         "full agreement, based on Jevons's historical evidence",
-        "uncertainty, since the size of the rebound is unresolved",
+        "uncertainty, since the question of the size of the rebound is still unresolved",
         "indifference, since the issue is mainly theoretical",
         "rejection, combined with the view that efficiency alone may not be enough"
       ],
@@ -851,7 +851,7 @@
       "options": [
         "praise Jevons as the founder of modern environmental economics",
         "explain an apparent paradox about energy efficiency and its implications for policy",
-        "prove that efficiency improvements always increase energy consumption",
+        "prove that improvements in efficiency always increase the total amount of energy consumed",
         "describe the use of the steam engine in nineteenth-century Britain"
       ],
       "answer": 1,
@@ -918,7 +918,7 @@
       "qtype": "purpose",
       "prompt": "The study of trophy-fish photographs is mentioned in paragraph 3 in order to ____.",
       "options": [
-        "show that recreational fishing is the main cause of declining fish stocks",
+        "show that recreational fishing is the main cause of the decline in fish stocks around the world",
         "argue that photographs are more reliable than ships' logs",
         "illustrate how historical sources can reveal declines that living observers missed",
         "explain why anglers prefer to fish near Key West"

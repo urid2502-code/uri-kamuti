@@ -62,7 +62,7 @@
       "id": "rcq01", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pc1", "qtype": "main-idea",
       "prompt": "The main purpose of the passage is to -",
       "options": [
-        "explain why schedules and deadlines are the most effective cure for delay",
+        "explain why schedules and deadlines are the most effective cure for every kind of delay",
         "present a view of procrastination as a way of coping with unpleasant feelings",
         "compare the work habits of successful and unsuccessful students",
         "argue that people who procrastinate are usually lazy"
@@ -107,7 +107,7 @@
         "more embarrassing than failing after hard work",
         "a sign that they do not care about the task",
         "less damaging to their self-image than failing after a full effort",
-        "the main reason they usually start working early"
+        "the main reason why they usually start working on their tasks early"
       ],
       "answer": 2,
       "explanation": "בפסקה 3 נאמר: \"if the work is done at the last minute and turns out badly, they can blame the lack of time rather than their own ability\". מכאן אפשר להסיק שכישלון בגלל חוסר זמן פוגע פחות בדימוי העצמי מכישלון לאחר מאמץ מלא, ולכן (3) נכונה. אפשרות (2) מפתה, אך היא סותרת את הפסקה, שבה נאמר במפורש כי רבים מהם \"care deeply about doing well\".",
@@ -149,7 +149,7 @@
         "were treated mainly by midwives",
         "preferred it to the second clinic",
         "were more likely to die of childbed fever than those in the second clinic",
-        "received better care than those in the second clinic"
+        "received far better medical care than the women who were in the second clinic"
       ],
       "answer": 2,
       "explanation": "בפסקה 1 נאמר: \"women in the doctors' clinic died of a disease called childbed fever far more often than women in the midwives' clinic\", והמרפאה הראשונה היא מרפאת הרופאים. לכן (3) נכונה. אפשרות (2) סותרת את הפסקה: נשים \"begged not to be admitted to the first clinic\", כלומר העדיפו דווקא את המרפאה השנייה.",
@@ -160,7 +160,7 @@
       "id": "rcq08", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pc2", "qtype": "purpose",
       "prompt": "The death of Semmelweis's colleague is mentioned in paragraph 2 in order to -",
       "options": [
-        "show how dangerous autopsies were for medical students",
+        "show how dangerous the autopsies were for the medical students who performed them",
         "explain why the midwives refused to perform autopsies",
         "prove that childbed fever was caused by germs",
         "describe the event that led Semmelweis to his explanation"
@@ -204,7 +204,7 @@
       "options": [
         "the history of classical economic theory",
         "the ethical problems of organ donation policies",
-        "methods that companies use to attract new customers",
+        "the various methods that companies use in order to attract new customers",
         "why pre-selected options influence choices and what this implies"
       ],
       "answer": 3,
@@ -216,7 +216,7 @@
       "id": "rcq12", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pc3", "qtype": "detail",
       "prompt": "According to paragraph 1, classical economic theory would predict that -",
       "options": [
-        "most people would keep whatever option was pre-selected",
+        "most people would simply keep whatever option had been pre-selected for them",
         "the choice of default would have little effect on people's final decisions",
         "defaults would lead people to make irrational choices",
         "employers would avoid enrolling workers automatically"
@@ -233,7 +233,7 @@
         "show that defaults affect only financial decisions",
         "criticize countries that require citizens to opt in",
         "show that the effect of defaults is not limited to retirement savings",
-        "explain why people are reluctant to become organ donors"
+        "explain why so many people are reluctant to register as organ donors"
       ],
       "answer": 2,
       "explanation": "בפסקה 2 מוצגים תחילה מחקרים על חיסכון לפנסיה, ואחר כך נאמר: \"Similar patterns have been reported for organ donation\". הדוגמה נועדה להראות שההשפעה אינה מוגבלת לתחום אחד, ולכן (3) נכונה. אפשרות (1) סותרת את מטרת הדוגמה, שהרי תרומת איברים אינה החלטה כספית. אפשרות (2) אינה נכונה, כי הכותב אינו מבקר אף מדינה.",
@@ -259,7 +259,7 @@
       "prompt": "The author's attitude toward defaults, as expressed in paragraph 4, can best be described as -",
       "options": [
         "enthusiastic support for their use by companies",
-        "complete rejection of their use in public policy",
+        "a complete rejection of their use in every area of public policy",
         "indifference to the way in which they are chosen",
         "recognition of their value combined with concern about their misuse"
       ],
@@ -273,7 +273,7 @@
       "prompt": "The main purpose of the passage is to -",
       "options": [
         "prove that Whorf's research on the Hopi language was accurate",
-        "argue that people cannot think about ideas they have no words for",
+        "argue that people are unable to think about ideas for which they have no words",
         "describe how the idea that language affects thought has been refined",
         "compare the colour vocabulary of Russian and English"
       ],
@@ -288,7 +288,7 @@
       "options": [
         "people can understand a concept before they have a word for it",
         "the Hopi language has more words than English",
-        "Whorf never studied any language other than English",
+        "Whorf never studied any language other than English during his career",
         "new words are rarely added to languages"
       ],
       "answer": 0,
@@ -315,7 +315,7 @@
       "prompt": "According to paragraphs 3 and 4, all of the following are true EXCEPT -",
       "options": [
         "Russian has separate basic words for light and dark blue",
-        "a verbal task can cancel the advantage of Russian speakers",
+        "a verbal task can cancel out the advantage that the Russian speakers had",
         "some languages describe locations by compass directions",
         "speakers who use compass directions lose their sense of direction indoors"
       ],
@@ -331,7 +331,7 @@
         "forces speakers to think in only one way",
         "has no real effect on how people think",
         "makes some ways of thinking more natural without ruling out others",
-        "changes rapidly as speakers explore new ideas"
+        "changes rapidly and constantly as its speakers go on to explore new ideas"
       ],
       "answer": 2,
       "explanation": "בפסקה 5 נאמר שהשפה \"does not prevent speakers from thinking in other ways, but it may make certain distinctions easier, faster or more habitual\". שבילים well-worn הם שבילים שנוח ללכת בהם, אך אפשר לסטות מהם, ולכן (3) נכונה. אפשרות (1) מפתה, אך היא מתאימה לדימוי שהכותב דוחה במפורש: \"less a prison\". אפשרות (2) קיצונית בכיוון ההפוך, כי השפה כן \"may make certain distinctions easier\".",
@@ -344,7 +344,7 @@
       "options": [
         "the reasons why smartphones became cheaper",
         "how the understanding of the digital divide has broadened over time",
-        "the advantages of public computer centres over private devices",
+        "the advantages that public computer centres have over private devices",
         "the use of the internet for political participation"
       ],
       "answer": 1,
@@ -358,7 +358,7 @@
       "options": [
         "the price of digital devices",
         "the speed of internet connections",
-        "the benefits people gain from being online",
+        "the many different benefits that people gain from being online",
         "how skilfully and for what purposes people use technology"
       ],
       "answer": 3,
@@ -384,7 +384,7 @@
       "id": "rcq24", "skill": "reading", "type": "reading", "difficulty": 5, "passageId": "pc5", "qtype": "inference",
       "prompt": "It can be inferred from paragraph 3 that expanding internet access -",
       "options": [
-        "always reduces the gap between rich and poor",
+        "always reduces the gap between the rich and the poor in every society",
         "has no effect on people's income or health",
         "might benefit advantaged groups more than disadvantaged ones",
         "is the main cause of social inequality"
@@ -412,7 +412,7 @@
       "id": "rcq26", "skill": "reading", "type": "reading", "difficulty": 5, "passageId": "pc6", "qtype": "main-idea",
       "prompt": "The passage is mainly concerned with -",
       "options": [
-        "demonstrating that close friends are of little value in times of crisis",
+        "demonstrating that close friends are of very little value to us in times of crisis",
         "describing Granovetter's methods for studying online networks",
         "presenting an influential theory about acquaintances and later refinements of it",
         "explaining how professionals in American suburbs find jobs"
@@ -428,7 +428,7 @@
       "options": [
         "close friends rarely discuss professional matters",
         "members of the same circle usually already know the same things",
-        "close friends are often unwilling to share opportunities",
+        "close friends are often unwilling to share the opportunities that they hear about",
         "such information is usually inaccurate"
       ],
       "answer": 1,
@@ -470,7 +470,7 @@
       "options": [
         "his precise data about how people find jobs",
         "a change in the way social scientists study relationships",
-        "his criticism of research in epidemiology and marketing",
+        "his criticism of the research carried out in epidemiology and marketing",
         "the finding that strong ties are of no importance"
       ],
       "answer": 1,
@@ -482,7 +482,7 @@
       "id": "rcq31", "skill": "reading", "type": "reading", "difficulty": 5, "passageId": "pc7", "qtype": "main-idea",
       "prompt": "The main purpose of the passage is to -",
       "options": [
-        "explain how Carol Dweck first developed the concept of a growth mindset",
+        "explain in detail how Carol Dweck first developed the concept of a growth mindset",
         "argue that mindset interventions should be removed from schools",
         "describe how teachers can design effective classroom materials",
         "assess the evidence for an educational idea and the debate it has generated"
@@ -513,7 +513,7 @@
         "show that mindset interventions have no effect at all",
         "prove that the original claims about mindset were fully justified",
         "illustrate the claim that average results may hide differences between groups",
-        "demonstrate that online programmes are cheaper than classroom ones"
+        "demonstrate that online programmes are cheaper to run than classroom programmes"
       ],
       "answer": 2,
       "explanation": "בפסקה 3 התומכים טוענים ש-\"averages may obscure meaningful heterogeneity\", ומיד מובא הניסוי הארצי שבו השיפור היה \"concentrated chiefly among lower-achieving students\", כלומר דוגמה לכך שהממוצע מסתיר הבדלים בין קבוצות. לכן (3) נכונה. אפשרות (2) קיצונית: הניסוי מצא שיפור קטן בלבד, והמבקרים טוענים שהוא אינו מצדיק את \"the sweeping claims\".",
@@ -524,7 +524,7 @@
       "id": "rcq34", "skill": "reading", "type": "reading", "difficulty": 5, "passageId": "pc7", "qtype": "inference",
       "prompt": "It can be inferred from paragraph 4 that a \"false growth mindset\" would most likely be shown by a teacher who -",
       "options": [
-        "gives students challenging tasks and teaches them new strategies",
+        "gives students challenging tasks and teaches them a range of new strategies",
         "praises students for trying hard without showing them how to improve",
         "penalizes students for making mistakes",
         "refuses to praise students' effort under any circumstances"
@@ -539,7 +539,7 @@
       "prompt": "The author's attitude toward mindset interventions can best be described as -",
       "options": [
         "dismissive, because they have been shown to have no effect",
-        "uncritically enthusiastic, because they are cheap and easy to scale",
+        "uncritically enthusiastic, because they are so cheap and easy to scale up",
         "indifferent, because the author presents only other people's views",
         "cautiously positive, because they may help if expectations are realistic"
       ],
@@ -555,7 +555,7 @@
         "how an explanation for the rise in allergies has been revised over time",
         "the genetic causes of allergic disorders",
         "the dangers of excessive handwashing",
-        "the differences between life on farms and life in cities"
+        "the main differences between life on farms and life in the large cities"
       ],
       "answer": 0,
       "explanation": "הקטע מתאר את ההסבר המקורי של Strachan (פסקה 1), את הבעייתיות שבשמו (פסקה 2), את ניסוחו מחדש כ-\"old friends\" hypothesis (פסקה 3) ואת ההשלכות (פסקה 4). לכן (1) נכונה. אפשרות (4) צרה מדי: ההשוואה בין ילדי חוות לילדי ערים היא רק ראיה אחת בסוף פסקה 3. אפשרות (3) סותרת את פסקה 4, שבה נאמר כי רחיצת ידיים \"remain essential\".",
@@ -569,7 +569,7 @@
         "Strachan proved that infections cause allergy",
         "allergic disorders are more common in larger families",
         "genetic change could not occur quickly enough to explain the increase",
-        "children in industrialized countries suffer from more infections"
+        "children in industrialized countries suffer from more infections than other children"
       ],
       "answer": 2,
       "explanation": "בפסקה 1 נאמר: \"genetic change within a few generations is far too slow to account for so rapid a shift\", ולכן חיפשו גורמים סביבתיים, וזו אפשרות (3). אפשרות (2) מפתה משום שהיא מתייחסת לתצפית של Strachan, אך היא סותרת אותה: ילדים ממשפחות גדולות היו דווקא \"less prone to hay fever\".",
@@ -595,7 +595,7 @@
       "prompt": "In paragraph 3, the word \"former\" refers to -",
       "options": [
         "urban children",
-        "studies of allergy",
+        "earlier studies of allergy in children and adults",
         "rates of allergy",
         "children raised on traditional farms"
       ],

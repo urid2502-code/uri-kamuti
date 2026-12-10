@@ -60,7 +60,7 @@
     "difficulty": 3,
     "prompt": "The new battery charges twice as fast as earlier models, although it still loses some capacity after several hundred cycles.",
     "options": [
-      "The new battery charges twice as fast as earlier models, although it still loses most of its capacity after several hundred cycles.",
+      "The new battery charges twice as fast as earlier models did, although it still loses the greater part of its capacity after it has gone through several hundred cycles.",
       "The new battery charges twice as fast as earlier models, although it still loses some capability after several hundred cycles.",
       "Despite recharging in half the time required by previous versions, the new battery continues to lose a portion of its capacity after a few hundred cycles.",
       "The new battery charges twice as fast as earlier models and no longer loses any capacity after several hundred cycles."
@@ -170,7 +170,7 @@
     "options": [
       "The novelist wrote her first book while working night shifts at a hospital, and many of its scenes reflect that expertise.",
       "Numerous scenes in the author's debut novel draw on the period when she was employed on hospital night shifts, during which the book was written.",
-      "The novelist wrote her first book after she had stopped working night shifts at a hospital, and many of its scenes reflect that experience.",
+      "The novelist wrote her first book after she had stopped working night shifts at a hospital, and many of its scenes reflect that experience of hers.",
       "The novelist wrote her first book while working night shifts at a hospital, and every one of its scenes reflects that experience."
     ],
     "answer": 1,
@@ -357,7 +357,7 @@
     "difficulty": 3,
     "prompt": "Wide pavements and frequent benches make the new boulevard popular with older residents, who previously avoided walking in the area.",
     "options": [
-      "Wide pavements and frequent benches make the new boulevard popular with younger residents, who previously avoided walking in the area.",
+      "Wide pavements and frequent benches make the new boulevard popular with younger residents, who in the past used to avoid walking in the area.",
       "Wide pavements and frequent benches make the new boulevard popular with older residents, who previously enjoyed walking in the area.",
       "Elderly locals, who used to stay away from walking there, now favour the new avenue thanks to its broad sidewalks and many places to sit.",
       "The new boulevard is popular with older residents, who previously avoided walking in the area."
@@ -546,7 +546,7 @@
     "difficulty": 3,
     "prompt": "Tourism now accounts for nearly a third of the island's income, up from less than a tenth twenty years ago.",
     "options": [
-      "Tourism accounted for nearly a third of the island's income twenty years ago, down from less than a tenth today.",
+      "Twenty years ago, tourism accounted for nearly a third of the island's income, down from less than a tenth of the island's income today.",
       "Tourists now spend nearly a third of their income on the island, up from less than a tenth twenty years ago.",
       "Two decades ago under ten percent of the island's earnings came from tourism, whereas today the sector provides almost one third of them.",
       "Tourism now accounts for more than a third of the island's income, up from less than a tenth twenty years ago."
@@ -574,7 +574,7 @@
     "prompt": "The app automatically saves users' work every few minutes, so little is lost even if the device suddenly shuts down.",
     "options": [
       "Because users' work is stored by the application at short intervals without their intervention, an unexpected shutdown causes only minor loss.",
-      "The app saves users' work every few minutes if they turn on this option, so little is lost even if the device suddenly shuts down.",
+      "The app saves users' work every few minutes as long as they turn on this option, so that little is lost even if the device suddenly shuts down.",
       "The app automatically saves users' work every few minutes, so nothing at all is lost even if the device suddenly shuts down.",
       "The device rarely shuts down suddenly because the app automatically saves users' work every few minutes."
     ],
@@ -602,7 +602,7 @@
     "options": [
       "Animated films for children have always included jokes aimed at adults, so that parents enjoy the experience as much as their kids do.",
       "More and more children's cartoons contain humour intended for grown-ups, the purpose being to let parents have as good a time as their children.",
-      "Animated films for children increasingly include jokes aimed at adults, so that parents enjoy the experience even more than their kids do.",
+      "Animated films for children increasingly include jokes aimed at adults, so that parents enjoy the experience even more than their own kids do.",
       "Animated films for adults increasingly include jokes aimed at children, so that kids enjoy the experience as much as their parents do."
     ],
     "answer": 1,
@@ -657,7 +657,7 @@
       "Rising fuel costs made long trips unprofitable last winter because the bakery stopped delivering to distant villages.",
       "Since the higher price of fuel meant that lengthy journeys no longer paid off, deliveries from the bakery to remote villages ended last winter.",
       "The bakery stopped delivering to distant villages last winter, as rising fuel costs made the long trips unpredictable.",
-      "The bakery continued delivering to distant villages last winter, even though rising fuel costs made the long trips unprofitable."
+      "The bakery went on delivering bread to distant villages last winter, even though the rising cost of fuel made the long trips unprofitable for it."
     ],
     "answer": 1,
     "explanation": "המשפט אומר שהמאפייה הפסיקה לשלוח לכפרים מרוחקים בחורף שעבר, משום שעליית מחירי הדלק הפכה את הנסיעות הארוכות ללא רווחיות. רכיבי המפתח: as במשמעות 'משום ש'; פעולה – הפסקת המשלוחים; זמן – החורף שעבר; סיבה – מחירי דלק. תשובה (2) נכונה – היא מקדימה את הסיבה עם Since, מבטאת unprofitable ב-no longer paid off ועוברת לנושא deliveries … ended. שאר התשובות שגויות: (1) הופכת סיבה ותוצאה – הפסקת המשלוחים גרמה לנסיעות להיות לא רווחיות; (3) unpredictable (בלתי צפוי) דומה בצליל ל-unprofitable (לא רווחי) אך שונה במשמעותו; (4) טוענת שהמאפייה המשיכה במשלוחים – היפוך של stopped.",
@@ -735,7 +735,7 @@
     "difficulty": 4,
     "prompt": "Although self-driving cars have performed well in controlled trials, engineers admit that they still struggle in heavy snow, which can hide lane markings and confuse their sensors.",
     "options": [
-      "Although self-driving cars have performed well in controlled trials, engineers admit that they once struggled in heavy snow, which could hide lane markings and confuse their sensors.",
+      "Although self-driving cars have performed well in controlled trials, engineers admit that in the past they used to struggle in heavy snow, which could hide the lane markings and confuse their sensors.",
       "Despite their success in carefully managed tests, autonomous vehicles continue to have difficulty in deep snow, engineers concede, since it may cover road lines and mislead the vehicles' detection systems.",
       "Although self-driving cars have performed well in controlled trials, engineers admit that they still struggle in heavy snow.",
       "Although self-driving cars have performed well in controlled trials, engineers deny that they still struggle in heavy snow, which can hide lane markings and confuse their sensors."
@@ -762,7 +762,7 @@
     "difficulty": 4,
     "prompt": "City planners argue that mixing homes, offices and shops within the same district reduces the need for long commutes, thereby cutting traffic and making streets livelier at all hours.",
     "options": [
-      "City planners have proved that mixing homes, offices and shops within the same district reduces the need for long commutes, thereby cutting traffic and making streets livelier at all hours.",
+      "City planners have proved beyond doubt that mixing homes, offices and shops within the same district reduces the need for long commutes, thereby cutting down on traffic and making the streets livelier at all hours of the day.",
       "City planners argue that mixing homes, offices and shops within the same district reduces the need for long commutes, thereby cutting traffic and making streets lovelier at all hours.",
       "City planners argue that because traffic has been cut and streets have become livelier, homes, offices and shops can now be mixed within the same district.",
       "According to urban planners, combining residential, commercial and retail uses in a single neighbourhood means people need not travel far to work, which in turn lowers congestion and keeps the streets active day and night."
@@ -791,7 +791,7 @@
     "options": [
       "It was found by restorers that another painter, working after the original artist, had painted figures over sections of the landscape so that the work would appeal to the fashions of his own day.",
       "Restorers discovered that the original artist had covered parts of a later painter's landscape with a group of figures in order to suit contemporary tastes.",
-      "Restorers discovered that the painting had been altered by a later artist, who covered parts of the original landscape with a group of figures in order to suit the tastes of today's visitors.",
+      "Restorers discovered that the painting had been altered by a later artist, who covered parts of the original landscape with a group of figures in order to suit the tastes of the visitors who come to see it today.",
       "Restorers discovered that the painting had been altered by a later artist, who covered the entire original landscape with a group of figures in order to suit contemporary tastes."
     ],
     "answer": 0,
@@ -818,7 +818,7 @@
     "options": [
       "The composer's later symphonies, which were largely neglected during his lifetime, gained recognition several decades after his death.",
       "The composer's later symphonies gained recognition while he was still alive, after a famous conductor began performing them regularly.",
-      "The composer's later symphonies, which were completely neglected during his lifetime, gained recognition only after a famous conductor began performing them regularly several decades after his death.",
+      "The composer's later symphonies, which were completely neglected during his own lifetime, gained recognition only after a famous conductor began performing them regularly several decades after his death.",
       "It was not until decades after the composer died, when a well-known conductor started to programme them frequently, that his late symphonies, mostly ignored while he was alive, became widely appreciated."
     ],
     "answer": 3,
@@ -845,7 +845,7 @@
     "options": [
       "The narrator's reliability has been a subject of dispute among critics for many years, because a number of her descriptions are inconsistent with information later supplied by other figures in the book.",
       "Critics have long agreed that the narrator of the novel cannot be trusted, since several of her accounts contradict details that other characters provide later in the story.",
-      "Critics have long debated whether the narrator of the novel can be trusted, since several of her accounts, which the author added in a later edition, contradict details that other characters provide.",
+      "Critics have long debated whether the narrator of the novel can be trusted, since several of her accounts, which the author added only in a later edition, contradict details that are provided by other characters.",
       "Critics have long debated whether other characters in the novel can be trusted, since several of their accounts contradict details that the narrator provides later in the story."
     ],
     "answer": 0,
@@ -981,7 +981,7 @@
       "Following a merger with its main rival, the airline cut several unprofitable routes, a move that lowered operating costs but left all smaller cities without direct flights.",
       "Before merging with its main rival, the airline cut several unprofitable routes, a move that lowered operating costs but left some smaller cities without direct flights.",
       "After joining forces with its chief competitor, the airline dropped a number of loss-making routes; this reduced its running expenses, although certain minor cities lost their direct air links as a result.",
-      "Following a merger with the airline, its main rival cut several unprofitable routes, a move that lowered operating costs but left some smaller cities without direct flights."
+      "Following a merger with the airline, it was its main rival that cut several unprofitable routes, a move that lowered its operating costs but left a number of smaller cities without any direct flights."
     ],
     "answer": 2,
     "explanation": "המשפט אומר שאחרי מיזוג עם המתחרה העיקרית שלה, חברת התעופה ביטלה כמה קווים לא רווחיים – צעד שהוזיל את עלויות התפעול אך השאיר כמה ערים קטנות בלי טיסות ישירות. רכיבי המפתח: זמן – אחרי המיזוג; מי ביטלה – חברת התעופה; תוצאה חיובית – הוזלה; תוצאה שלילית – some (חלק מהערים). תשובה (3) נכונה – היא מחליפה Following ב-After, merger ב-joining forces, unprofitable ב-loss-making ו-some ב-certain, ושומרת על שתי התוצאות. שאר התשובות שגויות: (1) מרחיבה את הפגיעה לכל הערים הקטנות במקום לחלקן; (2) מקדימה את ביטול הקווים למועד שלפני המיזוג; (4) מחליפה את התפקידים – המתחרה היא שביטלה את הקווים.",
@@ -1059,7 +1059,7 @@
     "difficulty": 4,
     "prompt": "Many of the artist's sculptures were made from discarded materials found on city streets, reflecting his belief that beauty can be discovered in objects that society considers worthless.",
     "options": [
-      "Many of the artist's sculptures were made from discarded materials found on city streets, reflecting his belief that beauty can be discovered in objects that society considers precious.",
+      "Many of the artist's sculptures were made from discarded materials found on city streets, reflecting his belief that beauty can be discovered in the very objects that society considers to be precious.",
       "The artist came to believe that beauty can be discovered in worthless objects because many of his sculptures had been made from discarded materials found on city streets.",
       "The artist built numerous sculptures out of things thrown away in urban streets, which expresses his conviction that items regarded by society as having no value may still contain beauty.",
       "All of the artist's sculptures were made from discarded materials found on city streets, reflecting his belief that beauty can be discovered in objects that society considers worthless."
@@ -1086,7 +1086,7 @@
     "difficulty": 4,
     "prompt": "Few jazz musicians of the era received formal training, yet many developed remarkable technical skill by listening closely to recordings and imitating the performers they admired.",
     "options": [
-      "Few jazz musicians of the era received formal training, yet many developed remarkable technical skill by listening closely to recordings and being imitated by the performers who admired them.",
+      "Few jazz musicians of the era received any formal training, yet many of them developed remarkable technical skill by listening closely to recordings and by being imitated by the performers who admired them.",
       "Although most jazz players of that period never studied music in an academic setting, a large number of them acquired impressive technique through careful listening to records and copying the artists they looked up to.",
       "Few jazz musicians of the era received formal training, yet many developed remarkable technical skill.",
       "Most jazz musicians of the era received formal training, yet many developed remarkable technical skill by listening closely to recordings and imitating the performers they admired."
@@ -1115,7 +1115,7 @@
     "options": [
       "The poet revised the collection extensively after its second edition, removing several early poems she later described as immature and adding new work written during her travels abroad.",
       "The poet revised the collection extensively before its second edition, adding new work written during her travels abroad.",
-      "The poet revised the collection extensively before its second edition, removing several early poems she later described as immortal and adding new work written during her travels abroad.",
+      "The poet revised the collection extensively before its second edition appeared, removing several early poems that she later described as immortal and adding new work that she had written during her travels abroad.",
       "Ahead of the book's second edition, the poet made substantial changes to it: she cut a number of early pieces that she subsequently called immature and included fresh poems composed while travelling overseas."
     ],
     "answer": 3,
@@ -1142,7 +1142,7 @@
     "options": [
       "More and more documentaries are built on phone videos shot by members of the public; such material may record events in real time, yet its authenticity is frequently hard to confirm.",
       "Documentary makers increasingly rely on footage filmed by ordinary people on their phones, which can capture events as they happen and is usually easy to verify.",
-      "Documentary makers increasingly rely on footage filmed by ordinary people on their phones, which can capture events as they happen but is always difficult to verify.",
+      "Documentary makers increasingly rely on footage that ordinary people have filmed on their phones, which can capture events as they happen but is always, in every case, difficult to verify.",
       "Ordinary people increasingly rely on footage filmed by documentary makers on their phones, which can capture events as they happen but is often difficult to verify."
     ],
     "answer": 0,
@@ -1222,7 +1222,7 @@
     "prompt": "A weaker currency tends to make a country's exports more attractive abroad, but it also raises the cost of imported goods, which can push up prices for domestic consumers.",
     "options": [
       "When a nation's money loses value, foreign buyers generally find its products more appealing; at the same time, goods brought in from abroad become dearer, possibly leading to higher prices for people at home.",
-      "A weaker currency always makes a country's exports more attractive abroad, but it also raises the cost of imported goods, which can push up prices for domestic consumers.",
+      "A weaker currency always makes a country's exports more attractive abroad, without exception, but it also raises the cost of imported goods, which can in turn push up the prices paid by consumers at home.",
       "A weaker currency tends to make a country's imports more attractive, but it also raises the cost of the goods it exports, which can push up prices for domestic consumers.",
       "A weaker currency tends to make a country's exports more attractive abroad, which can push up prices for domestic consumers."
     ],
@@ -1275,7 +1275,7 @@
     "difficulty": 4,
     "prompt": "Engineers designed the dam's spillway to handle floods far larger than any recorded in the past century, anticipating that climate change could make extreme rainfall more frequent.",
     "options": [
-      "Engineers anticipated that climate change could make extreme rainfall more frequent because they had designed the dam's spillway to handle floods far larger than any recorded in the past century.",
+      "Engineers anticipated that climate change could make extreme rainfall more frequent because they had designed the dam's spillway to cope with floods far larger than any recorded in the past century.",
       "Engineers designed the dam's spillway to handle floods slightly larger than any recorded in the past century, anticipating that climate change could make extreme rainfall more frequent.",
       "Expecting that a changing climate might bring heavy downpours more often, the engineers built the dam's overflow channel to cope with floods well beyond the largest seen in the last hundred years.",
       "Engineers designed the dam's spillway to handle floods far larger than any recorded in the past century, knowing for certain that climate change will make extreme rainfall more frequent."
@@ -1329,7 +1329,7 @@
     "difficulty": 4,
     "prompt": "The exhibition brings together works by women painters who, despite achieving success in their own time, were later omitted from most standard histories of art.",
     "options": [
-      "The exhibition brings together works by women painters who, despite being omitted from most standard histories of art in their own time, later achieved success.",
+      "The exhibition brings together works by women painters who, despite having been left out of most of the standard histories of art in their own time, later went on to achieve success.",
       "On display together are paintings by female artists who were successful during their lifetimes but subsequently left out of the majority of conventional art-history books.",
       "The exhibition brings together works by women painters who, despite achieving success in their own time, were later omitted from all histories of art.",
       "The exhibition brings together works by women painters who, despite achieving success in their own time, were later admitted to most standard histories of art."
@@ -1464,7 +1464,7 @@
     "difficulty": 4,
     "prompt": "Coffee grown at higher altitudes ripens more slowly, which allows the beans to develop more complex flavours, though yields per hectare are usually lower than in warmer lowland areas.",
     "options": [
-      "Coffee grown at higher altitudes develops more complex flavours, which causes the beans to ripen more slowly, though yields per hectare are usually lower than in warmer lowland areas.",
+      "Coffee grown at higher altitudes develops more complex flavours, and this is what causes the beans to ripen more slowly, though yields per hectare are usually lower than in warmer lowland areas.",
       "Coffee grown at higher altitudes ripens more slowly, which allows the beans to develop more complex flavours, though yields per hectare are always lower than in warmer lowland areas.",
       "Because high-altitude coffee matures at a slower pace, its beans acquire richer, more layered flavours; however, such plantations generally produce less per hectare than hotter, low-lying ones.",
       "Coffee grown in warmer lowland areas ripens more slowly, which allows the beans to develop more complex flavours, though yields per hectare are usually lower than at higher altitudes."
@@ -1519,7 +1519,7 @@
     "prompt": "The union agreed to accept a temporary pay freeze on condition that management guaranteed no permanent staff would be laid off during the restructuring of the company.",
     "options": [
       "The union agreed to except a temporary pay freeze on condition that management guaranteed no permanent staff would be laid off during the restructuring of the company.",
-      "The union agreed to accept a temporary pay freeze, although management refused to guarantee that no permanent staff would be laid off during the restructuring of the company.",
+      "The union agreed to accept a temporary pay freeze, although management refused to give any guarantee that no permanent staff would be laid off during the restructuring of the company.",
       "In exchange for an assurance from management that no permanent employees would lose their jobs while the company was being reorganised, the union consented to a short-term halt on wage rises.",
       "Management agreed to accept a temporary pay freeze on condition that the union guaranteed no permanent staff would be laid off during the restructuring of the company."
     ],
@@ -1575,7 +1575,7 @@
       "Because the city has added thousands of homes by building densely on former industrial land, strict height limits now prevent new towers from blocking views of the cathedral.",
       "Although tall buildings are tightly restricted so that the cathedral remains visible, compact development on old factory sites has enabled the city to create thousands of new dwellings.",
       "The city has managed to add thousands of homes by building densely on former industrial land.",
-      "Despite strict height limits that prevent new towers from blocking views of the cathedral, the city plans to add thousands of homes by building densely on former industrial land."
+      "Despite the strict height limits that prevent new towers from blocking the views of the cathedral, the city plans to add thousands of homes by building densely on former industrial land."
     ],
     "answer": 1,
     "explanation": "המשפט אומר שלמרות מגבלות גובה מחמירות שמונעות ממגדלים חדשים לחסום את הנוף אל הקתדרלה, העירייה הצליחה להוסיף אלפי דירות באמצעות בנייה צפופה על קרקע תעשייתית לשעבר. רכיבי המפתח: ניגוד – despite; מטרת המגבלות – שמירה על הנוף; הישג – אלפי דירות (כבר הושג); אמצעי – בנייה צפופה. תשובה (2) נכונה – היא מחליפה Despite ב-Although, strict height limits ב-tall buildings are tightly restricted ו-building densely ב-compact development, ושומרת על הניגוד ועל האמצעי. שאר התשובות שגויות: (1) הופכת סיבה ותוצאה – הבנייה הצפופה הובילה למגבלות הגובה; (3) משמיטה את מגבלות הגובה ואת הניגוד שהן יוצרות; (4) הופכת הישג שכבר הושג (has managed) לתוכנית לעתיד.",
@@ -1599,7 +1599,7 @@
     "difficulty": 4,
     "prompt": "The photographer spent months gaining the trust of the fishing community before taking any pictures, believing that subjects who feel comfortable reveal far more of their everyday lives.",
     "options": [
-      "The photographer spent months gaining the trust of the fishing community before taking any pictures, believing that topics he felt comfortable with would reveal far more of their everyday lives.",
+      "The photographer spent months gaining the trust of the fishing community before taking any pictures, in the belief that topics he felt comfortable with would reveal far more of their everyday lives.",
       "Convinced that people at ease in front of the camera show much more of their daily existence, the photographer devoted months to winning the fishing community's confidence before photographing anything.",
       "The photographer spent a few days gaining the trust of the fishing community before taking any pictures, believing that subjects who feel comfortable reveal far more of their everyday lives.",
       "The photographer took pictures of the fishing community for months while gaining their trust, believing that subjects who feel comfortable reveal far more of their everyday lives."
@@ -1896,7 +1896,7 @@
     "difficulty": 5,
     "prompt": "No sooner had the band released its experimental third album than many long-time fans, accustomed to the group's earlier folk sound, began accusing it of abandoning the very qualities that had made it popular.",
     "options": [
-      "Many long-time fans, accustomed to the group's earlier folk sound, had been accusing the band of abandoning the very qualities that had made it popular long before it released its experimental third album.",
+      "Many long-time fans, who were used to the group's earlier folk sound, had already been accusing the band of abandoning the very qualities that had made it popular long before it released its experimental third album.",
       "Immediately after the band put out its innovative third record, numerous longstanding admirers who were used to its former folk style started to charge it with discarding precisely the features responsible for its success.",
       "No sooner had the band released its experimental third album than it began accusing many long-time fans, accustomed to its earlier folk sound, of abandoning the very qualities that had made it popular.",
       "No sooner had the band released its experimental third album than many long-time fans began to criticise it."
@@ -2169,7 +2169,7 @@
       "Recently found correspondence indicates that, contrary to his frequent depiction as a lone genius, the composer depended greatly on guidance from his sister, a talented pianist in her own right, as he reworked many of his best-known pieces.",
       "While the composer is often portrayed as a solitary genius, letters discovered recently suggest that he relied heavily on the advice of his sister, herself a gifted pianist, when reviving many of his most celebrated works.",
       "While the composer is often portrayed as a solitary genius, letters discovered recently suggest that his sister, herself a gifted pianist, relied heavily on his advice when revising many of her most celebrated works.",
-      "While the composer is often portrayed as a solitary genius, letters discovered recently prove beyond doubt that he relied heavily on the advice of his sister, herself a gifted pianist, when revising many of his most celebrated works."
+      "While the composer is often portrayed as a solitary genius, letters that were discovered recently prove beyond any doubt that he relied heavily on the advice of his sister, herself a gifted pianist, when revising many of his most celebrated works."
     ],
     "answer": 0,
     "explanation": "המשפט אומר שאף שהמלחין מוצג לעיתים קרובות כגאון בודד, מכתבים שהתגלו לאחרונה מרמזים שהוא הסתמך במידה רבה על עצותיה של אחותו, שהייתה בעצמה פסנתרנית מוכשרת, כשתיקן רבות מיצירותיו המפורסמות. רכיבי המפתח: ניגוד – while; suggest – מרמזים, לא מוכיחים; מי נעזר במי – המלחין באחותו; heavily – במידה רבה; revising – עריכה מחדש. תשובה (1) נכונה – היא מקדימה את המכתבים כנושא, מבטאת While … portrayed ב-contrary to his frequent depiction, ומחליפה relied heavily ב-depended greatly ו-revising ב-reworked. שאר התשובות שגויות: (2) reviving (החייאה) דומה ל-revising (עריכה מחדש) אך שונה במשמעותו; (3) הופכת את התפקידים – האחות נעזרה בעצותיו; (4) הופכת רמז (suggest) להוכחה חד-משמעית.",
@@ -2196,7 +2196,7 @@
       "Debut collections of short stories are frequently received with such unanimous enthusiasm, so the critics' praise is hardly striking, even though the author, a former engineer, began writing fiction only in her fifties.",
       "Seldom has a debut collection of short stories been received with such unanimous enthusiasm, and it was the critics' praise that persuaded the author, a former engineer, to begin writing fiction in her fifties.",
       "It is rare for a first book of short stories to be welcomed so enthusiastically by every critic, and their acclaim is especially remarkable considering that the writer, who used to work as an engineer, took up fiction only after turning fifty.",
-      "Seldom has a debut collection of short stories been received with such unanimous enthusiasm, and the critics' praise is all the more striking given that the author began writing fiction in her twenties, long before becoming an engineer."
+      "Seldom has a debut collection of short stories been received with such unanimous enthusiasm, and the critics' praise is all the more striking given that the author began writing fiction in her twenties, long before she ever became an engineer."
     ],
     "answer": 2,
     "explanation": "המשפט אומר שרק לעיתים נדירות קובץ סיפורים ראשון התקבל בהתלהבות פה אחד כזו, ושבחי המבקרים בולטים עוד יותר לנוכח העובדה שהסופרת, מהנדסת לשעבר, החלה לכתוב סיפורת רק בשנות החמישים לחייה. רכיבי המפתח: היפוך Seldom has – נדיר; unanimous – פה אחד; all the more striking given that – בולט עוד יותר בגלל; only in her fifties – רק בגיל מאוחר. תשובה (3) נכונה – היא מבטאת את Seldom has ב-It is rare, unanimous ב-by every critic, all the more striking ב-especially remarkable ו-a former engineer ב-who used to work as an engineer. שאר התשובות שגויות: (1) הופכת את Seldom – התקבלות כזו שכיחה; (2) הופכת את הקשר – השבחים הם שגרמו לה להתחיל לכתוב; (4) מעבירה את תחילת הכתיבה לשנות העשרים לחייה.",
@@ -2249,7 +2249,7 @@
     "options": [
       "The stadium's designers, though building it mainly for the Olympics, intentionally ensured that it could be scaled down later, to prevent it from turning into a costly, mostly unused landmark after the Games were over.",
       "Although the stadium was built primarily for the Olympic Games, it was reduced in size afterwards because it had become an expensive and largely empty monument once the event had ended.",
-      "Although the stadium was built primarily for the Olympic Games, its designers deliberately made it easy to reduce in size before the Games began, so that it would not become an expensive and largely empty monument.",
+      "Although the stadium was built primarily for the Olympic Games, its designers deliberately made it easy to reduce in size before the Games had even begun, so that it would not become an expensive and largely empty monument.",
       "Although the stadium was built primarily for the Olympic Games, its designers deliberately made it easy to reduce in size afterwards."
     ],
     "answer": 0,
@@ -2331,7 +2331,7 @@
       "Even companies that publicly champion remote work have, in many cases, quietly begun requiring staff to spend at least three days a week in the office.",
       "Many firms that openly promote working from home have nevertheless started, without fanfare, to oblige employees to be in the office for a minimum of three days weekly, pointing to worries about teamwork and the development of less experienced staff.",
       "Even companies that publicly champion remote work have, in many cases, quietly begun requiring staff to spend at most three days a week in the office, citing concerns about collaboration and the training of junior employees.",
-      "Even companies that publicly champion remote work have, in many cases, quickly begun requiring staff to spend at least three days a week in the office, citing concerns about collaboration and the training of junior employees."
+      "Even companies that publicly champion remote work have, in many cases, quickly begun to require their staff to spend at least three days a week in the office, citing concerns about collaboration and about the training of their junior employees."
     ],
     "answer": 1,
     "explanation": "המשפט אומר שאפילו חברות שמצדדות בפומבי בעבודה מרחוק החלו במקרים רבים, בשקט, לחייב עובדים להגיע למשרד לפחות שלושה ימים בשבוע, בנימוק של חששות לגבי שיתוף הפעולה והכשרת עובדים זוטרים. רכיבי המפתח: Even – הפתעה; publicly מול quietly – ניגוד בין ההצהרה למעשה; in many cases – לא כולן; at least – לפחות; הנימוקים. תשובה (2) נכונה – היא מחליפה champion ב-promote, quietly ב-without fanfare, at least ב-a minimum of ו-junior employees ב-less experienced staff, ומבטאת את Even ב-nevertheless. שאר התשובות שגויות: (1) משמיטה את הנימוקים לדרישה; (3) מחליפה at least (לפחות) ב-at most (לכל היותר); (4) quickly (במהירות) דומה ל-quietly (בשקט) אך שונה במשמעותו ומבטל את הניגוד ל-publicly.",
@@ -2383,7 +2383,7 @@
     "prompt": "Much as residents value the historic character of the old town, many of them are equally frustrated by conservation rules that make even minor alterations, such as installing modern windows, subject to lengthy approval procedures.",
     "options": [
       "Because residents care little about the historic character of the old town, many of them are frustrated by conservation rules that make even minor alterations, such as installing modern windows, subject to lengthy approval procedures.",
-      "Much as residents value the historic character of the old town, many of them are equally frustrated by conservation rules that make even minor alterations, such as installing modern windows, subject to lengthy and costly approval procedures.",
+      "Much as residents value the historic character of the old town, many of them are just as frustrated by conservation rules that make even minor alterations, such as installing modern windows, subject to lengthy and costly approval procedures.",
       "Although the people who live in the old town appreciate its historic feel, a large number of them are just as annoyed by preservation regulations under which even small changes, like fitting contemporary windows, require a long approval process.",
       "Much as residents value the historic character of the old town, many of them are equally frustrated by conservation rules that require even minors who wish to install modern windows to go through lengthy approval procedures."
     ],
@@ -2544,7 +2544,7 @@
     "difficulty": 5,
     "prompt": "Only when consumers began to question where their food came from did supermarkets, long resistant to the idea, start labelling products with detailed information about their origin and the conditions under which they were produced.",
     "options": [
-      "Only when consumers began to question where their food came from did supermarkets, long resistant to the idea, start labelling products with detailed information about their origin and the terms and conditions of sale.",
+      "Only when consumers began to ask where their food came from did supermarkets, long resistant to the idea, start labelling products with detailed information about their origin and about the terms and conditions of sale.",
       "Only when supermarkets began labelling products with detailed information about their origin and the conditions under which they were produced did consumers start to question where their food came from.",
       "Supermarkets, which had for a long time opposed the practice, began to provide labels giving full details of where goods came from and how they were made only once shoppers started asking about the source of their food.",
       "Only when consumers began to question where their food came from did supermarkets start labelling products with information about their origin."
@@ -2573,7 +2573,7 @@
     "options": [
       "Although the new tram line was promoted as an economic necessity for the city's eastern districts, critics noted that it was scarcely more economical to run than the bus routes it repaired, while costing far more to build.",
       "The new tram line was marketed as vital to the prosperity of the eastern part of the city, yet critics pointed out that its operating costs were barely lower than those of the buses it superseded, even though its construction was much more expensive.",
-      "Although the new tram line was promoted as an economic necessity for the city's eastern districts, critics noted that it was scarcely more economical to run than the bus routes that later replaced it, while costing far more to build.",
+      "Although the new tram line was promoted as an economic necessity for the city's eastern districts, critics noted that it was scarcely more economical to run than the bus routes that later came to replace it, while it cost far more to build in the first place.",
       "Although the new tram line was promoted as an economic necessity for the city's eastern districts, critics noted that it was far more economical to run than the bus routes it replaced, despite costing far more to build."
     ],
     "answer": 1,
@@ -2627,7 +2627,7 @@
     "options": [
       "Engineers were initially reluctant to adopt the new composite material, which was lighter than steel, and it was only after years of field trials that it became widely accepted in bridge construction.",
       "At first, engineers hesitated to start using the novel composite because, although it weighed less than steel, it had undergone less extensive testing; it gained broad acceptance in bridge building only after several years of on-site trials.",
-      "Engineers were initially reluctant to adapt the new composite material, which was lighter but less thoroughly tested than steel, and it was only after years of field trials that it became widely accepted in bridge construction.",
+      "Engineers were at first reluctant to adapt the new composite material, which was lighter than steel but had been tested less thoroughly, and it was only after years of field trials that it became widely accepted in the construction of bridges.",
       "Engineers were initially reluctant to adopt the new composite material, which was lighter but less thoroughly tested than steel, although it had become widely accepted in bridge construction even before field trials began."
     ],
     "answer": 1,

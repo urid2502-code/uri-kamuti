@@ -65,7 +65,7 @@
         "the many varieties of potatoes grown in the Andes",
         "how the potato went from being distrusted to being widely eaten in Europe",
         "why Frederick the Great was a popular ruler",
-        "the dangers of eating plants from the potato family"
+        "the dangers of eating any of the plants that belong to the potato family"
       ],
       "answer": 1,
       "explanation": "הקטע מתאר את דרכו של תפוח האדמה: בפסקה 2 \"Europeans were not impressed\", ובפסקאות 3-4 הוא הופך ל-\"part of everyday life\". לכן התשובה הנכונה היא (2). תשובה (4) מפתה, כי פסקה 2 מזכירה שהעלים \"unsafe to eat\", אבל זהו פרט אחד בלבד ולא הנושא של הקטע כולו.",
@@ -91,7 +91,7 @@
       "prompt": "The story about Parmentier's guarded field (paragraph 3) suggests that people -",
       "options": [
         "became more interested in something when it seemed valuable",
-        "were afraid of the soldiers and avoided the field",
+        "were afraid of the soldiers and therefore kept away from the field",
         "preferred buying potatoes to growing them",
         "had already learned that potatoes were healthy"
       ],
@@ -104,7 +104,7 @@
       "id": "re3004", "skill": "reading", "type": "reading", "difficulty": 2, "passageId": "pe1", "qtype": "vocabulary",
       "prompt": "The word 'humble' in paragraph 4 is closest in meaning to -",
       "options": [
-        "dangerous",
+        "very dangerous to eat",
         "foreign",
         "simple and ordinary",
         "expensive"
@@ -121,7 +121,7 @@
         "tasted better than most grains",
         "was cheap, reliable and could be kept for a long time",
         "was handed out to them by kings",
-        "could also be used to feed animals"
+        "could also be used as food for the animals kept on the farm"
       ],
       "answer": 1,
       "explanation": "בפסקה 4 נכתב שהוא \"can be stored for months\" ושעבור משפחות עניות הוא היה \"a cheap and reliable source of energy\". לכן התשובה הנכונה היא (2). תשובה (3) מפתה כי פסקה 3 מזכירה מלך שעודד חקלאים לגדל תפוחי אדמה, אך לא נאמר שמלכים חילקו אותם למשפחות.",
@@ -134,7 +134,7 @@
       "options": [
         "From Legend to Rule: The Story Behind the Marathon Distance",
         "How to Train for Your First Marathon",
-        "The Battle of Marathon and Its Effects on Greece",
+        "The Battle of Marathon and Its Effects on Ancient Greece",
         "Why Olympic Races Keep Getting Longer"
       ],
       "answer": 0,
@@ -149,7 +149,7 @@
         "Athens is too far from Marathon to reach on foot",
         "the Persians actually won the battle",
         "the earliest writers about the battle do not mention the run",
-        "the story was invented by the organisers of the 1896 Games"
+        "the story was invented by the people who organised the 1896 Games"
       ],
       "answer": 2,
       "explanation": "בפסקה 2 נאמר שההיסטוריונים מפקפקים \"because the earliest writers who described the battle do not mention this run\". לכן התשובה הנכונה היא (3). תשובה (4) מפתה כי מארגני 1896 מוזכרים באותה פסקה, אבל נאמר שהאגדה רק \"inspired\" אותם – הם לא המציאו אותה.",
@@ -174,7 +174,7 @@
       "id": "re3009", "skill": "reading", "type": "reading", "difficulty": 3, "passageId": "pe2", "qtype": "purpose",
       "prompt": "The writer mentions 'where a king and queen should sit' (paragraph 4) in order to -",
       "options": [
-        "criticise the royal family for interfering in sport",
+        "criticise the royal family for interfering in the organisation of sport",
         "stress that the official distance resulted from a non-sporting decision",
         "explain why the 1908 Games were held in London",
         "show that the royal family enjoyed watching races"
@@ -203,7 +203,7 @@
       "prompt": "The passage is mainly about -",
       "options": [
         "the history of Cerdà's original design for Barcelona",
-        "the reasons air pollution is rising in European cities",
+        "the many reasons why air pollution is rising in the cities of Europe",
         "the complaints of shop owners in Poblenou",
         "an urban experiment that limits car traffic, and its benefits and drawbacks"
       ],
@@ -219,7 +219,7 @@
         "are completely banned from all streets",
         "may enter the inner streets but must move slowly",
         "may park only near playgrounds",
-        "are directed into the middle of the block"
+        "are directed straight into the middle of each block"
       ],
       "answer": 1,
       "explanation": "בפסקה 2 נכתב: \"Cars may still enter the inner streets, but only at low speed\". לכן התשובה הנכונה היא (2). תשובה (4) מפתה כי היא מזכירה את ניתוב התנועה, אבל בקטע התנועה העוברת מופנית \"to the roads around the edge\" – כלומר החוצה, לא אל המרכז.",
@@ -247,7 +247,7 @@
         "the people whom the superblocks were designed to benefit",
         "critics who oppose the superblock plan",
         "drivers who use the surrounding roads",
-        "tourists who visit the Eixample district"
+        "the tourists who come to visit the Eixample district each year"
       ],
       "answer": 0,
       "explanation": "בפסקה 4 נכתב שעליית שכר הדירה עלולה לדחוק החוצה \"the very residents they were meant to help\" – כלומר את התושבים שהרחובות המשופרים נועדו לעזור להם, תשובה (1). תשובה (2) מפתה כי ה-critics מוזכרים באותו משפט, אבל הם אלה שמזהירים מפני התופעה, לא אלה שנפגעים ממנה.",
@@ -273,7 +273,7 @@
       "prompt": "The main purpose of the passage is to -",
       "options": [
         "warn shoppers against buying in luxury shops",
-        "compare the prices of goods in different countries",
+        "compare the prices of the same goods in a number of different countries around the world",
         "explain why prices ending in nine can influence buyers, and when this effect is limited",
         "argue that charm pricing should be made illegal"
       ],
@@ -287,7 +287,7 @@
       "prompt": "According to paragraph 2, the left-digit effect occurs because people -",
       "options": [
         "start judging a number by its first digit before reading all of it",
-        "are unable to calculate small differences",
+        "are unable to calculate even very small differences between two prices",
         "always prefer round numbers",
         "are constantly searching for discounts"
       ],
@@ -300,7 +300,7 @@
       "id": "re3018", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pe4", "qtype": "inference",
       "prompt": "Based on paragraph 3, a luxury shop that priced a watch at 999 instead of 1,000 would probably -",
       "options": [
-        "attract buyers who compare products carefully",
+        "attract the kind of buyers who compare products very carefully",
         "create the impression of a sale rather than of high quality",
         "appear more confident than its competitors",
         "be forced to lower all its other prices"
@@ -314,7 +314,7 @@
       "id": "re3019", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pe4", "qtype": "vocabulary",
       "prompt": "The word 'deliberately' in paragraph 3 is closest in meaning to -",
       "options": [
-        "occasionally",
+        "only occasionally",
         "reluctantly",
         "carelessly",
         "intentionally"
@@ -328,7 +328,7 @@
       "id": "re3020", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pe4", "qtype": "detail",
       "prompt": "According to paragraph 4, charm pricing is likely to be most effective when shoppers ____.",
       "options": [
-        "compare several products carefully",
+        "compare several different products carefully",
         "are buying luxury goods",
         "make quick decisions without much thought",
         "pay in cash rather than by card"
@@ -344,7 +344,7 @@
       "options": [
         "the daily life and diet of the Hadza people of Tanzania",
         "a proposed evolutionary explanation for women's long lives after childbearing, and objections to it",
-        "the reasons maternal grandmothers help more than other relatives",
+        "the various reasons why maternal grandmothers tend to help more than any of the other relatives do",
         "historical population records from Finland and Canada"
       ],
       "answer": 1,
@@ -356,7 +356,7 @@
       "id": "re3022", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pe5", "qtype": "detail",
       "prompt": "According to paragraph 2, older Hadza women -",
       "options": [
-        "looked after newborn babies while the mothers gathered food",
+        "looked after the newborn babies while their mothers were out gathering food",
         "taught young children how to dig up roots",
         "hunted animals to feed their families",
         "collected food that young children could not easily obtain, and shared it"
@@ -372,7 +372,7 @@
       "options": [
         "making it possible for her daughter to have more children",
         "continuing to have children of her own late in life",
-        "teaching her grandchildren important survival skills",
+        "teaching her grandchildren the most important survival skills",
         "encouraging her sons to marry at an early age"
       ],
       "answer": 0,
@@ -384,7 +384,7 @@
       "id": "re3024", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pe5", "qtype": "vocabulary",
       "prompt": "The word 'by-product' in paragraph 4 is closest in meaning to -",
       "options": [
-        "a deliberate goal",
+        "a deliberate goal that was planned in advance",
         "a harmful defect",
         "a secondary result of something else",
         "an early cause"
@@ -428,7 +428,7 @@
       "options": [
         "refused to work at all on Saturdays",
         "took Monday off and worked harder later in the week",
-        "were paid at the beginning of each week",
+        "were paid their wages at the beginning of each working week",
         "spent Mondays at religious services"
       ],
       "answer": 1,
@@ -440,7 +440,7 @@
       "id": "re3028", "skill": "reading", "type": "reading", "difficulty": 4, "passageId": "pe6", "qtype": "purpose",
       "prompt": "The author mentions professional football in paragraph 3 in order to -",
       "options": [
-        "show that workers preferred sport to religious activities",
+        "show that the workers preferred sport to religious activities",
         "explain why employers opposed the half-holiday",
         "illustrate how the new free time shaped leisure activities",
         "prove that football was invented in Britain"
@@ -471,7 +471,7 @@
         "confident that it will soon replace the five-day week",
         "uncertain about its future, while suggesting that working schedules can change",
         "opposed to it, since early trials were disappointing",
-        "uninterested, since the passage deals only with the past"
+        "uninterested in the subject, since the passage deals only with events in the past"
       ],
       "answer": 1,
       "explanation": "בפסקה 5 הכותב אומר ש-\"Whether such schedules will become widespread remains uncertain\", אך מוסיף שהשבוע \"is not fixed by nature but negotiated\". זו עמדה של אי-ודאות עם פתיחות לשינוי – תשובה (2). תשובה (1) מפתה בגלל \"encouraging results\", אבל הכותב נמנע במפורש מתחזית בטוחה; ותשובה (3) סותרת את התוצאות המעודדות.",
@@ -483,7 +483,7 @@
       "prompt": "The main point of the passage is that -",
       "options": [
         "James Lind deserves full credit for curing scurvy",
-        "the Royal Navy was responsible for most cases of scurvy",
+        "the Royal Navy itself was responsible for the great majority of the cases of scurvy at sea",
         "knowledge about preventing scurvy was gained, lost and regained over a long period",
         "vitamin C was discovered by accident in Norway"
       ],
@@ -524,7 +524,7 @@
       "id": "re3034", "skill": "reading", "type": "reading", "difficulty": 5, "passageId": "pe7", "qtype": "inference",
       "prompt": "It can be inferred from paragraph 3 that the introduction of steamships -",
       "options": [
-        "allowed ships to carry larger supplies of lime juice",
+        "allowed the ships to carry much larger supplies of lime juice",
         "concealed the fact that the new juice gave weaker protection",
         "caused scurvy to disappear from the Navy permanently",
         "was the main reason the Navy switched to limes"
@@ -553,7 +553,7 @@
       "prompt": "The passage mainly -",
       "options": [
         "presents an influential idea about tourism and shows how later thinkers have qualified it",
-        "argues that performances for tourists should be banned to protect traditions",
+        "argues that performances put on for tourists should be banned in order to protect local traditions",
         "compares Goffman's and MacCannell's theories of everyday social life",
         "describes the factors that influence tourists' choice of destination"
       ],
@@ -582,7 +582,7 @@
       "options": [
         "inevitably a meaningless commercial product",
         "capable of becoming a genuine part of local culture",
-        "more authentic than older traditional dances",
+        "more authentic than the older traditional dances of the region",
         "harmful to the skills of local musicians"
       ],
       "answer": 1,
@@ -596,7 +596,7 @@
       "options": [
         "research",
         "reality",
-        "the original critique",
+        "the original critique of tourism",
         "what the visitors are watching"
       ],
       "answer": 3,
@@ -611,7 +611,7 @@
         "MacCannell's concerns are no longer relevant at all",
         "Every performance staged for tourists is a form of exploitation",
         "MacCannell's concerns remain partly valid, but the key issue is who controls and benefits from staging",
-        "Authenticity is the most important question in judging tourist performances"
+        "Authenticity is by far the most important question to ask when judging the performances put on for tourists."
       ],
       "answer": 2,
       "explanation": "בפסקה 5 הכותב אומר ש-\"None of this entirely disposes of MacCannell's concerns\", ומציע שהשאלה החשובה היא \"who decides how it is staged, and for whose benefit\". לכן התשובה היא (3). תשובה (2) מפתה, אך הכותב מגביל את הטענה למקרים שבהם לקהילות \"little control\" – לא לכל מופע; ותשובה (4) הפוכה לדבריו, שכן לדעתו השאלה איננה \"whether a performance is authentic\".",

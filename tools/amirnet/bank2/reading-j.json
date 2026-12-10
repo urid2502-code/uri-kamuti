@@ -91,7 +91,7 @@
       "prompt": "According to paragraph 1, Röntgen first noticed something unusual when ____ .",
       "options": [
         "a screen some distance from the covered tube began to glow",
-        "the black cardboard around the tube started to burn",
+        "the black cardboard around the tube started to burn slowly",
         "light escaped through a hole in the cardboard",
         "the air was removed from the glass tube"
       ],
@@ -136,7 +136,7 @@
       "qtype": "inference",
       "prompt": "It can be inferred from paragraphs 2 and 3 that the wedding ring appeared clearly in the image because ____ .",
       "options": [
-        "Röntgen had placed it on the screen separately",
+        "Röntgen had placed it on the screen separately, by hand",
         "it was made of a material that X-rays do not pass through easily",
         "it was larger than the bones of the hand",
         "the flesh around it had been removed"
@@ -184,7 +184,7 @@
       "options": [
         "Alexander Fleming's Summer Holiday",
         "Penicillin: From Discovery to Useful Medicine",
-        "How Bacteria Defeat Modern Medicines",
+        "How Bacteria Manage to Defeat Modern Medicines",
         "Medicine During the Second World War"
       ],
       "answer": 1,
@@ -206,7 +206,7 @@
       "prompt": "According to paragraph 2, penicillin remained \"a laboratory curiosity\" for about ten years mainly because -",
       "options": [
         "Fleming lost interest in his discovery",
-        "other scientists did not believe Fleming's results",
+        "other scientists did not believe the results Fleming reported",
         "the mould stopped growing in Fleming's laboratory",
         "it was hard to obtain enough of it in a usable form"
       ],
@@ -251,7 +251,7 @@
       "qtype": "inference",
       "prompt": "It can be inferred from paragraph 3 that the first patient died because ____ .",
       "options": [
-        "penicillin turned out to be harmful to humans",
+        "penicillin turned out to be harmful to human beings",
         "the experiments on mice had failed",
         "the treatment could not be continued long enough",
         "he had been given the wrong substance"
@@ -298,7 +298,7 @@
       "prompt": "The passage is mainly concerned with -",
       "options": [
         "the life and education of Dmitri Mendeleev",
-        "the competition between Mendeleev and Lothar Meyer",
+        "the competition between Mendeleev and the chemist Lothar Meyer",
         "the discovery of gallium, scandium and germanium",
         "how Mendeleev's table was developed and why it became accepted"
       ],
@@ -414,7 +414,7 @@
       "options": [
         "explain how the Rosetta Stone helped scholars learn to read hieroglyphs",
         "compare the achievements of Thomas Young and Champollion",
-        "describe the content of an official decree from ancient Egypt",
+        "describe the content of an official decree that was issued in ancient Egypt",
         "describe the French military campaign in Egypt"
       ],
       "answer": 0,
@@ -436,7 +436,7 @@
       "prompt": "According to paragraph 1, the stone seemed promising to scholars because -",
       "options": [
         "it was found by soldiers who could read hieroglyphs",
-        "it was the only surviving example of Demotic writing",
+        "it was the only surviving example of Demotic writing anywhere",
         "one of its texts was in a language they could already read",
         "its text explained how hieroglyphs should be read"
       ],
@@ -460,7 +460,7 @@
       "options": [
         "was first put forward by Thomas Young",
         "kept scholars from looking for the sounds the signs represented",
-        "was supported by the discovery of the cartouches",
+        "was supported by the discovery of the cartouches on the stone",
         "was held by only a small group of scholars"
       ],
       "answer": 1,
@@ -528,7 +528,7 @@
       "prompt": "The passage mainly discusses -",
       "options": [
         "the use of the camera obscura by artists",
-        "the reasons the daguerreotype was superior to Talbot's method",
+        "the reasons why the daguerreotype was superior in every way to Talbot's method",
         "the early development of photography and the lasting influence of one approach",
         "the role of the French government in supporting science"
       ],
@@ -550,7 +550,7 @@
       "qtype": "detail",
       "prompt": "According to paragraph 1, the main problem that early photographers had to solve was -",
       "options": [
-        "building a box dark enough to project an image",
+        "building a box dark enough to project a clear image",
         "making the projected image sharper",
         "persuading artists to give up drawing",
         "finding a material that would keep a record of light"
@@ -574,7 +574,7 @@
       "prompt": "It can be inferred from paragraph 2 that sunlight appears to fall on both sides of the buildings because ____ .",
       "options": [
         "the sun moved across the sky during the long exposure",
-        "Niépce photographed the buildings from two windows",
+        "Niépce photographed the buildings from two different windows",
         "the bitumen reflected light in several directions",
         "the house was surrounded by open fields"
       ],
@@ -620,7 +620,7 @@
       "prompt": "The author's attitude toward the daguerreotype can best be described as -",
       "options": [
         "dismissive, since it never became popular",
-        "enthusiastic, since it was the best photographic method ever developed",
+        "enthusiastic, since it was the best photographic method ever to be developed",
         "appreciative of its quality but aware of its limited long-term influence",
         "critical of the government that promoted it"
       ],
@@ -644,7 +644,7 @@
       "options": [
         "The Life of Guglielmo Marconi",
         "From Theory to Wireless: The Early History of Radio",
-        "Why Hertz Rejected Practical Research",
+        "Why Hertz Rejected Every Kind of Practical Research",
         "The First Radio Broadcasts of Music"
       ],
       "answer": 1,
@@ -690,7 +690,7 @@
       "options": [
         "prove that Hertz did not understand his own experiments",
         "show that Hertz was mainly interested in making money",
-        "criticize scientists who refuse to work on practical problems",
+        "criticize scientists who refuse to work on any practical problems",
         "illustrate that the uses of a discovery may not be obvious at first"
       ],
       "answer": 3,
@@ -758,7 +758,7 @@
       "prompt": "The passage is primarily concerned with -",
       "options": [
         "describing the technical components of Gutenberg's press",
-        "explaining why Gutenberg failed to profit from his invention",
+        "explaining why Gutenberg failed to make any profit from his invention",
         "showing that manuscripts remained superior to printed books",
         "presenting a debate about the nature of print's historical influence"
       ],
@@ -829,7 +829,7 @@
         "allowed scholars in different places to work with identical texts and correct them",
         "prevented any errors from appearing in printed books",
         "mattered less than the speed at which books could be produced",
-        "was achieved gradually through the efforts of booksellers and readers"
+        "was achieved only gradually, through the efforts of booksellers and their readers"
       ],
       "answer": 0,
       "explanation": "בפסקה 3 נאמר שבזכות \"identical copies\" יכלו חוקרים \"dispersed across the continent\" להשוות את אותו טקסט, לאתר שגיאות ולהתבסס על תיקוני עמיתיהם. לכן (1) נכונה. אפשרות (4) מפתה, אך זו עמדת המבקרים בפסקה 4, שלפיה האמינות הייתה \"an achievement painstakingly constructed over generations\", ולא עמדתה של אייזנשטיין.",
@@ -849,7 +849,7 @@
       "qtype": "attitude",
       "prompt": "The author's attitude toward Eisenstein's thesis is best described as -",
       "options": [
-        "entirely dismissive of it as an outdated idea",
+        "entirely dismissive of it as an idea that is now outdated",
         "fully supportive of it without reservation",
         "uninterested in whether it is correct",
         "accepting part of it while warning against overstating it"
@@ -873,7 +873,7 @@
       "prompt": "The passage mainly describes -",
       "options": [
         "how Linear B came to be deciphered despite significant obstacles",
-        "the differences between Minoan and mainland Greek civilization",
+        "the differences between the Minoan civilization and that of mainland Greece",
         "why the Linear A script remains a mystery",
         "the life and career of the archaeologist Arthur Evans"
       ],
@@ -897,7 +897,7 @@
       "options": [
         "was based on a careful study of all the tablets",
         "discouraged other scholars from considering that the language was Greek",
-        "was rejected by most scholars during his lifetime",
+        "was rejected by the great majority of scholars during his own lifetime",
         "was later confirmed by Ventris's work"
       ],
       "answer": 1,
@@ -919,7 +919,7 @@
       "prompt": "According to paragraph 2, an \"inflected\" language is one in which -",
       "options": [
         "words are written from right to left",
-        "the same sign can represent several different sounds",
+        "the same sign can be used to represent several different sounds",
         "the endings of words change according to their grammatical role",
         "many words are borrowed from other languages"
       ],
@@ -941,7 +941,7 @@
       "qtype": "detail",
       "prompt": "According to paragraph 2, Kober's analysis -",
       "options": [
-        "identified the sound values of most Linear B signs",
+        "identified the sound values of the great majority of the Linear B signs",
         "relied on a bilingual inscription found at Knossos",
         "proved that the tablets were written in Greek",
         "revealed relationships among signs without determining their sounds"

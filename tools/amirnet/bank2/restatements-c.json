@@ -6,7 +6,7 @@
     "difficulty": 3,
     "prompt": "Children who are read to regularly at home tend to develop larger vocabularies than children who rarely hear stories before starting school.",
     "options": [
-      "Children with larger vocabularies tend to be read to more often at home, because parents prefer reading to children who already know many words.",
+      "Children with larger vocabularies tend to be read to more often at home, because parents prefer reading to those children who already know many words.",
       "Children who are read to regularly at home are guaranteed to develop larger vocabularies than children who rarely hear stories before school.",
       "Children who are rarely read to at home tend to develop larger vocabularies than those who hear stories regularly before starting school.",
       "Compared with children who are frequently read to at home, those who seldom hear stories before school generally end up with smaller vocabularies."
@@ -35,7 +35,7 @@
     "options": [
       "Many sociologists argue that social media will change the way young people form friendships, although face-to-face contact is still important to most of them.",
       "According to a number of sociologists, the manner in which youngsters build friendships has been transformed by social media, yet the majority still value meeting in person.",
-      "Many sociologists argue that social media has changed the way young people form friendships, although face-to-face contact remains important to only a few of them.",
+      "Many sociologists argue that social media has changed the way young people form friendships, although meeting face to face remains important to only a few of them.",
       "Many sociologists deny that social media has changed the way young people form friendships, although face-to-face contact remains important to most of them."
     ],
     "answer": 1,
@@ -117,7 +117,7 @@
       "Linguists have found that babies can distinguish between the sounds of a few human languages, but this ability gradually declines during their first year.",
       "According to linguistic research, infants are initially able to tell apart the sounds of every human language, a capacity that slowly weakens over the first twelve months of life.",
       "Linguists have found that babies cannot distinguish between the sounds of human languages until this ability gradually develops during their first year.",
-      "Linguists have found that babies can distinguish between the sounds of all human languages, but this ability gradually declines once they reach school age."
+      "Linguists have found that babies are able to distinguish between the sounds of all human languages, but that this ability gradually declines only once they have reached school age."
     ],
     "answer": 1,
     "explanation": "המשפט טוען שבלשנים מצאו שתינוקות מסוגלים להבחין בין הצלילים של כל השפות האנושיות, אך יכולת זו נחלשת בהדרגה במהלך שנתם הראשונה. הרכיבים: יכולת התחלתית רחבה (all), היחלשות הדרגתית (gradually declines) והזמן – השנה הראשונה. תשובה (2) מנסחת זאת במילים נרדפות (tell apart, slowly weakens, the first twelve months). תשובה (1) מצמצמת את הכמות ל'כמה שפות'; תשובה (3) שוללת את היכולת ההתחלתית והופכת את הכיוון; תשובה (4) מזיזה את ההיחלשות לגיל בית הספר.",
@@ -142,7 +142,7 @@
     "prompt": "Teachers who give students specific feedback on their mistakes usually see greater improvement than teachers who simply mark answers as right or wrong.",
     "options": [
       "Students generally make more progress when their teachers explain precisely what they got wrong than when answers are merely marked correct or incorrect.",
-      "Teachers who give students special feedback on their mistakes usually see greater improvement than teachers who simply mark answers as right or wrong.",
+      "Teachers who give their students special feedback on their mistakes usually see greater improvement than teachers who simply mark answers as right or wrong.",
       "Teachers who give students specific feedback on their mistakes always see greater improvement than teachers who simply mark answers as right or wrong.",
       "Students who improve greatly usually receive specific feedback on their mistakes, since teachers prefer to explain errors to their strongest learners."
     ],
@@ -169,7 +169,7 @@
     "prompt": "The anthropologist lived in the village for two years before she felt that the residents trusted her enough to discuss their private rituals.",
     "options": [
       "The anthropologist felt that the residents trusted her enough to discuss their private rituals two years before she moved to the village.",
-      "The anthropologist lived in the village for two years before the residents felt that she trusted them enough to discuss their private rituals.",
+      "The anthropologist lived in the village for two whole years before the residents felt that she trusted them enough to discuss their private rituals with them.",
       "Only after spending two years in the village did the anthropologist sense that the locals had enough confidence in her to talk about their personal ceremonies.",
       "The anthropologist lived in the village for two months before she felt that the residents trusted her enough to discuss their private rituals."
     ],
@@ -225,7 +225,7 @@
       "Most researchers now agree that intelligence is shaped by the genetic factors that a child inherits.",
       "There is currently broad consensus among scholars that a person's intelligence reflects the influence of heredity as well as of the conditions of his or her upbringing.",
       "A few researchers now agree that intelligence is shaped by both genetic factors and the environment in which a child grows up.",
-      "Most researchers once agreed that intelligence was shaped by both genetic factors and the environment in which a child grows up."
+      "Most researchers once agreed that intelligence was shaped both by genetic factors and by the environment in which a child grows up, but today the majority of them no longer hold that view."
     ],
     "answer": 1,
     "explanation": "המשפט אומר שרוב החוקרים מסכימים כיום שהאינטליגנציה מעוצבת הן על ידי גורמים גנטיים והן על ידי הסביבה שבה הילד גדל. הרכיבים: רוב החוקרים, הזמן now ושני הגורמים (both ... and). תשובה (2) מנסחת זאת כ'הסכמה רחבה' ומחליפה את הגורמים במילים נרדפות (heredity, upbringing). תשובה (1) משמיטה את גורם הסביבה; תשובה (3) הופכת את 'רוב החוקרים' ל'מעטים'; תשובה (4) מעבירה את ההסכמה לעבר (once agreed), כאילו אינה קיימת עוד.",
@@ -252,7 +252,7 @@
       "Starting to learn a foreign language in early childhood does not guarantee greater eventual proficiency than starting in adolescence.",
       "Students who study a second language from an early age are never better at it later than those who begin as teenagers.",
       "Students who study a second language from an early age are necessarily better at it later than those who begin as teenagers.",
-      "Students who begin a second language as teenagers are not necessarily better at it later than those who study it from an early age."
+      "Students who begin a second language as teenagers are not necessarily any better at it later on than those who study it from an early age."
     ],
     "answer": 0,
     "explanation": "המשפט טוען שתלמידים הלומדים שפה שנייה מגיל צעיר אינם בהכרח טובים בה יותר בהמשך ממי שמתחילים בגיל ההתבגרות. הרכיב המרכזי הוא ההסתייגות not necessarily: אין ודאות ליתרון, אך גם אין שלילה מוחלטת שלו. תשובה (1) מבטאת זאת באמצעות שם פעולה (Starting to learn) ו-does not guarantee. תשובה (2) הופכת 'לא בהכרח' ל'לעולם לא' – טענה ודאית; תשובה (3) מוחקת את השלילה וקובעת יתרון ודאי; תשובה (4) מחליפה את הקבוצות, ולכן טוענת טענה אחרת.",
@@ -303,7 +303,7 @@
     "difficulty": 3,
     "prompt": "Philosophers of science have long debated whether a theory that cannot be tested should be considered scientific at all.",
     "options": [
-      "Philosophers of science have recently begun to debate whether a theory that cannot be tested should be considered scientific at all.",
+      "Philosophers of science have only recently begun to debate whether a theory that cannot be tested in any way should be considered to be scientific at all.",
       "The question of whether an untestable theory deserves to be regarded as science has been a subject of dispute among philosophers of science for a long time.",
       "Philosophers of science have long agreed that a theory that cannot be tested should not be considered scientific at all.",
       "Philosophers of science have long debated whether a theory that cannot be contested should be considered scientific at all."
@@ -359,7 +359,7 @@
     "options": [
       "In the view of certain communication specialists, emojis make it easier to grasp the intended tone of brief texts that could be misread without them.",
       "Some communication experts believe that emojis help readers interpret short messages.",
-      "Some communication experts have proven that emojis help readers interpret the tone of short messages, which might otherwise be misunderstood.",
+      "Some communication experts have proven that emojis help readers to interpret the tone of short messages, which might otherwise easily be misunderstood.",
       "Some communication experts believe that readers add emojis to short messages because they have misunderstood their tone."
     ],
     "answer": 0,
@@ -384,7 +384,7 @@
     "difficulty": 3,
     "prompt": "In the early twentieth century, few psychologists studied emotions directly, since they were considered too subjective to measure reliably.",
     "options": [
-      "In the early twentieth century, many psychologists studied emotions directly, since they were considered too subjective to measure reliably.",
+      "In the early twentieth century, a large number of psychologists studied emotions directly, since emotions were considered far too subjective to be measured in a reliable way.",
       "In the late twentieth century, few psychologists studied emotions directly, since they were considered too subjective to measure reliably.",
       "Emotions were seldom investigated directly by psychologists in the early 1900s because their subjective nature was thought to make dependable measurement impossible.",
       "In the early twentieth century, emotions were considered too subjective to measure reliably because few psychologists studied them directly."
@@ -438,7 +438,7 @@
     "difficulty": 3,
     "prompt": "Children are more likely to share toys with a peer when an adult has praised them for sharing on a previous occasion.",
     "options": [
-      "Adults are more likely to praise children who share toys with a peer, since such children have already shared on a previous occasion.",
+      "Adults are more likely to praise children who share their toys with a peer, since such children have usually already shared on some previous occasion.",
       "Children are more likely to share toys with a peer when an adult promises to praise them for sharing on a future occasion.",
       "Children will certainly share toys with a peer if an adult has praised them for sharing on a previous occasion.",
       "Having been commended by a grown-up for sharing in the past increases the chances that a child will let another child play with his or her toys."
@@ -494,7 +494,7 @@
     "options": [
       "Although remote workers say they are more content with their jobs, the research shows that they experience a greater sense of distance from co-workers.",
       "The study found that employees who work from home report higher job satisfaction.",
-      "The study found that employees who feel isolated from their colleagues choose to work from home, where they report higher job satisfaction.",
+      "The study found that employees who feel isolated from their colleagues choose to work from home, where they then report a higher level of satisfaction with their jobs.",
       "The study found that employees who work from home report higher job satisfaction, but they also feel more insulated from their colleagues."
     ],
     "answer": 0,
@@ -600,7 +600,7 @@
     "difficulty": 3,
     "prompt": "The national campaign to promote reading among adults succeeded in rural areas but had little effect in large cities.",
     "options": [
-      "The national campaign to promote reading among adults succeeded in rural areas but had no effect at all in large cities.",
+      "The national campaign to encourage reading among adults was successful in rural areas of the country but had no effect whatsoever in its large cities.",
       "While the nationwide drive to encourage adult reading achieved its goals in the countryside, its impact on major urban centres was slight.",
       "The national campaign to promote reading among adults succeeded in large cities but had little effect in rural areas.",
       "The national campaign to promote reading among adults succeeded in rural areas."
@@ -629,7 +629,7 @@
     "options": [
       "Memories of emotional events are often vivid, and research shows that they are therefore more accurate than memories of ordinary events.",
       "Studies indicate that, despite their frequent clarity, recollections of emotionally charged experiences are not always more precise than those of everyday occurrences.",
-      "Memories of emotional events are rarely vivid, but research shows that they are not necessarily more accurate than memories of ordinary events.",
+      "Memories of emotional events are rarely vivid, but research shows that they are not necessarily any more accurate than the memories that people have of ordinary events.",
       "Memories of ordinary events are often vivid, but research shows that they are not necessarily more accurate than memories of emotional events."
     ],
     "answer": 1,
@@ -711,7 +711,7 @@
       "The researchers claimed that watching fast-paced cartoons causes attention problems, since the two tend to occur together among the children they studied.",
       "The researchers reported that attention problems lead children to watch fast-paced cartoons, as the two tend to occur together among the children they studied.",
       "Rather than asserting a causal link, the researchers simply noted that, in their sample of children, viewing rapidly paced cartoons and difficulties with attention were frequently found together.",
-      "The researchers did not claim that watching fast-paced cartoons causes attention problems; they merely reported that the two occasionally occur together among the children they studied."
+      "The researchers did not claim that watching fast-paced cartoons causes attention problems; they merely reported that the two occasionally occur together among the particular children whom they studied."
     ],
     "answer": 2,
     "explanation": "המשפט מבהיר שהחוקרים לא טענו שצפייה בסרטים מצוירים מהירי קצב גורמת לבעיות קשב, אלא רק דיווחו ששתי התופעות נוטות להופיע יחד בקרב הילדים שנחקרו. הרכיבים: שלילת הקשר הסיבתי, הדיווח על מתאם בלבד (merely), והנטייה (tend to). תשובה (3) מבטאת את שלילת הסיבתיות ב-Rather than asserting a causal link ואת הנטייה ב-frequently. תשובה (1) מבטלת את השלילה – החוקרים כן טענו לקשר סיבתי; תשובה (2) מייחסת לחוקרים קשר סיבתי הפוך; תשובה (4) משנה 'נוטות להופיע יחד' ל'מופיעות יחד לעתים רחוקות'.",
@@ -762,7 +762,7 @@
     "difficulty": 4,
     "prompt": "Immigrant families often adopt some customs of their new country while preserving others, so their cultural identity is best described as a blend rather than a simple replacement.",
     "options": [
-      "Immigrant families often adapt some customs of their new country while preserving others, so their cultural identity is best described as a blend rather than a simple replacement.",
+      "Immigrant families often adopt some of the customs of their new country while preserving others, so their cultural identity is best described as a mixture of both rather than as a simple replacement of one by the other.",
       "Because families who immigrate frequently take on certain practices of the host society yet retain others, their cultural identity is more accurately characterised as a mixture than as a straightforward substitution.",
       "Immigrant families often adopt some customs of their new country while preserving others, so their cultural identity is best described as a simple replacement rather than a blend.",
       "Immigrant families often adopt the customs of their new country, so their cultural identity is best described as a blend rather than a simple replacement."
@@ -792,7 +792,7 @@
       "Reading problems in first grade do not persist in all cases, although prompt support makes it considerably more likely that a struggling child will reach the level of his or her peers.",
       "Every child who struggles with reading in the first grade will continue to have difficulties later on, but early intervention significantly improves the chances of catching up.",
       "Early intervention guarantees that children who struggle with reading in the first grade will catch up, although not every one of them would have continued to have difficulties.",
-      "Not every child who struggles with reading in the first grade will continue to have difficulties later on, but late intervention significantly improves the chances of catching up."
+      "Not every child who struggles with reading in the first grade will continue to have difficulties later on, but intervening late significantly improves the chances of catching up."
     ],
     "answer": 0,
     "explanation": "המשפט אומר שלא כל ילד המתקשה בקריאה בכיתה א' ימשיך להתקשות בהמשך, אך התערבות מוקדמת משפרת במידה ניכרת את הסיכויים להדביק את הפער. הרכיבים: not every (חלק מהילדים יתגברו), ההתערבות המוקדמת והשיפור בסיכויים – לא ודאות. תשובה (1) מנסחת זאת כ-do not persist in all cases ו-makes it considerably more likely. תשובה (2) מבטלת את השלילה – כל ילד ימשיך להתקשות; תשובה (3) הופכת שיפור בסיכויים לערובה (guarantees); תשובה (4) משנה התערבות מוקדמת להתערבות מאוחרת.",
@@ -872,7 +872,7 @@
     "options": [
       "Research in psychology has demonstrated what is termed the serial position effect: items placed at the beginning and end of a list are usually recalled more successfully than ones in its centre.",
       "Psychologists have shown that people tend to remember the first items in a list better than those in the middle, a phenomenon known as the serial position effect.",
-      "Psychologists have shown that people tend to remember the items in the middle of a list better than the first and last ones, a phenomenon known as the serial position effect.",
+      "Psychologists have shown that people tend to remember the items in the middle of a list better than the first and last ones on it, a phenomenon that is known as the serial position effect.",
       "Psychologists have speculated that people might remember the first and last items in a list better than those in the middle, a phenomenon known as the serial position effect."
     ],
     "answer": 0,
@@ -899,7 +899,7 @@
     "options": [
       "In the era preceding written language, communities kept their knowledge alive chiefly by means of spoken traditions, obliging their members to learn lengthy stories by heart and perform them at particular events.",
       "After the invention of writing, knowledge was preserved mainly through oral traditions, which required members of a community to memorise long narratives and recite them on special occasions.",
-      "Before the invention of writing, knowledge was preserved only partly through oral traditions, which required members of a community to memorise long narratives and recite them on special occasions.",
+      "Before the invention of writing, knowledge was preserved only partly through oral traditions, which required the members of a community to memorise long narratives and to recite them on special occasions.",
       "Before the invention of writing, knowledge was preserved mainly through moral traditions, which required members of a community to memorise long narratives and recite them on special occasions."
     ],
     "answer": 0,
@@ -926,7 +926,7 @@
     "options": [
       "Teachers are highly critical of the way students view their own abilities, particularly during the early years of schooling, when self-perceptions are still being formed.",
       "Especially in the first years of school, while children's images of themselves are still developing, teachers have a crucial influence on the way pupils judge their own capabilities.",
-      "Teachers play a critical role in shaping how students view their own abilities, particularly during the final years of schooling, when self-perceptions are already fully formed.",
+      "Teachers play a critical role in shaping how students view their own abilities, particularly during the final years of schooling, by which time their self-perceptions are already fully formed.",
       "Students play a critical role in shaping how teachers view their own abilities, particularly during the early years of schooling, when self-perceptions are still being formed."
     ],
     "answer": 1,
@@ -1060,7 +1060,7 @@
     "prompt": "Students who explain a new concept to a classmate often understand it more deeply themselves, since teaching forces them to organise their knowledge and identify gaps in it.",
     "options": [
       "Because the act of teaching obliges learners to structure what they know and to notice what they are missing, pupils who explain an unfamiliar idea to a peer frequently gain a better grasp of it.",
-      "Students who listen to a classmate explain a new concept often understand it more deeply, since teaching forces them to organise their knowledge and identify gaps in it.",
+      "Students who listen to a classmate explaining a new concept often understand it more deeply, since teaching it to someone else forces them to organise their knowledge and to identify the gaps in it.",
       "Students who already understand a new concept deeply often explain it to a classmate, since they have organised their knowledge and identified the gaps in it.",
       "Students who explain a new concept to a classmate often understand it more deeply themselves."
     ],
@@ -1086,7 +1086,7 @@
     "difficulty": 4,
     "prompt": "The linguist argued that the decline of the local language was not imminent, since a growing number of young parents had begun speaking it to their children at home.",
     "options": [
-      "The linguist argued that the decline of the local language was imminent, even though a growing number of young parents had begun speaking it to their children at home.",
+      "The linguist argued that the decline of the local language was imminent, even though a growing number of young parents had begun to speak it to their children at home every day.",
       "According to the linguist, there was no immediate danger that the regional language would die out, given that more and more young parents were now using it with their children in the home.",
       "The linguist argued that the decline of the local language was not imminent, since a growing number of young children had begun speaking it to their parents at home.",
       "The linguist argued that the decline of the local language would be avoided only if young parents began speaking it to their children at home."
@@ -1115,7 +1115,7 @@
     "options": [
       "Adolescents who get less than seven hours of sleep nightly describe anxious symptoms more often; however, scientists warn that the relationship could run in both directions, with anxiety disrupting sleep as well.",
       "Teenagers who sleep fewer than seven hours a night are more likely to report symptoms of anxiety, which proves that short sleep is the cause of their anxiety.",
-      "Teenagers who sleep fewer than seven hours a night are more likely to report symptoms of anxiety, though researchers caution that anxiety itself is unlikely to interfere with sleep.",
+      "Teenagers who sleep fewer than seven hours a night are more likely to report symptoms of anxiety, though researchers caution that it is unlikely that anxiety itself can interfere with sleep in any way at all.",
       "Teenagers who sleep more than seven hours a night are more likely to report symptoms of anxiety, though researchers caution that anxiety itself may also interfere with sleep."
     ],
     "answer": 0,
@@ -1140,7 +1140,7 @@
     "difficulty": 4,
     "prompt": "The school's code of conduct was revised last year after many parents complained that its rules were being applied inconsistently by different teachers and were rarely explained to students.",
     "options": [
-      "Last year the school changed the way its teachers conduct their lessons, after many parents complained that rules were being applied inconsistently and rarely explained to students.",
+      "Last year the school changed the way in which its teachers conduct their lessons, after many parents complained that rules were being applied inconsistently and rarely explained to students.",
       "Many parents complained that the school's rules were being applied inconsistently by different teachers because the code of conduct had been revised last year.",
       "Following numerous complaints from parents that teachers enforced the regulations unevenly and seldom clarified them to pupils, the school amended its behavioural guidelines last year.",
       "The school's code of conduct was revised last year after many parents complained that its rules were being applied inconsistently by different teachers."
@@ -1277,7 +1277,7 @@
     "options": [
       "Children under the age of four usually understand that other people can hold beliefs that differ from their own, a capacity psychologists refer to as theory of mind.",
       "Psychologists use the term theory of mind for the ability to recognise that others may have beliefs unlike one's own, an ability that is seldom found in children younger than four.",
-      "Rarely do children under the age of fourteen understand that other people can hold beliefs that differ from their own, a capacity psychologists refer to as theory of mind.",
+      "Rarely do children under the age of fourteen understand that other people can hold beliefs that differ from their own, a capacity that psychologists refer to as theory of mind.",
       "Rarely do adults understand that children under the age of four can hold beliefs that differ from their own, a capacity psychologists refer to as theory of mind."
     ],
     "answer": 1,
@@ -1464,7 +1464,7 @@
     "difficulty": 4,
     "prompt": "Only in the last few decades have sociologists begun to study online communities seriously, having long dismissed them as too trivial to merit academic attention.",
     "options": [
-      "Sociologists studied online communities seriously in the early decades of the internet, but they have recently dismissed them as too trivial to merit academic attention.",
+      "Sociologists studied online communities seriously in the early decades of the internet, but more recently they have dismissed them as far too trivial to deserve any academic attention at all.",
       "Only in the last few decades have sociologists begun to study online commodities seriously, having long dismissed them as too trivial to merit academic attention.",
       "For a long time sociologists regarded virtual communities as unworthy of scholarly investigation, and it is only fairly recently that they have started to examine them in earnest.",
       "Sociologists have long dismissed online communities as too trivial to merit academic attention because they began to study them seriously only in the last few decades."
@@ -1518,7 +1518,7 @@
     "difficulty": 4,
     "prompt": "Cognitive science emerged as a distinct discipline in the 1950s, drawing on psychology, linguistics, computer science and philosophy to study how the mind processes information.",
     "options": [
-      "In the 1950s cognitive science introduced a strict new form of discipline, drawing on psychology, linguistics, computer science and philosophy to control how the mind processes information.",
+      "In the 1950s cognitive science introduced a strict new form of discipline, drawing on psychology, linguistics, computer science and philosophy in order to control the way in which the mind processes information.",
       "Cognitive science emerged as a distinct discipline in the 1990s, drawing on psychology, linguistics, computer science and philosophy to study how the mind processes information.",
       "In the 1950s a separate field of study, cognitive science, came into being; it combines insights from psychology, linguistics, computing and philosophy in order to investigate the mind's handling of information.",
       "Cognitive science emerged as a distinct discipline in the 1950s, drawing on psychology to study how the mind processes information."
@@ -1545,7 +1545,7 @@
     "difficulty": 4,
     "prompt": "In both schools studied, girls and boys scored highest in reading and mathematics respectively, although the gap between them in each subject was too small to be considered meaningful.",
     "options": [
-      "In both schools studied, boys scored highest in reading and girls scored highest in mathematics, although the gap between them in each subject was too small to be considered meaningful.",
+      "In both of the schools that were studied, boys scored highest in reading and girls scored highest in mathematics, although the gap between them in each subject was too small to be considered meaningful.",
       "In each of the two schools examined, girls achieved the top results in reading and boys in mathematics, but in neither subject was the difference between the sexes large enough to be regarded as significant.",
       "In both schools studied, girls and boys scored highest in reading and mathematics respectively, and the gap between them in each subject was large enough to be considered meaningful.",
       "In both schools studied, girls scored highest in reading, although the gap between them and the boys was too small to be considered meaningful."
@@ -1627,7 +1627,7 @@
     "prompt": "The authors present their findings with considerable caution, noting that the sample consisted entirely of university students and may therefore not reflect the wider population.",
     "options": [
       "Pointing out that all of their participants were students at a university, and that the results might consequently not be representative of society at large, the authors offer their conclusions very tentatively.",
-      "The authors present their findings with considerable caution, noting that the sample consisted entirely of university students, who therefore may not have reflected carefully on the wider population.",
+      "The authors present their findings with considerable caution, noting that the sample consisted entirely of university students, who for that reason may not have reflected carefully enough on the wider population.",
       "The authors present their findings with considerable caution, noting that the sample consisted partly of university students and may therefore not reflect the wider population.",
       "The authors note that the sample consisted entirely of university students because they had decided to present their findings with considerable caution."
     ],
@@ -1654,7 +1654,7 @@
     "prompt": "Whereas earlier generations of researchers relied on questionnaires, many contemporary sociologists analyse large volumes of online data, which offer greater scale but raise new concerns about privacy.",
     "options": [
       "Whereas earlier generations of researchers relied on questionnaires, many contemporary sociologists analyse large volumes of online data, which offer greater scale.",
-      "Whereas contemporary sociologists rely on questionnaires, many earlier generations of researchers analysed large volumes of online data, which offered greater scale but raised new concerns about privacy.",
+      "Whereas sociologists today rely on questionnaires, many earlier generations of researchers analysed large volumes of online data, which offered greater scale but also raised new concerns about the privacy of the people involved.",
       "Whereas earlier generations of researchers relied on questionnaires, many contemporary sociologists analyse large volumes of online data, which offer greater scale but raise new concerns about piracy.",
       "Numerous present-day sociologists examine vast quantities of internet data instead of using the questionnaires their predecessors depended on, an approach that allows broader coverage while creating fresh privacy worries."
     ],
@@ -1791,7 +1791,7 @@
       "It is now certain that the internet has made people less capable of sustained concentration, and several studies suggest that frequent switching between tasks may at least partly impair the ability to read long texts attentively.",
       "While it is by no means certain that the internet has made people less capable of sustained concentration, several studies suggest that frequent switching between tasks may completely destroy the ability to read long texts attentively.",
       "Although there is no firm proof that the internet has weakened people's capacity for prolonged focus, some research indicates that habitually moving from one activity to another could be partially responsible for a reduced ability to read lengthy material carefully.",
-      "While it is by no means certain that the internet has made people less capable of sustained concentration, several studies suggest that difficulty in reading long texts attentively may at least partly cause people to switch frequently between tasks."
+      "While it is by no means certain that the internet has made people less capable of sustained concentration, several studies suggest that having difficulty in reading long texts attentively may at least partly be what causes people to switch so frequently from one task to another."
     ],
     "answer": 2,
     "explanation": "המשפט אומר שאף שכלל לא ודאי (by no means certain) שהאינטרנט פגע ביכולת הריכוז המתמשך של אנשים, כמה מחקרים מרמזים שמעבר תכוף בין משימות עשוי לפגוע, לפחות בחלקו, ביכולת לקרוא טקסטים ארוכים בקשב. הרכיבים: אי-הוודאות לגבי האינטרנט, ההסתייגויות (may, at least partly) וכיוון הקשר (מעבר בין משימות ← פגיעה בקריאה). תשובה (3) מבטאת את אי-הוודאות ב-no firm proof ואת ההסתייגות ב-could be partially responsible. תשובה (1) הופכת את אי-הוודאות לוודאות; תשובה (2) הופכת פגיעה חלקית להרס מוחלט; תשובה (4) הופכת את כיוון הסיבה והתוצאה.",
@@ -1817,7 +1817,7 @@
     "options": [
       "It was in the work of the sociologist Max Weber that the idea of an iron cage was developed: modern bureaucracy, though remarkably inefficient, was seen as gradually trapping individuals within a web of impersonal rules.",
       "It was in the work of the sociologist Max Weber that the idea of an iron cage was developed: individuals were seen as gradually trapping modern bureaucracy within a web of impersonal rules.",
-      "It was in the work of the sociologist Max Weber that the idea of an iron cage was developed, an idea he later abandoned: modern bureaucracy, though remarkably efficient, was seen as gradually trapping individuals within a web of impersonal rules.",
+      "It was in the work of the sociologist Max Weber that the idea of an iron cage was developed, an idea that he later abandoned: modern bureaucracy, though remarkably efficient, was seen as gradually trapping individuals within a web of impersonal rules.",
       "Max Weber, the sociologist, put forward the notion of an iron cage, according to which the bureaucratic organisation of modern life, despite its considerable efficiency, slowly imprisons people in a network of rules that ignore personal considerations."
     ],
     "answer": 3,
@@ -1951,7 +1951,7 @@
     "prompt": "Only after a theory has generated novel predictions that are subsequently confirmed by independent observation of the natural world, many philosophers of science maintain, should it be accepted as more than a speculative hypothesis.",
     "options": [
       "According to many philosophers of science, a theory deserves to be regarded as something beyond mere conjecture only once new predictions derived from it have later been borne out by separate observations of nature.",
-      "Many philosophers of science maintain that a theory should be accepted as more than a speculative hypothesis even before its novel predictions have been confirmed by independent observation of the natural world.",
+      "Many philosophers of science maintain that a theory should be accepted as more than a speculative hypothesis even before the new predictions it makes have been confirmed by independent observation of the natural world.",
       "Many philosophers of science maintain that a theory whose novel predictions are confirmed by independent observation of the natural world must be accepted as absolutely and permanently true.",
       "Only after a theory has generated novel predictions, many philosophers of science maintain, should it be accepted as more than a speculative hypothesis."
     ],
@@ -2005,7 +2005,7 @@
     "prompt": "As sociologists point out, relative poverty, which is measured against the typical living standards of a particular society, can coexist with rising average incomes, so economic growth alone does not necessarily reduce it.",
     "options": [
       "Sociologists observe that since relative poverty is defined by comparison with the usual standard of living in a given society, it may persist even when mean incomes are increasing, which means that a growing economy is not in itself a guaranteed remedy for it.",
-      "As sociologists point out, poverty among one's relatives, which is measured against the typical living standards of a particular society, can coexist with rising average incomes, so economic growth alone does not necessarily reduce it.",
+      "As sociologists point out, poverty among one's relatives, which is measured against the typical standard of living of a particular society, can exist side by side with rising average incomes, so that economic growth on its own does not necessarily reduce it at all.",
       "As sociologists point out, relative poverty, which is measured against the typical living standards of a particular society, can coexist with rising average incomes, but economic growth alone will inevitably reduce it.",
       "As sociologists point out, relative poverty can coexist with rising average incomes, so economic growth alone does not necessarily reduce it."
     ],
@@ -2061,7 +2061,7 @@
       "Anthropologists working with indigenous communities increasingly regard informed consent not as a single signature obtained at the outset but as an ongoing ethnic process that must be renegotiated as the research develops.",
       "Anthropologists working with indigenous communities used to regard informed consent not as a single signature obtained at the outset but as an ongoing ethical process that had to be renegotiated as the research developed.",
       "More and more, anthropologists who conduct research among indigenous peoples view the agreement of participants as a continuing moral matter requiring repeated renegotiation throughout the project, rather than as something secured once with a signature at its start.",
-      "Anthropologists working with indigenous communities increasingly regard informed consent not as a single signature obtained at the outset but as an ongoing ethical process that must be renegotiated as the research develops and approved by a government committee."
+      "Anthropologists working with indigenous communities increasingly regard informed consent not as a single signature obtained at the outset but as an ongoing ethical process, one that must be renegotiated as the research develops and approved by a government committee."
     ],
     "answer": 2,
     "explanation": "המשפט אומר שאנתרופולוגים העובדים עם קהילות ילידיות רואים יותר ויותר בהסכמה מדעת לא חתימה חד-פעמית בתחילת המחקר, אלא תהליך אתי מתמשך שיש לחזור ולשאת ולתת עליו ככל שהמחקר מתקדם. הרכיבים: המגמה (increasingly), הניגוד not as ... but as, ואופי התהליך – אתי ומתמשך. תשובה (3) מחליפה מילים (More and more, moral matter, at its start) ומעבירה את החלק השלילי לסוף (rather than). תשובה (1) מחליפה את ethical ('אתי') ב-ethnic ('אתני'), מילה דומה במראה; תשובה (2) מעבירה את התפיסה לעבר (used to); תשובה (4) מוסיפה דרישה לאישור ועדה ממשלתית.",
@@ -2115,7 +2115,7 @@
       "Long before radio became a fixture in ordinary homes, critics had warned that it would erode family conversation, a pattern of anxiety that has accompanied virtually every new medium since.",
       "As soon as the radio became a standard feature of the average household, there were critics who cautioned that it would undermine talk within families, a kind of concern that has arisen with almost all subsequent media.",
       "No sooner had radio become a fixture in ordinary homes than critics began warning that it would erode family conversation, a pattern of anxiety that has accompanied only a few new media since.",
-      "No sooner had radio begun broadcasting sports fixtures in ordinary homes than critics began warning that it would erode family conversation, a pattern of anxiety that has accompanied virtually every new medium since."
+      "No sooner had radio begun broadcasting sports fixtures in ordinary homes than critics began to warn that it would erode family conversation, a pattern of anxiety that has accompanied practically every new medium ever since."
     ],
     "answer": 1,
     "explanation": "המשפט, הבנוי על No sooner ... than, אומר שמיד לאחר שהרדיו הפך לפריט קבוע (fixture) בבתים רגילים, החלו מבקרים להזהיר שהוא ישחק את השיחה המשפחתית – דפוס של חרדה שליווה מאז כמעט כל אמצעי תקשורת חדש. הרכיבים: המיידיות, fixture במשמעות 'מתקן, דבר קבוע', תוכן האזהרה, והכמות virtually every. תשובה (2) מבטאת את המיידיות ב-As soon as ואת virtually ב-almost. תשובה (1) מקדימה את האזהרות לתקופה שלפני הרדיו; תשובה (3) משנה 'כמעט כל' ל'מעטים'; תשובה (4) מפרשת את fixture במשמעות 'משחק, אירוע ספורט'.",
@@ -2142,7 +2142,7 @@
       "It is rare for children who have been labelled as poor learners early in their schooling to internalise that label, which may in turn lower their effort and confirm the original, possibly mistaken, judgement.",
       "Children who make little effort are often labelled as poor learners early in their schooling, and they then internalise that label, which confirms the original, possibly mistaken, judgement.",
       "Pupils who are classified as weak at an early stage of their education quite often come to see themselves in that way, and this self-image can then reduce how hard they try, thereby appearing to validate an assessment that might have been wrong in the first place.",
-      "It is not uncommon for children who have been labelled as poor learners early in their schooling to internalise that label, which may in turn lower their effort and confirm the original judgement, which was certainly correct."
+      "It is not uncommon for children who have been labelled as poor learners early on in their schooling to internalise that label, which may in turn lower the effort they make and confirm the original judgement, a judgement that was in any case certainly correct from the start."
     ],
     "answer": 2,
     "explanation": "המשפט, הפותח בשלילה הכפולה not uncommon, אומר שלא נדיר שילדים שתויגו כלומדים חלשים בתחילת לימודיהם מפנימים את התווית, דבר שעשוי בתורו להפחית את מאמציהם ולאשש את השיפוט המקורי, שאולי היה שגוי. הרכיבים: השכיחות, שרשרת הסיבות (תיוג ← הפנמה ← ירידה במאמץ ← אישוש), והספק לגבי נכונות השיפוט. תשובה (3) מתרגמת את not uncommon ל-quite often ושומרת על possibly mistaken ב-might have been wrong. תשובה (1) הופכת את השכיחות לנדירות; תשובה (2) הופכת סיבה ותוצאה – המאמץ המועט הוא שגורם לתיוג; תשובה (4) הופכת שיפוט 'אולי שגוי' לשיפוט 'נכון בוודאות'.",
@@ -2193,7 +2193,7 @@
     "difficulty": 5,
     "prompt": "Without independent and well-funded journalism to keep the powerful in check, scholars of communication argue, abuses of authority are far more likely to go unnoticed and therefore to continue unchallenged for years.",
     "options": [
-      "Without independent and well-funded journalism to verify the written statements of the powerful, scholars of communication argue, abuses of authority are far more likely to go unnoticed and therefore to continue unchallenged for years.",
+      "Without independent and well-funded journalism to verify the written statements of those in power, scholars of communication argue, abuses of authority are far more likely to go unnoticed and therefore to continue unchallenged for years.",
       "Scholars of communication argue that abuses of authority that go unnoticed for years are the main reason why independent journalism is not well funded and cannot keep the powerful in check.",
       "Communication scholars contend that when there is no independent, adequately financed press restraining those in power, misuse of authority is much more apt to escape notice and consequently to persist without opposition for long periods.",
       "Without independent and well-funded journalism to keep the powerful in check, scholars of communication argue, abuses of authority are slightly more likely to go unnoticed and therefore to continue unchallenged for years."
@@ -2247,7 +2247,7 @@
     "difficulty": 5,
     "prompt": "Nonverbal cues such as facial expression and tone of voice are no less important than the words themselves in conveying a speaker's attitude, and in some situations they may even outweigh them.",
     "options": [
-      "Nonverbal cues such as facial expression and tone of voice are somewhat less important than the words themselves in conveying a speaker's attitude, though in a few situations they may equal them.",
+      "Nonverbal cues such as facial expression and tone of voice are somewhat less important than the words themselves in conveying a speaker's attitude, although in a small number of situations they may turn out to be just as important as the words are.",
       "Nonverbal cues such as facial expression and tone of voice are no less important than the words themselves in conveying a speaker's attitude, and in every situation they outweigh them.",
       "Nonverbal cues such as facial expression and tone of voice are no less important than the words themselves in conveying a speaker's aptitude, and in some situations they may even outweigh them.",
       "When it comes to expressing how a speaker feels, signals that are not verbal, like the look on one's face or the way one sounds, matter at least as much as the actual words and can occasionally carry greater weight."
@@ -2302,7 +2302,7 @@
     "prompt": "The view that adolescence is inevitably a period of storm and stress, once widely held by psychologists, is by no means supported by contemporary research, which finds that most teenagers navigate these years without serious turmoil.",
     "options": [
       "Current studies show that the majority of adolescents pass through this stage of life without severe upheaval, thereby failing to confirm a belief that psychologists commonly held in the past: that adolescence necessarily involves emotional turbulence.",
-      "The view that adolescence is inevitably a period of storm and stress, which psychologists have only recently proposed, is by no means supported by contemporary research, which finds that most teenagers navigate these years without serious turmoil.",
+      "The view that adolescence is inevitably a period of storm and stress, which psychologists have proposed only quite recently, is by no means supported by contemporary research, which finds that most teenagers navigate these years without serious turmoil.",
       "The view that adolescence is inevitably a period of storm and stress, once widely held by psychologists, is by no means supported by contemporary research, which finds that only a minority of teenagers navigate these years without serious turmoil.",
       "The view that adolescence is inevitably a period of storm and stress is by no means supported by contemporary research."
     ],
@@ -2331,7 +2331,7 @@
       "Implicit attitudes, which people may be unaware of holding, always match the explicit views they express when asked directly, a fact that has made such attitudes notoriously difficult to measure reliably.",
       "Implicit attitudes, which people may be unaware of holding, do not always match the explicit views they express when asked directly, a discrepancy caused by the difficulty of measuring such attitudes reliably.",
       "Because the attitudes that people hold without necessarily being conscious of them are sometimes inconsistent with the opinions they state openly when questioned, assessing those hidden attitudes dependably has proved famously hard.",
-      "Explicit views, which people may be unaware of holding, do not always match the implicit attitudes they express when asked directly, a discrepancy that has made such views notoriously difficult to measure reliably."
+      "Explicit views, which people may be unaware of holding, do not always match the implicit attitudes that they express when they are asked directly, a discrepancy that has made views of this kind notoriously difficult to measure in a reliable way."
     ],
     "answer": 2,
     "explanation": "המשפט אומר שעמדות סמויות (implicit), שאנשים עשויים לא להיות מודעים להן, אינן תמיד תואמות את ההשקפות המפורשות (explicit) שהם מביעים כששואלים אותם ישירות – פער שהפך את מדידתן המהימנה לקשה במיוחד. הרכיבים: ההבחנה בין סמוי למפורש, ההסתייגות not always וכיוון הסיבה (הפער ← קושי המדידה). תשובה (3) מקדימה את הסיבה (Because ...) ומחליפה מילים (inconsistent, hidden, famously hard). תשובה (1) מבטלת את השלילה – העמדות תמיד תואמות; תשובה (2) הופכת סיבה ותוצאה – קושי המדידה גורם לפער; תשובה (4) מחליפה בין העמדות הסמויות להשקפות המפורשות.",
@@ -2465,7 +2465,7 @@
     "options": [
       "Students seldom recognise the full worth of a wide-ranging general education during their university years; frequently, its advantages become evident only long afterwards, as their professional lives unfold.",
       "Rarely does a broad general education rise in value while students are still at university; it is often only years later, in the course of their careers, that its benefits increase.",
-      "Rarely do students fully appreciate the value of a broad general education while they are still at university; it is often only in their first weeks there that its benefits become apparent.",
+      "Rarely do students fully appreciate the value of a broad general education while they are still at university; it is often only during their very first weeks there that its benefits become apparent to them.",
       "Rarely do students fully appreciate the value of a broad general education while they are still at university."
     ],
     "answer": 0,
@@ -2545,7 +2545,7 @@
     "prompt": "Before an article is issued, most reputable academic journals require it to undergo peer review, a process that, while far from infallible, substantially reduces the likelihood that flawed research will reach print.",
     "options": [
       "Before an article is issued, most reputable academic journals require it to undergo peer review, a process that is infallible and therefore ensures that flawed research never reaches print.",
-      "After an article is issued, most reputable academic journals require it to undergo peer review, a process that, while far from infallible, substantially reduces the likelihood that flawed research will reach print.",
+      "After an article has been published, most reputable academic journals require it to undergo peer review, a process which, while far from infallible, substantially reduces the likelihood that flawed research will reach print.",
       "Before an article is issued, most reputable academic journals require it to undergo peer review, a process that is far from infallible.",
       "The majority of respected scholarly journals insist that articles be evaluated by experts in the field prior to publication; although this procedure can fail, it considerably lowers the chance of defective studies being published."
     ],
@@ -2598,7 +2598,7 @@
     "difficulty": 5,
     "prompt": "The replication crisis in psychology, triggered by the failure of numerous well-known findings to be reproduced, has prompted many journals to encourage the pre-registration of studies, in which hypotheses and methods are declared before data are collected.",
     "options": [
-      "The replication crisis in psychology, triggered by the failure of numerous well-known findings to be reproduced, has prompted many journals to encourage the pre-registration of studies, in which hypotheses and methods are declared after data are collected.",
+      "The replication crisis in psychology, triggered by the failure of numerous well-known findings to be reproduced, has prompted many journals to encourage the pre-registration of studies, in which the hypotheses and methods are declared only after the data have been collected.",
       "The pre-registration of studies, encouraged by many journals, has triggered the failure of numerous well-known findings to be reproduced, causing the replication crisis in psychology.",
       "Since many famous psychological results could not be replicated, a crisis arose in the field, leading a number of journals to promote the practice of registering research in advance, that is, stating the hypotheses and procedures prior to gathering any data.",
       "The replication crisis in psychology, triggered by the failure of a single well-known finding to be reproduced, has prompted many journals to encourage the pre-registration of studies, in which hypotheses and methods are declared before data are collected."
@@ -2625,7 +2625,7 @@
     "difficulty": 5,
     "prompt": "Educational researchers increasingly stress that a classroom's emotional climate matters as much as its curriculum, since pupils who feel anxious or unwelcome are unlikely to engage fully with even the most carefully designed lessons.",
     "options": [
-      "Educational researchers increasingly stress that a classroom's physical temperature matters as much as its curriculum, since pupils who feel anxious or unwelcome are unlikely to engage fully with even the most carefully designed lessons.",
+      "Educational researchers increasingly stress that the physical temperature of a classroom matters just as much as its curriculum, since pupils who feel anxious or unwelcome are unlikely to engage fully with even the most carefully designed lessons.",
       "Educational researchers increasingly stress that a classroom's emotional climate matters as much as its curriculum, since pupils who feel anxious or unwell are unlikely to engage fully with even the most carefully designed lessons.",
       "More and more, those who study education emphasise that the atmosphere in a class is no less significant than what is taught, because children who are nervous or feel excluded will probably not participate wholeheartedly in lessons, however well planned.",
       "Educational researchers increasingly stress that a classroom's emotional climate matters as much as its curriculum."

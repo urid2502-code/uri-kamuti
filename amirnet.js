@@ -159,6 +159,7 @@
 
   // A short message bar: green for good news (✓), red otherwise; it closes by itself after a few seconds.
   var noticeTimer = 0;
+  if (notice) notice.addEventListener('click', function () { notice.hidden = true; });   // a tap closes it at once
   function showNotice(message) {
     notice.textContent = message;
     notice.classList.toggle('ok', /^\s*(✓|🎉|🎁)/.test(String(message)));

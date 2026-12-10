@@ -1127,7 +1127,7 @@
     });
     due.sort(function (a,b) {
       var pa = state.wordProgress[a.id], pb = state.wordProgress[b.id];
-      return (pb.weak ? 1 : 0) - (pa.weak ? 1 : 0) || pa.dueAt - pb.dueAt;
+      return (pb.weak ? 1 : 0) - (pa.weak ? 1 : 0) || ((pb.wrong || 0) - (pb.right || 0)) - ((pa.wrong || 0) - (pa.right || 0)) || pa.dueAt - pb.dueAt;
     });
     learning.sort(function (a,b) { return state.wordProgress[a.id].dueAt - state.wordProgress[b.id].dueAt; });
     // A fixed pseudo-random order inside each band, so topics and letters are mixed but the queue stays stable.
@@ -1629,17 +1629,26 @@
     var head = '<div class="fc-word"><h3 class="flash-word">' + esc(word.word) + '</h3>' +
       '<button class="fc-speak" type="button" data-action="speak-word" data-word="' + esc(word.id) + '" aria-label="השמעת הגייה">🔊</button></div>' +
       (word.pronunciation ? '<p class="muted">' + esc(word.pronunciation) + '</p>' : '');
+    var stamps = '<span class="fc-stamp know" aria-hidden="true">יודע ✓</span><span class="fc-stamp dunno" aria-hidden="true">✗ לא יודע</span>';
+    var answer = '<p class="flash-translation">' + esc(word.translation) + '</p><p class="flash-example" dir="ltr" lang="en">' + esc(word.exampleSentence) + '</p>' +
+      (word.exampleTranslation ? '<p class="muted">' + esc(word.exampleTranslation) + '</p>' : '') +
+      (extra.length ? '<p class="muted small">' + extra.join(' · ') + '</p>' : '');
+    var buttons = '<div class="fc-actions"><button class="fc-yes" type="button" data-action="card-know" data-word="' + esc(word.id) + '">✓ יודע</button>' +
+      '<button class="fc-no" type="button" data-action="card-dunno" data-word="' + esc(word.id) + '">✗ לא יודע</button></div>';
     if (!cardRevealed) {
-      return '<article class="flashcard" data-word-card="' + esc(word.id) + '">' + top + head +
-        '<div class="fc-actions"><button class="fc-yes" type="button" data-action="card-know" data-word="' + esc(word.id) + '">✓ יודע</button>' +
-        '<button class="fc-no" type="button" data-action="card-dunno" data-word="' + esc(word.id) + '">✗ לא יודע</button></div></article>';
+      return '<article class="flashcard swipe" data-word-card="' + esc(word.id) + '">' + stamps + top + head +
+        '<button class="fc-peek" type="button" data-action="card-peek">לחצו כדי לראות את התרגום</button>' + buttons +
+        '<p class="fc-hint">החלקה ימינה = יודע · שמאלה = לא יודע</p></article>';
+    }
+    if (cardRevealed === 'peek') {
+      // tapped to check: the meaning, then the learner says whether they were right
+      return '<article class="flashcard swipe revealed" data-word-card="' + esc(word.id) + '">' + stamps + top + head + answer +
+        '<p class="fc-ask">צדקת?</p>' + buttons + '<p class="fc-hint">החלקה ימינה = יודע · שמאלה = לא יודע</p></article>';
     }
     // after "don't know": the meaning, then on to the next word (this one comes back in a few cards)
-    return '<article class="flashcard revealed" data-word-card="' + esc(word.id) + '">' + top + head +
-      '<p class="flash-translation">' + esc(word.translation) + '</p><p class="flash-example" dir="ltr" lang="en">' + esc(word.exampleSentence) + '</p>' +
-      (word.exampleTranslation ? '<p class="muted">' + esc(word.exampleTranslation) + '</p>' : '') +
-      (extra.length ? '<p class="muted small">' + extra.join(' · ') + '</p>' : '') +
-      '<p class="fc-note">נחזור למילה הזו עוד כמה כרטיסים.</p>' +
+    var misses = progress.wrong || 0;
+    return '<article class="flashcard revealed" data-word-card="' + esc(word.id) + '">' + top + head + answer +
+      '<p class="fc-note">' + (misses > 1 ? 'פספסת את המילה הזו ' + misses + ' פעמים, אז היא תחזור בקרוב ולעיתים קרובות.' : 'נחזור למילה הזו עוד כמה כרטיסים.') + '</p>' +
       '<div class="fc-actions"><button class="fc-next" type="button" data-action="next-card">למילה הבאה ←</button></div></article>';
   }
 
@@ -1682,7 +1691,9 @@
     // Wrong in two of the last three: a weak word. It comes back within the hour and first in every queue.
     if (!soft && last3.length >= 2 && last3.filter(function (x) { return !x; }).length >= 2) progress.weak = true;
     if (progress.weak && last3.length >= 2 && last3[last3.length - 1] && last3[last3.length - 2]) progress.weak = false;
-    if (progress.weak && rating !== 'known') progress.dueAt = Date.now() + 30 * 60000;
+    // The more often a word is missed, the sooner it comes back: 1 miss → a day, 2 → 6 hours, 3 → under 3 hours …
+    if (!soft && rating !== 'known') progress.dueAt = Date.now() + Math.max(20, Math.round(1440 / Math.pow(progress.wrong || 1, 2))) * 60000;
+    if (progress.weak && rating !== 'known') progress.dueAt = Math.min(progress.dueAt, Date.now() + 30 * 60000);
     if (soft) progress.dueAt = Date.now() + 60 * 60000;
     progress.lastReviewedAt = Date.now();
     state.wordProgress[wordId] = progress;
@@ -2331,11 +2342,20 @@
     var def = fixedSimById(id);
     if (!def) return;
     var sections = clone(def.sections);
+    // Like the real AMIRNET: only the first section is fixed. Each later scored section is chosen by how the
+    // previous ones went: the simulation's own section when it fits that level, otherwise one from the bank.
+    sections.forEach(function (sec, k) {
+      if (k === 0 || sec.experimental) return;
+      sec.own = sec.questionIds;
+      sec.count = sec.questionIds.length;
+      sec.questionIds = [];
+      sec.pending = true;
+    });
     state.activeSimulation = {
       mode:mode, fixedId:id, sections:sections, sectionIndex:0, questionIndex:0, answers:{}, writingDraft:'',
       startedAt:Date.now(), sectionStartedAt:Date.now(), questionElapsed:{},
       deadline:mode === 'timed' ? Date.now() + sections[0].duration * 1000 : 0,
-      level:def.target, levelPath:null, numberOfSections:sections.length, experiment:''
+      level:def.target, levelPath:[def.target], numberOfSections:sections.length, experiment:''
     };
     saveState();
     renderView('simulation');
@@ -2398,7 +2418,7 @@
       (last ? '<p>האחרונה: <b>' + last.score + '</b> · השיא: <b>' + best + '</b></p>' : '<p>הציון המשוער של כל סימולציה מלאה יופיע כאן, על סולם 50–150.</p>') + '</div>' +
       '<label class="sims-mode">זמן <select id="fixed-mode"><option value="timed">כמו בבחינה</option><option value="untimed">בלי טיימר</option></select></label></div>' +
       scoreChart(scored.slice(-10)) +
-      '<p class="muted small">20 סימולציות קבועות במבנה המלא של הבחינה: 6 פרקים עם הזמנים הרשמיים ועוד 2 פרקים ניסיוניים. השאלות לא חוזרות בין הסימולציות ושמורות להן בלבד. מומלץ להתחיל מהקלות ולהתקדם. הציון הוא הערכה, לא ציון רשמי.</p>' +
+      '<p class="muted small">20 סימולציות קבועות במבנה המלא של הבחינה: 6 פרקים עם הזמנים הרשמיים ועוד 2 פרקים ניסיוניים. כמו באמירנט, הסימולציה אדפטיבית: הפרק הראשון קבוע, וכל פרק אחריו נבחר לפי התוצאות שלך בפרקים הקודמים. הצלחת – הפרק הבא קשה יותר, התקשית – קל יותר. מומלץ להתחיל מהקלות ולהתקדם. הציון הוא הערכה, לא ציון רשמי.</p>' +
       list + '</section>';
   }
 
@@ -2542,6 +2562,8 @@
       return '<button type="button" data-sim-question="' + index + '" aria-current="' + (index === active.questionIndex) + '" aria-pressed="' + (active.answers[id] !== undefined) + '">' + (index + 1) + '</button>';
     }).join('') + '</div>' : '';
     var sectionButton = active.sectionIndex < active.sections.length - 1 ? 'לפרק הבא' : 'סיום הסימולציה';
+    var openCount = simUnanswered(active, section).length;
+    if (openCount) sectionButton += ' · עוד ' + openCount + ' בלי תשובה';
     var coreTotal = 0, coreBefore = 0;
     active.sections.forEach(function (sec, k) {
       if (sec.experimental) return;
@@ -2549,11 +2571,11 @@
       if (k < active.sectionIndex) coreBefore += sec.questionIds.length || 0;
     });
     var overall = !section.experimental && coreTotal ? '<span class="sim-overall">שאלה ' + (coreBefore + active.questionIndex + 1) + '/' + coreTotal + '</span>' : '';
-    root.innerHTML = '<div class="view-title"><div><h2>' + (active.practiceSet ? 'סט תרגול' : 'סימולציה') + ' · ' + (active.mode === 'timed' ? 'מתוזמנת' : 'ללא טיימר') + '</h2><p>אפשר לשנות תשובות ולנווט בתוך הפרק הפעיל. לאחר המעבר לא ניתן לחזור לפרק קודם.</p></div>' +
+    root.innerHTML = '<div class="view-title"><div><h2>' + (active.practiceSet ? 'סט תרגול' : 'סימולציה') + ' · ' + (active.mode === 'timed' ? 'מתוזמנת' : 'ללא טיימר') + '</h2><p>אפשר לשנות תשובות ולנווט בתוך הפרק. עוברים לפרק הבא רק אחרי שעונים על כל השאלות, או כשהזמן נגמר, ואי אפשר לחזור לפרק קודם.</p></div>' +
       '<div class="sim-tools"><button class="button secondary" type="button" data-action="sim-fullscreen" aria-label="מסך מלא">⛶ מסך מלא</button><button class="button secondary" type="button" data-action="quit-simulation">יציאה מהסימולציה</button></div></div>' + progress + nav + overall + body +
       '<div class="question-actions"><button class="button secondary" type="button" data-action="sim-previous-question" ' + (active.questionIndex === 0 || !section.questionIds.length ? 'disabled' : '') + '>שאלה קודמת</button>' +
       '<button class="button secondary" type="button" data-action="sim-next-question" ' + (active.questionIndex >= section.questionIds.length - 1 || !section.questionIds.length ? 'disabled' : '') + '>שאלה הבאה</button>' +
-      '<button class="button primary" type="button" data-action="advance-simulation">' + sectionButton + '</button></div>';
+      '<button class="button primary' + (openCount ? ' is-locked' : '') + '" type="button" data-action="advance-simulation">' + sectionButton + '</button></div>';
     if (section.type !== 'writing') {
       active.currentQuestionId = section.questionIds[active.questionIndex];
       active.currentQuestionStartedAt = Date.now();
@@ -2614,6 +2636,14 @@
       var field = document.getElementById('sim-writing');
       if (field) active.writingDraft = field.value;
     }
+    var open = current && !auto ? simUnanswered(active, current) : [];
+    if (open.length) {
+      active.questionIndex = open[0];
+      showNotice(open.length === 1 ? 'נשארה שאלה אחת בלי תשובה. עוברים לפרק הבא רק אחרי שעונים על כל השאלות, או כשהזמן נגמר.' :
+        'נשארו ' + open.length + ' שאלות בלי תשובה. עוברים לפרק הבא רק אחרי שעונים על כל השאלות, או כשהזמן נגמר.');
+      saveState();
+      return renderSimulation();
+    }
     if (active.sectionIndex >= active.sections.length - 1) return finishSimulation();
     var finished = active.sections[active.sectionIndex];
     if (finished && !finished.experimental && finished.questionIds.length && active.levelPath) {
@@ -2632,7 +2662,9 @@
     if (upcoming.pending) {
       var usedIds = [];
       active.sections.forEach(function (section) { usedIds = usedIds.concat(section.questionIds); });
-      upcoming.questionIds = chooseSimulationQuestions(upcoming.type,upcoming.count,usedIds,active.level);
+      var ownAvg = upcoming.own && upcoming.own.length ? upcoming.own.reduce(function (sum, id) { var q = questionById(id); return sum + (q ? q.difficulty : 3); }, 0) / upcoming.own.length : null;
+      upcoming.questionIds = ownAvg !== null && Math.abs(ownAvg - active.level) <= 0.5 ? upcoming.own.slice() :
+        chooseSimulationQuestions(upcoming.type,upcoming.count,usedIds,active.level);
       upcoming.level = active.level;
       upcoming.pending = false;
       active.levelPath.push(active.level);
@@ -2643,6 +2675,16 @@
     if (auto) showNotice('הזמן בפרק הסתיים; הסימולציה עברה לפרק הבא.');
     saveState();
     renderSimulation();
+  }
+
+  function simUnanswered(active, section) {
+    if (!section || section.type === 'writing') return [];
+    var open = [];
+    section.questionIds.forEach(function (id, k) {
+      var a = active.answers[id];
+      if (a === undefined || a === null || (typeof a === 'string' && !a.trim())) open.push(k);
+    });
+    return open;
   }
 
   function finishSimulation() {
@@ -3768,12 +3810,27 @@
       if (kw) showNotice((nowKnown ? '✓ נוספה למילים שאתה יודע: ' : '✓ ') + kw.word + ' – ' + plGloss(kw));
       return renderVocabulary();
     }
+    if (action === 'card-peek') {
+      cardRevealed = 'peek';
+      var peekCard = target.closest('[data-word-card]');
+      if (peekCard) forcedCardId = peekCard.dataset.wordCard;
+      return renderVocabulary();
+    }
     if (action === 'card-dunno') {
-      var did = target.dataset.word;
+      var did = target.dataset.word, peeked = cardRevealed === 'peek';
       rateWord(did, 'difficult');
-      cardAgain = cardAgain.filter(function (x) { return x.id !== did; }).concat([{id:did, wait:4}]);
+      // the more misses, the sooner it returns in this round (after 4 cards, then 3, then 2)
+      var wait = Math.max(2, 5 - (getWordProgress(did).wrong || 1));
+      cardAgain = cardAgain.filter(function (x) { return x.id !== did; }).concat([{id:did, wait:wait}]);
+      if (peeked) {
+        // already saw the meaning: straight on to the next word
+        cardSkip = cardSkip.filter(function (id) { return id !== did; }).concat([did]);
+        cardIndex = 0; cardRevealed = false;
+        cardTick();
+        return renderVocabulary();
+      }
       forcedCardId = did;
-      cardRevealed = true;
+      cardRevealed = 'dunno';
       return renderVocabulary();
     }
     if (action === 'focus-word') {
@@ -4057,6 +4114,73 @@
     var button = event.target.closest('[data-view]');
     if (button) renderView(button.dataset.view);
   });
+  // Word cards: drag right = know, left = don't know; a tap shows the translation.
+  (function () {
+    var drag = null;
+    function cardButton(card, act) { return card.querySelector('[data-action="' + act + '"]'); }
+    document.addEventListener('pointerdown', function (e) {
+      var card = e.target.closest && e.target.closest('.flashcard.swipe');
+      if (!card || e.button > 0 || e.target.closest('.fc-star, .fc-speak')) return;
+      drag = {card:card, x:e.clientX, y:e.clientY, dx:0, id:e.pointerId, moved:false};
+    });
+    document.addEventListener('pointermove', function (e) {
+      if (!drag || e.pointerId !== drag.id) return;
+      drag.dx = e.clientX - drag.x;
+      var dy = e.clientY - drag.y;
+      if (!drag.moved && Math.abs(drag.dx) < 8) return;
+      if (!drag.moved && Math.abs(dy) > Math.abs(drag.dx)) { drag = null; return; }   // a vertical scroll, not a swipe
+      drag.moved = true;
+      e.preventDefault();
+      drag.card.classList.add('dragging');
+      drag.card.style.transform = 'translateX(' + drag.dx + 'px) rotate(' + (drag.dx / 18) + 'deg)';
+      drag.card.classList.toggle('to-know', drag.dx > 40);
+      drag.card.classList.toggle('to-dunno', drag.dx < -40);
+    }, {passive:false});
+    function end(e) {
+      if (!drag || (e && e.pointerId !== drag.id)) return;
+      var d = drag; drag = null;
+      if (!d.moved) return;
+      d.card.classList.remove('dragging');
+      d.card.dataset.swiped = '1';
+      setTimeout(function () { delete d.card.dataset.swiped; }, 60);
+      var limit = Math.min(110, d.card.offsetWidth * 0.28);
+      if (Math.abs(d.dx) >= limit) {
+        var btn = cardButton(d.card, d.dx > 0 ? 'card-know' : 'card-dunno');
+        d.card.classList.add('flying');
+        d.card.style.transform = 'translateX(' + (d.dx > 0 ? 1 : -1) * window.innerWidth + 'px) rotate(' + (d.dx > 0 ? 20 : -20) + 'deg)';
+        setTimeout(function () { if (btn) btn.click(); }, 180);
+      } else {
+        d.card.style.transform = '';
+        d.card.classList.remove('to-know', 'to-dunno');
+      }
+    }
+    document.addEventListener('pointerup', end);
+    document.addEventListener('pointercancel', function () {
+      if (!drag) return;
+      drag.card.style.transform = '';
+      drag.card.classList.remove('dragging', 'to-know', 'to-dunno');
+      drag = null;
+    });
+    // a tap anywhere on the front of the card (not on a button) shows the translation
+    document.addEventListener('click', function (e) {
+      var card = e.target.closest && e.target.closest('.flashcard.swipe');
+      if (!card || card.dataset.swiped || card.classList.contains('revealed') || e.target.closest('button')) return;
+      var peek = cardButton(card, 'card-peek');
+      if (peek) peek.click();
+    });
+    document.addEventListener('keydown', function (e) {
+      var card = document.querySelector('.flashcard.swipe');
+      if (!card || /^(input|textarea|select)$/i.test(e.target.tagName || '')) return;
+      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+        var b = cardButton(card, e.key === 'ArrowRight' ? 'card-know' : 'card-dunno');
+        if (b) { e.preventDefault(); b.click(); }
+      } else if (e.key === ' ' && !card.classList.contains('revealed')) {
+        var pk = cardButton(card, 'card-peek');
+        if (pk) { e.preventDefault(); pk.click(); }
+      }
+    });
+  }());
+
   document.addEventListener('click',function (event) {
     var target = event.target.closest('button,[data-view]');
     if (!target) return;

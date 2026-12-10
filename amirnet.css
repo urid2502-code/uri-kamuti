@@ -897,3 +897,17 @@
 .fc-next{grid-column:1/-1;background:var(--en-ac);border-color:var(--en-ac)!important;color:#fff}
 .fc-note{margin:10px 0 0;color:var(--muted,#777);font-size:.85rem}
 .afb-known{margin:8px 0 0;padding:6px 10px;border-radius:8px;background:var(--ok-bg);color:var(--ok);font-weight:700;font-size:.88rem}
+/* word cards: tap to check, swipe right = know, left = don't know */
+.flashcard.swipe{position:relative;touch-action:pan-y;user-select:none;-webkit-user-select:none;transition:transform .2s ease;cursor:grab}
+.flashcard.swipe.dragging{transition:none;cursor:grabbing}
+.flashcard.swipe.flying{transition:transform .18s ease-in;opacity:.85}
+.fc-stamp{position:absolute;top:16px;padding:4px 12px;border:2.5px solid;border-radius:10px;font:800 1.05rem var(--ui);opacity:0;transition:opacity .1s;pointer-events:none;z-index:2}
+.fc-stamp.know{left:16px;color:var(--ok,#167a3f);border-color:var(--ok,#167a3f);transform:rotate(-12deg)}
+.fc-stamp.dunno{right:16px;color:var(--no,#b42318);border-color:var(--no,#b42318);transform:rotate(12deg)}
+.flashcard.to-know .fc-stamp.know,.flashcard.to-dunno .fc-stamp.dunno{opacity:1}
+.flashcard.to-know{box-shadow:0 0 0 2px var(--ok,#167a3f)}
+.flashcard.to-dunno{box-shadow:0 0 0 2px var(--no,#b42318)}
+.fc-peek{display:block;margin:6px auto 0;padding:10px 16px;border:1.5px dashed var(--line2);border-radius:12px;background:transparent;color:var(--muted,#777);font:600 .9rem var(--ui);cursor:pointer}
+.fc-ask{margin:14px 0 0;font-weight:700}
+.fc-hint{margin:12px 0 0;color:var(--muted,#888);font-size:.8rem}
+.button.is-locked{opacity:.6}

@@ -1860,3 +1860,20 @@ body.landing .acct .av{box-shadow:0 0 0 2px #111,0 0 0 3.5px var(--ac)}
 .sol-info{margin:0 0 18px;padding:14px 16px;border-radius:12px;background:var(--paper);border:1px solid var(--line);line-height:1.6}
 .jump a.lk{opacity:.4}
 .by-topic .sset-lock{display:none}
+
+/* "Back to tracks" switch: sits right after the logo on every page, shows the current track */
+.track-switch{position:relative;display:inline-flex;align-items:center;gap:8px;flex:none;height:36px;margin-inline-start:14px;padding:3px;padding-inline-end:12px;border:1px solid rgba(255,255,255,.14);border-radius:999px;background:rgba(255,255,255,.04);color:#ECECEA;font:600 .82rem/1 var(--ui,inherit);text-decoration:none;white-space:nowrap;transition:border-color .2s,background .2s,color .2s}
+.track-switch:has(.ts-now){padding-inline-end:3px}
+.track-switch::before{content:"";position:absolute;inset-inline-start:-9px;top:50%;width:1px;height:20px;background:rgba(255,255,255,.18);transform:translateY(-50%)}
+.track-switch .ts-ic{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.09);transition:transform .2s,background .2s}
+.track-switch .ts-ic svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.track-switch .ts-now{display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 11px;border-radius:999px;background:rgba(255,255,255,.08);color:#fff;font-size:.76rem}
+.track-switch .ts-now::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ts);box-shadow:0 0 10px var(--ts)}
+.track-switch .ts-now[data-track="quant"]{--ts:#3DDC97}
+.track-switch .ts-now[data-track="english"]{--ts:#8DBBFF}
+.track-switch:hover{border-color:rgba(255,255,255,.34);background:rgba(255,255,255,.08);color:#fff}
+.track-switch:hover .ts-ic{background:rgba(255,255,255,.16);transform:translateX(3px)}
+.track-switch:focus-visible{outline:2px solid var(--hi,#B39BFF);outline-offset:3px}
+@media(max-width:760px){.track-switch .ts-label{display:none}.track-switch{gap:6px;padding-inline-end:3px}}
+@media(max-width:420px){.track-switch .ts-now{font-size:0;gap:0;padding:0 9px}.track-switch{margin-inline-start:10px}.track-switch::before{inset-inline-start:-7px}}
+@media(prefers-reduced-motion:reduce){.track-switch,.track-switch .ts-ic{transition:none}}

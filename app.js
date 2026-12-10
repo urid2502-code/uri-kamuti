@@ -550,6 +550,10 @@
       return '<label class="avopt"><input type="radio" name="uriq-av" value="'+k+'"'+(k===cur?' checked':'')+'><span class="avimg">'+avatarHTML(k)+'</span><span class="avname">'+AV[k].name+'</span></label>'; }).join('')+'</fieldset>';
     box.querySelectorAll('input').forEach(function(r){ r.addEventListener('change',function(){ store.avatar=r.value; save(); paintChip(); emit('avatar',{id:r.value}); if(onPick) onPick(r.value); }); });
   }
+  /* ---- back to the track picker, next to the logo (the English page has the same control) ---- */
+  (function(){ var brand=document.querySelector('.top .brand'); if(!brand||document.querySelector('.track-switch')) return;
+    var quant=/\b(setpage|home-page|landing|lessonspage|reviewpage|solpage|topicspage)\b/.test(body.className);
+    brand.insertAdjacentHTML('afterend','<a class="track-switch" href="'+root+'index.html" aria-label="חזרה למסלולים'+(quant?'. עכשיו במסלול כמותי':'')+'"><span class="ts-ic" aria-hidden="true"><svg viewBox=\"0 0 24 24\"><path d=\"M9 6l6 6-6 6\"/></svg></span><span class="ts-label">מסלולים</span>'+(quant?'<span class="ts-now" data-track="quant">כמותי</span>':'')+'</a>'); })();
   /* ---- personal accent colour ---- */
   var ACC=[['violet','סגול','#7339F0'],['green','ירוק','#12805C'],['ink','שחור','#111111'],['blue','כחול','#2B3BFF'],['pink','ורוד','#D9339A'],['orange','כתום','#E25F14'],['teal','טורקיז','#0E7C86'],['sky','תכלת','#0A6CB5'],['red','אדום','#D12C2C'],['amber','חרדל','#A85F00'],['olive','זית','#5B7A12'],['wine','בורדו','#9C1F4A']];
   function applyAccent(a){ var r=document.documentElement; if(a&&a!=='violet') r.dataset.accent=a; else delete r.dataset.accent; try{ if(a&&a!=='violet') localStorage.setItem('uriq:accent',a); else localStorage.removeItem('uriq:accent'); }catch(e){} }

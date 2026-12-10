@@ -214,7 +214,7 @@
 .amirnet-page .english-nav svg{flex:none;width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;opacity:.85}
 .amirnet-page .english-nav>a:hover,.amirnet-page .english-nav>button:hover{background:rgba(141,187,255,.14);color:#fff}
 .amirnet-page .english-nav>a.track-home-link{display:inline-flex}
-.amirnet-page .top-in>.account-link{margin-inline-start:2px}
+.amirnet-page .top-in>.account-link{margin-inline-start:auto}
 @media(max-width:560px){
   .amirnet-page .top-in{gap:8px;padding-inline:12px}
   .amirnet-page .english-nav{gap:2px;padding:3px;border-radius:12px}

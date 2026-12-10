@@ -19,23 +19,23 @@
 4|v|The city's ___ buildings were damaged in the earthquake, while the newer ones survived.|older|newer|modern|stronger|"while the newer" → הישנים.
 4|v|The scientist's work ___ the foundation for modern genetics.|laid|took|made|gave|lay the foundation.
 4|v|The professor's ___ for her subject was obvious in every lecture.|enthusiasm|boredom|hatred|indifference|ניכר בכל שיעור → התלהבות.
-5|v|The government's ___ approach to the crisis, doing almost nothing, allowed it to grow worse.|passive|proactive|energetic|decisive|כמעט כלום → פסיבית.
+4|v|The government's ___ approach to the crisis, doing almost nothing, allowed it to grow worse.|passive|proactive|energetic|decisive|כמעט כלום → פסיבית.
 5|v|The novelist's ___ style, full of long descriptions, is not to everyone's taste.|ornate|plain|terse|sparse|תיאורים ארוכים → מקושט.
-5|v|The scientist's claims were ___ by her rivals, who called them nonsense.|derided|endorsed|praised|confirmed|שטויות → לעגו.
+4|v|The scientist's claims were ___ by her rivals, who called them nonsense.|derided|endorsed|praised|confirmed|שטויות → לעגו.
 5|v|The minister's ___ comments angered both sides of the debate.|tactless|tactful|diplomatic|careful|שני הצדדים כעסו → חסרות טקט.
-5|v|The CEO's ___ leadership guided the company through the worst crisis in its history.|steady|erratic|weak|indecisive|הוביל דרך משבר → יציבה.
+4|v|The CEO's ___ leadership guided the company through the worst crisis in its history.|steady|erratic|weak|indecisive|הוביל דרך משבר → יציבה.
 5|v|The theory is ___ ; it can explain almost any result, which makes it impossible to test.|unfalsifiable|testable|precise|narrow|מסביר הכל → לא ניתנת להפרכה.
-5|v|The economist's ___ forecast proved correct when the market crashed a month later.|gloomy|cheerful|optimistic|rosy|השוק קרס → קודר.
-5|v|The professor's ___ reply silenced the student who had interrupted her.|curt|lengthy|warm|friendly|השתיקה → קצרה ונוקבת.
-5|v|The species' ___ to survive in such a harsh environment amazes biologists.|ability|failure|refusal|reluctance|מדהים → יכולת.
+4|v|The economist's ___ forecast proved correct when the market crashed a month later.|gloomy|cheerful|optimistic|rosy|השוק קרס → קודר.
+4|v|The professor's ___ reply silenced the student who had interrupted her.|curt|lengthy|warm|friendly|השתיקה → קצרה ונוקבת.
+4|v|The species' ___ to survive in such a harsh environment amazes biologists.|ability|failure|refusal|reluctance|מדהים → יכולת.
 5|v|The author's ___ prose makes even complex ideas easy to follow.|limpid|murky|turgid|opaque|קל לעקוב → צלולה.
-5|v|The agreement's ___ language allowed both sides to claim victory.|vague|precise|exact|explicit|שני הצדדים ניצחו → עמומה.
+4|v|The agreement's ___ language allowed both sides to claim victory.|vague|precise|exact|explicit|שני הצדדים ניצחו → עמומה.
 5|v|The general ___ his troops to hold their position at any cost.|exhorted|forbade|discouraged|prevented|דחק בהם.
-5|v|The witness's account was ___ by several other people who had seen the accident.|corroborated|contradicted|ignored|forgotten|אחרים שראו → אושש.
+4|v|The witness's account was ___ by several other people who had seen the accident.|corroborated|contradicted|ignored|forgotten|אחרים שראו → אושש.
 5|v|The scholar's ___ research uncovered documents that had been lost for centuries.|painstaking|careless|hasty|superficial|מאות שנים → מדוקדק.
-5|v|The ancient tradition has proved remarkably ___ , surviving wars, famines and revolutions.|resilient|fragile|brittle|weak|שרדה הכל → עמידה.
-5|v|The company's ___ decision to enter the market early gave it a lasting advantage.|shrewd|foolish|naive|careless|יתרון → נבונה.
-5|v|The professor ___ her theory in the face of fierce criticism.|defended|abandoned|retracted|withdrew|מול ביקורת → הגנה.
+4|v|The ancient tradition has proved remarkably ___ , surviving wars, famines and revolutions.|resilient|fragile|brittle|weak|שרדה הכל → עמידה.
+4|v|The company's ___ decision to enter the market early gave it a lasting advantage.|shrewd|foolish|naive|careless|יתרון → נבונה.
+4|v|The professor ___ her theory in the face of fierce criticism.|defended|abandoned|retracted|withdrew|מול ביקורת → הגנה.
 5|v|The report ___ the government for failing to act on clear warnings.|castigated|commended|praised|thanked|כישלון → נזף.
-5|v|The poet's later work is marked by a ___ tone, reflecting the losses of his final years.|melancholy|jubilant|cheerful|playful|אבדות → מלנכולי.
-5|v|The treaty ___ decades of hostility between the two nations.|ended|began|caused|deepened|treaty → סיים.
+4|v|The poet's later work is marked by a ___ tone, reflecting the losses of his final years.|melancholy|jubilant|cheerful|playful|אבדות → מלנכולי.
+4|v|The treaty ___ decades of hostility between the two nations.|ended|began|caused|deepened|treaty → סיים.

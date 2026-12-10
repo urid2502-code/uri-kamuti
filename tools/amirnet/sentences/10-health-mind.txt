@@ -39,13 +39,13 @@
 4|v|The doctor ___ the illness as a rare type of flu.|diagnosed|cured|caught|spread|זיהה מחלה → אבחן.
 4|v|Habits are hard to ___ , especially those we have had since childhood.|break|form|keep|enjoy|break a habit = לשבור הרגל.
 4|v|Children learn language by ___ the people around them.|imitating|ignoring|correcting|punishing|לומדים שפה → מחקים.
-5|v|The patient's symptoms were so ___ that doctors initially failed to recognize the disease.|subtle|severe|obvious|dramatic|לא זיהו → עדינים.
-5|v|The therapy aims to help patients ___ painful memories rather than avoid them.|confront|suppress|forget|deny|ולא להימנע → להתמודד.
-5|v|The study suggests that optimism may ___ people against the harmful effects of stress.|buffer|expose|weaken|attack|מגן → בולם.
-5|v|His fear of crowds was so ___ that he rarely left his apartment.|debilitating|mild|trivial|occasional|כמעט לא יצא → משתק.
-5|v|The researchers warned that the findings are ___ and need to be confirmed in larger studies.|preliminary|definitive|conclusive|final|צריך אישור → ראשוניים.
-5|v|Excessive praise can make children ___ to criticism later in life.|vulnerable|immune|indifferent|resistant|פגיעים לביקורת.
-5|v|The disease is ___ ; patients can live with it for decades without serious problems.|benign|lethal|aggressive|acute|עשרות שנים בלי בעיות → לא מסוכן.
-5|v|Some experts believe that intelligence is largely ___ , while others stress the role of education.|innate|acquired|learned|taught|"while others stress education" → מולד.
-5|v|The drug's effects are ___ ; they disappear within a few hours.|transient|permanent|lasting|chronic|נעלמות תוך שעות → חולפות.
-5|v|Social media can ___ feelings of envy by constantly showing the best moments of other people's lives.|exacerbate|alleviate|eliminate|cure|מציג רגעים מושלמים → מחריף.
+4|v|The patient's symptoms were so ___ that doctors initially failed to recognize the disease.|subtle|severe|obvious|dramatic|לא זיהו → עדינים.
+4|v|The therapy aims to help patients ___ painful memories rather than avoid them.|confront|suppress|forget|deny|ולא להימנע → להתמודד.
+4|v|The study suggests that optimism may ___ people against the harmful effects of stress.|buffer|expose|weaken|attack|מגן → בולם.
+4|v|His fear of crowds was so ___ that he rarely left his apartment.|debilitating|mild|trivial|occasional|כמעט לא יצא → משתק.
+4|v|The researchers warned that the findings are ___ and need to be confirmed in larger studies.|preliminary|definitive|conclusive|final|צריך אישור → ראשוניים.
+4|v|Excessive praise can make children ___ to criticism later in life.|vulnerable|immune|indifferent|resistant|פגיעים לביקורת.
+4|v|The disease is ___ ; patients can live with it for decades without serious problems.|benign|lethal|aggressive|acute|עשרות שנים בלי בעיות → לא מסוכן.
+4|v|Some experts believe that intelligence is largely ___ , while others stress the role of education.|innate|acquired|learned|taught|"while others stress education" → מולד.
+4|v|The drug's effects are ___ ; they disappear within a few hours.|transient|permanent|lasting|chronic|נעלמות תוך שעות → חולפות.
+4|v|Social media can ___ feelings of envy by constantly showing the best moments of other people's lives.|exacerbate|alleviate|eliminate|cure|מציג רגעים מושלמים → מחריף.

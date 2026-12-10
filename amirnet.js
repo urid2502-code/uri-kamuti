@@ -1483,8 +1483,50 @@
   }
 
   function targetDifficulty(skill) {
-    return Math.max(1,Math.min(5,Math.round(abilityFor(skill))));
+    var shift = COACH_SKILLS && COACH_SKILLS.indexOf(skill) !== -1 ? coachSkill(skill).shift : 0;
+    return Math.max(1,Math.min(5,Math.round(abilityFor(skill)) + shift));
   }
+
+  // ---- Daily coach: three small rule-based "agents" that read the last days' answers once a day and adapt today ----
+  // 01 diagnosis: accuracy per skill over the last 3 days vs. the 3 before. 02 planning: more time for weak skills,
+  // a mistakes block when they pile up. 03 difficulty: one level up or down per skill. Frozen per day so today's tasks stay stable.
+  var COACH_SKILLS = ['sentence','restatement','reading','vocabulary','grammar'];
+
+  function coachWindow(from, to) {
+    var out = {};
+    state.history.forEach(function (h) {
+      if (!h.at || h.at < from || h.at >= to || !h.skill) return;
+      var s = out[h.skill] = out[h.skill] || {n:0, ok:0, time:0};
+      s.n++;
+      if (h.correct) s.ok++;
+      s.time += h.elapsed || 0;
+    });
+    return out;
+  }
+
+  function coachToday() {
+    var today = todayKey();
+    if (state.coach && state.coach.v === 1 && state.coach.date === today) return state.coach;
+    var start = new Date(today + 'T00:00:00').getTime(), D = 86400000;
+    var recent = coachWindow(start - 3 * D, start), before = coachWindow(start - 6 * D, start - 3 * D), skills = {};
+    COACH_SKILLS.forEach(function (s) {
+      var r = recent[s] || {n:0, ok:0, time:0}, b = before[s] || {n:0, ok:0};
+      var acc = r.n ? r.ok / r.n : null, enough = r.n >= 8;
+      skills[s] = {
+        n:r.n, acc:acc, prev:b.n >= 5 ? b.ok / b.n : null, sec:r.n ? Math.round(r.time / r.n / 1000) : null,
+        shift:enough ? (acc >= .8 ? 1 : acc < .5 ? -1 : 0) : 0,
+        weight:enough ? (acc < .6 ? 1.6 : acc >= .85 ? .7 : 1) : 1
+      };
+    });
+    state.coach = {v:1, date:today, skills:skills, mistakes:mistakeEntries().length};
+    saveState();
+    return state.coach;
+  }
+
+  function coachSkill(skill) { return coachToday().skills[skill] || {n:0, shift:0, weight:1}; }
+
+  // At the top level, strong learners get the hardest (elite) level-5 items first.
+  function eliteTime(skill) { return targetDifficulty(skill) === 5 && abilityFor(skill) >= 4.5; }
 
   // What the learner has already seen: practice and simulations (history) and every placement test.
   function questionMemory() {
@@ -1530,6 +1572,8 @@
       var close = fresh.filter(function (q) { return Math.abs(q.difficulty - targetDifficulty(q.skill)) <= 1; });
       // Pick at random among the questions closest to the learner's level (not the first ones in the bank).
       var cand = close.length ? close : fresh;
+      var elite = cand.filter(function (q) { return q.elite && q.difficulty === 5; });
+      if (elite.length && eliteTime(elite[0].skill)) return {q:shuffle(elite)[0]};
       var dist = function (q) { return Math.abs(q.difficulty - targetDifficulty(q.skill)); };
       var best = cand.filter(function (q) { return dist(q) === dist(cand[0]); });
       return {q:shuffle(best.length >= 3 && Math.random() < .75 ? best : cand)[0]};
@@ -1800,6 +1844,7 @@
       selected:selectedText,
       elapsed:elapsed,
       hinted:!!activePractice.hinted,
+      fix:practiceType === 'mistakes' || undefined,
       terms:q.terms || [],
       at:Date.now()
     });
@@ -2330,7 +2375,7 @@
       (result.levelPath && result.levelPath.length > 1 ? '<p><b>מסלול הקושי בפרקים:</b> <bdi dir="ltr">' + result.levelPath.join(' → ') + '</bdi> מתוך 5. כמו בבחינה האמיתית, כל פרק נבחר לפי הביצועים בפרקים שלפניו, אז רמה שעולה היא סימן טוב.</p>' : '') +
       '<h3>ביצועים לפי סוג שאלה</h3><ul class="result-list">' + bySkill + '</ul><h3>שאלות לחזרה</h3><ul class="result-list">' + wrong + '</ul>' +
       (result.writing ? '<h3>דוגמת כתיבה ניסיונית · ללא בדיקת דקדוק אוטומטית</h3><blockquote class="question-passage">' + esc(result.writing) + '</blockquote>' : '') +
-      '<p><b>המלצה להמשך:</b> ' + esc(recommendation()) + '</p>' + (session && session.date === todayKey() ? '<button class="button primary" type="button" data-action="ss-next">חזרה לשיעור של היום ←</button> ' : '') + '<button class="button ' + (session && session.date === todayKey() ? 'secondary' : 'primary') + '" type="button" data-action="' + (result.practiceSet ? 'hub-back' : 'new-simulation') + '">' + (result.practiceSet ? 'חזרה לתרגול' : fixedDone ? 'לכל הסימולציות' : 'סימולציה נוספת') + '</button></div>';
+      '<p><b>המלצה להמשך:</b> ' + esc(recommendation()) + '</p>' + (session && session.date === todayKey() ? '<button class="button primary" type="button" data-action="ss-resume">לשלב הבא בשיעור של היום ←</button> ' : '') + '<button class="button ' + (session && session.date === todayKey() ? 'secondary' : 'primary') + '" type="button" data-action="' + (result.practiceSet ? 'hub-back' : 'new-simulation') + '">' + (result.practiceSet ? 'חזרה לתרגול' : fixedDone ? 'לכל הסימולציות' : 'סימולציה נוספת') + '</button></div>';
   }
 
   // ---- Personal study plan, from today to exam day ----
@@ -2394,9 +2439,10 @@
   function planShort(key) { var p = key.split('-'); return Number(p[2]) + '.' + Number(p[1]); }
   function planWeekday(key) { return ['א׳','ב׳','ג׳','ד׳','ה׳','ו׳','ש׳'][new Date(key + 'T12:00:00').getDay()]; }
 
-  // Weakest first. Vocabulary is always in the rotation: it feeds every other section.
+  // Weakest first (level, and how the last days went). Vocabulary is always in the rotation: it feeds every other section.
   function planFocus() {
-    return ['sentence','restatement','reading','vocabulary'].sort(function (a,b) { return abilityFor(a) - abilityFor(b); });
+    var score = function (s) { return abilityFor(s) - (coachSkill(s).weight - 1) * 2; };
+    return ['sentence','restatement','reading','vocabulary'].sort(function (a,b) { return score(a) - score(b); });
   }
 
   function planShape() {
@@ -2455,11 +2501,21 @@
     if (simDay) {
       add({kind:'sim', min:60});
       add({kind:'words', n:0, min:Math.max(10, M - 60 >= 10 ? Math.min(20, M - 60) : 10), light:true});
+      // a long day (e.g. two hours) also goes over mistakes after the simulation
+      if (M - used >= 15) add({kind:'review', skill:'mixed', n:Math.max(5, Math.round((M - used) / 1.5)), min:M - used});
       return {key:key, phase:phase, tasks:tasks, minutes:used};
     }
     if (retest) add({kind:'retest', min:45});
     add({kind:'words', n:phase === 2 ? Math.round(words / 2) : words, min:Math.round(M * (phase === 0 ? .25 : phase === 1 ? .2 : .15))});
     addDaily();
+    // Coach: when mistakes pile up, today starts the practice with a block that fixes them.
+    if (key === today) {
+      var openMistakes = coachToday().mistakes;
+      if (openMistakes >= 6 && M - used >= 20) {
+        var nFix = Math.min(openMistakes, M >= 90 ? 16 : 10);
+        add({kind:'fix', n:nFix, min:Math.round(nFix * 1.5)});
+      }
+    }
     if (phase === 0) {
       // Lessons spread over the foundation days; an unfinished earlier lesson is carried to today.
       var L = PLAN_LESSONS.length;
@@ -2484,9 +2540,11 @@
       if (M - used >= 20) add({kind:'section', section:sec, min:PLAN_SECTION_MIN[sec]});
       if (focus.indexOf('vocabulary') < 2 && M - used >= 14) practice('vocabulary', 8);
       var rest = M - used;
-      if (rest >= 8) practice(main[i % 2 === 0 ? 0 : 1], Math.round(rest * (rest >= 25 ? .6 : 1)));
+      // Coach: when the weakest skill went badly in the last days, it gets the big practice block today.
+      var weakFirst = key === today && coachSkill(main[0]).weight > 1;
+      if (rest >= 8) practice(weakFirst ? main[0] : main[i % 2 === 0 ? 0 : 1], Math.round(rest * (rest >= 25 ? .6 : 1)));
       rest = M - used;
-      if (rest >= 8) practice(main[i % 2 === 0 ? 1 : 2], rest);
+      if (rest >= 8) practice(weakFirst ? main[1] : main[i % 2 === 0 ? 1 : 2], rest);
     } else {
       var weak2 = focus.filter(function (s) { return s !== 'vocabulary'; });
       add({kind:'section', section:weak2[0], min:PLAN_SECTION_MIN[weak2[0]]});
@@ -2516,6 +2574,7 @@
       return rated >= (t.n || 10) ? 'auto' : '';
     }
     if (t.kind === 'practice') return hist.filter(function (h) { return h.skill === t.skill; }).length >= t.n ? 'auto' : '';
+    if (t.kind === 'fix') return hist.filter(function (h) { return h.fix; }).length >= t.n ? 'auto' : '';
     if (t.kind === 'review') return hist.length >= t.n ? 'auto' : '';
     var sims = state.simulations.filter(function (s) { return on(s.at); });
     if (t.kind === 'section') return sims.some(function (s) { return s.sections === 1; }) ? 'auto' : '';
@@ -2531,6 +2590,7 @@
     if (t.kind === 'lesson') return [(t.daily ? 'שיעור יומי: ' : 'שיעור: ') + (L ? L.title : t.lesson), (t.overdue ? 'נשאר מיום קודם. ' : '') + (t.repeat ? 'חזרה על שיעור שכבר למדת. ' : '') + (L ? L.subtitle : '')];
     if (t.kind === 'practice') return [t.n + ' שאלות ב' + skillLabel(t.skill), 'ברמה ' + targetDifficulty(t.skill) + ' מתוך 5. קוראים את ההסבר אחרי כל טעות.'];
     if (t.kind === 'review') return [t.n + ' שאלות בתרגול מותאם', 'כולל חזרה על שאלות שטעית בהן.'];
+    if (t.kind === 'fix') return ['תיקון טעויות: ' + t.n + ' שאלות', 'המאמן הוסיף את הבלוק כי נצברו טעויות פתוחות. תשובה נכונה מוציאה שאלה מהרשימה.'];
     if (t.kind === 'section') return ['פרק ' + skillLabel(t.section) + ' בזמן אמת', PLAN_SECTION_MIN[t.section] + ' דקות, בלי עצירות. כמו בבחינה.'];
     if (t.kind === 'sim') return ['סימולציה מלאה', '8 פרקים בזמן אמת. אחר כך עוברים על כל טעות.'];
     if (t.kind === 'retest') return ['מבדק רמה חוזר', 'אמצע הדרך: בודקים כמה התקדמת. התוכנית מתעדכנת לפי התוצאה.'];
@@ -2543,6 +2603,7 @@
     if (t.kind === 'words') return '<button ' + go + ' data-view="vocabulary">לכרטיסיות</button>';
     if (t.kind === 'lesson') return '<button ' + go + ' data-action="open-lesson" data-lesson="' + esc(t.lesson) + '">לשיעור</button>';
     if (t.kind === 'practice' || t.kind === 'review') return '<button ' + go + ' data-action="plan-practice" data-skill="' + esc(t.skill) + '">לתרגול</button>';
+    if (t.kind === 'fix') return '<button ' + go + ' data-action="practice-mistakes">לתיקון</button>';
     if (t.kind === 'section') return '<button ' + go + ' data-action="plan-section" data-section="' + esc(t.section) + '">להתחיל</button>';
     if (t.kind === 'sim') return '<button ' + go + ' data-action="plan-sim">להתחיל</button>';
     if (t.kind === 'retest') return '<button ' + go + ' data-action="retake-placement">למבדק</button>';
@@ -2562,7 +2623,7 @@
     return '<section class="panel sp-setup"><h3>' + (editing ? 'עדכון התוכנית' : 'מתי הבחינה?') + '</h3>' +
       '<p>התוכנית נבנית מהמבדק שלך: הקורס, המילים ברמה שלך, תרגול בתחומים החלשים קודם, פרקים בזמן אמת וסימולציות מלאות, עד יום הבחינה.</p>' +
       '<div class="sp-form"><label>תאריך הבחינה<input id="plan-exam" type="date" min="' + min + '" value="' + esc(p.examDate || '') + '"></label>' +
-      '<label>זמן ביום<select id="plan-minutes">' + [30,45,60,90,120].map(function (m) { return '<option value="' + m + '"' + ((p.minutes || 45) === m ? ' selected' : '') + '>' + m + ' דקות</option>'; }).join('') + '</select></label>' +
+      '<label>זמן ביום<select id="plan-minutes">' + [30,45,60,90,120].map(function (m) { return '<option value="' + m + '"' + ((p.examDate ? p.minutes || 45 : 120) === m ? ' selected' : '') + '>' + m + ' דקות</option>'; }).join('') + '</select></label>' +
       '<button class="button primary" type="button" data-action="plan-save">' + (editing ? 'עדכון' : 'בניית התוכנית') + '</button>' +
       (editing ? '<button class="button secondary" type="button" data-action="plan-cancel">ביטול</button>' : '') + '</div>' +
       '<p class="muted small">אפשר לבדוק את מועדי הבחינה באתר מאל״ו. ביום עם פחות זמן, עדיף לעשות רק את המשימה הראשונה מאשר לדלג על היום.</p></section>';
@@ -2575,6 +2636,56 @@
     return '<details class="sp-day' + (past ? ' past' : '') + (done === d.tasks.length ? ' full' : '') + '"' + (open ? ' open' : '') + '><summary><span class="sp-date">' + planWeekday(d.key) + ' ' + planShort(d.key) + '</span>' +
       '<span class="sp-sum">' + esc(label) + '</span><span class="sp-min">' + (done === d.tasks.length ? '✓' : done ? done + '/' + d.tasks.length : d.minutes + ' דק׳') + '</span></summary>' +
       '<ul class="sp-tasks">' + d.tasks.map(function (t) { return planTaskRow(t, d.key, d.key === todayKey()); }).join('') + '</ul></details>';
+  }
+
+  function coachPanel() {
+    var c = coachToday(), sk = c.skills, pct = function (a) { return Math.round(a * 100) + '%'; };
+    var active = COACH_SKILLS.filter(function (s) { return sk[s] && sk[s].n; }).sort(function (a, b) { return sk[a].acc - sk[b].acc; });
+    var li = function (t) { return '<li>' + t + '</li>'; };
+    var diag = active.length ? active.map(function (s) {
+      var x = sk[s], trend = x.prev === null ? '' : x.acc > x.prev + .05 ? ' <span class="up">▲</span>' : x.acc < x.prev - .05 ? ' <span class="down">▼</span>' : '';
+      return li('<b>' + esc(skillLabel(s)) + '</b> ' + pct(x.acc) + trend + ' <small>(' + x.n + ' תשובות' + (x.sec ? ' · ' + x.sec + ' שנ׳ לשאלה' : '') + ')</small>');
+    }).join('') : li('עוד אין תשובות מ־3 הימים האחרונים. מחר בבוקר יופיע כאן האבחון הראשון.');
+    var plan = [];
+    active.forEach(function (s) {
+      if (sk[s].weight > 1) plan.push(li('יותר זמן היום ל<b>' + esc(skillLabel(s)) + '</b>: ' + pct(sk[s].acc) + ' בימים האחרונים.'));
+      else if (sk[s].weight < 1) plan.push(li('<b>' + esc(skillLabel(s)) + '</b> חזקה (' + pct(sk[s].acc) + '): פחות זמן, רמה גבוהה יותר.'));
+    });
+    if (c.mistakes >= 6) plan.push(li('נוסף בלוק <b>תיקון טעויות</b>: יש ' + c.mistakes + ' שאלות פתוחות שטעית בהן.'));
+    if (!plan.length) plan.push(li(active.length ? 'החלוקה מאוזנת: אין תחום שחורג מהאחרים.' : 'עד שיהיו נתונים, הזמן מחולק לפי מבדק הרמה.'));
+    var diff = [];
+    COACH_SKILLS.forEach(function (s) {
+      var x = sk[s], lvl = targetDifficulty(s);
+      if (x.shift > 0) diff.push(li('<b>' + esc(skillLabel(s)) + '</b>: עולים לרמה ' + lvl + ' (' + pct(x.acc) + ' הצלחה).'));
+      if (x.shift < 0) diff.push(li('<b>' + esc(skillLabel(s)) + '</b>: יורדים לרמה ' + lvl + ' לחיזוק הבסיס (' + pct(x.acc) + ').'));
+    });
+    if (eliteTime('sentence')) diff.push(li('<b>השלמת משפטים</b>: שאלות עילית ברמה 5, מילים נדירות ומסיחים קרובים.'));
+    if (!diff.length) diff.push(li('הרמות נשארות כמו שהן. הן עולות אחרי 8 תשובות לפחות עם 80% הצלחה, ויורדות מתחת ל־50%.'));
+    var card = function (code, title, body) { return '<article class="coach-card"><span class="coach-code" dir="ltr">' + code + '</span><h4>' + title + '</h4><ul>' + body + '</ul></article>'; };
+    return '<section class="panel coach"><div class="coach-head"><h3>המאמן היומי</h3><p class="muted small">כל בוקר שלושה סוכנים עוברים על התשובות שלך מ־3 הימים האחרונים ומתאימים את היום: אבחון, תכנון וקושי.</p></div>' +
+      '<div class="coach-grid">' + card('AGENT 01', 'אבחון', diag) + card('AGENT 02', 'תכנון היום', plan.join('')) + card('AGENT 03', 'רמת קושי', diff.join('')) + '</div></section>';
+  }
+
+  // One card per plan day: what the day holds, and a single start button that runs the whole day as one session.
+  function planDayCard(d, dayNo, last) {
+    var today = todayKey(), isToday = d.key === today, past = d.key < today;
+    var doneN = d.tasks.filter(function (t) { return planTaskDone(t, d.key); }).length, full = doneN === d.tasks.length;
+    var action = isToday ? '<button class="button primary sp-day-go" type="button" data-view="session">' + (full ? 'הושלם ✓ · לצפייה' : doneN ? 'להמשיך (' + doneN + '/' + d.tasks.length + ') ←' : 'התחל ←') + '</button>'
+      : past ? '<span class="sp-day-state">' + (full ? '✓ הושלם' : doneN ? doneN + '/' + d.tasks.length + ' בוצעו' : 'עבר') + '</span>'
+      : '<span class="sp-day-state">נפתח ב־' + planWeekday(d.key) + ' ' + planShort(d.key) + '</span>';
+    var detail = isToday ? '<details class="sp-day-detail"><summary>פירוט ומשימות בודדות</summary><ul class="sp-tasks">' + d.tasks.map(function (t) { return planTaskRow(t, today, true); }).join('') + '</ul></details>' : '';
+    return '<article class="sp-daycard' + (isToday ? ' today' : '') + (full ? ' full' : '') + (past ? ' past' : '') + '">' +
+      '<header><span class="sp-dayno">' + (last ? 'יום הבחינה' : 'יום ' + dayNo) + '</span><b>' + planWeekday(d.key) + ' ' + planShort(d.key) + (isToday ? ' · היום' : '') + '</b>' +
+      '<span class="sp-daytag">' + PLAN_PHASES[d.phase].name + '</span><span class="sp-daymin">' + d.minutes + ' דק׳</span></header>' +
+      '<ol class="sp-daytasks">' + d.tasks.map(function (t) { return '<li' + (planTaskDone(t, d.key) ? ' class="done"' : '') + '><span>' + esc(planTaskText(t)[0]) + '</span><small>' + t.min + ' דק׳</small></li>'; }).join('') + '</ol>' +
+      detail + '<div class="sp-day-act">' + action + '</div></article>';
+  }
+
+  function planMinutesChips() {
+    var cur = state.plan.minutes || 45;
+    return '<div class="sp-minutes" role="group" aria-label="זמן לימוד ביום"><span>זמן ביום:</span>' + [45,60,90,120].map(function (m) {
+      return '<button type="button" class="seg-chip" data-action="plan-minutes" data-m="' + m + '" aria-pressed="' + (cur === m) + '">' + (m === 120 ? 'שעתיים' : m === 90 ? 'שעה וחצי' : m === 60 ? 'שעה' : m + ' דק׳') + '</button>';
+    }).join('') + '</div>';
   }
 
   function renderPlan() {
@@ -2601,34 +2712,23 @@
     }).join('');
     var focus = planFocus();
     var focusHtml = focus.map(function (s, k) { return '<li><span>' + (k + 1) + '</span>' + esc(skillLabel(s)) + '<small>רמה ' + abilityFor(s).toFixed(1) + '</small></li>'; }).join('');
-    var todayHtml;
-    if (left === 0) todayHtml = '<section class="panel sp-today"><h3>היום הבחינה</h3><p>לא לומדים חומר חדש. אוכלים טוב, מגיעים מוקדם, ובכל פרק מתחילים מהשאלות המהירות. בהצלחה!</p><button class="button secondary" type="button" data-action="open-lesson" data-lesson="examday">לשיעור יום הבחינה</button></section>';
-    else {
-      var doneN = td.tasks.filter(function (t) { return planTaskDone(t, today); }).length;
-      todayHtml = '<section class="panel sp-today"><div class="sp-today-head"><h3>היום · ' + PLAN_PHASES[td.phase].name + '</h3><span class="pill">' + doneN + '/' + td.tasks.length + ' בוצעו · ' + td.minutes + ' דק׳</span></div>' +
-        '<button class="button primary ss-start" type="button" data-view="session">' + (doneN === td.tasks.length ? 'השיעור של היום הושלם ✓ · לצפייה' : doneN ? 'להמשיך את השיעור של היום ←' : 'להתחיל את השיעור של היום ←') + '</button>' +
-        '<ul class="sp-tasks">' + td.tasks.map(function (t) { return planTaskRow(t, today, true); }).join('') + '</ul>' +
-        '<p class="muted small">' + PLAN_PHASES[td.phase].what + '. משימה מסומנת לבד כשמבצעים אותה באתר.</p></section>';
-    }
+    var todayHtml = '<section class="panel sp-today"><h3>היום הבחינה</h3><p>לא לומדים חומר חדש. אוכלים טוב, מגיעים מוקדם, ובכל פרק מתחילים מהשאלות המהירות. בהצלחה!</p><button class="button secondary" type="button" data-action="open-lesson" data-lesson="examday">לשיעור יום הבחינה</button></section>';
     var missed = days.slice(0, Math.max(0, ti)).filter(function (d) { return d.tasks.some(function (t) { return !planTaskDone(t, d.key); }); }).length;
-    var next = days.slice(ti + 1, ti + 7).map(function (d) { return planDayDetails(d, sh, false); }).join('');
-    var weeks = [];
-    for (var w = ti + 7; w < days.length; w += 7) {
-      var chunk = days.slice(w, Math.min(days.length, w + 7));
-      var simsN = chunk.filter(function (d) { return d.tasks.some(function (t) { return t.kind === 'sim'; }); }).length;
-      weeks.push('<details class="sp-week"><summary><bdi dir="ltr">' + planShort(chunk[0].key) + '–' + planShort(chunk[chunk.length - 1].key) + '</bdi> · ' + PLAN_PHASES[chunk[0].phase].name +
-        '<small>' + chunk.length + ' ימים' + (simsN ? ' · ' + (simsN === 1 ? 'סימולציה' : simsN + ' סימולציות') : '') + '</small></summary>' +
-        chunk.map(function (d) { return planDayDetails(d, sh, false); }).join('') + '</details>');
-    }
     var past = days.slice(0, Math.max(0, ti));
-    root.innerHTML = '<div class="view-title"><div><h2>התוכנית שלי עד הבחינה</h2><p>הבחינה ב־' + formatDate(p.examDate + 'T12:00:00') + ' · ' + p.minutes + ' דקות ביום</p></div>' +
+    var dayCards = '';
+    if (left > 0) {
+      var ahead = days.slice(Math.max(0, ti)), cardHtml = function (d) { var k = days.indexOf(d); return planDayCard(d, k + 1, k === days.length - 1); };
+      var shown = ahead.slice(0, 14).map(cardHtml).join(''), later = ahead.slice(14);
+      dayCards = '<section class="sp-days" aria-label="ימי התוכנית"><div class="sp-days-head"><h3>ימי התוכנית</h3><p class="muted small">כל יום מוכן מראש. לוחצים "התחל" והשיעור של היום רץ שלב אחרי שלב: מילים, שיעור, תרגול, פרקים בזמן וכתיבה.</p></div>' +
+        '<div class="sp-daygrid">' + shown + '</div>' +
+        (later.length ? '<details class="sp-week sp-later"><summary>עוד ' + later.length + ' ימים עד הבחינה</summary><div class="sp-daygrid">' + later.map(cardHtml).join('') + '</div></details>' : '') + '</section>';
+    }
+    root.innerHTML = '<div class="view-title"><div><h2>התוכנית שלי עד הבחינה</h2><p>הבחינה ב־' + formatDate(p.examDate + 'T12:00:00') + ' · ' + (p.minutes === 120 ? 'שעתיים' : p.minutes + ' דקות') + ' ביום</p></div>' +
       '<div class="sp-count"><b>' + left + '</b><span>' + (left === 1 ? 'יום' : 'ימים') + ' לבחינה</span></div></div>' +
-      '<ol class="sp-phases">' + strip + '</ol>' + todayHtml +
+      planMinutesChips() + '<ol class="sp-phases">' + strip + '</ol>' + (left > 0 ? coachPanel() : '') + (left === 0 ? todayHtml : dayCards) +
       '<section class="panel sp-focus"><h3>סדר העדיפויות שלך עכשיו</h3><ol>' + focusHtml + '</ol><p class="muted small">לפי הרמה שלך בכל תחום, מהחלש לחזק. הסדר והימים הבאים מתעדכנים אחרי כל תרגול.' + (missed ? ' ' + missed + ' ימים קודמים לא הושלמו עד הסוף: לא משלימים אותם, ממשיכים מהיום.' : '') + '</p></section>' +
-      (next ? '<section class="panel"><h3>הימים הקרובים</h3>' + next + '</section>' : '') +
-      (weeks.length ? '<section class="panel"><h3>שאר התוכנית</h3>' + weeks.join('') + '</section>' : '') +
       (past.length ? '<section class="panel"><details class="sp-week"><summary>ימים שעברו<small>' + past.length + ' ימים</small></summary>' + past.map(function (d) { return planDayDetails(d, sh, false); }).join('') + '</details></section>' : '') +
-      '<p><button class="button secondary" type="button" data-action="plan-edit">שינוי תאריך או זמן ביום</button></p>';
+      '<p><button class="button secondary" type="button" data-action="plan-edit">שינוי תאריך הבחינה</button></p>';
   }
 
   // ---- Today's lesson: the plan's tasks for today, done one step after another on one screen ----
@@ -2656,6 +2756,7 @@
   function sessionProgress(t) {
     if (t.kind === 'practice') return Math.min(t.n, sessionHistToday(function (h) { return h.skill === t.skill; }));
     if (t.kind === 'review') return Math.min(t.n, sessionHistToday());
+    if (t.kind === 'fix') return Math.min(t.n, sessionHistToday(function (h) { return h.fix; }));
     return 0;
   }
 
@@ -2712,7 +2813,10 @@
     var id = w.queue.shift();
     if (it.picked !== it.q.answer) w.queue.splice(Math.min(3, w.queue.length), 0, id); // a miss comes back a few words later
     w.item = null;
-    if (!w.queue.length) sessionMarkDone(w.key);
+    if (!w.queue.length) {
+      sessionMarkDone(w.key);
+      return sessionAdvance('סיימת את המילים: ' + w.total + ' מילים' + (w.wrong ? ', ' + w.wrong + ' טעויות תוקנו בחזרה' : ', בלי טעויות'));
+    }
     renderSession();
     var card = root.querySelector('.ss-body');
     if (card && card.getBoundingClientRect().top < 0) card.scrollIntoView({block:'start'});
@@ -2729,9 +2833,16 @@
     return pickQuestion(pool, session.qSeen, session.qPrev);
   }
 
+  // The coach's mistakes block: only questions whose latest answer was wrong.
+  function sessionPickFix() {
+    var pool = mistakeEntries().map(function (h) { return questionById(h.id); }).filter(function (q) { return q && q.options && q.type !== 'listening' && !isTyped(q); });
+    var fresh = pool.filter(function (q) { return !session.qSeen[q.id]; });
+    return fresh.length ? {q:shuffle(fresh)[0], review:true} : null;
+  }
+
   function sessionQuestion(t) {
     if (session.q && session.q.key === t.key) return session.q;
-    var pk = sessionPick(t.skill), q = pk && pk.q;
+    var pk = t.kind === 'fix' ? sessionPickFix() : sessionPick(t.skill), q = pk && pk.q;
     session.q = q ? {key:t.key, q:q, review:!!pk.review, repeat:!!pk.repeat, picked:null, checked:false, startedAt:Date.now()} : null;
     if (q) { session.qSeen[q.id] = true; session.qPrev = q; }
     return session.q;
@@ -2742,7 +2853,7 @@
     if (!s || s.checked || s.picked === null) return;
     s.checked = true;
     var q = s.q, correct = s.picked === q.answer, before = targetDifficulty(q.skill);
-    recordAnswer({id:q.id, skill:q.skill, type:q.type, difficulty:q.difficulty, correct:correct, selected:q.options[s.picked], elapsed:Date.now() - s.startedAt, terms:q.terms || [], at:Date.now()});
+    recordAnswer({id:q.id, skill:q.skill, type:q.type, difficulty:q.difficulty, correct:correct, selected:q.options[s.picked], elapsed:Date.now() - s.startedAt, terms:q.terms || [], fix:/^fix:/.test(s.key) || undefined, at:Date.now()});
     var after = targetDifficulty(q.skill);
     s.level = after > before ? 'up' : after < before ? 'down' : '';
     session.stats.answered++; if (correct) session.stats.correct++;
@@ -2788,7 +2899,7 @@
         '<div class="ss-card"><p class="ss-prompt">' + esc(q.prompt) + '</p><ol class="ss-opts">' + opts + '</ol>' + fb + '</div>';
     }
 
-    if (t.kind === 'practice' || t.kind === 'review') {
+    if (t.kind === 'practice' || t.kind === 'review' || t.kind === 'fix') {
       var have = sessionProgress(t);
       if (have >= t.n && !(session.q && session.q.key === t.key && session.q.checked)) return finished(t.n + ' שאלות נפתרו היום בתחום הזה.');
       var s = sessionQuestion(t);
@@ -2859,7 +2970,17 @@
       var running = (session.words && session.words.key === cur.key && session.words.queue.length) || (session.q && session.q.key === cur.key && session.q.checked);
       body = '<section class="panel ss-body">' + sessionStepBody(cur, states[session.idx] && !running) + '</section>';
     }
-    root.innerHTML = head + body;
+    var flash = session.flash ? '<p class="ss-flash" role="status">✓ ' + esc(session.flash) + (session.idx === -1 ? '' : ' · ממשיכים לשלב הבא') + '</p>' : '';
+    session.flash = '';
+    root.innerHTML = head + flash + body;
+    centerInStrip(root.querySelector('.ss-steps'), root.querySelector('.ss-steps button.on'));
+  }
+
+  // Sideways-scrolling strips (tabs, lesson steps) keep the current item in view on narrow screens.
+  function centerInStrip(strip, item) {
+    if (!strip || !item || strip.scrollWidth <= strip.clientWidth) return;
+    var stripBox = strip.getBoundingClientRect(), itemBox = item.getBoundingClientRect();
+    strip.scrollLeft += (itemBox.left + itemBox.width / 2) - (stripBox.left + stripBox.width / 2);
   }
 
   function sessionNext() {
@@ -2873,6 +2994,12 @@
     session.q = null;
     if (currentView !== 'session') renderView('session'); else renderSession();
     root.scrollIntoView({block:'start'});
+  }
+
+  // The daily lesson runs as one flow: when a step ends, go straight to the next one with a short note.
+  function sessionAdvance(message) {
+    session.flash = message;
+    sessionNext();
   }
 
   // One-line summary for the dashboard.
@@ -3063,6 +3190,8 @@
     document.querySelectorAll('#learning-nav [data-view]').forEach(function (button) {
       button.setAttribute('aria-current',button.dataset.view === view ? 'page' : 'false');
     });
+    // on phones the tabs are one sideways-scrolling strip: keep the current tab in view
+    centerInStrip(document.getElementById('learning-nav'), document.querySelector('#learning-nav [aria-current="page"]'));
     if (simTimer && view !== 'simulation') {
       accumulateSimulationQuestionTime();
       clearInterval(simTimer);
@@ -3195,18 +3324,33 @@
       return;
     }
     if (action === 'ss-next') return sessionNext();
+    if (action === 'ss-resume') {
+      var resumeDay = sessionToday(), resumeTask = resumeDay && session && resumeDay.tasks[session.idx];
+      return resumeTask && planTaskDone(resumeTask, todayKey()) ? sessionAdvance(resumeTask.kind === 'sim' ? 'הסימולציה הושלמה' : 'הפרק עם השעון הושלם') : sessionNext();
+    }
     if (action === 'ss-step') { session.idx = Number(target.dataset.i); session.q = null; renderSession(); return root.scrollIntoView({block:'start'}); }
     if (action === 'ss-word-next') { sessionWordNext(); return; }
     if (action === 'ss-check') return sessionCheck();
-    if (action === 'ss-q-next') { session.q = null; renderSession(); return root.scrollIntoView({block:'start'}); }
-    if (action === 'ss-manual') { sessionMarkDone(target.dataset.key); touchActivity(); return sessionNext(); }
+    if (action === 'ss-q-next') {
+      var stepTask = sessionToday() && sessionToday().tasks[session.idx];
+      session.q = null;
+      if (stepTask && (stepTask.kind === 'practice' || stepTask.kind === 'review' || stepTask.kind === 'fix') && sessionProgress(stepTask) >= stepTask.n) return sessionAdvance(stepTask.kind === 'fix' ? stepTask.n + ' שאלות מהטעויות תוקנו' : stepTask.n + ' שאלות ב' + (stepTask.kind === 'review' ? 'חזרה' : skillLabel(stepTask.skill)) + ' הושלמו');
+      renderSession();
+      return root.scrollIntoView({block:'start'});
+    }
+    if (action === 'ss-manual') { sessionMarkDone(target.dataset.key); touchActivity(); return sessionAdvance('מטלת הכתיבה הושלמה'); }
     if (action === 'ss-lesson-done') {
       var finishedLesson = lessonById(target.dataset.lesson);
       // Daily lessons can come back in a long plan; finishing again stamps today so the repeat day counts.
       if (!state.course.completed[target.dataset.lesson] || (finishedLesson && dailyLessons().indexOf(finishedLesson) !== -1)) state.course.completed[target.dataset.lesson] = Date.now();
       touchActivity();
       saveState();
-      return sessionNext();
+      return sessionAdvance('השיעור הושלם' + (finishedLesson ? ': ' + finishedLesson.title : ''));
+    }
+    if (action === 'plan-minutes') {
+      state.plan.minutes = Number(target.dataset.m) || 45;
+      saveState();
+      return renderPlan();
     }
     if (action === 'plan-save') {
       var exam = document.getElementById('plan-exam').value;

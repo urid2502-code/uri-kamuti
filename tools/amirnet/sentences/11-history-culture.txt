@@ -34,13 +34,13 @@
 4|v|The museum ___ a collection of letters written by soldiers during the war.|acquired|destroyed|forged|rejected|רכש אוסף.
 4|v|The historian's book offers a ___ view of the war, describing the suffering of both sides.|balanced|biased|narrow|false|שני הצדדים → מאוזנת.
 4|v|The ancient Greeks made important ___ to mathematics, philosophy and medicine.|contributions|mistakes|threats|attacks|תרומות.
-5|v|The novel was ___ when it was first published and was banned in several countries.|controversial|uncontroversial|ignored|praised|נאסר → שנוי במחלוקת.
-5|v|The ancient city's sudden ___ remains a mystery; scholars still debate what caused it.|demise|founding|growth|prosperity|מה גרם → קריסה.
-5|v|The painting is an ___ example of the artist's late style, with its dark colors and rough brushstrokes.|archetypal|atypical|unusual|exceptional|דוגמה מובהקת → archetypal.
+4|v|The novel was ___ when it was first published and was banned in several countries.|controversial|uncontroversial|ignored|praised|נאסר → שנוי במחלוקת.
+4|v|The ancient city's sudden ___ remains a mystery; scholars still debate what caused it.|demise|founding|growth|prosperity|מה גרם → קריסה.
+4|v|The painting is an ___ example of the artist's late style, with its dark colors and rough brushstrokes.|archetypal|atypical|unusual|exceptional|דוגמה מובהקת → archetypal.
 5|v|The historian ___ the popular myth that the king was a cruel tyrant.|debunked|propagated|invented|reinforced|הפריך מיתוס.
-5|v|The poet's work, though written in a simple style, is ___ with deep meaning.|imbued|devoid|empty|stripped|"though simple" → חדור משמעות.
-5|v|The empire's decline was ___ ; it took place over three centuries.|gradual|sudden|abrupt|swift|שלוש מאות שנה → הדרגתית.
-5|v|The film was a ___ success; it earned ten times what it cost to make.|resounding|modest|questionable|marginal|פי עשרה → מהדהדת.
+4|v|The poet's work, though written in a simple style, is ___ with deep meaning.|imbued|devoid|empty|stripped|"though simple" → חדור משמעות.
+4|v|The empire's decline was ___ ; it took place over three centuries.|gradual|sudden|abrupt|swift|שלוש מאות שנה → הדרגתית.
+4|v|The film was a ___ success; it earned ten times what it cost to make.|resounding|modest|questionable|marginal|פי עשרה → מהדהדת.
 5|v|The author's style is ___ ; her sentences are short and contain no unnecessary words.|terse|flowery|verbose|elaborate|קצר בלי מילים מיותרות → תמציתי.
-5|v|Scholars have long debated the ___ of the manuscript; some believe it is a medieval forgery.|authenticity|beauty|length|popularity|זיוף → אותנטיות.
-5|v|The traditions of the tribe were passed down ___ , since the people had no written language.|orally|silently|secretly|formally|אין שפה כתובה → בעל פה.
+4|v|Scholars have long debated the ___ of the manuscript; some believe it is a medieval forgery.|authenticity|beauty|length|popularity|זיוף → אותנטיות.
+4|v|The traditions of the tribe were passed down ___ , since the people had no written language.|orally|silently|secretly|formally|אין שפה כתובה → בעל פה.

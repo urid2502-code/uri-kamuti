@@ -29,13 +29,13 @@
 4|v|The debate ___ around the question of whether the new law is fair.|centered|ended|depended|insisted|centered around = התמקד.
 4|v|The author ___ her argument by pointing out a weakness in her opponent's reasoning.|strengthens|weakens|abandons|hides|מצביעה על חולשה של היריב → מחזקת.
 4|v|The article ___ readers to think carefully before believing what they see online.|cautions|forbids|prevents|forces|מזהיר.
-5|v|The author's argument is ___ ; she assumes the very thing she is trying to prove.|circular|rigorous|sound|valid|מניחה את המסקנה → מעגלי.
-5|v|The report's conclusions were ___ by the fact that its authors were paid by the industry it examined.|compromised|strengthened|confirmed|supported|ממומן ע"י התעשייה → נפגעה אמינותן.
-5|v|The scholar ___ the widely accepted interpretation and proposes a radically different one.|challenges|accepts|repeats|endorses|מציע פירוש שונה → מערער.
-5|v|The article ___ a number of statistics but never explains where they come from.|cites|questions|invents|ignores|מצטט נתונים.
+4|v|The author's argument is ___ ; she assumes the very thing she is trying to prove.|circular|rigorous|sound|valid|מניחה את המסקנה → מעגלי.
+4|v|The report's conclusions were ___ by the fact that its authors were paid by the industry it examined.|compromised|strengthened|confirmed|supported|ממומן ע"י התעשייה → נפגעה אמינותן.
+4|v|The scholar ___ the widely accepted interpretation and proposes a radically different one.|challenges|accepts|repeats|endorses|מציע פירוש שונה → מערער.
+4|v|The article ___ a number of statistics but never explains where they come from.|cites|questions|invents|ignores|מצטט נתונים.
 5|v|The author's tone is ___ ; she mocks the politicians she writes about.|sardonic|reverent|neutral|admiring|לועגת → עוקצני.
-5|v|The theory, though ___ , has never been proven.|plausible|absurd|disproven|impossible|"though ... never proven" → סביר.
-5|v|The writer makes a ___ case for reform, supported by years of research.|compelling|weak|feeble|flimsy|שנים של מחקר → משכנע.
-5|v|The study's methodology has been ___ by other researchers, who say its sample was biased.|criticized|praised|adopted|copied|מדגם מוטה → בוקרה.
-5|v|The author's claims are ___ ; they cannot be checked against any reliable source.|unverifiable|documented|confirmed|proven|אין מקור → לא ניתנות לאימות.
-5|v|The journalist's ___ reporting exposed the scandal and led to the minister's resignation.|investigative|careless|superficial|biased|חשף שערורייה → תחקירי.
+4|v|The theory, though ___ , has never been proven.|plausible|absurd|disproven|impossible|"though ... never proven" → סביר.
+4|v|The writer makes a ___ case for reform, supported by years of research.|compelling|weak|feeble|flimsy|שנים של מחקר → משכנע.
+4|v|The study's methodology has been ___ by other researchers, who say its sample was biased.|criticized|praised|adopted|copied|מדגם מוטה → בוקרה.
+4|v|The author's claims are ___ ; they cannot be checked against any reliable source.|unverifiable|documented|confirmed|proven|אין מקור → לא ניתנות לאימות.
+4|v|The journalist's ___ reporting exposed the scandal and led to the minister's resignation.|investigative|careless|superficial|biased|חשף שערורייה → תחקירי.

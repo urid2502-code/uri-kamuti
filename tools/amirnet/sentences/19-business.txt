@@ -34,13 +34,13 @@
 4|v|The company ___ a new strategy to win back its customers.|adopted|abandoned|lost|forgot|אימצה אסטרטגיה.
 4|v|Consumer ___ has fallen because people are worried about losing their jobs.|spending|saving|borrowing|income|דאגה → הוצאות צרכנים.
 4|v|The company's founder ___ most of his fortune to charity.|donated|borrowed|stole|denied|תרם.
-5|v|The company's ___ practices, including hiding losses from investors, led to a criminal investigation.|deceptive|transparent|honest|prudent|הסתרת הפסדים → מטעות.
-5|v|The economic crisis ___ the closure of hundreds of small businesses.|precipitated|prevented|delayed|reversed|גרם לסגירה → זירז.
-5|v|The firm's ___ expansion left it with debts it could not repay.|reckless|cautious|modest|gradual|חובות שלא ניתן להחזיר → פזיזה.
-5|v|The market is ___ with cheap imports, making it hard for local producers to compete.|flooded|empty|closed|protected|קשה להתחרות → מוצף.
-5|v|The CEO's ___ salary angered workers whose pay had been frozen.|exorbitant|modest|meager|fair|כעס העובדים → מופקעת.
-5|v|The company's profits have been ___ by rising fuel costs.|eroded|boosted|doubled|protected|עלויות דלק → נשחקו.
-5|v|The merger is expected to create a ___ that controls 60% of the market.|monopoly|startup|charity|partnership|60% מהשוק → מונופול.
-5|v|The government's ___ policies have kept inflation low but slowed economic growth.|conservative|reckless|extravagant|careless|אינפלציה נמוכה אך צמיחה איטית → שמרנית.
-5|v|After years of losses, the company finally became ___ .|solvent|bankrupt|insolvent|indebted|אחרי הפסדים → סולבנטית.
-5|v|The company's ___ of its smaller rival made it the largest in the industry.|acquisition|sale|loss|abandonment|הגדולה בענף → רכישה.
+4|v|The company's ___ practices, including hiding losses from investors, led to a criminal investigation.|deceptive|transparent|honest|prudent|הסתרת הפסדים → מטעות.
+4|v|The economic crisis ___ the closure of hundreds of small businesses.|precipitated|prevented|delayed|reversed|גרם לסגירה → זירז.
+4|v|The firm's ___ expansion left it with debts it could not repay.|reckless|cautious|modest|gradual|חובות שלא ניתן להחזיר → פזיזה.
+4|v|The market is ___ with cheap imports, making it hard for local producers to compete.|flooded|empty|closed|protected|קשה להתחרות → מוצף.
+4|v|The CEO's ___ salary angered workers whose pay had been frozen.|exorbitant|modest|meager|fair|כעס העובדים → מופקעת.
+4|v|The company's profits have been ___ by rising fuel costs.|eroded|boosted|doubled|protected|עלויות דלק → נשחקו.
+4|v|The merger is expected to create a ___ that controls 60% of the market.|monopoly|startup|charity|partnership|60% מהשוק → מונופול.
+4|v|The government's ___ policies have kept inflation low but slowed economic growth.|conservative|reckless|extravagant|careless|אינפלציה נמוכה אך צמיחה איטית → שמרנית.
+4|v|After years of losses, the company finally became ___ .|solvent|bankrupt|insolvent|indebted|אחרי הפסדים → סולבנטית.
+4|v|The company's ___ of its smaller rival made it the largest in the industry.|acquisition|sale|loss|abandonment|הגדולה בענף → רכישה.

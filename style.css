@@ -1877,3 +1877,10 @@ body.landing .acct .av{box-shadow:0 0 0 2px #111,0 0 0 3.5px var(--ac)}
 @media(max-width:760px){.track-switch .ts-label{display:none}.track-switch{gap:6px;padding-inline-end:3px}}
 @media(max-width:420px){.track-switch .ts-now{font-size:0;gap:0;padding:0 9px}.track-switch{margin-inline-start:10px}.track-switch::before{inset-inline-start:-7px}}
 @media(prefers-reduced-motion:reduce){.track-switch,.track-switch .ts-ic{transition:none}}
+
+/* Phones: the header fits on one row; "האזור שלי" shows as the avatar (the link keeps its aria-label) */
+@media(max-width:560px){
+  .top .acct{gap:0;padding:0 3px;height:38px}
+  .top .acct .an{display:none}
+  .top .acct::after{display:none}
+}@media(max-width:420px){.track-switch{margin-inline-start:6px}.track-switch::before{display:none}.track-switch .ts-now{padding:0 7px}}

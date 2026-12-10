@@ -39,13 +39,13 @@
 4|v|The internet has made information more ___ than ever before.|accessible|expensive|hidden|limited|נגיש.
 4|v|The students were asked to ___ their sources at the end of their essays.|cite|hide|invent|erase|לציין מקורות.
 4|v|Many companies now ___ their customer service to call centers abroad.|outsource|refuse|cancel|improve|למוקדים בחו"ל → מוציאים במיקור חוץ.
-5|v|The new curriculum places greater ___ on critical thinking than on memorization.|emphasis|doubt|restriction|burden|דגש.
-5|v|The company's ___ adoption of new technology gave it a huge advantage over its slower rivals.|early|reluctant|belated|partial|יתרון על האיטיים → מוקדם.
-5|v|The software update ___ several security problems that hackers had been exploiting.|rectified|created|exposed|ignored|תיקן בעיות.
+4|v|The new curriculum places greater ___ on critical thinking than on memorization.|emphasis|doubt|restriction|burden|דגש.
+4|v|The company's ___ adoption of new technology gave it a huge advantage over its slower rivals.|early|reluctant|belated|partial|יתרון על האיטיים → מוקדם.
+4|v|The software update ___ several security problems that hackers had been exploiting.|rectified|created|exposed|ignored|תיקן בעיות.
 5|v|The professor's lectures are so ___ that students often need to read them several times to understand them.|abstruse|lucid|transparent|elementary|לקרוא כמה פעמים → קשות להבנה.
-5|v|Critics argue that standardized tests ___ students' abilities to a single number.|reduce|expand|enrich|elevate|למספר אחד → מצמצמים.
-5|v|The new system is ___ with older computers, so many users will have to buy new ones.|incompatible|compatible|connected|identical|לקנות חדשים → לא תואם.
-5|v|The engineer ___ the problem to a faulty cable that had been installed incorrectly.|traced|added|caused|ignored|איתר את המקור.
-5|v|Her ___ in three languages made her an ideal candidate for the international position.|proficiency|weakness|disinterest|ignorance|מועמדת אידיאלית → שליטה.
-5|v|Automation has ___ the demand for unskilled workers in many industries.|diminished|increased|doubled|created|אוטומציה → הפחיתה.
-5|v|The study found that students who take notes by hand ___ information better than those who type.|retain|forget|lose|ignore|זוכרים טוב יותר → שומרים.
+4|v|Critics argue that standardized tests ___ students' abilities to a single number.|reduce|expand|enrich|elevate|למספר אחד → מצמצמים.
+4|v|The new system is ___ with older computers, so many users will have to buy new ones.|incompatible|compatible|connected|identical|לקנות חדשים → לא תואם.
+4|v|The engineer ___ the problem to a faulty cable that had been installed incorrectly.|traced|added|caused|ignored|איתר את המקור.
+4|v|Her ___ in three languages made her an ideal candidate for the international position.|proficiency|weakness|disinterest|ignorance|מועמדת אידיאלית → שליטה.
+4|v|Automation has ___ the demand for unskilled workers in many industries.|diminished|increased|doubled|created|אוטומציה → הפחיתה.
+4|v|The study found that students who take notes by hand ___ information better than those who type.|retain|forget|lose|ignore|זוכרים טוב יותר → שומרים.

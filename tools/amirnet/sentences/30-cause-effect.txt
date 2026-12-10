@@ -29,13 +29,13 @@
 4|v|The volcano's eruption ___ thousands of people to leave their homes.|forced|allowed|invited|persuaded|נאלצו → אילצה.
 4|v|The flowers ___ the bees with their bright colors and sweet smell.|attract|repel|ignore|frighten|צבעים וריח → מושכים.
 4|v|Because the study was so ___ , its results are considered very reliable.|rigorous|careless|brief|biased|אמין מאוד → קפדני.
-5|v|The CEO's ___ decisions drove the company into bankruptcy.|ill-advised|prudent|sensible|cautious|פשיטת רגל → לא נבונות.
-5|v|The long drought ___ the region's already weak economy.|crippled|bolstered|revived|stimulated|בצורת → שיתקה.
-5|v|The treaty's ___ terms left the defeated country bitter and eager for revenge.|punitive|lenient|generous|fair|נקמה → עונשיים.
+4|v|The CEO's ___ decisions drove the company into bankruptcy.|ill-advised|prudent|sensible|cautious|פשיטת רגל → לא נבונות.
+4|v|The long drought ___ the region's already weak economy.|crippled|bolstered|revived|stimulated|בצורת → שיתקה.
+4|v|The treaty's ___ terms left the defeated country bitter and eager for revenge.|punitive|lenient|generous|fair|נקמה → עונשיים.
 5|v|Because the professor's handwriting was ___ , students could not read her comments.|illegible|neat|elegant|legible|לא יכלו לקרוא → בלתי קריא.
-5|v|The government's ___ response allowed the epidemic to spread unchecked.|sluggish|swift|vigorous|decisive|התפשטה ללא בקרה → איטית.
-5|v|The leak of secret documents ___ a political crisis that lasted for months.|sparked|averted|resolved|ended|חודשים של משבר → הצית.
-5|v|The witness's ___ testimony led the jury to doubt her entire story.|contradictory|consistent|coherent|credible|ספק → סותרת.
-5|v|Because the ancient text is so ___ , scholars disagree about its meaning.|cryptic|clear|explicit|plain|חלוקים → סתום.
+4|v|The government's ___ response allowed the epidemic to spread unchecked.|sluggish|swift|vigorous|decisive|התפשטה ללא בקרה → איטית.
+4|v|The leak of secret documents ___ a political crisis that lasted for months.|sparked|averted|resolved|ended|חודשים של משבר → הצית.
+4|v|The witness's ___ testimony led the jury to doubt her entire story.|contradictory|consistent|coherent|credible|ספק → סותרת.
+4|v|Because the ancient text is so ___ , scholars disagree about its meaning.|cryptic|clear|explicit|plain|חלוקים → סתום.
 5|v|The engineer's ___ calculations prevented a potential disaster.|meticulous|sloppy|hasty|careless|מנעו אסון → קפדניים.
-5|v|The novel's ___ success allowed the author to quit her job and write full-time.|phenomenal|modest|limited|disappointing|עזבה עבודה → פנומנלית.
+4|v|The novel's ___ success allowed the author to quit her job and write full-time.|phenomenal|modest|limited|disappointing|עזבה עבודה → פנומנלית.

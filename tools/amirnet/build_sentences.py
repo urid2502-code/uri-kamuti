@@ -46,6 +46,7 @@ def main():
     out, errors, seen, block = [], [], set(), []
     n = 0
     for path in sorted(glob.glob(os.path.join(REPO, 'tools', 'amirnet', 'sentences', '*.txt'))):
+        elite = 'elite' in os.path.basename(path)  # the hardest level-5 items, served first to learners who master level 5
         for ln, line in enumerate(open(path, encoding='utf-8'), 1):
             line = line.strip()
             if not line or line.startswith('#'):
@@ -82,6 +83,8 @@ def main():
                 'answer': order.index(right), 'explanation': why + ((' · מילים: ' + notes) if notes else ''),
                 'terms': [right], 'source': 'URI Learning original practice content',
             })
+            if elite:
+                out[-1]['elite'] = True
     if errors:
         print('\n'.join(errors[:60]))
         print(len(errors), 'errors')

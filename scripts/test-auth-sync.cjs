@@ -5,16 +5,18 @@ const path = require('node:path');
 const vm = require('node:vm');
 
 const source = fs.readFileSync(path.join(__dirname, '..', 'auth.js'), 'utf8');
-const ENK = 'uri-learning:amirnet:v1';
+const ENK = 'uri-learning:amirnet:v1:u1';
+const LEGACY = 'uri-learning:amirnet:v1';
 
 function entry(id, at) { return {id, at, skill:'sentence', correct:true, terms:[], selected:'x'}; }
 
 /* Runs auth.js as a signed-in user on the English page against a fake Supabase holding `remote`. */
-async function runSync(local, remote) {
+async function runSync(local, remote, legacy) {
   const quant = remote ? Object.assign({}, remote) : {sets:{}};
   delete quant.en;
   const store = new Map(Object.entries({'uriq:uid':'u1', 'uri-kamuti:v2:u1':JSON.stringify(quant)}));
   if (local) store.set(ENK, JSON.stringify(local));
+  if (legacy) store.set(LEGACY, JSON.stringify(legacy));
   const pushes = [];
   let reloaded = false;
   const query = table => ({
@@ -44,7 +46,7 @@ async function runSync(local, remote) {
   ctx.window = ctx;
   vm.runInNewContext(source, ctx);
   await new Promise(r => setTimeout(r, 30));
-  return {en:JSON.parse(store.get(ENK) || 'null'), pushes, reloaded};
+  return {en:JSON.parse(store.get(ENK) || 'null'), legacyLeft:store.has(LEGACY), pushes, reloaded};
 }
 
 test('English progress syncs with the account: newest settings win, answers from both devices are kept', async () => {
@@ -74,4 +76,11 @@ test('first sign-in uploads English progress made before the account existed', a
   const r = await runSync(en, null);
   assert.equal(r.pushes.length, 1);
   assert.deepEqual(r.pushes[0].en.history.map(h => h.id), ['q9']);
+});
+
+test('English progress saved before accounts were required moves into the account and leaves the device-wide key', async () => {
+  const r = await runSync(null, null, {schema:1, savedAt:40, history:[entry('old', 4)]});
+  assert.deepEqual(r.en.history.map(h => h.id), ['old']);
+  assert.equal(r.legacyLeft, false);
+  assert.deepEqual(r.pushes[0].en.history.map(h => h.id), ['old']);
 });

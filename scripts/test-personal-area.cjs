@@ -37,7 +37,7 @@ test('personal area shows both channels and the shared profile', () => {
   assert.match(dash.innerHTML, /href="dashboard\.html\?track=quantitative"/);
   assert.match(dash.innerHTML, /href="amirnet\.html\?view=dashboard"/);
   assert.match(dash.innerHTML, /id="avatar"/);
-  assert.match(dash.innerHTML, /התקדמות האנגלית נשמרת בדפדפן בלבד/);
+  assert.match(dash.innerHTML, /עוד לא התחברת/);
   assert.match(dash.innerHTML, /class="cta gate-go" href="login\.html"/);
   assert.doesNotMatch(dash.innerHTML, /עוד לא הגשת מקבץ/);
 });

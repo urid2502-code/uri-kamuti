@@ -1857,3 +1857,8 @@ body.landing .acct .av{box-shadow:0 0 0 2px #111,0 0 0 3.5px var(--ac)}
 .sol-info{margin:0 0 18px;padding:14px 16px;border-radius:12px;background:var(--paper);border:1px solid var(--line);line-height:1.6}
 .jump a.lk{opacity:.4}
 .by-topic .sset-lock{display:none}
+
+/* Personal area ("האזור שלי") has its own colour, violet, separate from quant green and English blue.
+   A colour the user picks in the personal area still wins (it sets data-accent). */
+:root:not([data-accent]) body.dashpage,:root:not([data-accent]) .acct{--ac:#7339F0;--ac-ink:#6A2FE6;--ac-soft:#F0EAFF;--ac-line:#B9A2FA;--grid:rgba(115,57,240,.055);--on-ac:#fff;--hi:#B9A2FA;--on-hi:#1B0F3D}
+:root[data-theme="dark"]:not([data-accent]) body.dashpage,:root[data-theme="dark"]:not([data-accent]) .acct{--ac:#A98BFF;--ac-ink:#BCA5FF;--ac-soft:#22184F;--ac-line:#5B44B8;--grid:rgba(169,139,255,.06);--on-ac:#14102b;--hi:#B9A2FA;--on-hi:#1B0F3D}

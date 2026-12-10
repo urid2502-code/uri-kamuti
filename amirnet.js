@@ -10,7 +10,11 @@
   });
   var wiktionary = window.AMIRNET_WIKTIONARY;
   var wiktionaryEntries = wiktionary && Array.isArray(wiktionary.entries) ? wiktionary.entries : [];
-  var storageKey = 'uri-learning:amirnet:v1';
+  // English and quantitative are two channels of the same Google account: progress is stored per account (like uri-kamuti:v2:<uid>)
+  var accountId = (function () { try { return localStorage.getItem('uriq:uid') || ''; } catch (e) { return ''; } }());
+  var authConfig = window.URIQ_CONFIG || {};
+  var signInRequired = !!(authConfig.supabaseUrl && authConfig.supabaseAnonKey) && !accountId;
+  var storageKey = 'uri-learning:amirnet:v1' + (accountId ? ':' + accountId : '');
   var skills = ['vocabulary', 'sentence', 'restatement', 'reading', 'grammar'];
   var skillNames = {
     vocabulary: 'אוצר מילים',
@@ -3723,7 +3727,53 @@
     }
   });
 
+  function showSignInGate() {
+    landingScreen.hidden = false;
+    landingDetails.hidden = false;
+    gate.hidden = false;
+    testScreen.hidden = true;
+    reportScreen.hidden = true;
+    appScreen.hidden = true;
+    landingEnter.innerHTML = 'כניסה עם Google <span aria-hidden="true">←</span>';
+    var card = gate.querySelector('.gate-card');
+    gate.removeAttribute('aria-labelledby');
+    gate.setAttribute('aria-label','כדי ללמוד אנגלית צריך להתחבר');
+    Array.prototype.forEach.call(card.children,function (el) { el.hidden = true; });
+    var box = document.createElement('div');
+    box.className = 'signin-gate';
+    box.innerHTML = '<p class="eyebrow">AMIRNET · SIGN IN</p><h2>כדי ללמוד אנגלית צריך להתחבר</h2>' +
+      '<p>מבדק הרמה, הקורס, התרגול, הסימולציות והתוכנית האישית פתוחים למי שנכנס עם חשבון Google. זה אותו חשבון של המסלול הכמותי: לכל משתמש שני ערוצים, כמותי ואנגלית, וההתקדמות של שניהם נשמרת בחשבון ומסונכרנת בין המחשב לטלפון.</p>' +
+      '<a class="button primary" href="login.html" data-signin>כניסה עם Google</a><p class="notice">חינם, בלי סיסמה.</p><a class="back-link" href="index.html">חזרה לבחירת מסלול</a>';
+    card.appendChild(box);
+  }
+
+  function goSignIn() {
+    try { sessionStorage.setItem('uriq:next',location.pathname); } catch (e) {}
+    location.href = 'login.html';
+  }
+
+  if (signInRequired) {
+    // capture phase: runs before the app's own click handlers, so nothing past the landing page opens without an account
+    document.addEventListener('click',function (event) {
+      if (event.target.closest('[data-signin]')) {
+        try { sessionStorage.setItem('uriq:next',location.pathname); } catch (e) {}
+        return;
+      }
+      var target = event.target.closest('button,[data-view]');
+      if (!target || target.closest('.signin-gate')) return;
+      event.preventDefault();
+      event.stopPropagation();
+      if (target === landingEnter) return goSignIn();
+      gate.scrollIntoView({block:'start',behavior:'smooth'});
+    },true);
+  }
+
   function boot() {
+    if (signInRequired) {
+      showSignInGate();
+      if (new URLSearchParams(location.search).get('view')) gate.scrollIntoView({block:'start'});
+      return;
+    }
     var wanted = new URLSearchParams(location.search).get('view');
     if (['dashboard','plan','session','vocabulary','practice','course','simulation'].indexOf(wanted) !== -1) {
       if (state.placement && !state.placementSession) { openDashboard(); if (wanted !== 'dashboard') renderView(wanted); return; }

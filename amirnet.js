@@ -340,6 +340,145 @@
     }).join('') + '</ul>';
   }
 
+  // ---- Answer feedback: one tidy box, the right option marked, English kept left-to-right ----
+  var glossIndex = null;
+  function glossFor(text) {
+    if (!glossIndex) {
+      glossIndex = {};
+      content.words.forEach(function (w) { var k = w.word.toLowerCase(); if (!glossIndex[k]) glossIndex[k] = String(w.translation || '').split(/[;,]/)[0].trim(); });
+    }
+    var t = String(text || '').toLowerCase().trim();
+    if (glossIndex[t]) return glossIndex[t];
+    var rules = [['ies','y'],['ied','y'],['es',''],['s',''],['ed',''],['ed','e'],['d',''],['ing',''],['ing','e'],['ly',''],['ily','y']];
+    for (var i = 0; i < rules.length; i++) {
+      var suf = rules[i][0];
+      if (t.length > suf.length + 2 && t.slice(-suf.length) === suf && glossIndex[t.slice(0, -suf.length) + rules[i][1]]) return glossIndex[t.slice(0, -suf.length) + rules[i][1]];
+    }
+    return '';
+  }
+
+  // Hebrew text with English words in it: each English run is isolated so the line reads in order.
+  function bidiText(text) {
+    var str = String(text || ''), out = '', last = 0, m;
+    // one LTR run per English stretch, so "received = was granted, provided that" keeps its order
+    var re = /['"‘“(]?[A-Za-z][A-Za-z0-9'’\-]*(?:[ ,.\/()\-=…'"‘’“”]+[A-Za-z0-9][A-Za-z0-9'’\-]*)*['"’”)]?/g;
+    while ((m = re.exec(str))) {
+      out += esc(str.slice(last, m.index)) + '<bdi dir="ltr" lang="en">' + esc(m[0]) + '</bdi>';
+      last = re.lastIndex;
+    }
+    return out + esc(str.slice(last));
+  }
+
+  function shortOptions(q) {
+    return Array.isArray(q.options) && q.options.every(function (o) { return String(o).split(/\s+/).length <= 4; });
+  }
+
+  // correct: true/false; picked: chosen index (or null for typed answers); extra: html added at the end
+  function answerFeedback(q, correct, picked, extra) {
+    var main = String(q.explanation || '').split(' · מילים: ')[0];
+    var typed = isTyped(q);
+    var right = typed ? q.accepted.join(' / ') : q.options[q.answer];
+    var html = '<div class="afb ' + (correct ? 'ok' : 'no') + '">' +
+      '<p class="afb-head">' + (correct ? '✓ נכון!' : '✗ לא נכון') + '</p>' +
+      (typed || shortOptions(q) ?
+        '<p class="afb-ans"><span>התשובה הנכונה</span><b dir="ltr" lang="en">' + (typed ? '' : (q.answer + 1) + '. ') + esc(right) + '</b>' +
+        (!typed && glossFor(right) ? '<em>' + esc(glossFor(right)) + '</em>' : '') + '</p>' :
+        '<p class="afb-ans"><span>התשובה הנכונה</span><b>תשובה ' + (q.answer + 1) + '</b><em>מסומנת בירוק למעלה</em></p>');
+    var listed = !typed && ((Array.isArray(q.traps) && q.traps.length === q.options.length) || (shortOptions(q) && q.options.some(glossFor)));
+    if (!correct && picked !== null && picked !== undefined && !typed && !listed) {
+      html += '<p class="afb-ans afb-you"><span>בחרת</span><b dir="ltr" lang="en">' + (picked + 1) + '. ' + esc(q.options[picked]) + '</b>' +
+        (glossFor(q.options[picked]) ? '<em>' + esc(glossFor(q.options[picked])) + '</em>' : '') + '</p>';
+    }
+    if (main) {
+      // one point per sentence instead of a block of mixed Hebrew and English
+      var pts = main.split(/(?<=[.;:])\s+(?=[\u0590-\u05FF(])/).map(function (x) { return x.trim(); }).filter(Boolean);
+      html += '<div class="afb-why"><b>למה?</b>' + (pts.length > 1 ?
+        '<ul>' + pts.map(function (x) { return '<li>' + bidiText(x) + '</li>'; }).join('') + '</ul>' :
+        '<p>' + bidiText(main) + '</p>') + '</div>';
+    }
+    if (!typed) {
+      var traps = Array.isArray(q.traps) && q.traps.length === q.options.length;
+      var glosses = shortOptions(q) ? q.options.map(glossFor) : [];
+      if (traps || glosses.some(Boolean)) {
+        html += '<ul class="afb-opts">' + q.options.map(function (o, k) {
+          var note = k === q.answer ? 'התשובה הנכונה' : traps ? q.traps[k] : '';
+          var cls = k === q.answer ? 'is-answer' : k === picked ? 'is-picked' : '';
+          return '<li class="' + cls + '"><span class="afb-n">' + (k + 1) + '</span>' +
+            (shortOptions(q) ? '<bdi class="afb-o" dir="ltr" lang="en">' + esc(o) + '</bdi>' : '') +
+            (glosses[k] ? '<span class="afb-g">' + esc(glosses[k]) + '</span>' : '') +
+            (note ? '<span class="afb-t">' + esc(note) + '</span>' : '') + '</li>';
+        }).join('') + '</ul>';
+      }
+    }
+    return html + (extra || '') + '</div>';
+  }
+
+  // ---- A mistake comes back later as a different question on the same word or skill ----
+  function followUpKey(q) {
+    if (q.type === 'vocabulary' && q.terms && q.terms[0]) return {term:String(q.terms[0]).toLowerCase()};
+    if (shortOptions(q) && !isTyped(q)) return {term:String(q.options[q.answer]).toLowerCase()};
+    if (isTyped(q) && q.base) return {term:String(q.base).toLowerCase()};
+    if (q.terms && q.terms.length) return {term:String(q.terms[0]).toLowerCase(), type:q.type};
+    if (q.qtype) return {qtype:q.qtype, type:q.type};
+    return null;
+  }
+
+  function addFollowUp(q) {
+    var key = followUpKey(q);
+    if (!key) return;
+    state.followUps = (state.followUps || []).filter(function (f) { return !(f.term && f.term === key.term) && !(f.qtype && f.qtype === key.qtype); });
+    state.followUps.push(Object.assign({from:q.id, due:state.history.length + 3, tries:0}, key));
+    if (state.followUps.length > 60) state.followUps.splice(0, state.followUps.length - 60);
+  }
+
+  function hasWord(text, term) {
+    return new RegExp('\\b' + term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b', 'i').test(text || '');
+  }
+
+  // Another question that tests the same thing in a different way; a word quiz when the bank has none.
+  function followUpQuestion(f, skip) {
+    var mem = questionMemory();
+    var pool = content.questions.filter(function (q) {
+      if (q.id === f.from || skip[q.id] || q.type === 'listening' || isTyped(q) || !q.options) return false;
+      if (f.qtype) return q.qtype === f.qtype;
+      var right = String(q.options[q.answer] || '').toLowerCase();
+      return right === f.term || (q.terms || []).some(function (t) { return String(t).toLowerCase() === f.term; }) ||
+        (q.type !== 'sentence' && hasWord(q.prompt + ' ' + q.options[q.answer], f.term));
+    });
+    var fresh = pool.filter(function (q) { return !mem[q.id]; });
+    if (fresh.length || pool.length) return shuffle(fresh.length ? fresh : pool)[0];
+    if (f.term) {
+      var word = content.words.filter(function (w) { return w.word.toLowerCase() === f.term; })[0];
+      if (word) return createWordQuiz(word, 'mixed');
+    }
+    return null;
+  }
+
+  function dueFollowUp(skip) {
+    var list = state.followUps || [];
+    for (var i = 0; i < list.length; i++) {
+      if (list[i].due > state.history.length) continue;
+      var q = followUpQuestion(list[i], skip || {});
+      if (q) return {f:list[i], q:q};
+      list.splice(i, 1); i--;
+    }
+    return null;
+  }
+
+  function settleFollowUp(f, correct) {
+    if (!f || !state.followUps) return;
+    var i = -1;
+    state.followUps.forEach(function (x, k) { if (x.from === f.from && x.term === f.term && x.qtype === f.qtype) i = k; });
+    if (i === -1) return;
+    var cur = state.followUps[i];
+    if (correct || cur.tries >= 2) state.followUps.splice(i, 1);
+    else { cur.tries++; cur.due = state.history.length + 5; }
+  }
+
+  function followUpTag(f) {
+    return '<span class="tag fu-tag">🔁 חוזרת מטעות' + (f.term ? ': <bdi dir="ltr">' + esc(f.term) + '</bdi>' : '') + '</span>';
+  }
+
   function todayKey(date) {
     var d = date || new Date();
     return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');
@@ -1696,15 +1835,17 @@
         var selected = activePractice.selected === index;
         var gone = !activePractice.answered && out.indexOf(index) !== -1;
         var disabled = activePractice.answered || gone ? ' disabled' : '';
-        return '<li><button class="option-button' + (gone ? ' is-out' : '') + '" type="button" data-practice-answer="' + index + '" aria-pressed="' + selected + '"' + disabled + '><span class="option-letter">' + (index + 1) + '</span><span class="option-text" dir="auto">' + esc(option) + '</span></button></li>';
+        var mark = activePractice.answered ? (index === q.answer ? ' is-correct' : index === activePractice.selected ? ' is-wrong' : ' is-dim') : '';
+        return '<li><button class="option-button' + (gone ? ' is-out' : '') + mark + '" type="button" data-practice-answer="' + index + '" aria-pressed="' + selected + '"' + disabled + '><span class="option-letter">' + (index + 1) + '</span><span class="option-text" dir="auto">' + esc(option) + '</span></button></li>';
       }).join('') + '</ol>';
     }
     var feedback = '';
     if (activePractice.answered) {
       var correctText = isTyped(q) ? q.accepted.join(' / ') : q.options[q.answer];
       var caseNote = activePractice.typedResult === 'case' ? 'המילה נכונה, אבל האותיות הגדולות לא: בבחינה תשובה כזו לא מתקבלת. ' : '';
-      feedback = '<div class="feedback ' + (activePractice.correct ? 'correct' : 'incorrect') + '"><p>' +
-        (activePractice.correct ? 'נכון. ' : caseNote + 'תשובה נכונה: <bdi dir="ltr">' + esc(correctText) + '</bdi>. ') + esc(q.explanation) + '</p>' + trapsMarkup(q) + '</div>' +
+      feedback = (caseNote ? '<p class="feedback incorrect">' + caseNote + '</p>' : '') +
+        answerFeedback(q, activePractice.correct, isTyped(q) ? null : activePractice.selected,
+          !activePractice.correct && practiceType !== 'listening' ? '<p class="afb-next">🔁 נחזור לזה בעוד כמה שאלות, בשאלה אחרת.</p>' : '') +
         (activePractice.levelChange ? '<p class="level-change ' + activePractice.levelChange + '">' + (activePractice.levelChange === 'up' ?
           '▲ עליתם רמה ב' + esc(skillLabel(q.skill)) + ': מעכשיו השאלות ברמה ' + activePractice.levelAfter + ' מתוך 5.' :
           '▼ הרמה ב' + esc(skillLabel(q.skill)) + ' ירדה ל־' + activePractice.levelAfter + ' מתוך 5, כדי לחזק את היסודות.') + '</p>' : '');
@@ -1717,7 +1858,7 @@
     }
     var core = promptMarkup(q) + paceMarkup(q) + answerArea + hint + feedback;
     var saved = state.saved && state.saved[q.id];
-    return '<article class="question-card practice-question"><div class="question-meta"><button class="save-q" type="button" data-action="save-question" data-qid="' + esc(q.id) + '" aria-pressed="' + !!saved + '" title="שמירת השאלה">' + (saved ? '★ שמורה' : '☆ שמירה') + '</button><span class="tag">' + esc(skillLabel(q.skill)) + '</span><span class="tag">רמה ' + esc(q.difficulty) + '</span>' + (activePractice.review ? '<span class="tag review-tag">' + (activePractice.repeat ? 'חזרה · כל השאלות בסוג הזה נפתרו' : 'חזרה על שאלה שטעית בה') + '</span>' : '') + (q.category ? '<span class="tag">' + esc({vocabulary:'משמעות',connector:'מילת קישור',phrase:'צירוף'}[q.category] || q.category) + '</span>' : '') + '</div>' +
+    return '<article class="question-card practice-question"><div class="question-meta"><button class="save-q" type="button" data-action="save-question" data-qid="' + esc(q.id) + '" aria-pressed="' + !!saved + '" title="שמירת השאלה">' + (saved ? '★ שמורה' : '☆ שמירה') + '</button><span class="tag">' + esc(skillLabel(q.skill)) + '</span><span class="tag">רמה ' + esc(q.difficulty) + '</span>' + (activePractice.followUp ? followUpTag(activePractice.followUp) : '') + (activePractice.review ? '<span class="tag review-tag">' + (activePractice.repeat ? 'חזרה · כל השאלות בסוג הזה נפתרו' : 'חזרה על שאלה שטעית בה') + '</span>' : '') + (q.category ? '<span class="tag">' + esc({vocabulary:'משמעות',connector:'מילת קישור',phrase:'צירוף'}[q.category] || q.category) + '</span>' : '') + '</div>' +
       audio + (isReading ? readingSplit(q, core) : core) +
       '<div class="question-actions">' + (activePractice.answered ? '<button class="button primary" type="button" data-action="next-practice">לשאלה הבאה</button>' :
       '<button class="button primary" type="button" data-action="submit-practice" ' + (ready ? '' : 'disabled') + '>בדיקת תשובה</button>') + '</div></article>';
@@ -1787,6 +1928,16 @@
         var atLevel = pool.filter(function (entry) { return entry.difficulty === practiceLevel; });
         if (atLevel.length) pool = atLevel;
       }
+      if (practiceType !== 'listening' && practiceType !== 'mistakes' && !readingPassageId) {
+        var fu = dueFollowUp(practiceSeen);
+        if (fu) {
+          practiceSeen[fu.q.id] = true;
+          activePractice = {question:fu.q,selected:null,answered:false,startedAt:Date.now(),followUp:fu.f};
+          stopAudio();
+          renderPractice();
+          return;
+        }
+      }
       var picked = pickQuestion(pool, practiceSeen, readingPassageId ? null : activePractice && activePractice.question);
       var chosen = picked && picked.q;
       if (picked && picked.review) {
@@ -1851,6 +2002,9 @@
     var levelAfter = targetDifficulty(q.skill);
     activePractice.levelChange = levelAfter > levelBefore ? 'up' : levelAfter < levelBefore ? 'down' : '';
     activePractice.levelAfter = levelAfter;
+    if (activePractice.followUp) settleFollowUp(activePractice.followUp, correct);
+    if (!correct && practiceType !== 'listening') addFollowUp(q);
+    saveState();
     if (q.wordId) rateWord(q.wordId,correct ? 'known' : 'difficult',true);
     if (q.wordId && vocabMode === 'daily' && state.dailyChallenge) {
       if (state.dailyChallenge.answered.indexOf(q.wordId) === -1) state.dailyChallenge.answered.push(q.wordId);
@@ -2803,7 +2957,7 @@
   }
 
   function sessionReveal() {
-    var fb = root.querySelector('.ss-fb');
+    var fb = root.querySelector('.ss-fb, .afb');
     if (fb && fb.getBoundingClientRect().bottom > window.innerHeight) fb.scrollIntoView({block:'end', behavior:'smooth'});
   }
 
@@ -2842,8 +2996,9 @@
 
   function sessionQuestion(t) {
     if (session.q && session.q.key === t.key) return session.q;
-    var pk = t.kind === 'fix' ? sessionPickFix() : sessionPick(t.skill), q = pk && pk.q;
-    session.q = q ? {key:t.key, q:q, review:!!pk.review, repeat:!!pk.repeat, picked:null, checked:false, startedAt:Date.now()} : null;
+    var fu = t.kind !== 'fix' ? dueFollowUp(session.qSeen) : null;
+    var pk = fu ? {q:fu.q} : t.kind === 'fix' ? sessionPickFix() : sessionPick(t.skill), q = pk && pk.q;
+    session.q = q ? {key:t.key, q:q, review:!!pk.review, repeat:!!pk.repeat, followUp:fu && fu.f, picked:null, checked:false, startedAt:Date.now()} : null;
     if (q) { session.qSeen[q.id] = true; session.qPrev = q; }
     return session.q;
   }
@@ -2856,6 +3011,10 @@
     recordAnswer({id:q.id, skill:q.skill, type:q.type, difficulty:q.difficulty, correct:correct, selected:q.options[s.picked], elapsed:Date.now() - s.startedAt, terms:q.terms || [], fix:/^fix:/.test(s.key) || undefined, at:Date.now()});
     var after = targetDifficulty(q.skill);
     s.level = after > before ? 'up' : after < before ? 'down' : '';
+    if (s.followUp) settleFollowUp(s.followUp, correct);
+    if (!correct) addFollowUp(q);
+    if (q.wordId) rateWord(q.wordId, correct ? 'known' : 'difficult', true);
+    saveState();
     session.stats.answered++; if (correct) session.stats.correct++;
     renderSession();
     sessionReveal();
@@ -2909,10 +3068,10 @@
         var cls = !s.checked ? (s.picked === k ? ' is-picked' : '') : k === qq.answer ? ' is-correct' : k === s.picked ? ' is-wrong' : ' is-dim';
         return '<li><button class="ss-opt' + cls + '" type="button" data-ss-opt="' + k + '"' + (s.checked ? ' disabled' : '') + '><span class="ss-letter">' + (k + 1) + '</span><span dir="auto">' + esc(o) + '</span></button></li>';
       }).join('');
-      var fb2 = s.checked ? '<div class="ss-fb ' + (s.picked === qq.answer ? 'ok' : 'no') + '"><p class="ss-fb-t">' + (s.picked === qq.answer ? 'נכון!' : 'התשובה הנכונה: ' + (qq.answer + 1)) + '</p><p>' + esc(qq.explanation || '') + '</p>' + trapsMarkup(qq) +
+      var fb2 = s.checked ? answerFeedback(qq, s.picked === qq.answer, s.picked, (s.picked !== qq.answer ? '<p class="afb-next">🔁 נחזור לזה בעוד כמה שאלות, בשאלה אחרת.</p>' : '') +
         (s.level === 'up' ? '<p class="level-change up">▲ עלית לרמה ' + targetDifficulty(qq.skill) + ' ב' + esc(skillLabel(qq.skill)) + '.</p>' : s.level === 'down' ? '<p class="level-change down">▼ הרמה ירדה ל־' + targetDifficulty(qq.skill) + ', כדי לחזק את הבסיס.</p>' : '') +
-        '<button class="button primary" type="button" data-action="ss-q-next">' + (have >= t.n ? 'סיום השלב ←' : 'לשאלה הבאה ←') + '</button></div>' : '';
-      return head + (s.review ? '<p class="ss-review">' + (s.repeat ? 'כבר פתרת את כל השאלות בסוג הזה, אז זו חזרה על השאלה שפתרת הכי מזמן.' : '↺ חזרה על שאלה שטעית בה. הפעם נסה לזהות את המלכודת.') + '</p>' : '') +
+        '<button class="button primary" type="button" data-action="ss-q-next">' + (have >= t.n ? 'סיום השלב ←' : 'לשאלה הבאה ←') + '</button>') : '';
+      return head + (s.followUp ? '<p class="ss-review">🔁 חוזרת מטעות קודמת' + (s.followUp.term ? ': <bdi dir="ltr">' + esc(s.followUp.term) + '</bdi>' : '') + ', הפעם בשאלה אחרת.</p>' : '') + (s.review ? '<p class="ss-review">' + (s.repeat ? 'כבר פתרת את כל השאלות בסוג הזה, אז זו חזרה על השאלה שפתרת הכי מזמן.' : '↺ חזרה על שאלה שטעית בה. הפעם נסה לזהות את המלכודת.') + '</p>' : '') +
         '<div class="ss-count"><span>' + esc(skillLabel(qq.skill)) + ' · רמה ' + qq.difficulty + '</span><span><bdi dir="ltr">' + Math.min(have + (s.checked ? 0 : 1), t.n) + ' / ' + t.n + '</bdi></span></div>' +
         '<div class="ss-bar"><span style="width:' + Math.round(have / t.n * 100) + '%"></span></div>' +
         '<div class="ss-card">' + (qq.passage ? '<details class="ss-passage"' + (s.checked ? '' : ' open') + '><summary>הקטע</summary><p class="english-text" dir="ltr" lang="en">' + esc(qq.passage) + '</p></details>' : '') +

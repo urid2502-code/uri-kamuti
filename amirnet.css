@@ -879,3 +879,7 @@
 .word-badge.weak{background:var(--no-bg,#fdecec);color:var(--no,#b42318)}
 .afb-kws{display:flex;flex-wrap:wrap;gap:4px 6px;flex-basis:100%;order:3}
 .afb-kw{font-size:.78rem;padding:1px 7px;border-radius:6px;background:rgba(127,127,127,.12);white-space:nowrap}
+.ss-opt[dir="ltr"]{text-align:left}
+.ss-opt[dir="ltr"] span[dir="auto"]{text-align:left}
+.en-run{font-family:Arial,system-ui,sans-serif;unicode-bidi:isolate;display:inline-block;max-width:100%;text-align:left;vertical-align:top}
+.en-run.nw{white-space:nowrap}

@@ -389,12 +389,16 @@
   }
 
   // Hebrew text with English words in it: each English run is isolated so the line reads in order.
+  // English answers read left to right (number on the left), Hebrew ones right to left.
+  function optDir(text) { return /[\u0590-\u05FF]/.test(text) ? 'rtl' : /[A-Za-z]/.test(text) ? 'ltr' : 'auto'; }
+
   function bidiText(text) {
     var str = String(text || ''), out = '', last = 0, m;
     // one LTR run per English stretch, so "received = was granted, provided that" keeps its order
     var re = /['"‘“(]?[A-Za-z][A-Za-z0-9'’\-]*(?:[ ,.\/()\-=…'"‘’“”]+[A-Za-z0-9][A-Za-z0-9'’\-]*)*['"’”)]?/g;
     while ((m = re.exec(str))) {
-      out += esc(str.slice(last, m.index)) + '<bdi dir="ltr" lang="en">' + esc(m[0]) + '</bdi>';
+      // short English phrases stay on one line, so they are not split across Hebrew lines
+      out += esc(str.slice(last, m.index)) + '<bdi class="en-run' + (m[0].length <= 32 ? ' nw' : '') + '" dir="ltr" lang="en">' + esc(m[0]) + '</bdi>';
       last = re.lastIndex;
     }
     return out + esc(str.slice(last));
@@ -3168,7 +3172,7 @@
       var doneN = w.total - w.queue.length;
       var opts = q.options.map(function (o, k) {
         var cls = it.picked === null ? '' : k === q.answer ? ' is-correct' : k === it.picked ? ' is-wrong' : ' is-dim';
-        return '<li><button class="ss-opt' + cls + '" type="button" data-ss-word="' + k + '"' + (it.picked !== null ? ' disabled' : '') + '><span class="ss-letter">' + (k + 1) + '</span><span dir="auto">' + esc(o) + '</span></button></li>';
+        return '<li><button class="ss-opt' + cls + '" type="button" dir="' + optDir(o) + '" data-ss-word="' + k + '"' + (it.picked !== null ? ' disabled' : '') + '><span class="ss-letter">' + (k + 1) + '</span><span dir="auto">' + esc(o) + '</span></button></li>';
       }).join('');
       var fb = '';
       if (it.picked !== null) {
@@ -3192,7 +3196,7 @@
       var qq = s.q;
       var opts2 = qq.options.map(function (o, k) {
         var cls = !s.checked ? (s.picked === k ? ' is-picked' : '') : k === qq.answer ? ' is-correct' : k === s.picked ? ' is-wrong' : ' is-dim';
-        return '<li><button class="ss-opt' + cls + '" type="button" data-ss-opt="' + k + '"' + (s.checked ? ' disabled' : '') + '><span class="ss-letter">' + (k + 1) + '</span><span dir="auto">' + esc(o) + '</span></button></li>';
+        return '<li><button class="ss-opt' + cls + '" type="button" dir="' + optDir(o) + '" data-ss-opt="' + k + '"' + (s.checked ? ' disabled' : '') + '><span class="ss-letter">' + (k + 1) + '</span><span dir="auto">' + esc(o) + '</span></button></li>';
       }).join('');
       var fb2 = s.checked ? answerFeedback(qq, s.picked === qq.answer, s.picked, (s.picked !== qq.answer ? '<p class="afb-next">🔁 נחזור לזה בעוד כמה שאלות, בשאלה אחרת.</p>' : '') +
         (s.level === 'up' ? '<p class="level-change up">▲ עלית לרמה ' + targetDifficulty(qq.skill) + ' ב' + esc(skillLabel(qq.skill)) + '.</p>' : s.level === 'down' ? '<p class="level-change down">▼ הרמה ירדה ל־' + targetDifficulty(qq.skill) + ', כדי לחזק את הבסיס.</p>' : '') +

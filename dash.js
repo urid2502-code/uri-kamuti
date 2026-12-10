@@ -65,8 +65,11 @@
   /* ================= dashboard ================= */
   if(body.classList.contains('dashpage')){
     var box=document.getElementById('dash'), r=compute(), pf=U.UID?U.load('uriq:profile',null):null;
-    var quantitative=new URLSearchParams(location.search).get('track')==='quantitative';
+    var track=new URLSearchParams(location.search).get('track'), quantitative=track==='quantitative';
     var cfg=window.URIQ_CONFIG||{}, authOn=!!(cfg.supabaseUrl&&cfg.supabaseAnonKey);
+    // English needs an account: signed out, its tab stays inside the personal area (like the quant tab) instead of opening amirnet.html
+    var engLocked=authOn&&!U.UID, engHref=engLocked?'dashboard.html?track=english':'amirnet.html?view=dashboard';
+    if(track==='english'&&!engLocked){ location.replace('amirnet.html?view=dashboard'); return; }
     var dn=U.displayName?U.displayName():''; if(dn) document.getElementById('dash-h').textContent='שלום, '+dn;
     var banner=U.UID?'':'<div class="dash-banner"><p><b>עוד לא התחברת.</b> '+(authOn?'עם כניסה ל־Google יש לך שני ערוצים, כמותי ואנגלית, תחת אותו משתמש, וההתקדמות של שניהם נשמרת בחשבון ומסונכרנת בין מכשירים.':'סנכרון בין מכשירים יופעל כשהכניסה עם Google תחובר.')+'</p><a class="cta gate-go" href="login.html">'+(authOn?'כניסה עם Google':'פרטים')+'</a></div>';
     var hist=(store.hist||[]).slice().sort(function(a,b){ return a.at-b.at; });
@@ -78,17 +81,21 @@
     var bms=Object.keys(store.bm||{}).sort(function(a,b){ var x=a.split('-'),y=b.split('-'); return x[0]-y[0]||x[1]-y[1]; });
     var bmPanel='<section class="panel"><div class="ph"><h2>שאלות שסימנת</h2><p>'+(bms.length===1?'שאלה אחת':bms.length?bms.length+' שאלות':'עוד אין')+'</p></div>'+(bms.length?'<div class="ids refs" style="margin-bottom:16px">'+bms.map(function(i){ return '<a href="'+setHref(i)+'">'+i+'</a>'; }).join('')+'</div><a class="cta line" href="review.html?bm=1">לתרגל את השאלות המסומנות</a>':'<p style="color:var(--mute);margin:0;line-height:1.6">בכל שאלה יש כפתור סימנייה. סמנו שאלות קשות כדי לחזור אליהן מכאן.</p>')+'</section>';
     // one clear split: overview / quantitative / English, the same tab bar on every view
-    var paTabs=function(on){ return '<nav class="pa-tabs" aria-label="חלקי האזור האישי">'+[['all','dashboard.html','סקירה'],['quant','dashboard.html?track=quantitative','כמותי'],['eng','amirnet.html?view=dashboard','אנגלית']].map(function(t){ return '<a href="'+t[1]+'"'+(t[0]===on?' aria-current="page"':'')+'>'+t[2]+'</a>'; }).join('')+'</nav>'; };
+    var paTabs=function(on){ return '<nav class="pa-tabs" aria-label="חלקי האזור האישי">'+[['all','dashboard.html','סקירה'],['quant','dashboard.html?track=quantitative','כמותי'],['eng',engHref,'אנגלית']].map(function(t){ return '<a href="'+t[1]+'"'+(t[0]===on?' aria-current="page"':'')+'>'+t[2]+'</a>'; }).join('')+'</nav>'; };
     var eng={}; try{ if(U.UID||!authOn) eng=JSON.parse(localStorage.getItem('uri-learning:amirnet:v1'+(U.UID?':'+U.UID:''))||'{}')||{}; }catch(e){}   // signed out: English belongs to an account, so show nothing
     var LV={1:'מתחיל',2:'יסודי',3:'בינוני',4:'בינוני-גבוה',5:'מתקדם',6:'מומחה'};
     var engWords=Object.keys(eng.wordProgress||{}).filter(function(k){ var w=eng.wordProgress[k]; return w&&(w.box>=4||w.status==='mastered'); }).length;
     var engLevel=eng.placement?(eng.placement.score?'~'+eng.placement.score+' · '+(eng.placement.band||''):(LV[eng.placement.level]||'')):'';
     var qAcc=r.ok+r.no+r.sk?Math.round(100*r.ok/(r.ok+r.no+r.sk)):0;
-    if(!quantitative){
+    if(track==='english'){
+      document.getElementById('dash-h').textContent='אנגלית';
+      document.getElementById('dash-sub').textContent='ההכנה לאמירנט: מבדק רמה, קורס, תרגול, סימולציות ותוכנית אישית.';
+      box.innerHTML=paTabs('eng')+banner+'<div class="panel empty-st"><h2>האזור באנגלית נפתח אחרי כניסה</h2><p>מבדק הרמה, הקורס, התרגול, הסימולציות והתוכנית האישית שמורים בחשבון Google שלך, באותו משתמש של הכמותי. אחרי הכניסה יופיעו כאן הרמה המשוערת, המילים שלמדת והתוכנית שלך.</p><a class="cta line" href="amirnet.html">להכיר את מסלול האנגלית</a></div>';
+    } else if(!quantitative){
       document.getElementById('dash-sub').textContent='סקירה של שני המסלולים, ומתחת הפרופיל שלך.';
       box.innerHTML=paTabs('all')+'<section class="personal-channels" aria-label="המסלולים שלי"><div class="channel-grid">'+
         '<a class="channel-card channel-quant" href="dashboard.html?track=quantitative"><span class="cc-k">מסלול 01</span><strong>כמותי</strong><dl class="cc-stats"><div><dt>מקבצים שהוגשו</dt><dd>'+r.sub+' / '+sets().length+'</dd></div><div><dt>דיוק</dt><dd>'+(r.sub?qAcc+'%':'—')+'</dd></div><div><dt>לחזרה</dt><dd>'+r.mis.length+'</dd></div></dl><b>לאזור הכמותי ←</b></a>'+
-        '<a class="channel-card channel-english" href="amirnet.html?view=dashboard"><span class="cc-k">מסלול 02</span><strong>אנגלית</strong><dl class="cc-stats"><div><dt>רמה משוערת</dt><dd>'+(engLevel||'עוד אין מבדק')+'</dd></div><div><dt>מילים שנלמדו</dt><dd>'+engWords+'</dd></div></dl><b>לאזור האנגלית ←</b></a></div></section>'+banner+'<h2 class="pa-h">הפרופיל שלי</h2>'+profile;
+        '<a class="channel-card channel-english" href="'+engHref+'"><span class="cc-k">מסלול 02</span><strong>אנגלית</strong><dl class="cc-stats"><div><dt>רמה משוערת</dt><dd>'+(engLevel||'עוד אין מבדק')+'</dd></div><div><dt>מילים שנלמדו</dt><dd>'+engWords+'</dd></div></dl><b>לאזור האנגלית ←</b></a></div></section>'+banner+'<h2 class="pa-h">הפרופיל שלי</h2>'+profile;
     } else if(!r.sub){
       document.getElementById('dash-h').textContent='כמותי';
       document.getElementById('dash-sub').textContent='הנתונים כאן מחושבים מהמקבצים שהגשת, ולא מהערכות.';

@@ -342,19 +342,50 @@
 
   // ---- Answer feedback: one tidy box, the right option marked, English kept left-to-right ----
   var glossIndex = null;
-  function glossFor(text) {
+  // Finds a word in the bank (or, failing that, in the Wiktionary list), trying common English endings.
+  // Returns {id, word, gloss, bank} or null.
+  function lookupWord(text) {
     if (!glossIndex) {
       glossIndex = {};
-      content.words.forEach(function (w) { var k = w.word.toLowerCase(); if (!glossIndex[k]) glossIndex[k] = String(w.translation || '').split(/[;,]/)[0].trim(); });
+      content.words.forEach(function (w) {
+        var k = w.word.toLowerCase();
+        if (!glossIndex[k]) glossIndex[k] = {id:w.id, word:w.word, gloss:String(w.translation || '').split(/[;,]/)[0].trim(), bank:w};
+      });
+      wiktionaryEntries.forEach(function (e) {
+        var k = String(e.term || '').toLowerCase();
+        if (k && !glossIndex[k] && e.translations && e.translations.length) {
+          var seen = [];
+          e.translations.forEach(function (t) { if (seen.length < 2 && seen.indexOf(t.word) === -1) seen.push(t.word); });
+          glossIndex[k] = {id:'wiktionary:' + e.term, word:e.term, gloss:seen.join(', '), bank:null};
+        }
+      });
     }
-    var t = String(text || '').toLowerCase().trim();
+    var t = String(text || '').toLowerCase().trim().replace(/^[^a-z]+|[^a-z]+$/g, '');
+    if (!t) return null;
     if (glossIndex[t]) return glossIndex[t];
-    var rules = [['ies','y'],['ied','y'],['es',''],['s',''],['ed',''],['ed','e'],['d',''],['ing',''],['ing','e'],['ly',''],['ily','y']];
+    var rules = [['ies','y'],['ied','y'],['es',''],['s',''],['ed',''],['ed','e'],['d',''],['ing',''],['ing','e'],['ly',''],['ily','y'],['ier','y'],['iest','y'],['er',''],['est','']];
     for (var i = 0; i < rules.length; i++) {
-      var suf = rules[i][0];
-      if (t.length > suf.length + 2 && t.slice(-suf.length) === suf && glossIndex[t.slice(0, -suf.length) + rules[i][1]]) return glossIndex[t.slice(0, -suf.length) + rules[i][1]];
+      var suf = rules[i][0], base = t.slice(0, -suf.length) + rules[i][1];
+      if (t.length > suf.length + 2 && t.slice(-suf.length) === suf && glossIndex[base]) return glossIndex[base];
     }
-    return '';
+    return null;
+  }
+  function glossFor(text) { var w = lookupWord(text); return w ? w.gloss : ''; }
+
+  // Harder words inside a long option, with their translation ("x = y"), for the feedback list.
+  var EASY_WORDS = /^(the|a|an|and|or|but|of|to|in|on|at|by|for|with|from|as|is|are|was|were|be|been|it|its|this|that|these|those|they|their|them|he|she|his|her|we|our|you|not|no|do|did|does|has|have|had|can|could|will|would|more|most|than|then|there|which|who|what|when|while|only|also|so|very|all|some|any|many|much|one|two)$/;
+  function keyWordGlosses(text, max, skip) {
+    var out = [], seen = Object.assign({}, skip || {});
+    String(text || '').split(/[^A-Za-z'-]+/).forEach(function (raw) {
+      var t = raw.toLowerCase();
+      if (out.length >= (max || 3) || t.length < 5 || EASY_WORDS.test(t) || seen[t]) return;
+      var w = lookupWord(t);
+      // bank words from level 3 up; dictionary-only words when they are long (usually the rarer ones)
+      if (!w || !w.gloss || (w.bank ? plWordLevel(w.bank) < 3 : t.length < 9)) return;
+      seen[t] = true;
+      out.push([raw, w.gloss]);
+    });
+    return out;
   }
 
   // Hebrew text with English words in it: each English run is isolated so the line reads in order.
@@ -384,7 +415,7 @@
         '<p class="afb-ans"><span>התשובה הנכונה</span><b dir="ltr" lang="en">' + (typed ? '' : (q.answer + 1) + '. ') + esc(right) + '</b>' +
         (!typed && glossFor(right) ? '<em>' + esc(glossFor(right)) + '</em>' : '') + '</p>' :
         '<p class="afb-ans"><span>התשובה הנכונה</span><b>תשובה ' + (q.answer + 1) + '</b><em>מסומנת בירוק למעלה</em></p>');
-    var listed = !typed && ((Array.isArray(q.traps) && q.traps.length === q.options.length) || (shortOptions(q) && q.options.some(glossFor)));
+    var listed = !typed && ((Array.isArray(q.traps) && q.traps.length === q.options.length) || q.options.some(function (o) { return shortOptions(q) ? glossFor(o) : keyWordGlosses(o, 1).length; }));
     if (!correct && picked !== null && picked !== undefined && !typed && !listed) {
       html += '<p class="afb-ans afb-you"><span>בחרת</span><b dir="ltr" lang="en">' + (picked + 1) + '. ' + esc(q.options[picked]) + '</b>' +
         (glossFor(q.options[picked]) ? '<em>' + esc(glossFor(q.options[picked])) + '</em>' : '') + '</p>';
@@ -398,14 +429,23 @@
     }
     if (!typed) {
       var traps = Array.isArray(q.traps) && q.traps.length === q.options.length;
-      var glosses = shortOptions(q) ? q.options.map(glossFor) : [];
+      // in long options, skip words that all four share: the translation should point at what differs
+      var shared = {};
+      if (!shortOptions(q)) {
+        var lists = q.options.map(function (o) { return String(o).toLowerCase().split(/[^a-z'-]+/); });
+        lists[0].forEach(function (t) { if (t && lists.every(function (l) { return l.indexOf(t) !== -1; })) shared[t] = true; });
+      }
+      var glosses = shortOptions(q) ? q.options.map(glossFor) : q.options.map(function (o) { return keyWordGlosses(o, 3, shared); });
       if (traps || glosses.some(Boolean)) {
         html += '<ul class="afb-opts">' + q.options.map(function (o, k) {
           var note = k === q.answer ? 'התשובה הנכונה' : traps ? q.traps[k] : '';
           var cls = k === q.answer ? 'is-answer' : k === picked ? 'is-picked' : '';
           return '<li class="' + cls + '"><span class="afb-n">' + (k + 1) + '</span>' +
             (shortOptions(q) ? '<bdi class="afb-o" dir="ltr" lang="en">' + esc(o) + '</bdi>' : '') +
-            (glosses[k] ? '<span class="afb-g">' + esc(glosses[k]) + '</span>' : '') +
+            (shortOptions(q) ? (glosses[k] ? '<span class="afb-g">' + esc(glosses[k]) + '</span>' : '') :
+              (glosses[k].length ? '<span class="afb-kws">' + glosses[k].map(function (g) {
+                return '<span class="afb-kw"><bdi dir="ltr" lang="en">' + esc(g[0]) + '</bdi> – ' + esc(g[1]) + '</span>';
+              }).join('') + '</span>' : '')) +
             (note ? '<span class="afb-t">' + esc(note) + '</span>' : '') + '</li>';
         }).join('') + '</ul>';
       }
@@ -431,6 +471,34 @@
     if (state.followUps.length > 60) state.followUps.splice(0, state.followUps.length - 60);
   }
 
+  // The words in a question's options feed the vocabulary record:
+  // right answer -> the correct word counts as known; wrong answer -> the correct word and the one picked
+  // count as mistakes, the other options are scheduled for practice, and the picked word comes back later.
+  function rateOptionWords(q, correct, picked) {
+    if (!q || !q.options || isTyped(q) || q.type === 'listening') return;
+    var seen = {};
+    var rate = function (text, rating) {
+      var w = lookupWord(text);
+      if (!w || seen[w.id] || (q.wordId && w.id === q.wordId)) return null;
+      seen[w.id] = true;
+      rateWord(w.id, rating, true);
+      return w;
+    };
+    if (!shortOptions(q) || !/[A-Za-z]/.test(q.options[q.answer])) {
+      if (!correct) (q.terms || []).forEach(function (t) { rate(t, 'seen-wrong'); });
+      return;
+    }
+    if (correct) { rate(q.options[q.answer], 'known'); return; }
+    rate(q.options[q.answer], 'difficult');
+    var pw = picked !== null && picked !== undefined ? rate(q.options[picked], 'difficult') : null;
+    q.options.forEach(function (o) { rate(o, 'seen-wrong'); });
+    if (pw && pw.bank) {
+      var term = pw.word.toLowerCase();
+      state.followUps = (state.followUps || []).filter(function (f) { return f.term !== term; });
+      state.followUps.push({from:q.id, due:state.history.length + 6, tries:0, term:term});
+    }
+  }
+
   function hasWord(text, term) {
     return new RegExp('\\b' + term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b', 'i').test(text || '');
   }
@@ -448,13 +516,22 @@
     var fresh = pool.filter(function (q) { return !mem[q.id]; });
     if (fresh.length || pool.length) return shuffle(fresh.length ? fresh : pool)[0];
     if (f.term) {
-      var word = content.words.filter(function (w) { return w.word.toLowerCase() === f.term; })[0];
+      var found = lookupWord(f.term);
+      var word = found && found.bank;
       if (word) return createWordQuiz(word, 'mixed');
     }
     return null;
   }
 
+  // At most every other question is a returning mistake, so new material keeps coming.
+  var lastServedFollowUp = false;
   function dueFollowUp(skip) {
+    if (lastServedFollowUp) { lastServedFollowUp = false; return null; }
+    var found = findFollowUp(skip);
+    lastServedFollowUp = !!found;
+    return found;
+  }
+  function findFollowUp(skip) {
     var list = state.followUps || [];
     for (var i = 0; i < list.length; i++) {
       if (list[i].due > state.history.length) continue;
@@ -994,7 +1071,10 @@
       else if (p && p.status === 'learning') learning.push(word);
       else if (!p || p.status === 'new') fresh.push(word);
     });
-    due.sort(function (a,b) { return state.wordProgress[a.id].dueAt - state.wordProgress[b.id].dueAt; });
+    due.sort(function (a,b) {
+      var pa = state.wordProgress[a.id], pb = state.wordProgress[b.id];
+      return (pb.weak ? 1 : 0) - (pa.weak ? 1 : 0) || pa.dueAt - pb.dueAt;
+    });
     learning.sort(function (a,b) { return state.wordProgress[a.id].dueAt - state.wordProgress[b.id].dueAt; });
     // A fixed pseudo-random order inside each band, so topics and letters are mixed but the queue stays stable.
     var mix = function (id) { var h = 2166136261; for (var k = 0; k < id.length; k++) h = Math.imul(h ^ id.charCodeAt(k), 16777619); h ^= h >>> 13; h = Math.imul(h, 2246822507); return (h ^ (h >>> 16)) >>> 0; };
@@ -1228,12 +1308,25 @@
   function wordStatus(word) {
     var progress = getWordProgress(word.id);
     if (progress.status === 'mastered') return 'mastered';
+    if (progress.weak) return 'weak';
     if (progress.dueAt && progress.dueAt <= Date.now()) return 'due';
     return progress.status || 'new';
   }
 
   function wordStatusName(status) {
-    return {new:'חדשה',learning:'בלמידה',mastered:'משולטת',due:'לחזרה'}[status] || status;
+    return {new:'חדשה',learning:'בלמידה',mastered:'✓ ידועה',due:'לחזרה',weak:'⚠ מתקשה'}[status] || status;
+  }
+
+  // "✓ ידועה" / "⚠ מתקשה" next to a term, from the bank word or the dictionary entry with that spelling.
+  function termBadge(term) {
+    var w = lookupWord(term), ids = ['wiktionary:' + term];
+    if (w) ids.unshift(w.id);
+    for (var i = 0; i < ids.length; i++) {
+      var p = state.wordProgress[ids[i]];
+      if (p && p.status === 'mastered') return '<span class="word-badge known">✓ ידועה</span>';
+      if (p && p.weak) return '<span class="word-badge weak">⚠ מתקשה</span>';
+    }
+    return '';
   }
 
   function normalizeDictionaryText(value) {
@@ -1302,7 +1395,7 @@
         if (translation.partOfSpeech && parts.indexOf(translation.partOfSpeech) === -1) parts.push(translation.partOfSpeech);
         if (translation.romanization && romanizations.indexOf(translation.romanization) === -1) romanizations.push(translation.romanization);
       });
-      return '<article class="wiktionary-row"><div class="wiktionary-term">' + esc(entry.term) + '</div>' +
+      return '<article class="wiktionary-row"><div class="wiktionary-term">' + esc(entry.term) + ' ' + termBadge(entry.term) + '</div>' +
         '<p class="wiktionary-translation" dir="rtl">' + words.map(esc).join(' · ') + '</p>' +
         '<p class="wiktionary-meta">' + esc(parts.join(', ')) + (romanizations.length ? ' · ' + esc(romanizations.join(', ')) : '') + '</p>' +
         '<button type="button" class="button secondary" data-action="dictionary-select" data-dictionary-index="' + match.index + '">לכרטיסייה</button></article>';
@@ -1328,7 +1421,7 @@
       if (vocabFilters.frequency && word.frequency !== vocabFilters.frequency) return false;
       if (vocabFilters.status === 'favorites' && !progress.favorite) return false;
       if (vocabFilters.status === 'due' && wordStatus(word) !== 'due') return false;
-      if (vocabFilters.status && ['new','learning','mastered'].indexOf(vocabFilters.status) !== -1 && wordStatus(word) !== vocabFilters.status) return false;
+      if (vocabFilters.status && ['new','learning','mastered','weak'].indexOf(vocabFilters.status) !== -1 && wordStatus(word) !== vocabFilters.status) return false;
       return true;
     });
     var unitsHtml = '<option value="">כל היחידות</option>' + units.map(function (unit) { return '<option value="' + esc(unit) + '">' + esc(unit) + '</option>'; }).join('');
@@ -1336,7 +1429,7 @@
     var shown = vocabFilters.shown || 60;
     var rows = filtered.slice(0, shown).map(function (word) {
       var status = wordStatus(word);
-      return '<article class="vocab-row"><div><div class="vocab-word">' + esc(word.word) + '</div>' +
+      return '<article class="vocab-row"><div><div class="vocab-word">' + esc(word.word) + ' ' + termBadge(word.word) + '</div>' +
         '<div class="vocab-detail">' + esc(word.translation) + (word.pronunciation ? ' · ' + esc(word.pronunciation) : '') + '</div>' +
         '<div class="vocab-detail" dir="ltr" lang="en">' + esc(word.exampleSentence) + '</div>' +
         '<span class="tag">' + esc(word.unit) + '</span><span class="tag">' + esc(wordStatusName(status)) + '</span><span class="tag">' + esc(wordLevelTag(word)) + '</span></div>' +
@@ -1355,7 +1448,7 @@
     var currentWord = wordById(cardQueue[cardIndex]);
     var flash = currentWord ? flashcardMarkup(currentWord) : '<div class="empty-state">אין כרגע מילים להצגה.</div>';
     root.innerHTML = vocabTabs() + '<div class="view-title"><div><h2>מרכז אוצר המילים</h2><p>' + content.words.length.toLocaleString('he-IL') + ' מילים עם פירוש ומשפט לדוגמה. הכרטיסיות מתחילות במילים שמחכות לחזרה, ואחריהן מילים חדשות ברמה שלך (כרגע ' + vocabTarget().toFixed(1) + ' מתוך 5). המאגר אינו רשימה רשמית.</p></div></div>' +
-      '<div class="grid"><article class="panel"><div class="metric">' + masteredCount() + '/' + content.words.length + '</div><div class="metric-label">מילים משולטות</div></article>' +
+      '<div class="grid"><article class="panel"><div class="metric">' + masteredCount() + '/' + content.words.length + '</div><div class="metric-label">מילים שאתה יודע</div></article>' +
       '<article class="panel"><div class="metric">' + dueWords().length + '</div><div class="metric-label">מילים שמועד החזרה שלהן הגיע</div></article>' +
       '<article class="panel"><div class="metric">' + streakCount() + '</div><div class="metric-label">ימי פעילות ברצף</div></article></div>' +
       '<div class="flashcard-wrap">' + flash + '</div>' +
@@ -1365,7 +1458,7 @@
       '<select id="vocab-part" aria-label="סינון לפי סוג מילה">' + partsHtml + '</select>' +
       '<select id="vocab-difficulty" aria-label="סינון לפי רמה"><option value="">כל הרמות</option>' + difficulties.map(function (level) { return '<option value="' + level + '">' + {beginner:'בסיסית (1–2)',intermediate:'בינונית (3)',advanced:'מתקדמת (4–5)'}[level] + '</option>'; }).join('') + '</select>' +
       '<select id="vocab-frequency" aria-label="סינון לפי שכיחות"><option value="">כל התדירויות</option><option value="high">גבוהה</option><option value="medium">בינונית</option><option value="low">נמוכה</option></select>' +
-      '<select id="vocab-status" aria-label="סינון לפי מצב למידה"><option value="">כל המצבים</option><option value="new">חדשות</option><option value="learning">בלמידה</option><option value="due">לחזרה</option><option value="mastered">משולטות</option><option value="favorites">מועדפות</option></select></div>' +
+      '<select id="vocab-status" aria-label="סינון לפי מצב למידה"><option value="">כל המצבים</option><option value="new">חדשות</option><option value="learning">בלמידה</option><option value="due">לחזרה</option><option value="mastered">ידועות</option><option value="weak">מתקשה</option><option value="favorites">מועדפות</option></select></div>' +
       '<p class="muted small">נמצאו ' + filtered.length.toLocaleString('he-IL') + ' מתוך ' + content.words.length.toLocaleString('he-IL') + ' מילים' + (filtered.length > shown ? ', מוצגות ' + shown : '') + '.</p><div class="vocab-list">' + (rows || '<div class="empty-state">לא נמצאו מילים לפי המסננים. נסו לשנות את החיפוש.</div>') + '</div>' +
       (filtered.length > shown ? '<button class="button secondary vocab-more" type="button" data-action="vocab-more">להציג עוד ' + Math.min(60, filtered.length - shown) + ' מילים</button>' : '') + '</section>' +
       '<section class="panel wiktionary-browser"><h3>מילון עזר אנגלית–עברית · Wiktionary</h3>' +
@@ -1495,6 +1588,14 @@
     var rated = wordById(wordId);
     if (!fromQuiz && rated && (!old.reps || rating !== 'known')) updateAbility('vocabulary', plWordLevel(rated), rating === 'known', 0.15);
     var progress = Object.assign({},old);
+    var soft = rating === 'seen-wrong';   // an option of a question answered wrongly: practise it, but it is not a mistake on this word
+    if (soft && old.status && old.status !== 'new') return;   // already being learned or known: leave it as it is
+    if (soft) rating = 'difficult';
+    if (!soft) {
+      progress.recent = (progress.recent || []).concat(rating === 'known' ? 1 : 0).slice(-5);
+      progress.right = (progress.right || 0) + (rating === 'known' ? 1 : 0);
+      progress.wrong = (progress.wrong || 0) + (rating === 'known' ? 0 : 1);
+    }
     if (rating === 'known') {
       progress.reps = (progress.reps || 0) + 1;
       progress.interval = progress.reps === 1 ? 1 : progress.reps === 2 ? 3 : Math.max(1,Math.ceil((progress.interval || 1) * (progress.ease || 2.5)));
@@ -1508,6 +1609,18 @@
     }
     var due = dateOffset(progress.interval);
     progress.dueAt = due.getTime();
+    var last3 = (progress.recent || []).slice(-3);
+    // Three right answers in a row: a word you know. It still comes back now and then.
+    if (last3.length === 3 && last3.every(Boolean)) {
+      progress.status = 'mastered';
+      progress.weak = false;
+      if ((progress.interval || 0) < 14) { progress.interval = 14; progress.dueAt = dateOffset(14).getTime(); }
+    }
+    // Wrong in two of the last three: a weak word. It comes back within the hour and first in every queue.
+    if (!soft && last3.length >= 2 && last3.filter(function (x) { return !x; }).length >= 2) progress.weak = true;
+    if (progress.weak && last3.length >= 2 && last3[last3.length - 1] && last3[last3.length - 2]) progress.weak = false;
+    if (progress.weak && rating !== 'known') progress.dueAt = Date.now() + 30 * 60000;
+    if (soft) progress.dueAt = Date.now() + 60 * 60000;
     progress.lastReviewedAt = Date.now();
     state.wordProgress[wordId] = progress;
     touchActivity();
@@ -2004,6 +2117,7 @@
     activePractice.levelAfter = levelAfter;
     if (activePractice.followUp) settleFollowUp(activePractice.followUp, correct);
     if (!correct && practiceType !== 'listening') addFollowUp(q);
+    rateOptionWords(q, correct, activePractice.selected);
     saveState();
     if (q.wordId) rateWord(q.wordId,correct ? 'known' : 'difficult',true);
     if (q.wordId && vocabMode === 'daily' && state.dailyChallenge) {
@@ -2490,6 +2604,7 @@
         if (correct) result.bySkill[q.skill].correct++;
         else result.wrong.push({id:id,selected:selected,answer:q.answer,experimental:!!section.experimental});
         updateAbility(q.skill,q.difficulty,correct);
+        if (!section.experimental) rateOptionWords(q, correct, typed ? null : selected);
         state.history.push({
           id:id,skill:q.skill,type:q.type,difficulty:q.difficulty,correct:correct,
           selected:selected === undefined || selected === null ? null : typed ? String(selected) : q.options[selected],elapsed:active.questionElapsed[id] || 0,terms:q.terms || [],at:Date.now()
@@ -3013,6 +3128,7 @@
     s.level = after > before ? 'up' : after < before ? 'down' : '';
     if (s.followUp) settleFollowUp(s.followUp, correct);
     if (!correct) addFollowUp(q);
+    rateOptionWords(q, correct, s.picked);
     if (q.wordId) rateWord(q.wordId, correct ? 'known' : 'difficult', true);
     saveState();
     session.stats.answered++; if (correct) session.stats.correct++;

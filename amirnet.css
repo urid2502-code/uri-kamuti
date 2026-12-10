@@ -874,3 +874,8 @@
 .afb-why ul{margin:4px 0 0;padding:0 18px 0 0;display:grid;gap:5px}
 .afb-why li{line-height:1.55}
 .afb-why li::marker{color:var(--muted,#888)}
+.word-badge{display:inline-block;margin-inline-start:6px;padding:1px 8px;border-radius:999px;font-size:.72rem;font-weight:700;vertical-align:middle;direction:rtl}
+.word-badge.known{background:var(--ok-bg,#e8f7ee);color:var(--ok,#167a3f)}
+.word-badge.weak{background:var(--no-bg,#fdecec);color:var(--no,#b42318)}
+.afb-kws{display:flex;flex-wrap:wrap;gap:4px 6px;flex-basis:100%;order:3}
+.afb-kw{font-size:.78rem;padding:1px 7px;border-radius:6px;background:rgba(127,127,127,.12);white-space:nowrap}

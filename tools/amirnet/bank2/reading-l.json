@@ -1,0 +1,704 @@
+{
+  "passages": [
+    {
+      "id": "pl1",
+      "title": "Learning While You Sleep",
+      "topic": "פסיכולוגיה ומוח",
+      "difficulty": 3,
+      "text": "For most of history, sleep was regarded as a period of rest in which the brain simply switched off. Over the past few decades, however, researchers have found that the sleeping brain is surprisingly busy, and that some of its activity appears to help us remember what we learned during the day.\n\nIn a typical experiment, volunteers learn a list of word pairs or a simple sequence of finger movements in the evening. Half of them then sleep for a full night, while the other half stay awake. When both groups are tested the next morning, those who slept usually remember more. The difference is not simply that tired people perform badly: groups that learn in the morning and are tested in the evening, without sleeping, also do worse than groups that sleep between learning and testing.\n\nRecordings of brain activity suggest one explanation. During deep sleep, patterns of activity that occurred while the person was learning seem to be \"replayed\" in the hippocampus, a region involved in forming new memories. These replays are thought to strengthen connections with the outer layer of the brain, where memories are stored for the long term. In some studies, researchers played a sound that had been linked to a task while participants were in deep sleep, and memory for that particular task improved.\n\nSuch findings have led some companies to sell devices that promise to teach new languages during sleep. Scientists are sceptical. The experiments show that sleep strengthens what has already been learned while awake, not that the sleeping brain can absorb new and complex information. If anything, the research supports a more modest message: a good night's sleep after studying may be one of the most effective, and least expensive, ways of remembering what one has studied."
+    },
+    {
+      "id": "pl2",
+      "title": "Fresh Water from the Sea",
+      "topic": "טכנולוגיה וסביבה",
+      "difficulty": 3,
+      "text": "Although about seventy percent of the Earth's surface is covered by water, less than one percent of that water is fresh and easily available for drinking and farming. As populations grow and droughts become more frequent, many countries have turned to an old idea: removing the salt from seawater.\n\nThe oldest method, distillation, imitates the natural water cycle. Seawater is heated until it evaporates, and the steam, which leaves the salt behind, is cooled and collected as fresh water. The method works well, but heating large amounts of water requires a great deal of energy. For this reason, large distillation plants were built mainly in oil-rich countries in the Middle East, where fuel was cheap.\n\nSince the 1970s, a second method, reverse osmosis, has become more common. Instead of boiling the water, powerful pumps push it through thin membranes with holes so small that salt cannot pass through. Reverse osmosis uses far less energy than distillation, and improvements in membranes have steadily reduced its cost. Today it supplies a large share of the drinking water in several dry countries, including Israel.\n\nDesalination is not without problems. Even the most efficient plants use more energy than pumping water from rivers or underground sources. In addition, every litre of fresh water produced leaves behind a very salty liquid, called brine, which is usually returned to the sea. If it is not spread out carefully, the brine can harm plants and animals living near the outlet. For these reasons, experts generally see desalination as one useful tool among several, alongside saving water and recycling it, rather than as a complete solution to water shortages."
+    },
+    {
+      "id": "pl3",
+      "title": "Small Loans, Big Hopes",
+      "topic": "כלכלה",
+      "difficulty": 4,
+      "text": "In the 1970s, an economics professor in Bangladesh began lending tiny sums of money to poor women in nearby villages. Banks had refused to serve them because they had no property to offer as security. To the surprise of many, most of the borrowers repaid their loans on time. The experiment grew into the Grameen Bank and helped to launch a worldwide movement known as microfinance.\n\nSupporters of microfinance made bold claims for it. Small loans, they argued, would allow poor people to start businesses, such as raising chickens or selling vegetables, and thereby lift themselves out of poverty. Because the loans were usually given to women, microfinance was also expected to increase women's independence within their families. By the early 2000s, millions of people in dozens of countries had taken such loans, and in 2006 the founder of the Grameen Bank received the Nobel Peace Prize.\n\nMore recent research has painted a more mixed picture. Several large studies compared villages in which microfinance was introduced with similar villages in which it was not. On average, the loans did not lead to large increases in income or reduce poverty significantly. Some borrowers did expand their businesses, but many used the money to pay for emergencies, such as medical bills, or to buy household goods. In a few regions, competition between lenders led people to take several loans at once, leaving them deeply in debt.\n\nNone of this means that microfinance is useless. Access to credit can help families cope with sudden expenses without selling their few possessions. However, most economists now regard small loans as a useful financial service rather than as a powerful weapon against poverty in themselves."
+    },
+    {
+      "id": "pl4",
+      "title": "Two Languages, One Brain",
+      "topic": "בלשנות ופסיכולוגיה",
+      "difficulty": 4,
+      "text": "For much of the twentieth century, parents and teachers were often warned that raising a child with two languages would cause confusion. Children, it was said, would mix the languages, learn both of them badly and fall behind at school. Early studies seemed to support this view: bilingual children scored lower than monolingual children on many tests.\n\nLater researchers pointed out a serious weakness in those studies. In many cases the bilingual children came from poorer families and were tested only in the language they knew less well. When studies began to compare children from similar backgrounds and to test them fairly, the supposed disadvantage largely disappeared. Bilingual children do tend to know fewer words in each separate language, but when the words of both languages are counted together, their vocabulary is usually as large as that of their monolingual classmates.\n\nIn the 2000s, attention turned to a possible advantage. Because bilingual people must constantly keep one language quiet while using the other, some psychologists suggested that they develop stronger \"executive control\" – the ability to focus attention and ignore distractions. A number of experiments found that bilingual children and adults performed better on tasks that required such control.\n\nThe idea became popular, but it has proved difficult to confirm. Many later studies, some of them very large, found no clear difference between bilingual and monolingual people on these tasks. Researchers also noted that studies reporting an advantage were more likely to be published than those that did not. Today, most experts agree on a cautious conclusion: learning two languages does not harm children, but whether it improves thinking skills beyond language itself remains uncertain."
+    },
+    {
+      "id": "pl5",
+      "title": "Now You See It",
+      "topic": "ביולוגיה",
+      "difficulty": 3,
+      "text": "Glass frogs, which live in the rainforests of Central and South America, owe their name to their remarkable skin. Seen from below, the skin on their bellies is so transparent that their hearts, stomachs and other organs are clearly visible. From above, their backs are a pale green that matches the leaves on which they rest during the day.\n\nFor a long time, biologists could not explain one puzzling fact. Blood is red, and a frog full of red blood should be easy for predators to spot, however clear its skin may be. In 2022, a team of researchers solved the mystery by watching sleeping glass frogs with special imaging equipment. They found that when the frogs fall asleep, almost ninety percent of their red blood cells disappear from circulation and are packed tightly into the liver, which is covered by a mirror-like layer. As a result, the frogs become two to three times more transparent while they rest.\n\nThe discovery raised a new question. In humans, when large numbers of blood cells clump together, dangerous blood clots usually form. Yet the frogs wake up each evening, release their red blood cells back into their bodies and suffer no harm. How they manage to do this is not yet understood.\n\nMedical researchers are therefore paying close attention to the frogs. If scientists can identify the chemical processes that prevent clots in the frogs' livers, the knowledge might one day contribute to new treatments for people at risk of strokes and heart attacks. For now, though, the glass frog remains a striking example of how much is still unknown about the ways animals adapt to their environment."
+    },
+    {
+      "id": "pl6",
+      "title": "Lighting the Night",
+      "topic": "היסטוריה עירונית",
+      "difficulty": 4,
+      "text": "Until the seventeenth century, the streets of European cities were almost completely dark after sunset. People who went out at night carried their own lanterns or hired boys with torches to light the way. Many cities had rules requiring citizens to stay at home after a certain hour, and those who broke them were often suspected of crime simply for being outside.\n\nThis began to change in the late 1600s, when Paris and several other cities installed oil lamps along their main streets. The lamps were paid for through special taxes and were lit and cleaned by public employees. Historians note that the authorities' main goal was not convenience but control: a lit street was easier for the police to watch. Not everyone welcomed the change. In some cities, residents who resented the lamps as symbols of royal power smashed them during times of unrest.\n\nGas lighting, introduced in London in the early nineteenth century, was far brighter than oil lamps and soon spread across Europe and North America. With well-lit streets, shops could stay open later, theatres flourished, and walking in the evening became a respectable form of entertainment for the middle classes. Electric lights, which appeared at the end of the century, extended these changes still further.\n\nToday, scientists are examining the costs of all this light. Artificial light at night can confuse birds that migrate in the dark, disturb insects and sea turtles, and interfere with human sleep. It also hides the stars: in many cities, most of the night sky can no longer be seen. As a result, a growing number of towns are choosing lamps that point downward, dimming lights late at night, and creating \"dark sky\" areas – an attempt to keep the benefits of street lighting while reducing its harms."
+    }
+  ],
+  "questions": [
+    {
+      "id": "rl101",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pl1",
+      "qtype": "main-idea",
+      "prompt": "The passage is mainly about -",
+      "options": [
+        "the reasons why many people find it hard to sleep after studying in the evening",
+        "evidence that sleep helps to strengthen memories of what was learned while awake",
+        "the history of the scientific study of sleep from ancient times to the present day",
+        "devices that are able to teach new languages to people while they are asleep"
+      ],
+      "answer": 1,
+      "explanation": "הפסקה הראשונה מציגה את הרעיון שהמוח פעיל בשינה ועוזר לזכור; פסקאות 2–3 מביאות ראיות ומנגנון; פסקה 4 מסייגת. לכן (2). (4) מוזכרת רק בפסקה 4, וכדי להטיל בה ספק. (3) רחבה מדי – אין היסטוריה מפורטת.",
+      "terms": [
+        "remember",
+        "evidence"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rl102",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pl1",
+      "qtype": "detail",
+      "prompt": "According to paragraph 2, the groups that learn in the morning and are tested in the evening show that -",
+      "options": [
+        "the better results after sleep are not caused only by the tiredness of those who stayed awake",
+        "people learn new information more easily in the morning than they do in the evening",
+        "tired people always perform better on memory tests than people who are well rested",
+        "finger movements are remembered for longer than lists of word pairs are remembered"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 2: \"The difference is not simply that tired people perform badly\" – גם קבוצה שלא הייתה עייפה (למדה בבוקר) ולא ישנה הצליחה פחות. כלומר היתרון נובע מהשינה, ולא רק מעייפות הערים. (1).",
+      "terms": [
+        "perform",
+        "tired"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rl103",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pl1",
+      "qtype": "detail",
+      "prompt": "According to paragraph 3, during deep sleep the hippocampus -",
+      "options": [
+        "stores all of a person's memories permanently so that they cannot be forgotten",
+        "produces sounds that are linked to the tasks the person learned that day",
+        "stops working completely so that the rest of the brain is able to rest",
+        "seems to repeat patterns of activity that occurred during learning"
+      ],
+      "answer": 3,
+      "explanation": "\"patterns of activity that occurred while the person was learning seem to be 'replayed' in the hippocampus\" – (4). (1) שגויה: האחסון לטווח ארוך הוא בשכבה החיצונית. (2) מבלבלת – את הצליל השמיעו החוקרים.",
+      "terms": [
+        "replay",
+        "hippocampus"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rl104",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pl1",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 4 that the scientists would most likely agree that a person who listens to a language recording all night ____ .",
+      "options": [
+        "will learn the language more quickly than a person who studies it while awake every day",
+        "will be unable to sleep deeply enough for the recordings to have any effect on memory",
+        "will not acquire complex new material in that language simply by listening while asleep",
+        "should buy a more expensive device in order to obtain better results from the recording"
+      ],
+      "answer": 2,
+      "explanation": "המדענים ספקנים: השינה מחזקת את מה שנלמד בערנות, ואין ראיה שהמוח הישן קולט מידע חדש ומורכב. לכן (3). (1) הפוכה לטענה; (2) לא נאמרת בקטע.",
+      "terms": [
+        "sceptical",
+        "absorb"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rl105",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pl1",
+      "qtype": "attitude",
+      "prompt": "The author's attitude toward sleep-learning devices is -",
+      "options": [
+        "enthusiastic, because they are based on solid scientific research",
+        "doubtful, because the research does not support what they promise",
+        "neutral, since the passage does not express any view about them at all",
+        "angry, because the companies that sell them deliberately cheat their customers"
+      ],
+      "answer": 1,
+      "explanation": "הכותב מביא את ספקנות המדענים ומסביר שהמחקר תומך במסר צנוע יותר. זו עמדה ספקנית (2), לא כועסת – אין טענה על רמאות מכוונת (4).",
+      "terms": [
+        "sceptical",
+        "modest"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rl201",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pl2",
+      "qtype": "main-idea",
+      "prompt": "The main purpose of the passage is to -",
+      "options": [
+        "explain two ways of turning seawater into fresh water and the limits of the approach",
+        "argue that every country should build desalination plants as soon as possible",
+        "describe the natural water cycle and the way in which it creates fresh water",
+        "compare the drinking water supply of Israel with that of countries in the Middle East"
+      ],
+      "answer": 0,
+      "explanation": "פסקאות 2–3 מסבירות שתי שיטות (זיקוק ואוסמוזה הפוכה), ופסקה 4 מציגה את המגבלות. לכן (1). (2) סותרת את הסיום – \"one useful tool among several\".",
+      "terms": [
+        "desalination",
+        "method"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rl202",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pl2",
+      "qtype": "detail",
+      "prompt": "According to paragraph 2, large distillation plants were built mainly in the Middle East because -",
+      "options": [
+        "the seawater there contains less salt than in most other parts of the world",
+        "there were very few rivers there from which water could be pumped instead",
+        "the countries there had invented the method of distillation in the past",
+        "fuel there was cheap, and distillation needs a great deal of energy"
+      ],
+      "answer": 3,
+      "explanation": "\"heating large amounts of water requires a great deal of energy... where fuel was cheap\" – (4). שאר האפשרויות לא נאמרות בקטע.",
+      "terms": [
+        "distillation",
+        "fuel"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rl203",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pl2",
+      "qtype": "vocabulary",
+      "prompt": "The word \"steadily\" in paragraph 3 is closest in meaning to -",
+      "options": [
+        "suddenly",
+        "rarely",
+        "gradually",
+        "dangerously"
+      ],
+      "answer": 2,
+      "explanation": "\"improvements in membranes have steadily reduced its cost\" – העלות ירדה בהדרגה ובאופן עקבי. steadily = gradually (3).",
+      "terms": [
+        "steadily"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rl204",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pl2",
+      "qtype": "except",
+      "prompt": "According to the passage, all of the following are disadvantages of desalination EXCEPT that -",
+      "options": [
+        "it uses more energy than taking water from rivers or from underground",
+        "it cannot supply a significant share of a country's drinking water",
+        "it produces brine that can harm living things near the place where it is released",
+        "it is not seen by experts as a complete answer to water shortages"
+      ],
+      "answer": 1,
+      "explanation": "פסקה 3 אומרת שאוסמוזה הפוכה מספקת \"a large share of the drinking water\" במדינות כמו ישראל – לכן (2) אינה חיסרון שמוזכר. (1), (3) ו־(4) מופיעים בפסקה 4.",
+      "terms": [
+        "disadvantage",
+        "brine"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rl205",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pl2",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 4 that the effect of brine on sea life depends partly on -",
+      "options": [
+        "how widely the brine is spread out when it is returned to the sea",
+        "the method that was used to produce the fresh water in the first place",
+        "whether the plant is located in a country that is rich in oil",
+        "the number of people who drink the water that the plant produces"
+      ],
+      "answer": 0,
+      "explanation": "\"If it is not spread out carefully, the brine can harm plants and animals\" – כלומר הנזק תלוי באופן הפיזור. (1).",
+      "terms": [
+        "brine",
+        "outlet"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rl301",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pl3",
+      "qtype": "title",
+      "prompt": "Which of the following is the most suitable title for the passage?",
+      "options": [
+        "Raising Chickens: A Guide for Small Businesses in Bangladesh",
+        "How the Grameen Bank Won the Nobel Peace Prize",
+        "Why Banks Refuse to Lend to Poor People in Every Country",
+        "Microfinance: Early Promise and Later Evidence"
+      ],
+      "answer": 3,
+      "explanation": "הקטע מתאר את ההבטחות הגדולות של מיקרו־מימון (פסקאות 1–2) ואת התמונה המעורבת במחקר המאוחר (3–4). (4) מכסה את שני החלקים. (2) צרה מדי.",
+      "terms": [
+        "microfinance",
+        "evidence"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rl302",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pl3",
+      "qtype": "detail",
+      "prompt": "According to paragraph 1, banks had refused to lend money to the village women because -",
+      "options": [
+        "the law in Bangladesh did not allow women to borrow any money at all",
+        "the women had failed to repay earlier loans from those same banks",
+        "the women had no property that could guarantee the loans",
+        "the sums that the women wanted to borrow were much too large for the banks"
+      ],
+      "answer": 2,
+      "explanation": "\"they had no property to offer as security\" – (3). security = בטוחה/ערבות.",
+      "terms": [
+        "security",
+        "property"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rl303",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pl3",
+      "qtype": "detail",
+      "prompt": "According to paragraph 3, the large studies found that, on average, microfinance -",
+      "options": [
+        "doubled the incomes of most of the families that took loans",
+        "did not greatly raise incomes or significantly reduce poverty",
+        "was used by borrowers mainly to expand the businesses that they already had",
+        "caused most of the borrowers in every region to fall deeply into debt"
+      ],
+      "answer": 1,
+      "explanation": "\"On average, the loans did not lead to large increases in income or reduce poverty significantly\" – (2). (4) מגזימה: חובות כבדים רק \"In a few regions\".",
+      "terms": [
+        "on average",
+        "significantly"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rl304",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pl3",
+      "qtype": "purpose",
+      "prompt": "The author mentions medical bills in paragraph 3 in order to -",
+      "options": [
+        "give an example of a way in which loans were used other than for starting businesses",
+        "show that microfinance was originally designed to pay for health care in villages",
+        "argue that governments, rather than banks, should pay for the medical care of the poor",
+        "explain why the women borrowers were more successful than the men who took loans"
+      ],
+      "answer": 0,
+      "explanation": "החשבונות הרפואיים הם דוגמה ל־\"emergencies\" – שימוש בהלוואה שאינו פתיחת עסק. לכן (1).",
+      "terms": [
+        "emergency",
+        "example"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rl305",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pl3",
+      "qtype": "attitude",
+      "prompt": "The author's view of microfinance in the last paragraph can best be described as -",
+      "options": [
+        "entirely negative, since the loans have done more harm than good",
+        "uncertain, because no research on the subject has yet been carried out",
+        "highly enthusiastic, since it has been shown to end poverty quickly",
+        "balanced, recognizing a real benefit while rejecting the larger claims"
+      ],
+      "answer": 3,
+      "explanation": "\"None of this means that microfinance is useless\" + \"a useful financial service rather than as a powerful weapon against poverty\" – עמדה מאוזנת (4).",
+      "terms": [
+        "balanced",
+        "claim"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rl401",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pl4",
+      "qtype": "main-idea",
+      "prompt": "The passage is mainly concerned with -",
+      "options": [
+        "the methods that teachers use to help bilingual children succeed at school",
+        "the reasons why some parents decide to raise their children with two languages",
+        "changing views about how knowing two languages affects children and adults",
+        "proof that bilingual people have stronger executive control than other people"
+      ],
+      "answer": 2,
+      "explanation": "הקטע עוקב אחרי שינוי בדעות: חשש מנזק (1), הפרכתו (3), טענה ליתרון (2) וספק לגביו (4). (3). (4) סותרת את הסיום.",
+      "terms": [
+        "bilingual",
+        "view"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rl402",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pl4",
+      "qtype": "detail",
+      "prompt": "According to paragraph 2, one weakness of the early studies was that bilingual children -",
+      "options": [
+        "were always younger than the monolingual children in the studies",
+        "were often tested in the language in which they were weaker",
+        "refused to answer questions in either of their two languages",
+        "had been taught by teachers who did not speak their home language"
+      ],
+      "answer": 1,
+      "explanation": "\"tested only in the language they knew less well\" – (2). חולשה נוספת: רקע כלכלי שונה.",
+      "terms": [
+        "weakness",
+        "test"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rl403",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pl4",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 2 that if a bilingual child knows 600 English words and 500 Spanish words, -",
+      "options": [
+        "the child's total vocabulary may well be similar to a monolingual classmate's",
+        "the child is certain to fall behind classmates at school in both languages",
+        "the child must have been tested unfairly in one of the two languages",
+        "the child will forget most of the Spanish words before reaching adulthood"
+      ],
+      "answer": 0,
+      "explanation": "\"when the words of both languages are counted together, their vocabulary is usually as large\" – לכן סך האוצר (1,100) עשוי להיות דומה לזה של חבר חד־לשוני. (1).",
+      "terms": [
+        "vocabulary",
+        "count"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rl404",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pl4",
+      "qtype": "reference",
+      "prompt": "The word \"they\" in paragraph 3 (\"they develop stronger 'executive control'\") refers to -",
+      "options": [
+        "psychologists",
+        "languages",
+        "distractions",
+        "bilingual people"
+      ],
+      "answer": 3,
+      "explanation": "המשפט: \"Because bilingual people must constantly keep one language quiet..., some psychologists suggested that they develop...\" – they = bilingual people (4).",
+      "terms": [
+        "refer"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rl405",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pl4",
+      "qtype": "purpose",
+      "prompt": "The author mentions in paragraph 4 that studies reporting an advantage were more likely to be published in order to -",
+      "options": [
+        "argue that scientific journals should stop publishing research on bilingualism",
+        "prove that the researchers who reported an advantage had invented their results",
+        "suggest one reason why the advantage may have seemed stronger than it really is",
+        "show that bilingualism improves thinking skills in children but not in adults"
+      ],
+      "answer": 2,
+      "explanation": "אם מחקרים שמצאו יתרון מתפרסמים יותר, התמונה בספרות מוטה לטובת היתרון. זו סיבה אפשרית לכך שהיתרון נראה חזק מכפי שהוא – (3). (2) מגזימה: אין טענה לזיוף.",
+      "terms": [
+        "publish",
+        "advantage"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rl501",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pl5",
+      "qtype": "detail",
+      "prompt": "According to paragraph 1, glass frogs are difficult to see from above because -",
+      "options": [
+        "their organs are covered by a thick layer of green skin",
+        "the colour of their backs is similar to that of the leaves",
+        "they rest only at night, when predators cannot see them well",
+        "they move very quickly from one leaf to another during the day"
+      ],
+      "answer": 1,
+      "explanation": "בפסקה 1 כתוב שהגב בצבע ירוק בהיר כמו העלים: \"From above, their backs are a pale green that matches the leaves\". לכן התשובה (2).",
+      "terms": [
+        "transparent",
+        "match"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rl502",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 3,
+      "passageId": "pl5",
+      "qtype": "detail",
+      "prompt": "According to paragraph 2, when glass frogs sleep, most of their red blood cells -",
+      "options": [
+        "are stored together in the liver",
+        "are destroyed and replaced by new cells in the morning",
+        "move into the skin of the frog's belly",
+        "turn green so that they match the leaves"
+      ],
+      "answer": 0,
+      "explanation": "בפסקה 2 כתוב שבזמן השינה רוב תאי הדם האדומים נדחסים לכבד: \"almost ninety percent of their red blood cells... are packed tightly into the liver\". לכן התשובה (1).",
+      "terms": [
+        "circulation",
+        "liver"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rl503",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pl5",
+      "qtype": "vocabulary",
+      "prompt": "The word \"striking\" in the last paragraph is closest in meaning to -",
+      "options": [
+        "violent",
+        "temporary",
+        "ordinary",
+        "remarkable"
+      ],
+      "answer": 3,
+      "explanation": "a striking example = דוגמה בולטת ומרשימה. striking = remarkable (4). (1) מבלבלת עם strike = להכות.",
+      "terms": [
+        "striking"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rl504",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pl5",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 3 that, in humans, a large amount of blood gathered in one organ would probably -",
+      "options": [
+        "make the person more difficult to see in the dark",
+        "help the person to sleep more deeply",
+        "create a risk of dangerous blood clots",
+        "be released back into the body without any harm"
+      ],
+      "answer": 2,
+      "explanation": "\"In humans, when large numbers of blood cells clump together, dangerous blood clots usually form\" – (3). (4) נכונה לגבי הצפרדעים, לא לגבי בני אדם.",
+      "terms": [
+        "clot",
+        "clump"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rl505",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pl5",
+      "qtype": "purpose",
+      "prompt": "The main purpose of the last paragraph is to -",
+      "options": [
+        "explain why the frogs are in danger of disappearing from the rainforest",
+        "suggest how the discovery might become useful in medicine",
+        "describe the equipment used to study the frogs while they slept",
+        "prove that new treatments for strokes have already been developed"
+      ],
+      "answer": 1,
+      "explanation": "הפסקה האחרונה מסבירה שהבנת המנגנון עשויה לתרום לטיפולים בבני אדם – (2). (4) שגויה: \"might one day\" – עוד לא פותחו.",
+      "terms": [
+        "treatment",
+        "purpose"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rl601",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pl6",
+      "qtype": "main-idea",
+      "prompt": "The passage mainly discusses -",
+      "options": [
+        "the history of street lighting and some of its effects, both good and bad",
+        "the reasons why gas lamps were brighter than the oil lamps used before them",
+        "the way the police in Paris used oil lamps to reduce crime in the 1600s",
+        "the dangers that artificial light poses to birds, insects and sea turtles"
+      ],
+      "answer": 0,
+      "explanation": "הקטע עובר מחושך (1), דרך מנורות שמן וגז וחשמל (2–3), ועד המחיר של התאורה היום (4). (1) מכסה את הכול; (3) ו־(4) מתאימות לפסקה אחת בלבד.",
+      "terms": [
+        "history",
+        "effect"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rl602",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pl6",
+      "qtype": "detail",
+      "prompt": "According to paragraph 2, the authorities installed oil lamps mainly in order to -",
+      "options": [
+        "help citizens find their way home without carrying lanterns",
+        "allow shops and theatres to stay open later in the evening",
+        "give public employees more work during the long winter",
+        "make it easier for the police to keep watch over the streets"
+      ],
+      "answer": 3,
+      "explanation": "\"the authorities' main goal was not convenience but control: a lit street was easier for the police to watch\" – (4). (2) היא תוצאה של תאורת הגז (פסקה 3).",
+      "terms": [
+        "control",
+        "install"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rl603",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pl6",
+      "qtype": "inference",
+      "prompt": "It can be inferred from paragraph 2 that the people who smashed the lamps ____ .",
+      "options": [
+        "had been hired to light and clean the lamps every evening",
+        "wanted brighter gas lamps to be installed instead of them",
+        "saw them as connected to a government that they opposed",
+        "were mostly shop owners who wanted to close earlier"
+      ],
+      "answer": 2,
+      "explanation": "\"residents who resented the lamps as symbols of royal power\" – הם התנגדו לשלטון שהמנורות סימלו. (3).",
+      "terms": [
+        "resent",
+        "symbol"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rl604",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 4,
+      "passageId": "pl6",
+      "qtype": "vocabulary",
+      "prompt": "The word \"respectable\" in paragraph 3 is closest in meaning to -",
+      "options": [
+        "physically difficult",
+        "socially acceptable",
+        "rather expensive",
+        "strictly forbidden"
+      ],
+      "answer": 1,
+      "explanation": "walking became a respectable form of entertainment = בילוי מכובד ומקובל חברתית. (2).",
+      "terms": [
+        "respectable"
+      ],
+      "source": "URI Learning original practice content"
+    },
+    {
+      "id": "rl605",
+      "skill": "reading",
+      "type": "reading",
+      "difficulty": 5,
+      "passageId": "pl6",
+      "qtype": "attitude",
+      "prompt": "Which of the following best describes how the passage presents modern street lighting?",
+      "options": [
+        "as having real benefits but also costs that some towns are trying to reduce",
+        "as a serious mistake that cities should correct by removing all their street lamps",
+        "as a completely harmless invention whose effects have been greatly exaggerated",
+        "as an issue that only concerns scientists who study the stars in the night sky"
+      ],
+      "answer": 0,
+      "explanation": "הפסקה האחרונה מתארת נזקים, וגם ניסיון \"to keep the benefits of street lighting while reducing its harms\" – (1). (2) מגזימה.",
+      "terms": [
+        "benefit",
+        "reduce"
+      ],
+      "source": "URI Learning original practice content"
+    }
+  ]
+}

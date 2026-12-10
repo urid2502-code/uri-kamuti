@@ -1,0 +1,1246 @@
+[
+  {
+    "id": "r2e001",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 2,
+    "prompt": "The museum is closed on Mondays, so we will visit it on Tuesday instead.",
+    "options": [
+      "We will visit the museum on Monday, because it is closed on Tuesday and on the following days.",
+      "The museum is open every day of the week, so we can visit it on either Monday or Tuesday.",
+      "Since the museum does not open on Mondays, our visit will take place on Tuesday.",
+      "We will visit the museum on Tuesday, although it would also have been open for us on Monday."
+    ],
+    "answer": 2,
+    "explanation": "המשפט: המוזיאון סגור בימי שני, ולכן נבקר ביום שלישי. תשובה (3) שומרת על הסיבה (סגור בשני) ועל התוצאה (ביקור בשלישי).",
+    "traps": [
+      "היפוך סיבה ותוצאה",
+      "הוספת מידע",
+      "—",
+      "היפוך שלילה"
+    ],
+    "terms": [
+      "be closed",
+      "instead"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e002",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 2,
+    "prompt": "Few people attended the concert because tickets were very expensive.",
+    "options": [
+      "The high price of the tickets kept most people away from the concert.",
+      "Many people came to the concert even though the tickets were very expensive to buy.",
+      "The tickets were expensive because so few people had decided to attend the concert.",
+      "Few people attended the concert, and the tickets for it were cheaper than usual that evening."
+    ],
+    "answer": 0,
+    "explanation": "Few = מעטים. תשובה (1): המחיר הגבוה הרחיק את רוב האנשים – אותה סיבה ואותה תוצאה.",
+    "traps": [
+      "—",
+      "היפוך שלילה",
+      "היפוך סיבה ותוצאה",
+      "שינוי מידה או כמות"
+    ],
+    "terms": [
+      "few",
+      "attend",
+      "expensive"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e003",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 2,
+    "prompt": "Unless it rains tomorrow, the match will take place as planned.",
+    "options": [
+      "The match will be held tomorrow whether or not it rains, exactly as it was planned.",
+      "If there is no rain tomorrow, the match will go ahead as scheduled.",
+      "The match will take place tomorrow only if it rains, as the organisers have planned.",
+      "It rained yesterday, so the match that had been planned was cancelled and moved to tomorrow."
+    ],
+    "answer": 1,
+    "explanation": "Unless = אלא אם כן / אם לא. \"אם לא ירד גשם – המשחק יתקיים\". תשובה (2) שומרת על התנאי.",
+    "traps": [
+      "השמטת מידע מרכזי",
+      "—",
+      "היפוך שלילה",
+      "שינוי זמן"
+    ],
+    "terms": [
+      "unless",
+      "take place"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e004",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 2,
+    "prompt": "My brother is two years older than I am, but he is shorter.",
+    "options": [
+      "I am taller than my brother, and I am also two years older than he is.",
+      "My brother is both older and taller than I am, by about two years and a few centimetres.",
+      "My brother and I are the same age, but he is shorter than I am.",
+      "Although I am two years younger than my brother, I am taller than him."
+    ],
+    "answer": 3,
+    "explanation": "האח מבוגר בשנתיים אבל נמוך יותר, כלומר אני צעיר יותר וגבוה יותר. תשובה (4).",
+    "traps": [
+      "החלפת נושא או תפקידים",
+      "הוספת מידע",
+      "שינוי מידה או כמות",
+      "—"
+    ],
+    "terms": [
+      "older",
+      "shorter"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e005",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 2,
+    "prompt": "The library has extended its opening hours during the exam period.",
+    "options": [
+      "While exams are taking place, the library stays open for longer.",
+      "The library has reduced its opening hours for the whole of the exam period this year.",
+      "The library will extend its opening hours only after the exam period has ended.",
+      "The exam period has been extended because the library is now open for longer hours."
+    ],
+    "answer": 0,
+    "explanation": "extend = להאריך. בתקופת הבחינות הספרייה פתוחה יותר שעות. תשובה (1).",
+    "traps": [
+      "—",
+      "היפוך שלילה",
+      "שינוי זמן",
+      "היפוך סיבה ותוצאה"
+    ],
+    "terms": [
+      "extend",
+      "period"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e006",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "The new medicine relieves pain more quickly than older drugs, although its effects do not last as long.",
+    "options": [
+      "The new medicine acts more slowly than older drugs, but its effects last a great deal longer.",
+      "The new medicine relieves pain more quickly than older drugs, and its effects also last longer than theirs.",
+      "Compared with older drugs, the new medicine eases pain faster but for a shorter time.",
+      "Older drugs relieve pain more quickly than the new medicine, although their effects do not last as long."
+    ],
+    "answer": 2,
+    "explanation": "שני רכיבים: מהירה יותר + פועלת לזמן קצר יותר. תשובה (3) שומרת על שניהם.",
+    "traps": [
+      "היפוך שלילה",
+      "הוספת מידע",
+      "—",
+      "החלפת נושא או תפקידים"
+    ],
+    "terms": [
+      "relieve",
+      "last"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e007",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Hardly anyone in the village owned a car until a paved road was built in the 1960s.",
+    "options": [
+      "Most people in the village owned cars until a paved road was built there in the 1960s.",
+      "Before a paved road was built in the 1960s, almost no one in the village had a car.",
+      "Almost no one in the village owned a car, even after a paved road was built in the 1960s.",
+      "A paved road was built in the village in the 1960s because almost everyone there owned a car."
+    ],
+    "answer": 1,
+    "explanation": "Hardly anyone = כמעט אף אחד. עד שנבנה כביש – כמעט לאף אחד לא היה רכב. תשובה (2).",
+    "traps": [
+      "היפוך שלילה",
+      "—",
+      "שינוי זמן",
+      "היפוך סיבה ותוצאה"
+    ],
+    "terms": [
+      "hardly anyone",
+      "paved"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e008",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "The report was criticized not for its conclusions but for the way the data had been collected.",
+    "options": [
+      "The report was criticized both for its conclusions and for the way in which its data had been collected.",
+      "The report's conclusions were criticized, although the way its data had been collected was praised.",
+      "The report was praised for the way the data had been collected and for its conclusions.",
+      "The criticism of the report concerned its method of gathering data rather than its findings."
+    ],
+    "answer": 3,
+    "explanation": "not for X but for Y = הביקורת הייתה על Y ולא על X. תשובה (4): על איסוף הנתונים ולא על המסקנות.",
+    "traps": [
+      "הוספת מידע",
+      "החלפת נושא או תפקידים",
+      "היפוך שלילה",
+      "—"
+    ],
+    "terms": [
+      "not X but Y",
+      "criticize"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e009",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Because the company could not find enough skilled workers, it decided to train its own.",
+    "options": [
+      "Unable to hire enough qualified staff, the company chose to train employees itself.",
+      "The company decided to train its own workers, and as a result it could no longer find skilled staff.",
+      "The company could find plenty of skilled workers, so it decided that it did not need to train any of its own.",
+      "The company may perhaps decide to train its own workers if it cannot find enough skilled ones in the future."
+    ],
+    "answer": 0,
+    "explanation": "סיבה: לא נמצאו עובדים מיומנים. תוצאה: החברה הכשירה עובדים בעצמה. תשובה (1).",
+    "traps": [
+      "—",
+      "היפוך סיבה ותוצאה",
+      "היפוך שלילה",
+      "שינוי תנאי או ודאות"
+    ],
+    "terms": [
+      "skilled",
+      "train"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e010",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "It is only in the last few decades that scientists have been able to study the deep ocean floor in detail.",
+    "options": [
+      "Scientists have studied the deep ocean floor in great detail for many centuries, ever since the first ships sailed.",
+      "In the last few decades scientists have stopped studying the deep ocean floor in any detail at all.",
+      "Detailed study of the deep sea bed has become possible for scientists only fairly recently.",
+      "In the last few decades scientists have studied the deep ocean floor in detail, along with every other part of the sea."
+    ],
+    "answer": 2,
+    "explanation": "רק בעשורים האחרונים התאפשר מחקר מפורט. תשובה (3) שומרת על \"רק לאחרונה\".",
+    "traps": [
+      "שינוי זמן",
+      "היפוך שלילה",
+      "—",
+      "הוספת מידע"
+    ],
+    "terms": [
+      "only in the last few decades"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e011",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Although the film received poor reviews, it was a great commercial success.",
+    "options": [
+      "The film received excellent reviews from the critics, and it was also a great commercial success.",
+      "Despite being disliked by critics, the film made a great deal of money.",
+      "The film was a commercial failure, and as a result it received poor reviews from the critics.",
+      "The film received poor reviews, and it was also a commercial failure in most of the countries where it was shown."
+    ],
+    "answer": 1,
+    "explanation": "ניגוד: ביקורות גרועות אבל הצלחה מסחרית. תשובה (2).",
+    "traps": [
+      "היפוך שלילה",
+      "—",
+      "היפוך סיבה ותוצאה",
+      "שינוי מידה או כמות"
+    ],
+    "terms": [
+      "although",
+      "review",
+      "commercial"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e012",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "The bridge will be closed to traffic for repairs, probably until the end of the month.",
+    "options": [
+      "The bridge has been closed to traffic since the end of last month, while repairs were carried out on it.",
+      "The bridge will certainly reopen to traffic at the end of the month, once all the repairs have been finished.",
+      "The bridge will stay open to traffic while the repairs are carried out until the end of the month.",
+      "Repair work will keep the bridge closed to vehicles, most likely until the month ends."
+    ],
+    "answer": 3,
+    "explanation": "probably = כנראה. תשובה (4) שומרת על אי־הוודאות (most likely). (2) הופכת את זה לוודאות.",
+    "traps": [
+      "שינוי זמן",
+      "שינוי תנאי או ודאות",
+      "היפוך שלילה",
+      "—"
+    ],
+    "terms": [
+      "repairs",
+      "probably"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e013",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Not all of the students who passed the exam chose to continue to the advanced course.",
+    "options": [
+      "Some of those who passed the exam decided not to go on to the advanced course.",
+      "All of the students who passed the exam chose to continue to the advanced course.",
+      "None of the students who passed the exam chose to continue to the advanced course that year.",
+      "Only the students who had failed the exam chose not to continue to the advanced course."
+    ],
+    "answer": 0,
+    "explanation": "Not all = לא כולם, כלומר חלק לא המשיכו. תשובה (1).",
+    "traps": [
+      "—",
+      "שינוי מידה או כמות",
+      "שינוי מידה או כמות",
+      "החלפת נושא או תפקידים"
+    ],
+    "terms": [
+      "not all",
+      "continue"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e014",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Far from reducing traffic, the new highway has encouraged more people to drive into the city.",
+    "options": [
+      "The new highway has reduced traffic in the city, even though more people now choose to drive into it.",
+      "The new highway was built because more and more people had been choosing to drive into the city.",
+      "Instead of easing congestion, the new road has led more people to drive into town.",
+      "The new highway may eventually reduce traffic if fewer people decide to drive into the city in the future."
+    ],
+    "answer": 2,
+    "explanation": "Far from X = רחוק מ־X, כלומר ההפך. הכביש לא הפחית תנועה אלא עודד יותר נסיעות. תשובה (3).",
+    "traps": [
+      "היפוך שלילה",
+      "היפוך סיבה ותוצאה",
+      "—",
+      "שינוי תנאי או ודאות"
+    ],
+    "terms": [
+      "far from",
+      "encourage"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e015",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Scarcely had the meeting begun when the fire alarm went off.",
+    "options": [
+      "The fire alarm went off a long time after the meeting had begun, when it was almost over.",
+      "The fire alarm sounded almost as soon as the meeting started.",
+      "The meeting began only after the fire alarm had gone off and everyone had returned to the room.",
+      "The meeting was cancelled when the fire alarm went off, so it never began at all that day."
+    ],
+    "answer": 1,
+    "explanation": "Scarcely had X when Y = אך התחיל X וכבר קרה Y. תשובה (2).",
+    "traps": [
+      "שינוי זמן",
+      "—",
+      "שינוי זמן",
+      "הוספת מידע"
+    ],
+    "terms": [
+      "scarcely … when"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e016",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "The author's later novels, unlike her early ones, are set mainly in cities.",
+    "options": [
+      "Both the author's early novels and her later ones take place mainly in cities.",
+      "The author's early novels are set mainly in cities, unlike her later ones.",
+      "The author's later novels are set mainly in the countryside, unlike her early ones.",
+      "Most of the author's later novels take place in cities, which is not true of her early work."
+    ],
+    "answer": 3,
+    "explanation": "unlike = בניגוד ל־. הרומנים המאוחרים – בעיר; המוקדמים – לא. תשובה (4).",
+    "traps": [
+      "השמטת מידע מרכזי",
+      "החלפת נושא או תפקידים",
+      "משמעות אחרת למילה",
+      "—"
+    ],
+    "terms": [
+      "unlike",
+      "be set in"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e017",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Had the warning been issued earlier, more residents could have left the area before the flood.",
+    "options": [
+      "Because the warning came late, fewer residents managed to leave before the flood than might have.",
+      "The warning was issued early, so most of the residents were able to leave the area before the flood.",
+      "If more residents had left the area before the flood, the warning would have been issued earlier.",
+      "The warning was issued after the flood, when most residents had already left the area by themselves."
+    ],
+    "answer": 0,
+    "explanation": "Had X = If X had (תנאי שלא התקיים). האזהרה ניתנה מאוחר, ולכן פחות אנשים הספיקו לעזוב. תשובה (1).",
+    "traps": [
+      "—",
+      "היפוך שלילה",
+      "היפוך סיבה ותוצאה",
+      "שינוי זמן"
+    ],
+    "terms": [
+      "had been issued",
+      "could have"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e018",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "The professor's theory, which was ridiculed when it was first proposed, is now widely accepted.",
+    "options": [
+      "The professor's theory was widely accepted when it was first proposed, but it is now ridiculed.",
+      "The professor's theory is still ridiculed by most experts, just as it was when it was first proposed.",
+      "An idea that was once mocked, the professor's theory has since gained broad acceptance.",
+      "The professor's theory may become widely accepted one day, although it was ridiculed when it was first proposed."
+    ],
+    "answer": 2,
+    "explanation": "בעבר לעגו לתאוריה, היום היא מקובלת. תשובה (3).",
+    "traps": [
+      "שינוי זמן",
+      "היפוך שלילה",
+      "—",
+      "שינוי תנאי או ודאות"
+    ],
+    "terms": [
+      "ridicule",
+      "widely accepted"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e019",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "The rise in sales was due less to the advertising campaign than to the unusually hot summer.",
+    "options": [
+      "The advertising campaign was the main reason for the rise in sales, more so than the unusually hot summer.",
+      "An exceptionally hot summer did more to increase sales than the advertising campaign did.",
+      "Sales rose during the unusually hot summer, even though no advertising campaign was carried out at all.",
+      "The rise in sales caused the company to launch an advertising campaign during the unusually hot summer."
+    ],
+    "answer": 1,
+    "explanation": "less X than Y = פחות X ויותר Y. הקיץ החם השפיע יותר מהפרסום. תשובה (2).",
+    "traps": [
+      "החלפת נושא או תפקידים",
+      "—",
+      "הוספת מידע",
+      "היפוך סיבה ותוצאה"
+    ],
+    "terms": [
+      "due less to X than to Y"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e020",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Contrary to what many parents fear, most teenagers who play video games do not become socially isolated.",
+    "options": [
+      "As many parents fear, most teenagers who play video games become socially isolated from their friends.",
+      "Most parents fear video games, but teenagers who play them often become socially isolated anyway.",
+      "Many parents fear that teenagers who play video games will stop playing with their friends altogether.",
+      "Many parents worry about isolation, yet the majority of teenage gamers do not end up cut off from others."
+    ],
+    "answer": 3,
+    "explanation": "Contrary to = בניגוד ל־. בניגוד לחשש, רוב בני הנוער לא מתבודדים. תשובה (4).",
+    "traps": [
+      "היפוך שלילה",
+      "השמטת מידע מרכזי",
+      "משמעות אחרת למילה",
+      "—"
+    ],
+    "terms": [
+      "contrary to",
+      "isolated"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e021",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "The treaty was signed in 1648, but it was another decade before peace actually returned to the region.",
+    "options": [
+      "Although the treaty dated from 1648, the region was not truly at peace until about ten years later.",
+      "Peace returned to the region in 1648, about ten years before the treaty was finally signed by both sides.",
+      "The treaty was signed in 1648, and peace returned to the region immediately afterwards.",
+      "The treaty was signed about ten years after 1648, when peace had already returned to the region."
+    ],
+    "answer": 0,
+    "explanation": "האמנה נחתמה ב־1648, והשלום הגיע רק עשור אחר כך. תשובה (1).",
+    "traps": [
+      "—",
+      "שינוי זמן",
+      "שינוי זמן",
+      "שינוי זמן"
+    ],
+    "terms": [
+      "another decade"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e022",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Only by reducing its spending can the government avoid raising taxes next year.",
+    "options": [
+      "The government will raise taxes next year, and it will also reduce its spending at the same time.",
+      "By raising taxes next year, the government will be able to avoid reducing its spending.",
+      "The government will have to increase taxes next year unless it cuts its spending.",
+      "The government has already reduced its spending, so it will certainly not raise taxes next year."
+    ],
+    "answer": 2,
+    "explanation": "Only by X can Y = רק בעזרת X אפשר Y. בלי קיצוץ – יעלו מסים. תשובה (3).",
+    "traps": [
+      "השמטת מידע מרכזי",
+      "היפוך סיבה ותוצאה",
+      "—",
+      "שינוי תנאי או ודאות"
+    ],
+    "terms": [
+      "only by",
+      "avoid"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e023",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "What surprised the researchers was not the size of the effect but how quickly it appeared.",
+    "options": [
+      "The researchers were surprised by the size of the effect, although it appeared as quickly as they expected.",
+      "The speed at which the effect emerged, rather than its size, is what the researchers had not expected.",
+      "The researchers were not surprised by anything in the study, neither by the size of the effect nor by its speed.",
+      "The researchers were surprised that the effect appeared slowly, although its size was much larger than expected."
+    ],
+    "answer": 1,
+    "explanation": "not X but Y = לא X אלא Y. ההפתעה הייתה במהירות ולא בגודל. תשובה (2).",
+    "traps": [
+      "החלפת נושא או תפקידים",
+      "—",
+      "היפוך שלילה",
+      "משמעות אחרת למילה"
+    ],
+    "terms": [
+      "not X but Y"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e024",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "So persuasive was the lawyer's argument that even the judge, initially sceptical, came to accept it.",
+    "options": [
+      "The judge was persuaded by the lawyer's argument from the start, so he never had any doubts about it at all.",
+      "The lawyer's argument was not persuasive enough, and the judge remained sceptical about it until the end.",
+      "The judge was so sceptical that the lawyer had to make a much more persuasive argument than he had planned.",
+      "The lawyer argued so convincingly that the judge, though doubtful at first, was won over."
+    ],
+    "answer": 3,
+    "explanation": "So X that Y = כל כך X ש־Y. השופט, שהיה ספקן בהתחלה, השתכנע. תשובה (4).",
+    "traps": [
+      "שינוי זמן",
+      "היפוך שלילה",
+      "היפוך סיבה ותוצאה",
+      "—"
+    ],
+    "terms": [
+      "so … that",
+      "sceptical"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e025",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "While acknowledging the benefits of the scheme, the committee doubted whether it could be funded in the long term.",
+    "options": [
+      "The committee recognized that the plan had advantages but questioned its long-term affordability.",
+      "The committee rejected the scheme because it saw no benefits in it, although it could easily be funded.",
+      "The committee was sure that the scheme could be funded in the long term, and it praised its many benefits.",
+      "The committee doubted the benefits of the scheme, although it agreed that it could be funded in the long term."
+    ],
+    "answer": 0,
+    "explanation": "מכיר ביתרונות + מטיל ספק במימון לטווח ארוך. תשובה (1).",
+    "traps": [
+      "—",
+      "היפוך שלילה",
+      "שינוי תנאי או ודאות",
+      "החלפת נושא או תפקידים"
+    ],
+    "terms": [
+      "acknowledge",
+      "doubt whether",
+      "fund"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e026",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Little did the founders suspect that their small workshop would one day become a global corporation.",
+    "options": [
+      "The founders always expected that their small workshop would become a global corporation one day.",
+      "The founders suspected that their small workshop was in danger of being taken over by a global corporation.",
+      "The founders had no idea that their modest workshop would eventually grow into a worldwide company.",
+      "The founders planned from the start to turn their small workshop into a global corporation as quickly as they could."
+    ],
+    "answer": 2,
+    "explanation": "Little did they suspect = לא היה להם מושג. תשובה (3).",
+    "traps": [
+      "היפוך שלילה",
+      "משמעות אחרת למילה",
+      "—",
+      "היפוך שלילה"
+    ],
+    "terms": [
+      "little did … suspect"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e027",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "The decline in bird numbers cannot be attributed to a single cause; habitat loss and pesticides have both played a part.",
+    "options": [
+      "The decline in bird numbers was caused by habitat loss alone, and pesticides have played no part in it.",
+      "Both the loss of habitat and the use of pesticides have contributed to the fall in bird numbers.",
+      "The decline in bird numbers has led to habitat loss and to a greater use of pesticides in the region.",
+      "The cause of the decline in bird numbers is still entirely unknown, though habitat loss may have played a part."
+    ],
+    "answer": 1,
+    "explanation": "לא סיבה אחת: גם אובדן בתי גידול וגם חומרי הדברה. תשובה (2).",
+    "traps": [
+      "השמטת מידע מרכזי",
+      "—",
+      "היפוך סיבה ותוצאה",
+      "שינוי תנאי או ודאות"
+    ],
+    "terms": [
+      "attribute to",
+      "play a part"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e028",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Were it not for the support of volunteers, the shelter would have closed years ago.",
+    "options": [
+      "The shelter closed years ago, even though volunteers continued to support it for some time.",
+      "The volunteers stopped supporting the shelter years ago, after it had been closed.",
+      "The shelter would have received more support from volunteers if it had not closed years ago.",
+      "The shelter has stayed open only because volunteers have supported it."
+    ],
+    "answer": 3,
+    "explanation": "Were it not for X = אלמלא X. בזכות המתנדבים המקלט עדיין פתוח. תשובה (4).",
+    "traps": [
+      "היפוך שלילה",
+      "שינוי זמן",
+      "היפוך סיבה ותוצאה",
+      "—"
+    ],
+    "terms": [
+      "were it not for"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e029",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Only a fraction of the documents seized during the investigation has so far been made public.",
+    "options": [
+      "Most of the papers taken in the investigation have not yet been released to the public.",
+      "All of the documents seized during the investigation have now been made public.",
+      "Only a small number of documents were seized during the investigation, and all of them have been made public.",
+      "A fraction of the documents seized during the investigation was destroyed before they could be made public."
+    ],
+    "answer": 0,
+    "explanation": "a fraction = חלק קטן. רק חלק קטן פורסם עד עכשיו, כלומר רובם עוד לא. תשובה (1).",
+    "traps": [
+      "—",
+      "שינוי מידה או כמות",
+      "החלפת נושא או תפקידים",
+      "הוספת מידע"
+    ],
+    "terms": [
+      "a fraction",
+      "seize",
+      "so far"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e030",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Not until the archives were opened did historians realize how widespread the practice had been.",
+    "options": [
+      "Historians knew how widespread the practice had been long before the archives were opened.",
+      "The archives were opened because historians had realized how widespread the practice had been.",
+      "It was the opening of the archives that showed historians how common the practice had been.",
+      "Historians realized that the practice had not been very widespread when the archives were finally opened."
+    ],
+    "answer": 2,
+    "explanation": "Not until X did Y = רק אחרי X קרה Y. רק כשנפתחו הארכיונים הבינו ההיסטוריונים. תשובה (3).",
+    "traps": [
+      "שינוי זמן",
+      "היפוך סיבה ותוצאה",
+      "—",
+      "היפוך שלילה"
+    ],
+    "terms": [
+      "not until … did"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e031",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 2,
+    "prompt": "She forgot her umbrella, so she got wet on the way home.",
+    "options": [
+      "She got wet on the way home, even though she had remembered to take her umbrella with her.",
+      "Because she had left her umbrella behind, she was soaked when she walked home.",
+      "She forgot her umbrella on the way home because she was wet and in a hurry.",
+      "She forgot her umbrella at home, but it did not rain at all on the way back."
+    ],
+    "answer": 1,
+    "explanation": "סיבה: שכחה מטרייה. תוצאה: נרטבה. תשובה (2).",
+    "traps": [
+      "היפוך שלילה",
+      "—",
+      "היפוך סיבה ותוצאה",
+      "הוספת מידע"
+    ],
+    "terms": [
+      "forget",
+      "get wet"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e032",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 2,
+    "prompt": "Tom rarely eats breakfast before he goes to work.",
+    "options": [
+      "Tom usually eats a large breakfast before he leaves for work in the morning.",
+      "Tom never eats breakfast, either before work or at any other time of the day.",
+      "Tom rarely goes to work, so he usually eats breakfast at home.",
+      "Tom seldom has breakfast before leaving for work."
+    ],
+    "answer": 3,
+    "explanation": "rarely = לעתים רחוקות = seldom. תשובה (4).",
+    "traps": [
+      "היפוך שלילה",
+      "שינוי מידה או כמות",
+      "החלפת נושא או תפקידים",
+      "—"
+    ],
+    "terms": [
+      "rarely"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e033",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 2,
+    "prompt": "The shop sells both new and second-hand books.",
+    "options": [
+      "You can buy used books as well as new ones in the shop.",
+      "The shop sells only new books, and it does not accept any second-hand ones.",
+      "The shop sells only second-hand books, which it buys from its customers every week.",
+      "The shop used to sell new books, but now it sells only second-hand ones."
+    ],
+    "answer": 0,
+    "explanation": "second-hand = משומש = used. החנות מוכרת גם חדשים וגם משומשים. תשובה (1).",
+    "traps": [
+      "—",
+      "השמטת מידע מרכזי",
+      "השמטת מידע מרכזי",
+      "שינוי זמן"
+    ],
+    "terms": [
+      "second-hand",
+      "both"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e034",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Despite years of practice, he still finds public speaking difficult.",
+    "options": [
+      "After years of practice, he now finds it easy to speak in front of an audience.",
+      "He finds public speaking difficult because he has never practised it in his life.",
+      "Even after practising for years, he continues to struggle when he speaks in public.",
+      "He practised public speaking for years, and he still enjoys it more than anything else."
+    ],
+    "answer": 2,
+    "explanation": "Despite = למרות. למרות שנים של תרגול – עדיין קשה לו. תשובה (3).",
+    "traps": [
+      "היפוך שלילה",
+      "היפוך סיבה ותוצאה",
+      "—",
+      "משמעות אחרת למילה"
+    ],
+    "terms": [
+      "despite",
+      "still"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e035",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "The city's population doubled between 1950 and 1980, and it has remained stable since then.",
+    "options": [
+      "The city's population has doubled since 1980, after it had remained stable between 1950 and 1980.",
+      "After growing twofold from 1950 to 1980, the city's population has hardly changed.",
+      "The city's population tripled between 1950 and 1980, and it has remained stable since then.",
+      "The city's population doubled between 1950 and 1980, and it has continued to grow quickly since then."
+    ],
+    "answer": 1,
+    "explanation": "הוכפלה בין 1950 ל־1980, ומאז יציבה. תשובה (2).",
+    "traps": [
+      "שינוי זמן",
+      "—",
+      "שינוי מידה או כמות",
+      "היפוך שלילה"
+    ],
+    "terms": [
+      "double",
+      "stable"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e036",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "The recipe can be prepared in advance and kept in the fridge for up to three days.",
+    "options": [
+      "You can make the dish ahead of time and refrigerate it for as long as three days.",
+      "The dish must be eaten as soon as it is prepared, because it cannot be kept in the fridge at all.",
+      "The recipe takes three days to prepare, and the dish must then be kept in the fridge.",
+      "The dish can be kept in the fridge for at least three weeks if it is prepared in advance."
+    ],
+    "answer": 0,
+    "explanation": "up to = עד. אפשר להכין מראש ולשמור עד שלושה ימים. תשובה (1).",
+    "traps": [
+      "—",
+      "היפוך שלילה",
+      "משמעות אחרת למילה",
+      "שינוי מידה או כמות"
+    ],
+    "terms": [
+      "in advance",
+      "up to"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e037",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "Many of the volunteers had no previous experience, yet they quickly learned what to do.",
+    "options": [
+      "Most of the volunteers had a great deal of experience, so they knew exactly what to do from the beginning.",
+      "The volunteers learned what to do slowly, because many of them had no previous experience at all.",
+      "None of the volunteers had any experience, and none of them ever really learned what to do.",
+      "Although many volunteers were new to the work, they soon understood their tasks."
+    ],
+    "answer": 3,
+    "explanation": "yet = אבל/ובכל זאת. אף שלרבים לא היה ניסיון – למדו מהר. תשובה (4).",
+    "traps": [
+      "היפוך שלילה",
+      "היפוך סיבה ותוצאה",
+      "שינוי מידה או כמות",
+      "—"
+    ],
+    "terms": [
+      "previous",
+      "yet"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e038",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 3,
+    "prompt": "The government plans to ban plastic bags, but it has not yet set a date.",
+    "options": [
+      "The government banned plastic bags last year, and the ban came into force on a date that had been set in advance.",
+      "The government has decided not to ban plastic bags, even though a date had been set for the ban.",
+      "A ban on plastic bags is planned, although no date has been fixed for it so far.",
+      "The government will ban plastic bags next month, on the date that was announced last week by the minister."
+    ],
+    "answer": 2,
+    "explanation": "מתכננים לאסור, אך עוד לא נקבע תאריך. תשובה (3).",
+    "traps": [
+      "שינוי זמן",
+      "היפוך שלילה",
+      "—",
+      "הוספת מידע"
+    ],
+    "terms": [
+      "ban",
+      "set a date"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e039",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "It was the cost, rather than any technical problem, that caused the project to be abandoned.",
+    "options": [
+      "The project was given up because of its expense, not because of technical difficulties.",
+      "The project was abandoned because of a serious technical problem, even though its cost was low.",
+      "The project was abandoned, and as a result its cost rose and several technical problems appeared.",
+      "The project may be abandoned in the future if its cost continues to rise and technical problems appear."
+    ],
+    "answer": 0,
+    "explanation": "X rather than Y = X ולא Y. העלות, לא בעיה טכנית. תשובה (1).",
+    "traps": [
+      "—",
+      "החלפת נושא או תפקידים",
+      "היפוך סיבה ותוצאה",
+      "שינוי תנאי או ודאות"
+    ],
+    "terms": [
+      "rather than",
+      "abandon"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e040",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "The more often a password is reused, the greater the risk that it will be stolen.",
+    "options": [
+      "Passwords that are reused often are stolen less frequently, because criminals do not expect people to reuse them.",
+      "The risk of a password being stolen is the same, no matter how many times it has been reused.",
+      "A password that has been stolen is more likely to be reused by the criminals who stole it.",
+      "Using the same password repeatedly increases the chance that it will be stolen."
+    ],
+    "answer": 3,
+    "explanation": "ככל ש־X יותר, כך Y יותר. תשובה (4).",
+    "traps": [
+      "היפוך שלילה",
+      "השמטת מידע מרכזי",
+      "היפוך סיבה ותוצאה",
+      "—"
+    ],
+    "terms": [
+      "the more … the greater",
+      "reuse"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e041",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "The species was thought to be extinct until a small population was discovered in 2012.",
+    "options": [
+      "The species became extinct in 2012, when the last small population of it was discovered to have died out.",
+      "Until a few animals were found in 2012, the species had been believed to have died out.",
+      "A small population of the species was discovered in 2012, and as a result the species became extinct.",
+      "The species was known to be thriving until 2012, when only a small population of it was discovered."
+    ],
+    "answer": 1,
+    "explanation": "חשבו שנכחד, עד שב־2012 נמצאה אוכלוסייה. תשובה (2).",
+    "traps": [
+      "שינוי זמן",
+      "—",
+      "היפוך סיבה ותוצאה",
+      "היפוך שלילה"
+    ],
+    "terms": [
+      "extinct",
+      "population"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e042",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "Even the most experienced climbers are advised not to attempt the route in winter.",
+    "options": [
+      "Only inexperienced climbers are advised not to attempt the route in winter, when it is most dangerous.",
+      "The most experienced climbers are advised to attempt the route in winter, when there are fewer people on it.",
+      "In winter, the route is not recommended for anyone, however experienced.",
+      "Even the most experienced climbers failed when they attempted the route last winter."
+    ],
+    "answer": 2,
+    "explanation": "even = אפילו. ההמלצה חלה גם על המנוסים ביותר, כלומר על כולם. תשובה (3).",
+    "traps": [
+      "החלפת נושא או תפקידים",
+      "היפוך שלילה",
+      "—",
+      "הוספת מידע"
+    ],
+    "terms": [
+      "even",
+      "attempt"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e043",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 4,
+    "prompt": "The festival, which used to attract mainly local residents, now draws visitors from all over the country.",
+    "options": [
+      "Once attended largely by locals, the festival now brings in people from across the country.",
+      "The festival used to attract visitors from all over the country, but now it attracts mainly local residents.",
+      "The festival attracts only local residents, as it always has, and very few visitors from other parts of the country.",
+      "The festival will attract visitors from all over the country if it continues to be popular with local residents."
+    ],
+    "answer": 0,
+    "explanation": "used to = נהג בעבר. בעבר מקומיים, היום מכל הארץ. תשובה (1).",
+    "traps": [
+      "—",
+      "שינוי זמן",
+      "היפוך שלילה",
+      "שינוי תנאי או ודאות"
+    ],
+    "terms": [
+      "used to",
+      "draw"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e044",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Much as she admired her teacher, she could not bring herself to agree with his political views.",
+    "options": [
+      "She did not admire her teacher, and she disagreed with his political views in particular.",
+      "Although she greatly respected her teacher, she was unable to accept his political opinions.",
+      "She admired her teacher so much that she came to agree with all of his political views.",
+      "She admired her teacher's political views, but she could not bring herself to like him as a person."
+    ],
+    "answer": 1,
+    "explanation": "Much as = אף ש־ (כמה שלא). הערכה + אי־הסכמה פוליטית. תשובה (2).",
+    "traps": [
+      "היפוך שלילה",
+      "—",
+      "היפוך שלילה",
+      "החלפת נושא או תפקידים"
+    ],
+    "terms": [
+      "much as",
+      "bring oneself to"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e045",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "The findings, though striking, are based on too small a sample to justify firm conclusions.",
+    "options": [
+      "The findings are not striking, but the sample was large enough to justify some firm conclusions.",
+      "The findings are striking because they were based on a very large and carefully chosen sample.",
+      "The findings justify firm conclusions, even though they are based on a rather small sample.",
+      "The results are impressive, but the sample is too limited to support definite conclusions."
+    ],
+    "answer": 3,
+    "explanation": "ממצאים מרשימים, אבל המדגם קטן מדי למסקנות נחרצות. תשובה (4).",
+    "traps": [
+      "היפוך שלילה",
+      "היפוך סיבה ותוצאה",
+      "שינוי תנאי או ודאות",
+      "—"
+    ],
+    "terms": [
+      "striking",
+      "sample",
+      "justify"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e046",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "No sooner had the law been passed than it was challenged in court.",
+    "options": [
+      "The law was taken to court almost immediately after it was passed.",
+      "The law was challenged in court long before it was finally passed by the parliament.",
+      "The law was passed after a court had challenged the previous version of it.",
+      "The law was passed, and no one has challenged it in court since then."
+    ],
+    "answer": 0,
+    "explanation": "No sooner X than Y = אך X ומיד Y. תשובה (1).",
+    "traps": [
+      "—",
+      "שינוי זמן",
+      "היפוך סיבה ותוצאה",
+      "היפוך שלילה"
+    ],
+    "terms": [
+      "no sooner … than",
+      "challenge"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e047",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "In stark contrast to his public image, the actor was said to be shy and reserved in private.",
+    "options": [
+      "The actor was shy and reserved in public, but he was said to be confident and outgoing in private.",
+      "The actor's private personality was said to match his public image closely.",
+      "Reportedly, away from the public eye the actor was quiet and withdrawn, quite unlike his image.",
+      "The actor became shy and reserved in private because of the great pressure of his public image."
+    ],
+    "answer": 2,
+    "explanation": "בניגוד חד לתדמית – בפרטיות ביישן ומופנם. תשובה (3).",
+    "traps": [
+      "החלפת נושא או תפקידים",
+      "היפוך שלילה",
+      "—",
+      "היפוך סיבה ותוצאה"
+    ],
+    "terms": [
+      "in stark contrast",
+      "reserved"
+    ],
+    "source": "URI Learning original practice content"
+  },
+  {
+    "id": "r2e048",
+    "skill": "restatement",
+    "type": "restatement",
+    "difficulty": 5,
+    "prompt": "Rarely has a single invention transformed daily life as thoroughly as the refrigerator did.",
+    "options": [
+      "The refrigerator changed daily life only slightly, much less than most other inventions did.",
+      "Few inventions have changed everyday life as completely as the refrigerator.",
+      "The refrigerator was rarely used in daily life until it had been thoroughly transformed.",
+      "Many inventions have transformed daily life as thoroughly as the refrigerator did."
+    ],
+    "answer": 1,
+    "explanation": "Rarely has X = לעתים רחוקות X, כלומר כמעט אף המצאה. תשובה (2).",
+    "traps": [
+      "שינוי מידה או כמות",
+      "—",
+      "משמעות אחרת למילה",
+      "היפוך שלילה"
+    ],
+    "terms": [
+      "rarely has",
+      "thoroughly"
+    ],
+    "source": "URI Learning original practice content"
+  }
+]

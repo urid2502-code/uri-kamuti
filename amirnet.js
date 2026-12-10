@@ -3104,9 +3104,19 @@
 
   // The coach's mistakes block: only questions whose latest answer was wrong.
   function sessionPickFix() {
-    var pool = mistakeEntries().map(function (h) { return questionById(h.id); }).filter(function (q) { return q && q.options && q.type !== 'listening' && !isTyped(q); });
-    var fresh = pool.filter(function (q) { return !session.qSeen[q.id]; });
-    return fresh.length ? {q:shuffle(fresh)[0], review:true} : null;
+    var wrong = mistakeEntries().map(function (h) { return questionById(h.id); }).filter(Boolean);
+    var pool = wrong.filter(function (q) { return q.options && q.type !== 'listening' && !isTyped(q) && !session.qSeen[q.id]; });
+    if (pool.length) return {q:shuffle(pool)[0], review:true};
+    // Mistakes that cannot be shown here (listening, typed, already seen today):
+    // practise the same word or question type with another question instead.
+    var order = shuffle(wrong.slice());
+    for (var i = 0; i < order.length; i++) {
+      var key = followUpKey(order[i]);
+      var other = key && followUpQuestion(Object.assign({from:order[i].id}, key), session.qSeen);
+      if (other && other.options && !isTyped(other) && other.type !== 'listening') return {q:other, review:false};
+    }
+    var skill = order.length ? order[0].skill : 'sentence';
+    return sessionPick(skill === 'listening' || skill === 'vocabulary' ? 'sentence' : skill);
   }
 
   function sessionQuestion(t) {
@@ -3178,7 +3188,7 @@
       var have = sessionProgress(t);
       if (have >= t.n && !(session.q && session.q.key === t.key && session.q.checked)) return finished(t.n + ' שאלות נפתרו היום בתחום הזה.');
       var s = sessionQuestion(t);
-      if (!s) return finished('אין כרגע שאלות זמינות בתחום הזה.');
+      if (!s) { sessionMarkDone(t.key); return finished('אין כרגע שאלות זמינות בתחום הזה.'); }
       var qq = s.q;
       var opts2 = qq.options.map(function (o, k) {
         var cls = !s.checked ? (s.picked === k ? ' is-picked' : '') : k === qq.answer ? ' is-correct' : k === s.picked ? ' is-wrong' : ' is-dim';
@@ -3264,7 +3274,7 @@
     var today = todayKey();
     var order = td.tasks.map(function (t, i) { return i; });
     var after = order.slice(session.idx + 1).concat(order.slice(0, session.idx + 1));
-    var nxt = after.filter(function (i) { return !planTaskDone(td.tasks[i], today); })[0];
+    var nxt = after.filter(function (i) { return i !== session.idx && !planTaskDone(td.tasks[i], today); })[0];
     session.idx = nxt === undefined ? -1 : nxt;
     session.q = null;
     if (currentView !== 'session') renderView('session'); else renderSession();

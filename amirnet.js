@@ -578,6 +578,27 @@
     saveState();
   }
 
+  // The 3-successes rule now counts every exercise, not only sentence completion. Recount once from each word's
+  // recent answers; words with one or two successes come back in the cards today.
+  function backfillAnySuccess() {
+    if (state.sentenceWords4) return;
+    var now = Date.now();
+    Object.keys(state.wordProgress).forEach(function (id) {
+      var p = Object.assign({}, state.wordProgress[id]);
+      var r = p.recent || [], streak = 0;
+      for (var i = r.length - 1; i >= 0 && r[i]; i--) streak++;
+      p.sent = Math.max(p.sent || 0, streak);
+      if (p.status !== 'mastered' && !p.weak && p.sent >= 3) {
+        p.status = 'mastered'; p.interval = Math.max(p.interval || 0, 14); p.dueAt = dateOffset(14).getTime();
+      } else if (p.status !== 'mastered' && p.sent > 0) {
+        p.dueAt = Math.min(p.dueAt || now, now);
+      }
+      state.wordProgress[id] = p;
+    });
+    state.sentenceWords4 = 1;
+    saveState();
+  }
+
   function rateOptionWords(q, correct, picked) {
     var learned = [];
     learned.steps = [];
@@ -588,7 +609,7 @@
       if (!w || seen[w.id] || (q.wordId && w.id === q.wordId)) return null;
       seen[w.id] = true;
       if (rateWord(w.id, rating, true)) learned.push(w.word);
-      else if (rating === 'sentence-right') { var sp = state.wordProgress[w.id] || {}; if (sp.status !== 'mastered' && sp.sent) learned.steps.push({word:w.word, n:Math.min(sp.sent, 2)}); }
+      else if (rating === 'sentence-right' || rating === 'known') { var sp = state.wordProgress[w.id] || {}; if (sp.status !== 'mastered' && sp.sent) learned.steps.push({word:w.word, n:Math.min(sp.sent, 2)}); }
       return w;
     };
     if (!shortOptions(q) || !/[A-Za-z]/.test(q.options[q.answer])) {
@@ -610,7 +631,7 @@
     if (!list) return '';
     var html = list.length ? '<p class="afb-known">✓ נוספו למילים שאתה יודע: <bdi dir="ltr">' + esc(list.join(', ')) + '</bdi></p>' : '';
     (list.steps || []).forEach(function (st) {
-      html += '<p class="afb-step"><b><bdi dir="ltr">' + esc(st.word) + '</bdi></b>: ' + st.n + ' מתוך 3 הצלחות. עוד ' + (st.n === 2 ? 'אחת' : 'שתיים') + ' והיא נכנסת למילים שאתה יודע</p>';
+      html += '<p class="afb-step"><b><bdi dir="ltr">' + esc(st.word) + '</bdi></b>: ' + st.n + ' מתוך 3 הצלחות. עוד ' + (st.n === 2 ? 'אחת' : 'שתיים') + ' (גם בכרטיסיות) והיא נכנסת למילים שאתה יודע</p>';
     });
     return html;
   }
@@ -1737,21 +1758,23 @@
   function rateWord(wordId, rating, fromQuiz) {
     var old = getWordProgress(wordId);
     var rated = wordById(wordId);
-    if (!fromQuiz && rated && (!old.reps || rating !== 'known')) updateAbility('vocabulary', plWordLevel(rated), rating === 'known', 0.15);
+    if (!fromQuiz && rated && (!old.reps || (rating !== 'known' && rating !== 'easy'))) updateAbility('vocabulary', plWordLevel(rated), rating === 'known', 0.15);
+    var easy = rating === 'easy';
+    if (easy) rating = 'known';   // "I know it" on a new card is a success, not a miss
     var progress = Object.assign({},old);
     var soft = rating === 'seen-wrong';   // an option of a question answered wrongly: practise it, but it is not a mistake on this word
     if (soft && old.status && old.status !== 'new') return;   // already being learned or known: leave it as it is
     if (soft) rating = 'difficult';
     var sentence = rating === 'sentence-right';
-    if (sentence) { rating = 'known'; progress.sent = (progress.sent || 0) + 1; }
+    if (sentence) rating = 'known';
+    // successes with this word since its last miss, from every exercise: sentences, quizzes and cards
+    if (rating === 'known') progress.sent = (progress.sent || 0) + 1;
     if (!soft && rating !== 'known') progress.sent = 0;
     if (!soft) {
       progress.recent = (progress.recent || []).concat(rating === 'known' ? 1 : 0).slice(-5);
       progress.right = (progress.right || 0) + (rating === 'known' ? 1 : 0);
       progress.wrong = (progress.wrong || 0) + (rating === 'known' ? 0 : 1);
     }
-    var easy = rating === 'easy';
-    if (easy) rating = 'known';
     if (rating === 'known') {
       progress.reps = (progress.reps || 0) + 1;
       progress.interval = progress.reps === 1 ? 1 : progress.reps === 2 ? 3 : Math.max(1,Math.ceil((progress.interval || 1) * (progress.ease || 2.5)));
@@ -1764,8 +1787,8 @@
       progress.status = 'learning';
     }
     if (easy) { progress.interval = Math.max(progress.interval || 0, 14); progress.status = 'mastered'; }
-    // Three right sentence completions with this word (since the last miss): a word you know.
-    if (sentence && progress.sent >= 3) { progress.interval = Math.max(progress.interval || 0, 14); progress.status = 'mastered'; progress.weak = false; }
+    // Three successes with this word since the last miss: a word you know.
+    if (progress.sent >= 3) { progress.interval = Math.max(progress.interval || 0, 14); progress.status = 'mastered'; progress.weak = false; }
     var due = dateOffset(progress.interval);
     progress.dueAt = due.getTime();
     var last3 = (progress.recent || []).slice(-3);
@@ -1782,6 +1805,8 @@
     if (!soft && rating !== 'known') progress.dueAt = Date.now() + Math.max(20, Math.round(1440 / Math.pow(progress.wrong || 1, 2))) * 60000;
     if (progress.weak && rating !== 'known') progress.dueAt = Math.min(progress.dueAt, Date.now() + 30 * 60000);
     if (soft) progress.dueAt = Date.now() + 60 * 60000;
+    // one or two successes so far: the cards bring the word back soon, so it can reach three
+    if (rating === 'known' && progress.status !== 'mastered' && progress.sent < 3) progress.dueAt = Math.min(progress.dueAt, Date.now() + 20 * 60000);
     progress.lastReviewedAt = Date.now();
     state.wordProgress[wordId] = progress;
     touchActivity();
@@ -3918,7 +3943,8 @@
       cardAgain = cardAgain.filter(function (x) { return x.id !== kid; });
       cardIndex = 0; cardRevealed = false;
       cardTick();
-      if (kw) showNotice((nowKnown ? '✓ נוספה למילים שאתה יודע: ' : '✓ ') + kw.word + ' – ' + plGloss(kw));
+      var ks = (state.wordProgress[kid] || {}).sent || 0;
+      if (kw) showNotice((nowKnown ? '✓ נוספה למילים שאתה יודע: ' : '✓ ') + kw.word + ' – ' + plGloss(kw) + (nowKnown || ks >= 3 ? '' : ' · ' + ks + ' מתוך 3'));
       return renderVocabulary();
     }
     if (action === 'card-peek') {
@@ -4519,6 +4545,7 @@
   function boot() {
     addPracticeWords();
     backfillSentenceWords();
+    backfillAnySuccess();
     if (signInRequired) {
       showSignInGate();
       if (new URLSearchParams(location.search).get('view')) gate.scrollIntoView({block:'start'});

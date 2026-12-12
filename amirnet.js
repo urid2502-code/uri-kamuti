@@ -671,8 +671,8 @@
     else { cur.tries++; cur.due = state.history.length + 5; }
   }
 
-  function followUpTag(f) {
-    return '<span class="tag fu-tag">🔁 חוזרת מטעות' + (f.term ? ': <bdi dir="ltr">' + esc(f.term) + '</bdi>' : '') + '</span>';
+  function followUpTag(f, answered) {
+    return '<span class="tag fu-tag">🔁 חוזרת מטעות' + (f.term && answered ? ': <bdi dir="ltr">' + esc(f.term) + '</bdi>' : '') + '</span>';
   }
 
   function todayKey(date) {
@@ -2133,7 +2133,7 @@
     }
     var core = promptMarkup(q) + paceMarkup(q) + answerArea + hint + feedback;
     var saved = state.saved && state.saved[q.id];
-    return '<article class="question-card practice-question"><div class="question-meta"><button class="save-q" type="button" data-action="save-question" data-qid="' + esc(q.id) + '" aria-pressed="' + !!saved + '" title="שמירת השאלה">' + (saved ? '★ שמורה' : '☆ שמירה') + '</button><span class="tag">' + esc(skillLabel(q.skill)) + '</span><span class="tag">רמה ' + esc(q.difficulty) + '</span>' + (activePractice.followUp ? followUpTag(activePractice.followUp) : '') + (activePractice.review ? '<span class="tag review-tag">' + (activePractice.repeat ? 'חזרה · כל השאלות בסוג הזה נפתרו' : 'חזרה על שאלה שטעית בה') + '</span>' : '') + (q.category ? '<span class="tag">' + esc({vocabulary:'משמעות',connector:'מילת קישור',phrase:'צירוף'}[q.category] || q.category) + '</span>' : '') + '</div>' +
+    return '<article class="question-card practice-question"><div class="question-meta"><button class="save-q" type="button" data-action="save-question" data-qid="' + esc(q.id) + '" aria-pressed="' + !!saved + '" title="שמירת השאלה">' + (saved ? '★ שמורה' : '☆ שמירה') + '</button><span class="tag">' + esc(skillLabel(q.skill)) + '</span><span class="tag">רמה ' + esc(q.difficulty) + '</span>' + (activePractice.followUp ? followUpTag(activePractice.followUp, activePractice.answered) : '') + (activePractice.review ? '<span class="tag review-tag">' + (activePractice.repeat ? 'חזרה · כל השאלות בסוג הזה נפתרו' : 'חזרה על שאלה שטעית בה') + '</span>' : '') + (q.category ? '<span class="tag">' + esc({vocabulary:'משמעות',connector:'מילת קישור',phrase:'צירוף'}[q.category] || q.category) + '</span>' : '') + '</div>' +
       audio + (isReading ? readingSplit(q, core) : core) +
       '<div class="question-actions">' + (activePractice.answered ? '<button class="button primary" type="button" data-action="next-practice">לשאלה הבאה</button>' :
       '<button class="button primary" type="button" data-action="submit-practice" ' + (ready ? '' : 'disabled') + '>בדיקת תשובה</button>') + '</div></article>';
@@ -3391,7 +3391,7 @@
       var fb2 = s.checked ? answerFeedback(qq, s.picked === qq.answer, s.picked, learnedNote(s.learned) + (s.picked !== qq.answer ? '<p class="afb-next">🔁 נחזור לזה בעוד כמה שאלות, בשאלה אחרת.</p>' : '') +
         (s.level === 'up' ? '<p class="level-change up">▲ עלית לרמה ' + targetDifficulty(qq.skill) + ' ב' + esc(skillLabel(qq.skill)) + '.</p>' : s.level === 'down' ? '<p class="level-change down">▼ הרמה ירדה ל־' + targetDifficulty(qq.skill) + ', כדי לחזק את הבסיס.</p>' : '') +
         '<button class="button primary" type="button" data-action="ss-q-next">' + (have >= t.n ? 'סיום השלב ←' : 'לשאלה הבאה ←') + '</button>') : '';
-      return head + (s.followUp ? '<p class="ss-review">🔁 חוזרת מטעות קודמת' + (s.followUp.term ? ': <bdi dir="ltr">' + esc(s.followUp.term) + '</bdi>' : '') + ', הפעם בשאלה אחרת.</p>' : '') + (s.review ? '<p class="ss-review">' + (s.repeat ? 'כבר פתרת את כל השאלות בסוג הזה, אז זו חזרה על השאלה שפתרת הכי מזמן.' : '↺ חזרה על שאלה שטעית בה. הפעם נסה לזהות את המלכודת.') + '</p>' : '') +
+      return head + (s.followUp ? '<p class="ss-review">🔁 חוזרת מטעות קודמת' + (s.followUp.term && s.checked ? ': <bdi dir="ltr">' + esc(s.followUp.term) + '</bdi>' : '') + ', הפעם בשאלה אחרת.</p>' : '') + (s.review ? '<p class="ss-review">' + (s.repeat ? 'כבר פתרת את כל השאלות בסוג הזה, אז זו חזרה על השאלה שפתרת הכי מזמן.' : '↺ חזרה על שאלה שטעית בה. הפעם נסה לזהות את המלכודת.') + '</p>' : '') +
         '<div class="ss-count"><span>' + esc(skillLabel(qq.skill)) + ' · רמה ' + qq.difficulty + '</span><span><bdi dir="ltr">' + Math.min(have + (s.checked ? 0 : 1), t.n) + ' / ' + t.n + '</bdi></span></div>' +
         '<div class="ss-bar"><span style="width:' + Math.round(have / t.n * 100) + '%"></span></div>' +
         '<div class="ss-card">' + (qq.passage ? '<details class="ss-passage"' + (s.checked ? '' : ' open') + '><summary>הקטע</summary><p class="english-text" dir="ltr" lang="en">' + esc(qq.passage) + '</p></details>' : '') +

@@ -942,3 +942,5 @@
 @media(max-width:560px){.home-secs{grid-template-columns:1fr}.home-sec{flex-direction:row;flex-wrap:wrap;align-items:center}.home-sec b{flex:1}.home-sec .home-bar{order:3}}
 .sec-stats .pill{font-family:var(--ui);letter-spacing:0}
 .afb-step{margin:6px 0 0;padding:5px 10px;border-radius:8px;background:var(--en-ac-soft);color:var(--en-ink);font-size:.84rem}
+.afb-tr{margin:10px 0 0;padding:8px 12px;border-radius:10px;background:var(--en-ac-soft);color:var(--en-ink);line-height:1.6}
+.afb-tr span{display:block;font-size:.78rem;font-weight:700;opacity:.7;margin-bottom:2px}

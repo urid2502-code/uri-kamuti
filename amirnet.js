@@ -529,14 +529,58 @@
   // The words in a question's options feed the vocabulary record:
   // right answer -> the correct word counts as known; wrong answer -> the correct word and the one picked
   // count as mistakes, the other options are scheduled for practice, and the picked word comes back later.
+  // Every answer word of a sentence-completion question is a vocabulary word. Answers missing from the word bank
+  // (about a thousand) join it here, with the question's sentence as their example, under their own unit.
+  var PRACTICE_UNIT = 'מתרגול השלמת משפטים';
+  function addPracticeWords() {
+    var seen = {};
+    content.questions.forEach(function (q) {
+      if (q.type !== 'sentence' || !q.options || isTyped(q)) return;
+      var ans = String(q.options[q.answer] || '').replace(/^(a|an|the)\s+/i, '');
+      if (!/^[A-Za-z][A-Za-z' -]*$/.test(ans) || ans.split(' ').length > 4) return;
+      var w = lookupWord(ans);
+      if (!w || w.bank || !w.gloss || seen[w.id]) return;
+      seen[w.id] = 1;
+      // a short everyday word is easy even when its question was hard
+      var lv = Math.min(q.difficulty, w.word.length <= 5 ? 2 : w.word.length <= 7 ? 3 : 5);
+      var entry = {id:w.id, word:w.word, translation:w.gloss, pronunciation:'', partOfSpeech:/ /.test(w.word) ? 'phrase' : '',
+        difficulty:lv >= 4 ? 'advanced' : lv <= 2 ? 'beginner' : 'intermediate', level:lv, frequency:'medium',
+        unit:PRACTICE_UNIT, synonyms:[], antonyms:[], wordFamily:[], exampleSentence:String(q.prompt).replace(/_{2,}/, ans), exampleTranslation:'',
+        source:'sentence completion ' + q.id};
+      content.words.push(entry);
+      w.bank = entry;
+    });
+  }
+  // Words already answered right in sentence completion (before this rule) count as known too. Runs once.
+  function backfillSentenceWords() {
+    if (state.sentenceWordsBackfilled) return;
+    var last = {};
+    state.history.forEach(function (h) { var q = h.id && questionById(h.id); if (q && q.type === 'sentence' && q.options) last[q.options[q.answer]] = h.correct; });
+    Object.keys(last).forEach(function (text) {
+      if (!last[text]) return;
+      var w = lookupWord(text);
+      if (!w) return;
+      var p = state.wordProgress[w.id];
+      if (p && (p.status === 'mastered' || p.weak || (p.recent && p.recent.length && !p.recent[p.recent.length - 1]))) return;
+      p = Object.assign({}, p || {});
+      p.status = 'mastered'; p.interval = Math.max(p.interval || 0, 14); p.dueAt = dateOffset(14).getTime();
+      p.recent = (p.recent || []).concat(1).slice(-5); p.right = (p.right || 0) + 1; p.lastReviewedAt = Date.now();
+      state.wordProgress[w.id] = p;
+    });
+    state.sentenceWordsBackfilled = 1;
+    saveState();
+  }
+
   function rateOptionWords(q, correct, picked) {
     var learned = [];
     if (!q || !q.options || isTyped(q) || q.type === 'listening') return learned;
     var seen = {};
     var rate = function (text, rating) {
-      var w = lookupWord(text);
+      var w = lookupWord(text) || lookupWord(String(text || '').replace(/^(a|an|the)\s+/i, ''));
       if (!w || seen[w.id] || (q.wordId && w.id === q.wordId)) return null;
       seen[w.id] = true;
+      // right in sentence completion: the word is known at once (a word you keep missing still needs two in a row)
+      if (rating === 'sentence-right') rating = (state.wordProgress[w.id] || {}).weak ? 'known' : 'easy';
       if (rateWord(w.id, rating, true)) learned.push(w.word);
       return w;
     };
@@ -544,7 +588,7 @@
       if (!correct) (q.terms || []).forEach(function (t) { rate(t, 'seen-wrong'); });
       return learned;
     }
-    if (correct) { rate(q.options[q.answer], 'known'); return learned; }
+    if (correct) { rate(q.options[q.answer], q.type === 'sentence' ? 'sentence-right' : 'known'); return learned; }
     rate(q.options[q.answer], 'difficult');
     var pw = picked !== null && picked !== undefined ? rate(q.options[picked], 'difficult') : null;
     q.options.forEach(function (o) { rate(o, 'seen-wrong'); });
@@ -1637,7 +1681,8 @@
 
   function wordLevelTag(word) {
     var lv = Math.round(plWordLevel(word));
-    return 'רמה ' + lv + ' · ' + (POS_HE[word.partOfSpeech] || word.partOfSpeech);
+    var pos = POS_HE[word.partOfSpeech] || word.partOfSpeech;
+    return 'רמה ' + lv + (pos ? ' · ' + pos : '');
   }
   var POS_HE = {noun:'שם עצם',verb:'פועל',adjective:'שם תואר',adverb:'תואר פועל',phrase:'צירוף',conjunction:'מילת חיבור',preposition:'מילת יחס',connector:'מילת קישור'};
 
@@ -4455,6 +4500,8 @@
   }
 
   function boot() {
+    addPracticeWords();
+    backfillSentenceWords();
     if (signInRequired) {
       showSignInGate();
       if (new URLSearchParams(location.search).get('view')) gate.scrollIntoView({block:'start'});

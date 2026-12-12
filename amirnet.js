@@ -551,37 +551,42 @@
       w.bank = entry;
     });
   }
-  // Words already answered right in sentence completion (before this rule) count as known too. Runs once.
+  // A word becomes known after 3 right sentence completions (since the last miss). Recount from history once,
+  // and undo the earlier one-right rule for words that have fewer than 3.
   function backfillSentenceWords() {
-    if (state.sentenceWordsBackfilled) return;
-    var last = {};
-    state.history.forEach(function (h) { var q = h.id && questionById(h.id); if (q && q.type === 'sentence' && q.options) last[q.options[q.answer]] = h.correct; });
-    Object.keys(last).forEach(function (text) {
-      if (!last[text]) return;
-      var w = lookupWord(text);
-      if (!w) return;
-      var p = state.wordProgress[w.id];
-      if (p && (p.status === 'mastered' || p.weak || (p.recent && p.recent.length && !p.recent[p.recent.length - 1]))) return;
-      p = Object.assign({}, p || {});
-      p.status = 'mastered'; p.interval = Math.max(p.interval || 0, 14); p.dueAt = dateOffset(14).getTime();
-      p.recent = (p.recent || []).concat(1).slice(-5); p.right = (p.right || 0) + 1; p.lastReviewedAt = Date.now();
-      state.wordProgress[w.id] = p;
+    if (state.sentenceWords3) return;
+    var count = {};
+    state.history.forEach(function (h) {
+      var q = h.id && questionById(h.id);
+      if (!q || q.type !== 'sentence' || !q.options) return;
+      var w = lookupWord(q.options[q.answer]) || lookupWord(String(q.options[q.answer]).replace(/^(a|an|the)\s+/i, ''));
+      if (w) count[w.id] = h.correct ? (count[w.id] || 0) + 1 : 0;
     });
-    state.sentenceWordsBackfilled = 1;
+    Object.keys(count).forEach(function (id) {
+      var p = Object.assign({}, state.wordProgress[id] || {});
+      p.sent = count[id];
+      if (p.sent >= 3 && p.status !== 'mastered' && !p.weak) {
+        p.status = 'mastered'; p.interval = Math.max(p.interval || 0, 14); p.dueAt = dateOffset(14).getTime();
+      } else if (p.sent < 3 && p.status === 'mastered' && (p.recent || []).length < 3) {
+        p.status = 'learning'; p.interval = 3; p.dueAt = dateOffset(1).getTime();
+      }
+      state.wordProgress[id] = p;
+    });
+    state.sentenceWords3 = 1;
     saveState();
   }
 
   function rateOptionWords(q, correct, picked) {
     var learned = [];
+    learned.steps = [];
     if (!q || !q.options || isTyped(q) || q.type === 'listening') return learned;
     var seen = {};
     var rate = function (text, rating) {
       var w = lookupWord(text) || lookupWord(String(text || '').replace(/^(a|an|the)\s+/i, ''));
       if (!w || seen[w.id] || (q.wordId && w.id === q.wordId)) return null;
       seen[w.id] = true;
-      // right in sentence completion: the word is known at once (a word you keep missing still needs two in a row)
-      if (rating === 'sentence-right') rating = (state.wordProgress[w.id] || {}).weak ? 'known' : 'easy';
       if (rateWord(w.id, rating, true)) learned.push(w.word);
+      else if (rating === 'sentence-right') { var sp = state.wordProgress[w.id] || {}; if (sp.status !== 'mastered' && sp.sent) learned.steps.push({word:w.word, n:Math.min(sp.sent, 2)}); }
       return w;
     };
     if (!shortOptions(q) || !/[A-Za-z]/.test(q.options[q.answer])) {
@@ -600,7 +605,12 @@
     return learned;
   }
   function learnedNote(list) {
-    return list && list.length ? '<p class="afb-known">✓ נוספו למילים שאתה יודע: <bdi dir="ltr">' + esc(list.join(', ')) + '</bdi></p>' : '';
+    if (!list) return '';
+    var html = list.length ? '<p class="afb-known">✓ נוספו למילים שאתה יודע: <bdi dir="ltr">' + esc(list.join(', ')) + '</bdi></p>' : '';
+    (list.steps || []).forEach(function (st) {
+      html += '<p class="afb-step"><b><bdi dir="ltr">' + esc(st.word) + '</bdi></b>: ' + st.n + ' מתוך 3 הצלחות. עוד ' + (st.n === 2 ? 'אחת' : 'שתיים') + ' והיא נכנסת למילים שאתה יודע</p>';
+    });
+    return html;
   }
 
   function hasWord(text, term) {
@@ -1730,6 +1740,9 @@
     var soft = rating === 'seen-wrong';   // an option of a question answered wrongly: practise it, but it is not a mistake on this word
     if (soft && old.status && old.status !== 'new') return;   // already being learned or known: leave it as it is
     if (soft) rating = 'difficult';
+    var sentence = rating === 'sentence-right';
+    if (sentence) { rating = 'known'; progress.sent = (progress.sent || 0) + 1; }
+    if (!soft && rating !== 'known') progress.sent = 0;
     if (!soft) {
       progress.recent = (progress.recent || []).concat(rating === 'known' ? 1 : 0).slice(-5);
       progress.right = (progress.right || 0) + (rating === 'known' ? 1 : 0);
@@ -1749,6 +1762,8 @@
       progress.status = 'learning';
     }
     if (easy) { progress.interval = Math.max(progress.interval || 0, 14); progress.status = 'mastered'; }
+    // Three right sentence completions with this word (since the last miss): a word you know.
+    if (sentence && progress.sent >= 3) { progress.interval = Math.max(progress.interval || 0, 14); progress.status = 'mastered'; progress.weak = false; }
     var due = dateOffset(progress.interval);
     progress.dueAt = due.getTime();
     var last3 = (progress.recent || []).slice(-3);

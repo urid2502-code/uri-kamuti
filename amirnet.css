@@ -913,3 +913,31 @@
 .button.is-locked{opacity:.6}
 .storage-message{cursor:pointer}
 .storage-message.ok{border-color:var(--ok-line,#bfe3cc);background:var(--ok-bg,#e8f7ee);color:var(--ok,#167a3f)}
+/* ---- Minimal layout: 6 tabs, the three sections, a simple home ---- */
+.learning-nav{grid-template-columns:repeat(6,minmax(0,1fr))}
+@media(max-width:800px){.learning-nav{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media(max-width:700px){
+  .learning-nav{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));overflow:visible;gap:2px;padding:4px}
+  .learning-nav button{flex-direction:column;gap:3px;min-height:52px;padding:6px 2px;font-size:.66rem;line-height:1.15;white-space:normal;text-align:center}
+  .learning-nav button svg{width:18px;height:18px}
+}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin:18px 0 12px}
+.sec-head h2{margin:0;font-size:1.5rem;color:var(--en-ink)}
+.sec-head p{margin:4px 0 0;color:var(--en-mute);font-size:.9rem}
+.sec-stats{display:flex;gap:6px;flex:none}
+@media(max-width:560px){.sec-head{flex-direction:column;align-items:flex-start}.sec-head h2{font-size:1.3rem}}
+.home-go{display:flex;flex-direction:column;align-items:flex-start;gap:4px;width:100%;margin:14px 0;padding:18px 20px;border:0;border-radius:16px;background:var(--en-ac);color:#fff;text-align:right;cursor:pointer;box-shadow:0 8px 22px rgba(36,88,184,.22)}
+.home-go b{font:800 1.15rem var(--ui)}
+.home-go span{opacity:.85;font-size:.88rem}
+.home-go::after{content:"←";align-self:flex-end;margin-top:-26px;font-size:1.3rem}
+.home-secs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.home-sec,.home-tile{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:16px;border:1px solid var(--en-line);border-radius:14px;background:var(--paper);color:var(--en-ink);text-align:right;cursor:pointer;font:inherit}
+.home-sec:hover,.home-tile:hover{border-color:var(--en-ac)}
+.home-sec b,.home-tile b{font:800 1.02rem var(--ui)}
+.home-sec small,.home-tile small{color:var(--en-mute);font-size:.8rem}
+.home-bar{display:block;width:100%;height:6px;border-radius:6px;background:var(--en-ac-soft);overflow:hidden}
+.home-bar i{display:block;height:100%;background:var(--en-ac);border-radius:6px}
+.home-more{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.home-links{margin:16px 0 0;text-align:center;color:var(--en-mute);font-size:.85rem}
+@media(max-width:560px){.home-secs{grid-template-columns:1fr}.home-sec{flex-direction:row;flex-wrap:wrap;align-items:center}.home-sec b{flex:1}.home-sec .home-bar{order:3}}
+.sec-stats .pill{font-family:var(--ui);letter-spacing:0}

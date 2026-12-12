@@ -9,7 +9,7 @@
   <script>document.documentElement.classList.add('js');try{var a=localStorage.getItem('uriq:accent');if(a)document.documentElement.dataset.accent=a;}catch(e){}</script>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css?v=5b6a2f67">
-  <link rel="stylesheet" href="amirnet.css?v=a164abf0">
+  <link rel="stylesheet" href="amirnet.css?v=7e7e41e6">
   <link rel="stylesheet" href="profile-menu.css?v=1eb3e5ab">
 </head>
 <body class="amirnet-page">
@@ -77,24 +77,13 @@
     </section>
     <section id="placement-report" class="placement-report" aria-live="polite" hidden></section>
     <div id="learning-app" hidden>
-      <section class="app-heading">
-        <div>
-          <p class="eyebrow">URI LEARNING · AMIRNET</p>
-          <h1>סביבת האנגלית שלך</h1>
-          <p class="muted">תרגול מקורי, התאמה לפי הביצועים שלך והתקדמות שנשמרת במכשיר.</p>
-        </div>
-        <button id="retake-placement" class="button secondary" type="button">מבדק רמה מחדש</button>
-      </section>
-      <nav id="learning-nav" class="learning-nav" aria-label="כלי למידה">
-        <button type="button" data-view="dashboard" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>הסקירה שלי</span></button>
-        <button type="button" data-view="course"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8l10-5 10 5-10 5z"/><path d="M6 10v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5M22 8v6"/></svg><span>הקורס</span></button>
-        <button type="button" data-view="vocabulary"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v17H6.5A2.5 2.5 0 0 1 4 17.5z"/><path d="M4 17.5A2.5 2.5 0 0 1 6.5 15H20M8 7h8M8 10h6"/></svg><span>אוצר מילים</span></button>
-        <button type="button" data-view="reading"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h11l5 5v11H4zM15 4v5h5M8 13h8M8 17h8"/></svg><span>טקסטים</span></button>
-        <button type="button" data-view="practice"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 16 11-11 4 4-11 11H4zM13 7l4 4M4 20h16"/></svg><span>תרגול</span></button>
+      <nav id="learning-nav" class="learning-nav" aria-label="אמירנט">
+        <button type="button" data-view="dashboard" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7M5 10v10h5v-6h4v6h5V10"/></svg><span>בית</span></button>
+        <button type="button" data-view="sec-sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h6M14 12h6M4 17h16"/><path d="M10.5 10.5h3v3h-3z"/></svg><span>השלמת משפטים</span></button>
+        <button type="button" data-view="sec-reading"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h11l5 5v11H4zM15 4v5h5M8 13h8M8 17h8"/></svg><span>הבנת הנקרא</span></button>
+        <button type="button" data-view="sec-restatement"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg><span>ניסוח מחדש</span></button>
+        <button type="button" data-view="vocabulary"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v17H6.5A2.5 2.5 0 0 1 4 17.5z"/><path d="M4 17.5A2.5 2.5 0 0 1 6.5 15H20"/></svg><span>מילים</span></button>
         <button type="button" data-view="simulation"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6M12 2v3"/></svg><span>סימולציה</span></button>
-        <button type="button" data-view="plan"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18M8 14h2M14 14h2M8 17h2"/></svg><span>התוכנית שלי</span></button>
-        <button type="button" data-view="mistakes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4"/><path d="M12 8v4l3 2"/></svg><span>טעויות וחזרה</span></button>
-        <button type="button" data-view="analytics"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h16M8 16v-4M12 16V8M16 16v-6M20 16V5"/></svg><span>התקדמות</span></button>
       </nav>
       <section id="view-content" class="view-content" aria-live="polite"></section>
     </div>
@@ -115,7 +104,7 @@
   <script src="data/amirnet-sims.js?v=0806a389"></script>
   <script src="data/amirnet-glosses.js?v=d89b42e7"></script>
   <script src="data/amirnet-wiktionary.js?v=804426dc"></script>
-  <script src="amirnet.js?v=8f91ec49"></script>
+  <script src="amirnet.js?v=267c32b4"></script>
   <script src="avatars.js?v=ddffb053"></script>
   <script src="profile-chip.js"></script>
   <script src="landing.js?v=274ec6f7"></script>

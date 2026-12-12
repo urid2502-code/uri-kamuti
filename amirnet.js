@@ -475,6 +475,8 @@
       html += '<p class="afb-ans afb-you"><span>בחרת</span><b dir="ltr" lang="en">' + (picked + 1) + '. ' + esc(q.options[picked]) + '</b>' +
         (glossFor(q.options[picked]) ? '<em>' + esc(glossFor(q.options[picked])) + '</em>' : '') + '</p>';
     }
+    var tr = (window.AMIRNET_TRANSLATIONS || {})[q.id];
+    if (tr) html += '<p class="afb-tr"><span>תרגום המשפט</span>' + esc(tr) + '</p>';
     if (main) {
       // one point per sentence instead of a block of mixed Hebrew and English
       var pts = main.split(/(?<=[.;:])\s+(?=[\u0590-\u05FF(])/).map(function (x) { return x.trim(); }).filter(Boolean);

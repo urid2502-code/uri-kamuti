@@ -564,10 +564,11 @@
   }
 
   // Another question that tests the same thing in a different way; a word quiz when the bank has none.
-  function followUpQuestion(f, skip) {
+  function followUpQuestion(f, skip, onlyType) {
     var mem = questionMemory();
     var pool = content.questions.filter(function (q) {
       if (q.id === f.from || skip[q.id] || q.type === 'listening' || isTyped(q) || !q.options) return false;
+      if (onlyType && q.type !== onlyType) return false;
       if (f.qtype) return q.qtype === f.qtype;
       var right = String(q.options[q.answer] || '').toLowerCase();
       return right === f.term || (q.terms || []).some(function (t) { return String(t).toLowerCase() === f.term; }) ||
@@ -575,7 +576,7 @@
     });
     var fresh = pool.filter(function (q) { return !mem[q.id]; });
     if (fresh.length || pool.length) return shuffle(fresh.length ? fresh : pool)[0];
-    if (f.term) {
+    if (f.term && !onlyType) {
       var found = lookupWord(f.term);
       var word = found && found.bank;
       if (word) return createWordQuiz(word, 'mixed');
@@ -585,19 +586,23 @@
 
   // At most every other question is a returning mistake, so new material keeps coming.
   var lastServedFollowUp = false;
-  function dueFollowUp(skip) {
+  function dueFollowUp(skip, onlyType) {
     if (lastServedFollowUp) { lastServedFollowUp = false; return null; }
-    var found = findFollowUp(skip);
+    var found = findFollowUp(skip, onlyType);
     lastServedFollowUp = !!found;
     return found;
   }
-  function findFollowUp(skip) {
+  function findFollowUp(skip, onlyType) {
     var list = state.followUps || [];
     for (var i = 0; i < list.length; i++) {
       if (list[i].due > state.history.length) continue;
-      var q = followUpQuestion(list[i], skip || {});
+      if (onlyType) {   // in a section, only mistakes made in that section come back
+        var origin = questionById(list[i].from);
+        if (!origin || origin.type !== onlyType) continue;
+      }
+      var q = followUpQuestion(list[i], skip || {}, onlyType);
       if (q) return {f:list[i], q:q};
-      list.splice(i, 1); i--;
+      if (!onlyType) { list.splice(i, 1); i--; }   // inside a section, a follow-up of another type waits for its own section
     }
     return null;
   }
@@ -1092,6 +1097,14 @@
 
   // Weakest = lowest adaptive level among skills with any data; ties go to lower accuracy.
   // (Placement sections ask different numbers of questions per skill, so counts must not decide.)
+  function weakSection() {
+    return ['sentence','reading','restatement'].sort(function (a, b) {
+      var ma = metricsFor(a), mb = metricsFor(b);
+      if (!ma.answered !== !mb.answered) return ma.answered ? 1 : -1;   // a section never practised comes first
+      return abilityFor(a) - abilityFor(b) || ma.accuracy - mb.accuracy;
+    })[0];
+  }
+
   function getWeakSkill() {
     return skills.slice().sort(function (a,b) {
       var ma = metricsFor(a);
@@ -1205,20 +1218,26 @@
       hero = '<section class="panel dh"><div class="dh-top"><div class="dh-cell dh-band"><span class="dh-k">רמה משוערת</span><b>' + esc(placementLevel) + '</b><span class="dh-s">המבדק עודכן: 6 פרקים אדפטיביים וציון בסולם של הבחינה.</span></div></div>' +
         '<p class="dh-note"><button class="button primary" type="button" data-action="retake-placement">למבדק החדש</button></p></section>';
     }
-    var due = dueWords().length, streak = streakCount();
-    var tile = function (num, label, sub) { return '<div class="dh-stat"><b>' + num + '</b><span>' + label + '</span>' + (sub ? '<small>' + sub + '</small>' : '') + '</div>'; };
-    root.innerHTML = '<div class="view-title"><div><h2>הסקירה שלי</h2><p>איפה אתה עומד ומה הצעד הבא.</p></div></div>' + hero +
-      '<div class="dh-stats">' +
-      tile(qCount.toLocaleString('he-IL'), 'שאלות שפתרת', qCount ? correct + ' נכונות' : 'עוד לא התחלת') +
-      tile(accuracy === null ? '—' : accuracy + '%', 'דיוק', qCount ? 'בכל התרגולים' : '') +
-      tile(masteredCount().toLocaleString('he-IL'), 'מילים שאתה יודע', due ? due + ' לחזרה היום' : 'מתוך ' + vocabTotal.toLocaleString('he-IL')) +
-      tile(streak, streak === 1 ? 'יום ברצף' : 'ימים ברצף', streak ? 'כל הכבוד' : 'מתחילים היום') + '</div>' +
-      '<div class="grid">' +
-      '<article class="panel wide recommendation"><h3>הצעד הבא</h3><p>' + esc(recommendation()) + '</p><button class="button primary" type="button" data-action="start-recommended-practice">לתרגל עכשיו: ' + esc(skillLabel(weak)) + '</button>' +
-      (weakLesson && !state.course.completed[weakLesson.id] ? ' <button class="button secondary" type="button" data-action="open-course" data-lesson="' + esc(weakLesson.id) + '">לשיעור: ' + esc(weakLesson.title) + '</button>' : '') + '</article>' +
-      planTodaySummary() + coursePanel +
-      '<article class="panel wide"><h3>ביצועים לפי מיומנות</h3><div class="level-list">' + skillsHtml + '</div><p class="muted small">הרמה (1–5) מתעדכנת אחרי כל תשובה. תשובה נכונה לשאלה קשה מעלה אותה, וטעות בשאלה קלה מורידה. כך התרגול נשאר בדיוק ברמה שלך.</p></article>' +
-      '<article class="panel"><h3>סימולציות אחרונות</h3><ul class="result-list">' + simRows + '</ul></article></div>';
+    // Home: the score, one "continue" button, the three sections, words and a full simulation. Nothing else.
+    var weakSec = weakSection();
+    var planOn = state.plan && state.plan.examDate && state.plan.startDate && planDiff(todayKey(), state.plan.examDate) > 0;
+    var cont = planOn ?
+      '<button class="home-go" type="button" data-view="session"><b>השיעור של היום</b><span>מילים, שאלות וחזרה על טעויות לפי התוכנית שלך</span></button>' :
+      '<button class="home-go" type="button" data-view="sec-' + weakSec + '"><b>להמשיך לתרגל: ' + esc(SECTION_NAMES[weakSec]) + '</b><span>התחום שהכי כדאי לחזק עכשיו</span></button>';
+    var card = function (type) {
+      var m = metricsFor(type);
+      return '<button class="home-sec" type="button" data-view="sec-' + type + '"><b>' + esc(SECTION_NAMES[type]) + '</b>' +
+        '<span class="home-bar"><i style="width:' + (m.answered ? percent(m.accuracy) : 0) + '%"></i></span>' +
+        '<small>רמה ' + targetDifficulty(type) + '/5 · ' + (m.answered ? percent(m.accuracy) + '% נכונות' : 'עוד לא תרגלת') + '</small></button>';
+    };
+    var due = dueWords().length;
+    var lastSim = state.simulations.filter(function (r) { return typeof r.score === 'number'; }).slice(-1)[0];
+    root.innerHTML = hero + cont +
+      '<div class="home-secs">' + card('sentence') + card('reading') + card('restatement') + '</div>' +
+      '<div class="home-more">' +
+      '<button class="home-tile" type="button" data-view="vocabulary"><b>מילים</b><small>' + masteredCount().toLocaleString('he-IL') + ' ידועות' + (due ? ' · ' + due + ' לחזרה' : '') + '</small></button>' +
+      '<button class="home-tile" type="button" data-view="simulation"><b>סימולציה מלאה</b><small>' + (lastSim ? 'האחרונה: ' + lastSim.score : 'כמו הבחינה, אדפטיבית') + '</small></button></div>' +
+      '<p class="home-links"><button class="linkish" type="button" data-view="plan">תוכנית עד הבחינה</button> · <button class="linkish" type="button" data-view="mistakes">הטעויות שלי</button> · <button class="linkish" type="button" data-view="course">טיפים לכל פרק</button></p>';
   }
 
   // ---- Mistake review: every question whose latest attempt was wrong, the traps behind them,
@@ -1981,7 +2000,9 @@
   function renderPractice() {
     var dailySummary = vocabMode === 'daily' && state.dailyChallenge && state.dailyChallenge.answered.length >= state.dailyChallenge.ids.length ?
       '<div class="feedback correct">האתגר היומי הושלם: ' + state.dailyChallenge.answered.length + ' מילים תורגלו. אפשר לחזור עליו מחר.</div>' : '';
-    if (activePractice) {
+    if (activePractice && sectionOf(currentView)) {
+      root.innerHTML = sectionHeader(sectionOf(currentView)) + practiceQuestionMarkup(activePractice.question);
+    } else if (activePractice) {
       root.innerHTML = '<div class="practice-bar"><button class="ss-back" type="button" data-action="hub-back">→ לבחירת תרגול</button><b>' + esc(practiceLabel()) + '</b>' +
         '<span class="pill">' + (practiceLevel ? 'רמה ' + practiceLevel : 'רמה אוטומטית · ' + targetDifficulty(activePractice.question.skill) + '/5') + '</span>' +
         (readingPassageId ? '<span class="pill">קטע נבחר</span>' : '') + '</div>' + practiceQuestionMarkup(activePractice.question);
@@ -2123,7 +2144,8 @@
         if (atLevel.length) pool = atLevel;
       }
       if (practiceType !== 'listening' && practiceType !== 'mistakes' && !readingPassageId) {
-        var fu = dueFollowUp(practiceSeen);
+        // reading keeps a passage's questions together, so its mistakes come back in the mistakes list instead
+        var fu = practiceType === 'reading' && sectionOf(currentView) ? null : dueFollowUp(practiceSeen, SECTION_NAMES[practiceType] ? practiceType : null);
         if (fu) {
           practiceSeen[fu.q.id] = true;
           activePractice = {question:fu.q,selected:null,answered:false,startedAt:Date.now(),followUp:fu.f};
@@ -3580,6 +3602,30 @@
     }
   }
 
+  // The three AMIRNET sections, each a tab that opens straight into its questions.
+  var SECTION_NAMES = {sentence:'השלמת משפטים', reading:'הבנת הנקרא', restatement:'ניסוח מחדש'};
+  var SECTION_INTRO = {
+    sentence:'משפט עם מילה חסרה. מחפשים את הרמז במשפט ובוחרים את המילה שמשלימה אותו.',
+    reading:'קטע ושאלות עליו, לפי סדר הקטע. קוראים את השאלה, חוזרים לפסקה ומחפשים ניסוח מקביל.',
+    restatement:'בוחרים את המשפט ששומר בדיוק על המשמעות: מי, מה, מתי ובאיזו מידה.'
+  };
+  function sectionOf(view) { return /^sec-/.test(view || '') ? view.slice(4) : ''; }
+  function renderSection(type) {
+    practiceLevel = 0; practiceTimed = false; practiceFormat = ''; practiceMistakeType = ''; readingPassageId = '';
+    if (practiceType !== type || !activePractice) {
+      practiceType = type;
+      activePractice = null;
+      practiceSeen = {};
+      return nextPracticeQuestion();
+    }
+    renderPractice();
+  }
+  function sectionHeader(type) {
+    var m = metricsFor(type);
+    return '<div class="sec-head"><div><h2>' + esc(SECTION_NAMES[type]) + '</h2><p>' + esc(SECTION_INTRO[type]) + '</p></div>' +
+      '<div class="sec-stats"><span class="pill">רמה ' + targetDifficulty(type) + '/5</span>' + (m.answered ? '<span class="pill">' + percent(m.accuracy) + '% נכונות</span>' : '') + '</div></div>';
+  }
+
   function renderView(view) {
     currentView = view;
     appScreen.classList.toggle('in-session', view === 'session');
@@ -3604,6 +3650,7 @@
     else if (view === 'session') renderSession();
     else if (view === 'analytics') renderAnalytics();
     else if (view === 'mistakes') renderMistakes();
+    else if (sectionOf(view)) renderSection(sectionOf(view));
   }
 
   function openDashboard() {
@@ -3708,12 +3755,8 @@
     }
     if (action === 'open-dashboard') return openDashboard();
     if (action === 'start-recommended-practice') {
-      practiceType = getWeakSkill();
-      readingPassageId = '';
       activePractice = null;
-      practiceSeen = {};
-      renderView('practice');
-      return nextPracticeQuestion();
+      return renderView('sec-' + weakSection());
     }
     if (action === 'retake-placement') {
       state.placementSession = null;
@@ -4112,7 +4155,7 @@
   }
 
   document.getElementById('placement-start').addEventListener('click',startPlacement);
-  document.getElementById('retake-placement').addEventListener('click',function () {
+  (document.getElementById('retake-placement') || document.createElement('i')).addEventListener('click',function () {
     state.placementSession = null;
     startPlacement();
   });
@@ -4418,7 +4461,7 @@
       return;
     }
     var wanted = new URLSearchParams(location.search).get('view');
-    if (['dashboard','plan','session','vocabulary','practice','course','simulation'].indexOf(wanted) !== -1) {
+    if (['dashboard','plan','session','vocabulary','practice','course','simulation','sec-sentence','sec-reading','sec-restatement'].indexOf(wanted) !== -1) {
       if (state.placement && !state.placementSession) { openDashboard(); if (wanted !== 'dashboard') renderView(wanted); return; }
       showGate();
       gate.scrollIntoView({block:'start'});

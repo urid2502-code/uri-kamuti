@@ -941,3 +941,4 @@
 .home-links{margin:16px 0 0;text-align:center;color:var(--en-mute);font-size:.85rem}
 @media(max-width:560px){.home-secs{grid-template-columns:1fr}.home-sec{flex-direction:row;flex-wrap:wrap;align-items:center}.home-sec b{flex:1}.home-sec .home-bar{order:3}}
 .sec-stats .pill{font-family:var(--ui);letter-spacing:0}
+.afb-step{margin:6px 0 0;padding:5px 10px;border-radius:8px;background:var(--en-ac-soft);color:var(--en-ink);font-size:.84rem}

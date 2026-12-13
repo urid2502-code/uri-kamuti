@@ -520,7 +520,7 @@
     return '<div class="st">' + (pref ? '' : '<button class="button secondary st-open" type="button" data-action="st-open">🧠 לתרגם את המילים בעצמי</button>') +
       '<div class="st-box"' + (pref ? '' : ' hidden') + '><p class="st-t"><b>תרגמו בעצמכם</b> את המילים שהיו בשאלה. התרגום ייחשף רק אם טעיתם.</p>' + rows +
       '<div class="st-act"><button class="button primary" type="button" data-action="st-check">בדיקה</button>' +
-      '<button class="linkish" type="button" data-action="st-pref" aria-pressed="' + pref + '">' + (pref ? '✓ ' : '') + 'תמיד לתרגם בעצמי אחרי תשובה נכונה</button></div></div></div>';
+      '<button class="linkish" type="button" data-action="st-pref" aria-pressed="' + pref + '">' + (pref ? '✓ ' : '') + 'תמיד לתרגם בעצמי לפני חשיפת התשובות</button></div></div></div>';
   }
 
   // correct: true/false; picked: chosen index (or null for typed answers); extra: html added at the end
@@ -528,7 +528,7 @@
     var main = String(q.explanation || '').split(' · מילים: ')[0];
     var typed = isTyped(q);
     var right = typed ? q.accepted.join(' / ') : q.options[q.answer];
-    var selfBox = correct && q.type === 'sentence' && !typed && shortOptions(q) ? selfTranslateMarkup(q) : null;
+    var selfBox = q.type === 'sentence' && !typed && shortOptions(q) ? selfTranslateMarkup(q) : null;
     var hideG = selfBox && state.selfTranslate ? ' hidden' : '', stG = selfBox ? ' st-g' : '';
     var html = '<div class="afb ' + (correct ? 'ok' : 'no') + '">' +
       '<p class="afb-head">' + (correct ? '✓ נכון!' : '✗ לא נכון') + '</p>' +
@@ -3994,7 +3994,7 @@
       state.selfTranslate = !state.selfTranslate;
       saveState();
       target.setAttribute('aria-pressed', String(state.selfTranslate));
-      target.textContent = (state.selfTranslate ? '✓ ' : '') + 'תמיד לתרגם בעצמי אחרי תשובה נכונה';
+      target.textContent = (state.selfTranslate ? '✓ ' : '') + 'תמיד לתרגם בעצמי לפני חשיפת התשובות';
       return;
     }
     if (action === 'st-check') {

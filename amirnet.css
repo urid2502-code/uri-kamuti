@@ -344,6 +344,10 @@
 .sp-day.past{opacity:.7}
 .sp-day .sp-tasks{margin-top:0}
 .sp-setup .sp-form{display:flex;flex-wrap:wrap;align-items:flex-end;gap:12px;margin:14px 0}
+.exam-card{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-top:12px}
+.exam-card h3{margin:0 0 4px}.exam-card p{margin:0}
+.exam-card .sp-form{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.exam-card input[type=date]{min-height:42px;padding:8px 10px;border:1px solid var(--line2);border-radius:10px;background:var(--paper);color:var(--ink);font:inherit}
 .sp-setup label{display:grid;gap:5px;font-size:.88rem;font-weight:600}
 .sp-setup input,.sp-setup select{min-height:42px;padding:8px 10px;border:1px solid var(--line2);border-radius:10px;background:var(--paper);color:var(--ink);font:inherit}
 .vocab-more{margin-top:12px}
@@ -827,7 +831,7 @@
 .coach{border:1px solid var(--en-line)}
 .coach-head h3{margin:0 0 2px}
 .coach-head p{margin:0 0 12px}
-.coach-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.coach-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
 .coach-card{padding:12px 14px;border:1px solid var(--en-line);border-radius:14px;background:linear-gradient(180deg,#fff,#f7faff)}
 .coach-code{display:inline-block;padding:2px 8px;border-radius:999px;background:#0e2240;color:#a9ccff;font:700 .64rem var(--mono);letter-spacing:.08em}
 .coach-card h4{margin:8px 0 6px;font-size:.98rem;color:var(--en-ink)}
@@ -865,6 +869,16 @@
 .afb-n{display:inline-grid;place-items:center;min-width:1.5em;height:1.5em;border-radius:6px;font-weight:700;font-size:.78rem;background:var(--paper);border:1px solid var(--line)}
 .afb-o{font-weight:700}
 .afb-g{color:var(--ink)}
+.afb [hidden]{display:none!important}
+.st{margin-top:10px}
+.st-box{display:grid;gap:8px;padding:12px;border:1px dashed var(--line2);border-radius:12px;background:var(--paper)}
+.st-t{margin:0;font-size:.92rem}
+.st-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.st-row bdi{min-width:96px;font-weight:700}
+.st-row input{flex:1 1 150px;min-height:40px;padding:6px 10px;border:1px solid var(--line2);border-radius:10px;background:#fff;color:var(--ink);font:inherit}
+.st-row.right input{border-color:#15803d}.st-row.wrong input{border-color:#b42318}
+.st-row.right .st-res{color:#15803d}.st-row.wrong .st-res{color:#b42318}
+.st-act{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
 .afb-t{opacity:.75;font-size:.82rem}
 .afb-opts li.is-answer .afb-t{color:var(--ok);font-weight:700}
 .afb-next{margin:10px 0 0;font-size:.85rem;opacity:.8}

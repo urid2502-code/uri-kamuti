@@ -1419,6 +1419,10 @@ details.omr .omr-head{margin-top:16px}
 /* display name + sign out on the profile card */
 .pf-name{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
 .pf-name input{flex:1 1 180px;min-width:0;max-width:320px;height:44px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:1rem}
+.exam-card{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-bottom:18px}
+.exam-card h2{margin:0 0 4px;font-size:1.1rem}.exam-card p{margin:0;color:var(--mute);line-height:1.5}
+.exam-form{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.exam-form input{height:44px;padding:0 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}
 .pf-name input:focus-visible{outline:3px solid var(--ac);outline-offset:1px;border-color:var(--ac)}
 .pf-name .cta{min-height:44px}
 .pf-ok{font-size:.88rem;color:var(--ac-ink);font-weight:600}

@@ -772,10 +772,11 @@
 
   function plB(difficulty) { return ((Number(difficulty) || 3) - 3) * 1.1; }
   // Expected a posteriori ability with a normal prior; 3PL-style guessing floor for 4 options.
-  function plEstimate(items) {
+  function plEstimate(items, mu) {
     var num = 0, num2 = 0, den = 0;
+    mu = mu || 0;
     for (var t = -4; t <= 4.0001; t += 0.05) {
-      var w = Math.exp(-t * t / 2);
+      var w = Math.exp(-(t - mu) * (t - mu) / 2);
       for (var i = 0; i < items.length; i++) {
         var p = 0.2 + 0.8 / (1 + Math.exp(-1.2 * (t - items[i].b)));
         w *= items[i].x ? p : 1 - p;
@@ -2437,6 +2438,28 @@
     root.scrollIntoView({block:'start'});
   }
 
+  // The exam has five levels. A simulation starts at the level of your latest result (last full simulation,
+  // else the placement test) and every later chapter's level comes from all the scored answers so far.
+  var SIM_LEVEL_NAMES = ['','בסיסית','מתחילים','בינונית','מתקדמת','גבוהה'];
+  function simStartInfo() {
+    var last = state.simulations.filter(function (r) { return typeof r.score === 'number'; }).slice(-1)[0];
+    var score = last ? last.score : state.placement && typeof state.placement.score === 'number' ? state.placement.score : null;
+    var mu = score === null ? 0 : (score - 100) / 17;
+    return {score:score, from:last ? 'הסימולציה האחרונה' : score !== null ? 'מבדק הרמה' : '', mu:mu, level:plLevel(mu)};
+  }
+  function simAnsweredItems(active) {
+    var items = [];
+    active.sections.forEach(function (sec, k) {
+      if (k > active.sectionIndex || sec.experimental || sec.pending) return;
+      sec.questionIds.forEach(function (id) {
+        var q = questionById(id);
+        if (!q || isTyped(q)) return;
+        items.push({b:plB(q.difficulty), x:active.answers[id] === q.answer});
+      });
+    });
+    return items;
+  }
+
   function fixedSimById(id) {
     return fixedSims.filter(function (sim) { return sim.id === id; })[0] || null;
   }
@@ -2457,8 +2480,16 @@
     var def = fixedSimById(id);
     if (!def) return;
     var sections = clone(def.sections);
+    var start = simStartInfo();
     // Like the real AMIRNET: only the first section is fixed. Each later scored section is chosen by how the
     // previous ones went: the simulation's own section when it fits that level, otherwise one from the bank.
+    var firstAvg = sections[0].questionIds.reduce(function (sum, id) { var q = questionById(id); return sum + (q ? q.difficulty : 3); }, 0) / Math.max(1, sections[0].questionIds.length);
+    if (start.score !== null && Math.abs(firstAvg - start.level) > 1) {
+      var used0 = [];
+      sections.forEach(function (sec) { used0 = used0.concat(sec.questionIds || []); });
+      sections[0].questionIds = chooseSimulationQuestions(sections[0].type, sections[0].questionIds.length, used0, start.level);
+    }
+    sections[0].level = start.score !== null ? start.level : def.target;
     sections.forEach(function (sec, k) {
       if (k === 0 || sec.experimental) return;
       sec.own = sec.questionIds;
@@ -2470,8 +2501,9 @@
       mode:mode, fixedId:id, sections:sections, sectionIndex:0, questionIndex:0, answers:{}, writingDraft:'',
       startedAt:Date.now(), sectionStartedAt:Date.now(), questionElapsed:{},
       deadline:mode === 'timed' ? Date.now() + sections[0].duration * 1000 : 0,
-      level:def.target, levelPath:[def.target], numberOfSections:sections.length, experiment:''
+      level:sections[0].level, levelPath:[sections[0].level], mu:start.score !== null ? start.mu : (def.target - 3) * 1.1, numberOfSections:sections.length, experiment:''
     };
+    if (start.score !== null) showNotice('הסימולציה מתחילה ברמה ' + start.level + ' מתוך 5, לפי הציון ב' + start.from + ' (' + start.score + '). כל פרק הבא ייבחר לפי התשובות שלך.');
     saveState();
     renderView('simulation');
     root.scrollIntoView({block:'start'});
@@ -2533,7 +2565,7 @@
       (last ? '<p>האחרונה: <b>' + last.score + '</b> · השיא: <b>' + best + '</b></p>' : '<p>הציון המשוער של כל סימולציה מלאה יופיע כאן, על סולם 50–150.</p>') + '</div>' +
       '<label class="sims-mode">זמן <select id="fixed-mode"><option value="timed">כמו בבחינה</option><option value="untimed">בלי טיימר</option></select></label></div>' +
       scoreChart(scored.slice(-10)) +
-      '<p class="muted small">20 סימולציות קבועות במבנה המלא של הבחינה: 6 פרקים עם הזמנים הרשמיים ועוד 2 פרקים ניסיוניים. כמו באמירנט, הסימולציה אדפטיבית: הפרק הראשון קבוע, וכל פרק אחריו נבחר לפי התוצאות שלך בפרקים הקודמים. הצלחת – הפרק הבא קשה יותר, התקשית – קל יותר. מומלץ להתחיל מהקלות ולהתקדם. הציון הוא הערכה, לא ציון רשמי.</p>' +
+      '<p class="muted small">20 סימולציות קבועות במבנה המלא של הבחינה: 6 פרקים עם הזמנים הרשמיים ועוד 2 פרקים ניסיוניים. כמו באמירנט, הסימולציה אדפטיבית ויש בה 5 רמות: היא מתחילה ברמה של הציון האחרון שלך, ואף פרק לא נטען מראש. כל פרק נבחר רק כשמגיעים אליו, לפי כל התשובות שלך עד אותו רגע. הצלחת – הפרק הבא קשה יותר, התקשית – קל יותר. מומלץ להתחיל מהקלות ולהתקדם. הציון הוא הערכה, לא ציון רשמי.</p>' +
       list + '</section>';
   }
 
@@ -2545,9 +2577,10 @@
       var sectionConfig = {sentence:{count:4,seconds:4 * 60,title:'השלמת משפטים'},reading:{count:5,seconds:15 * 60,title:'הבנת הנקרא'},restatement:{count:3,seconds:6 * 60,title:'ניסוח מחדש'}}[sectionType];
       sections = [{title:sectionConfig.title + ' · פרק תרגול',type:sectionType,questionIds:chooseSimulationQuestions(sectionType,sectionConfig.count,used),duration:sectionConfig.seconds}];
     } else {
-      // Like the real exam: the first section is medium; each later section is picked from performance so far.
+      // Like the real exam: the first chapter is at your level; each later chapter is picked from your answers so far.
+      var start = simStartInfo();
       sections = [
-        {title:'השלמת משפטים · פרק 1',type:'sentence',questionIds:chooseSimulationQuestions('sentence',4,used,3),duration:4 * 60,level:3},
+        {title:'השלמת משפטים · פרק 1',type:'sentence',questionIds:chooseSimulationQuestions('sentence',4,used,start.level),duration:4 * 60,level:start.level},
         {title:'השלמת משפטים · פרק 2',type:'sentence',questionIds:[],count:4,pending:true,duration:4 * 60},
         {title:'הבנת הנקרא',type:'reading',questionIds:[],count:5,pending:true,duration:15 * 60},
         {title:'ניסוח מחדש · פרק 1',type:'restatement',questionIds:[],count:3,pending:true,duration:6 * 60},
@@ -2560,7 +2593,8 @@
         var types = ['continuation','lecture','grammar','wordFormation'];
         for (var extra = 0; extra < 2; extra++) {
           var picked = types.indexOf(experiment) !== -1 ? experiment : types[Math.floor(Math.random() * types.length)];
-          sections.push(experimentalSection(picked,used));
+          // loaded only when the chapter is reached, like every other chapter
+          sections.push({title:'פרק ניסיוני',type:picked,questionIds:[],experimental:true,pendingExp:picked,duration:4 * 60});
         }
       }
     }
@@ -2575,8 +2609,9 @@
       sectionStartedAt:Date.now(),
       questionElapsed:{},
       deadline:mode === 'timed' ? Date.now() + sections[0].duration * 1000 : 0,
-      level:3,
-      levelPath:typeof numberOfSections === 'string' ? null : [3],
+      level:typeof numberOfSections === 'string' ? 3 : start.level,
+      levelPath:typeof numberOfSections === 'string' ? null : [start.level],
+      mu:typeof numberOfSections === 'string' ? 0 : start.mu,
       numberOfSections:numberOfSections,
       experiment:experiment
     };
@@ -2634,7 +2669,7 @@
     if (!active) {
       root.innerHTML = '<div class="view-title"><div><h2>סימולציות</h2><p>20 סימולציות מלאות לפי רמות, וגם סימולציה אדפטיבית שמשתנה לפי הביצועים שלך. התוצאות הן הערכה אישית ואינן ציון רשמי.</p></div></div>' +
         fixedSimsMarkup() +
-        '<section class="panel"><h3>סימולציה אדפטיבית</h3><p>הסימולציה כוללת 6 פרקי תרגול עיקריים ופרק ניסיוני אחד או שניים. השאלות מקוריות.</p>' +
+        '<section class="panel"><h3>סימולציה אדפטיבית</h3><p>הסימולציה כוללת 6 פרקים עיקריים ופרק ניסיוני אחד או שניים. היא מתחילה ברמה שמתאימה לציון האחרון שלך (מתוך 5 רמות), וכל פרק נטען רק כשמגיעים אליו, לפי התשובות שלך עד אז. השאלות מקוריות.</p>' +
         '<p class="notice">המבנה והזמנים כמו בבחינה לפי מאל״ו: 4 ו־4 דקות להשלמת משפטים, 15 לקטע הקריאה, 6 ו־6 לניסוח מחדש ו־4 להשלמת משפטים. אחריהם שני פרקים ניסיוניים, או מטלת כתיבה אחת של 12 דקות. הפרקים הניסיוניים מוצגים בנפרד בתוצאות, כי בבחינה הם רק בונוס של עד 2 נקודות.</p>' +
         '<div class="simulation-tools"><label>מצב אימון<select id="sim-kind"><option value="full">סימולציה מלאה · 7 או 8 פרקים</option><option value="section">תרגול פרק יחיד</option></select></label>' +
         '<label id="sim-section-select" hidden>תחום הפרק היחיד<select id="sim-section-type"><option value="sentence">השלמת משפטים</option><option value="reading">הבנת הנקרא</option><option value="restatement">ניסוח מחדש</option></select></label>' +
@@ -2653,7 +2688,7 @@
     activeSimQuestion = Math.min(active.questionIndex,Math.max(section.questionIds.length - 1,0));
     var timerHtml = active.mode === 'timed' ? '<span id="sim-timer" class="sim-timer"></span>' : '<span class="sim-timer">ללא טיימר</span>';
     var fixedDef = active.fixedId ? fixedSimById(active.fixedId) : null;
-    var progress = '<div class="sim-status"><span>' + (fixedDef ? 'סימולציה ' + fixedDef.n + ' · ' + esc(fixedDef.label) + ' · ' : '') + 'פרק ' + (active.sectionIndex + 1) + ' מתוך ' + active.sections.length + ' · ' + esc(section.title) + '</span>' + timerHtml + '</div>';
+    var progress = '<div class="sim-status"><span>' + (fixedDef ? 'סימולציה ' + fixedDef.n + ' · ' + esc(fixedDef.label) + ' · ' : '') + 'פרק ' + (active.sectionIndex + 1) + ' מתוך ' + active.sections.length + ' · ' + esc(section.title) + (section.level && !section.experimental && active.levelPath ? ' · רמה ' + section.level + '/5' : '') + '</span>' + timerHtml + '</div>';
     var body;
     if (section.type === 'writing') {
       body = '<article class="question-card"><p class="tag">מטלת כתיבה ניסיונית · 90–120 מילים · ללא ציון אוטומטי</p><p class="question-prompt english-text">' + esc(section.topic || writingTopic()) + '</p>' +
@@ -2762,18 +2797,21 @@
     if (active.sectionIndex >= active.sections.length - 1) return finishSimulation();
     var finished = active.sections[active.sectionIndex];
     if (finished && !finished.experimental && finished.questionIds.length && active.levelPath) {
-      var right = finished.questionIds.filter(function (id) {
-        var q = questionById(id);
-        return q && active.answers[id] === q.answer;
-      }).length;
-      var accuracy = right / finished.questionIds.length;
-      var level = active.level || 3;
-      if (accuracy >= .75) level++;
-      else if (accuracy <= .34) level--;
-      active.level = Math.max(1,Math.min(5,level));
+      var items = simAnsweredItems(active);
+      var est = plEstimate(items, active.mu || 0);
+      var wanted = plLevel(est.theta), level = active.level || 3;
+      active.level = Math.max(1, Math.min(5, Math.max(level - 1, Math.min(level + 1, wanted))));
+      active.answeredSoFar = items.length;
+      active.rightSoFar = items.filter(function (it) { return it.x; }).length;
     }
     active.sectionIndex++;
     var upcoming = active.sections[active.sectionIndex];
+    if (upcoming.pendingExp) {
+      var usedE = [];
+      active.sections.forEach(function (section) { usedE = usedE.concat(section.questionIds); });
+      active.sections[active.sectionIndex] = upcoming = experimentalSection(upcoming.pendingExp, usedE);
+    }
+    var levelNote = '';
     if (upcoming.pending) {
       var usedIds = [];
       active.sections.forEach(function (section) { usedIds = usedIds.concat(section.questionIds); });
@@ -2783,11 +2821,14 @@
       upcoming.level = active.level;
       upcoming.pending = false;
       active.levelPath.push(active.level);
+      if (!auto && active.answeredSoFar) levelNote = 'ענית נכון על ' + active.rightSoFar + ' מתוך ' + active.answeredSoFar + ' עד עכשיו. הפרק הבא: רמה ' + active.level + ' מתוך 5 (' + SIM_LEVEL_NAMES[active.level] + ').';
     }
+    if (upcoming.experimental && !auto) levelNote = 'הפרק הבא ניסיוני – כמו במבחן האמיתי הוא לא נספר בציון.';
     active.questionIndex = 0;
     active.sectionStartedAt = Date.now();
     active.deadline = active.mode === 'timed' ? Date.now() + active.sections[active.sectionIndex].duration * 1000 : 0;
-    if (auto) showNotice('הזמן בפרק הסתיים; הסימולציה עברה לפרק הבא.');
+    if (auto) showNotice('הזמן בפרק הסתיים; הסימולציה עברה לפרק הבא.' + (upcoming.level && !upcoming.experimental ? ' רמת הפרק: ' + upcoming.level + ' מתוך 5.' : ''));
+    else if (levelNote) showNotice(levelNote);
     saveState();
     renderSimulation();
   }

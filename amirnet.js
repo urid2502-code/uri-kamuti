@@ -3284,7 +3284,9 @@
     it.picked = k;
     var q = it.q, correct = k === q.answer, word = wordById(it.wordId);
     recordAnswer({id:q.id, skill:'vocabulary', type:'vocabulary', difficulty:q.difficulty, correct:correct, selected:q.options[k], elapsed:Date.now() - it.startedAt, terms:[word.word], at:Date.now()});
-    if (!w.seen[word.id]) rateWord(word.id, correct ? 'known' : 'difficult', true);
+    if (!w.seen[word.id]) it.known = rateWord(word.id, correct ? 'known' : 'difficult', true);
+    it.sent = (state.wordProgress[word.id] || {}).sent || 0;
+    it.mastered = (state.wordProgress[word.id] || {}).status === 'mastered';
     w.seen[word.id] = true;
     if (correct) w.right++; else w.wrong++;
     session.stats.answered++; if (correct) session.stats.correct++;
@@ -3394,7 +3396,9 @@
       var fb = '';
       if (it.picked !== null) {
         var ok = it.picked === q.answer;
-        fb = '<div class="ss-fb ' + (ok ? 'ok' : 'no') + '"><p class="ss-fb-t">' + (ok ? 'נכון!' : 'לא בדיוק. המילה תחזור עוד מעט.') + '</p>' +
+        var wn = !ok ? '' : it.known ? '<p class="afb-known">✓ נוספה למילים שאתה יודע: <bdi dir="ltr">' + esc(word.word) + '</bdi></p>'
+          : !it.mastered && it.sent > 0 && it.sent < 3 ? '<p class="afb-step"><b><bdi dir="ltr">' + esc(word.word) + '</bdi></b>: ' + it.sent + ' מתוך 3 הצלחות. עוד ' + (it.sent === 2 ? 'אחת' : 'שתיים') + ' (גם בכרטיסיות) והיא נכנסת למילים שאתה יודע</p>' : '';
+        fb = '<div class="ss-fb ' + (ok ? 'ok' : 'no') + '"><p class="ss-fb-t">' + (ok ? 'נכון!' : 'לא בדיוק. המילה תחזור עוד מעט.') + '</p>' + wn +
           '<p class="ss-word-line"><b dir="ltr">' + esc(word.word) + '</b> = ' + esc(word.translation) + '</p>' +
           '<p class="ss-ex" dir="ltr" lang="en">' + esc(word.exampleSentence) + '</p>' +
           (word.synonyms.length ? '<p class="muted small">קרובות במשמעות: <bdi dir="ltr">' + esc(word.synonyms.join(', ')) + '</bdi></p>' : '') +

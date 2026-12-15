@@ -958,3 +958,31 @@
 .afb-step{margin:6px 0 0;padding:5px 10px;border-radius:8px;background:var(--en-ac-soft);color:var(--en-ink);font-size:.84rem}
 .afb-tr{margin:10px 0 0;padding:8px 12px;border-radius:10px;background:var(--en-ac-soft);color:var(--en-ink);line-height:1.6}
 .afb-tr span{display:block;font-size:.78rem;font-weight:700;opacity:.7;margin-bottom:2px}
+/* simulation debrief and reset */
+.sim-card-actions{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:flex-end}
+.sim-mini{border:1px solid #d6deea;background:#fff;color:#1f5bb5;border-radius:999px;padding:5px 11px;font:inherit;font-size:.8rem;font-weight:700;cursor:pointer}
+.sim-mini:hover{background:#eef4fd}
+.sim-mini.danger{color:#b42318;border-color:#f1d0cc}
+.sim-mini.danger:hover{background:#fdf1ef}
+.sims-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.sim-runs{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:8px}
+.sim-runs li{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border:1px solid #e3e9f3;border-radius:12px;background:#fff}
+.sim-runs li>div{display:grid;gap:2px;min-width:0}
+.sdb-ch h3{margin:0}
+.sdb-q{margin-top:12px;padding:14px 16px;border:1px solid #e3e9f3;border-inline-start:4px solid #16a34a;border-radius:14px;background:#fff}
+.sdb-q.no{border-inline-start-color:#dc2626}
+.sdb-head{display:flex;justify-content:space-between;margin:0 0 6px}
+.sdb-q.ok .sdb-head span{color:#15803d;font-weight:700}
+.sdb-q.no .sdb-head span{color:#b42318;font-weight:700}
+.sdb-opts{list-style:none;margin:8px 0;padding:0;display:grid;gap:6px}
+.sdb-opt{display:flex;align-items:flex-start;gap:8px;padding:8px 10px;border:1px solid #e3e9f3;border-radius:10px;opacity:.75}
+.sdb-opt.right{border-color:#86d3a0;background:#eefbf2;opacity:1}
+.sdb-opt.wrong{border-color:#f1b5ad;background:#fdf1ef;opacity:1}
+.sdb-n{font-weight:700;min-width:1.2em}
+.sdb-t{flex:1;min-width:0}
+.sdb-opt em{font-style:normal;font-size:.78rem;font-weight:700;white-space:nowrap;direction:rtl}
+.sdb-opt.right em{color:#15803d}.sdb-opt.wrong em{color:#b42318}
+.sdb-typed{margin:8px 0}
+.sdb-why summary{cursor:pointer;color:#1f5bb5;font-weight:700}
+.sdb-foot{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+@media(max-width:560px){.sim-card{flex-direction:column;align-items:stretch}.sim-card-actions{justify-content:flex-start}}

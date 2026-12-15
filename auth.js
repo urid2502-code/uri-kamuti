@@ -101,6 +101,7 @@
     function keepLocal(k){ if(k in a) out[k]=a[k]; else delete out[k]; }   // in-progress work stays on its own device
     list('history',function(h){ return h.id+'@'+h.at; }); if(out.history&&out.history.length>10000) out.history=out.history.slice(-10000);
     list('simulations',function(r){ return r.at+'|'+(r.fixedId||r.type); });
+    map('simDeleted'); if(out.simDeleted&&out.simulations) out.simulations=out.simulations.filter(function(r){ return !out.simDeleted[r.at+'|'+(r.fixedId||r.type)]; });
     list('placementAttempts',function(r){ return String(r.at); });
     map('wordProgress'); map('activityDays'); map('saved');
     if(older.course||newer.course) out.course={completed:objUnion((older.course||{}).completed,(newer.course||{}).completed),checks:objUnion((older.course||{}).checks,(newer.course||{}).checks)};

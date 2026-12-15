@@ -122,7 +122,8 @@
       loaded.placementAttempts = Array.isArray(parsed.placementAttempts) ? parsed.placementAttempts : [];
       loaded.wordProgress = parsed.wordProgress && typeof parsed.wordProgress === 'object' ? parsed.wordProgress : {};
       loaded.history = Array.isArray(parsed.history) ? parsed.history : [];
-      loaded.simulations = Array.isArray(parsed.simulations) ? parsed.simulations : [];
+      loaded.simDeleted = parsed.simDeleted && typeof parsed.simDeleted === 'object' ? parsed.simDeleted : {};
+      loaded.simulations = (Array.isArray(parsed.simulations) ? parsed.simulations : []).filter(function (r) { return !loaded.simDeleted[simKey(r)]; });
       loaded.activityDays = parsed.activityDays && typeof parsed.activityDays === 'object' ? parsed.activityDays : {};
       loaded.plan = Object.assign(clone(defaults.plan),parsed.plan || {});
       loaded.plan.completed = parsed.plan && parsed.plan.completed && typeof parsed.plan.completed === 'object' ? parsed.plan.completed : {};
@@ -2651,6 +2652,71 @@
       '<path d="' + area + '" class="sc-area"/><path d="' + path + '" class="sc-line"/>' + dots + '</svg>';
   }
 
+  // ---- Simulation debrief and reset ----
+  function simKey(r) { return r.at + '|' + (r.fixedId || r.type); }
+  function simByAt(at) { return state.simulations.filter(function (r) { return String(r.at) === String(at); })[0] || null; }
+  function deleteSimRuns(runs) {
+    state.simDeleted = state.simDeleted || {};
+    runs.forEach(function (r) { state.simDeleted[simKey(r)] = Date.now(); });
+    state.simulations = state.simulations.filter(function (r) { return !state.simDeleted[simKey(r)]; });
+    saveState();
+  }
+  function simRunName(r) {
+    var def = r.fixedId ? fixedSimById(r.fixedId) : null;
+    return def ? 'סימולציה ' + def.n + ' · ' + def.label : r.type === 'full' ? 'סימולציה אדפטיבית' : 'פרק יחיד · ' + skillLabel(r.type);
+  }
+  var simDebriefAt = null, simDebriefFilter = 'wrong';
+  function simDebriefItem(q, it, n) {
+    var typed = isTyped(q), picked = it.s;
+    var none = picked === null || picked === undefined || picked === '';
+    var opts = typed ?
+      '<p class="sdb-typed"><span>כתבת:</span> <b dir="ltr">' + (none ? '—' : esc(picked)) + '</b> · <span>נכון:</span> <b dir="ltr">' + esc(q.accepted.join(' / ')) + '</b></p>' :
+      '<ol class="sdb-opts" dir="ltr">' + q.options.map(function (o, i) {
+        var cls = i === q.answer ? ' right' : i === picked ? ' wrong' : '';
+        var mark = i === q.answer ? '<em>✓ נכונה</em>' : i === picked ? '<em>✗ בחרת</em>' : '';
+        return '<li class="sdb-opt' + cls + '"><span class="sdb-n">' + (i + 1) + '</span><span class="sdb-t english-text">' + esc(o) + '</span>' + mark + '</li>';
+      }).join('') + '</ol>';
+    return '<article class="sdb-q ' + (it.c ? 'ok' : 'no') + '"><p class="sdb-head"><b>שאלה ' + n + '</b><span>' + (it.c ? '✓ נכון' : none ? '— לא ענית' : '✗ טעות') + '</span></p>' +
+      (q.passage && q.type !== 'listening' ? '<details class="mistake-passage"><summary>הקטע</summary><div class="english-text" dir="ltr">' + passageParagraphs(q.passage) + '</div></details>' : '') +
+      promptMarkup(q) + opts +
+      '<details class="sdb-why"' + (it.c ? '' : ' open') + '><summary>הסבר</summary>' + answerFeedback(q, it.c, typed ? null : picked) + '</details></article>';
+  }
+  function renderSimDebrief() {
+    var r = simByAt(simDebriefAt);
+    if (!r) { simDebriefAt = null; return renderSimulation(); }
+    var items = Array.isArray(r.items) ? r.items : (r.wrong || []).map(function (w) { return {id:w.id,s:w.selected === undefined ? null : w.selected,c:false,k:-1,x:w.experimental}; });
+    var full = Array.isArray(r.items);
+    var wrongN = items.filter(function (it) { return !it.c; }).length;
+    if (!wrongN) simDebriefFilter = 'all';
+    var shown = simDebriefFilter === 'wrong' ? items.filter(function (it) { return !it.c; }) : items;
+    var chapters = full ? r.chapters || [] : [];
+    var body = '', n = 0;
+    if (full) {
+      chapters.forEach(function (ch, k) {
+        var all = items.filter(function (it) { return it.k === k; });
+        var list = shown.filter(function (it) { return it.k === k; });
+        var start = n; n += all.length;
+        if (!list.length) return;
+        var right = all.filter(function (it) { return it.c; }).length;
+        body += '<section class="panel sdb-ch"><h3>פרק ' + (k + 1) + ' · ' + esc(skillLabel(ch.type)) + (ch.x ? ' · ניסיוני' : '') + '</h3><p class="muted small">' + right + ' מתוך ' + all.length + ' נכונות' + (ch.level && !ch.x ? ' · רמה ' + ch.level + ' מתוך 5' : '') + '</p>' +
+          list.map(function (it) { var q = questionById(it.id); return q ? simDebriefItem(q, it, start + all.indexOf(it) + 1) : ''; }).join('') + '</section>';
+      });
+    } else {
+      body = '<section class="panel"><p class="notice">בסימולציה הזו, שנעשתה לפני העדכון, נשמרו רק השאלות שטעית בהן.</p>' +
+        shown.map(function (it, i) { var q = questionById(it.id); return q ? simDebriefItem(q, it, i + 1) : ''; }).join('') + '</section>';
+    }
+    if (!shown.length) body = '<div class="empty-state">אין טעויות בסימולציה הזו. כל הכבוד!</div>';
+    root.innerHTML = '<div class="view-title"><div><h2>תחקיר · ' + esc(simRunName(r)) + '</h2><p>' + formatDate(r.at) + (typeof r.score === 'number' ? ' · ציון משוער <b>' + r.score + '</b>' : '') + ' · ' + r.correct + ' מתוך ' + r.total + ' נכונות' +
+      (r.levelPath && r.levelPath.length > 1 ? ' · מסלול הרמות <bdi dir="ltr">' + r.levelPath.join(' → ') + '</bdi>' : '') + '</p></div>' +
+      '<button class="button secondary" type="button" data-action="sim-debrief-back">חזרה לסימולציות</button></div>' +
+      '<div class="mistake-filters">' + (full ? '<button type="button" data-action="sim-debrief-filter" data-filter="all" aria-pressed="' + (simDebriefFilter === 'all') + '">כל השאלות · ' + items.length + '</button>' : '') +
+      '<button type="button" data-action="sim-debrief-filter" data-filter="wrong" aria-pressed="' + (simDebriefFilter === 'wrong') + '">טעויות · ' + wrongN + '</button></div>' +
+      body +
+      '<div class="sdb-foot">' + (r.fixedId ? '<button class="button primary" type="button" data-action="start-fixed" data-sim="' + esc(r.fixedId) + '">לעשות את הסימולציה שוב</button>' : '') +
+      '<button class="button secondary" type="button" data-action="sim-reset-run" data-at="' + r.at + '">איפוס התוצאה הזו</button></div>';
+    root.scrollIntoView({block:'start'});
+  }
+
   function fixedSimsMarkup() {
     if (!fixedSims.length) return '';
     var scored = state.simulations.filter(function (r) { return typeof r.score === 'number'; });
@@ -2663,7 +2729,8 @@
         var top = runs.reduce(function (m, r) { return Math.max(m, r.score); }, 0);
         var status = runs.length ? 'ציון: <b>' + runs[runs.length - 1].score + '</b>' + (runs.length > 1 ? ' · שיא: ' + top : '') + ' · ' + formatDate(runs[runs.length - 1].at) : 'עוד לא בוצעה · ' + esc(sim.label);
         return '<article class="sim-card' + (runs.length ? ' done' : '') + '"><div><b>סימולציה ' + sim.n + '</b><span class="tag tier-' + sim.tier + '">' + esc(sim.label) + '</span><p class="muted small">' + status + '</p></div>' +
-          '<button class="button ' + (runs.length ? 'secondary' : 'primary') + '" type="button" data-action="start-fixed" data-sim="' + esc(sim.id) + '">' + (runs.length ? 'בצע שוב' : 'התחלה') + '</button></article>';
+          '<div class="sim-card-actions"><button class="button ' + (runs.length ? 'secondary' : 'primary') + '" type="button" data-action="start-fixed" data-sim="' + esc(sim.id) + '">' + (runs.length ? 'בצע שוב' : 'התחלה') + '</button>' +
+          (runs.length ? '<button class="sim-mini" type="button" data-action="sim-debrief" data-at="' + runs[runs.length - 1].at + '">תחקיר</button><button class="sim-mini danger" type="button" data-action="sim-reset-fixed" data-sim="' + esc(sim.id) + '">איפוס</button>' : '') + '</div></article>';
       }).join('') + '</div>';
     }).join('');
     return '<section class="panel sims-panel"><div class="sims-head"><div><h3>הסימולציות שלי</h3>' +
@@ -2782,9 +2849,9 @@
         '<label id="sim-number-select">מספר פרקים בסימולציה<select id="sim-sections"><option value="8">8 פרקים · שני פרקים ניסיוניים</option><option value="7">7 פרקים · מטלת כתיבה</option></select></label>' +
         '<label id="sim-experiment-select">סוג הפרקים הניסיוניים<select id="sim-experiment"><option value="random">אקראי, כמו בבחינה</option><option value="continuation">השלמת קטע שמע</option><option value="lecture">הרצאה/שיחה ושאלות</option><option value="grammar">דקדוק בהקשר</option><option value="wordFormation">יצירת מילה (הקלדה)</option></select></label>' +
         '<button class="button primary" type="button" data-action="start-simulation">התחלת סימולציה</button></div></section>' +
-        (state.simulations.length ? '<section class="panel"><h3>תוצאות קודמות</h3><ul class="result-list">' + state.simulations.slice().reverse().slice(0,8).map(function (sim) {
-          var def = sim.fixedId ? fixedSimById(sim.fixedId) : null;
-          return '<li>' + formatDate(sim.at) + ' · ' + (def ? 'סימולציה ' + def.n + ' · ' : '') + (typeof sim.score === 'number' ? 'ציון ' + sim.score + ' · ' : '') + sim.correct + '/' + sim.total + ' תשובות נכונות</li>';
+        (state.simulations.length ? '<section class="panel"><div class="sims-head"><h3>תוצאות קודמות</h3><button class="sim-mini danger" type="button" data-action="sim-reset-all">איפוס כל הסימולציות</button></div><ul class="sim-runs">' + state.simulations.slice().reverse().slice(0,30).map(function (sim) {
+          return '<li><div><b>' + esc(simRunName(sim)) + '</b><span class="muted small">' + formatDate(sim.at) + ' · ' + (typeof sim.score === 'number' ? 'ציון ' + sim.score + ' · ' : '') + sim.correct + '/' + sim.total + ' נכונות</span></div>' +
+            '<span class="sim-card-actions"><button class="sim-mini" type="button" data-action="sim-debrief" data-at="' + sim.at + '">תחקיר</button><button class="sim-mini danger" type="button" data-action="sim-reset-run" data-at="' + sim.at + '" aria-label="איפוס התוצאה">✕</button></span></li>';
         }).join('') + '</ul></section>' : '');
       return;
     }
@@ -2956,7 +3023,9 @@
     var active = state.activeSimulation;
     if (!active) return;
     var result = {at:Date.now(),mode:active.mode,sections:active.sections.length,type:active.sections.length === 1 ? active.sections[0].type : 'full',correct:0,total:0,bySkill:{},wrong:[],experimental:{correct:0,total:0},levelPath:active.levelPath || null,duration:Date.now() - active.startedAt,writing:active.writingDraft || ''};
-    active.sections.forEach(function (section) {
+    result.items = [];
+    result.chapters = active.sections.map(function (section) { return {type:section.type,title:section.title || '',level:section.level || null,x:!!section.experimental}; });
+    active.sections.forEach(function (section, k) {
       section.questionIds.forEach(function (id) {
         var q = questionById(id);
         if (!q) return;
@@ -2966,6 +3035,7 @@
         var tally = section.experimental ? result.experimental : result;
         tally.total++;
         if (correct) tally.correct++;
+        result.items.push({id:id,s:selected === undefined ? null : selected,c:correct,k:k});
         result.bySkill[q.skill] = result.bySkill[q.skill] || {correct:0,total:0};
         result.bySkill[q.skill].total++;
         if (correct) result.bySkill[q.skill].correct++;
@@ -3011,7 +3081,7 @@
       (result.levelPath && result.levelPath.length > 1 ? '<p><b>מסלול הקושי בפרקים:</b> <bdi dir="ltr">' + result.levelPath.join(' → ') + '</bdi> מתוך 5. כמו בבחינה האמיתית, כל פרק נבחר לפי הביצועים בפרקים שלפניו, אז רמה שעולה היא סימן טוב.</p>' : '') +
       '<h3>ביצועים לפי סוג שאלה</h3><ul class="result-list">' + bySkill + '</ul><h3>שאלות לחזרה</h3><ul class="result-list">' + wrong + '</ul>' +
       (result.writing ? '<h3>דוגמת כתיבה ניסיונית · ללא בדיקת דקדוק אוטומטית</h3><blockquote class="question-passage">' + esc(result.writing) + '</blockquote>' : '') +
-      '<p><b>המלצה להמשך:</b> ' + esc(recommendation()) + '</p>' + (session && session.date === todayKey() ? '<button class="button primary" type="button" data-action="ss-resume">לשלב הבא בשיעור של היום ←</button> ' : '') + '<button class="button ' + (session && session.date === todayKey() ? 'secondary' : 'primary') + '" type="button" data-action="' + (result.practiceSet ? 'hub-back' : 'new-simulation') + '">' + (result.practiceSet ? 'חזרה לתרגול' : fixedDone ? 'לכל הסימולציות' : 'סימולציה נוספת') + '</button></div>';
+      '<p><b>המלצה להמשך:</b> ' + esc(recommendation()) + '</p>' + (!result.practiceSet ? '<button class="button secondary" type="button" data-action="sim-debrief" data-at="' + result.at + '">תחקיר מלא – כל שאלה עם התשובה שלך</button> ' : '') + (session && session.date === todayKey() ? '<button class="button primary" type="button" data-action="ss-resume">לשלב הבא בשיעור של היום ←</button> ' : '') + '<button class="button ' + (session && session.date === todayKey() ? 'secondary' : 'primary') + '" type="button" data-action="' + (result.practiceSet ? 'hub-back' : 'new-simulation') + '">' + (result.practiceSet ? 'חזרה לתרגול' : fixedDone ? 'לכל הסימולציות' : 'סימולציה נוספת') + '</button></div>';
   }
 
   // ---- Personal study plan, from today to exam day ----
@@ -4443,6 +4513,40 @@
       active.questionIndex += action === 'sim-next-question' ? 1 : -1;
       active.questionIndex = Math.max(0,Math.min(section.questionIds.length - 1,active.questionIndex));
       saveState();
+      return renderSimulation();
+    }
+    if (action === 'sim-debrief') {
+      simDebriefAt = target.dataset.at; simDebriefFilter = 'wrong';
+      return renderSimDebrief();
+    }
+    if (action === 'sim-debrief-filter') {
+      simDebriefFilter = target.dataset.filter === 'all' ? 'all' : 'wrong';
+      return renderSimDebrief();
+    }
+    if (action === 'sim-debrief-back') {
+      simDebriefAt = null;
+      renderSimulation();
+      return root.scrollIntoView({block:'start'});
+    }
+    if (action === 'sim-reset-run') {
+      var one = simByAt(target.dataset.at);
+      if (!one || !window.confirm('למחוק את התוצאה של ' + simRunName(one) + ' מ־' + formatDate(one.at) + '? הציון שלה יימחק מהרשימה ומהגרף. התשובות עצמן נשארות בסטטיסטיקה.')) return;
+      deleteSimRuns([one]); simDebriefAt = null;
+      showNotice('התוצאה נמחקה.');
+      return renderSimulation();
+    }
+    if (action === 'sim-reset-fixed') {
+      var defR = fixedSimById(target.dataset.sim);
+      var runsR = state.simulations.filter(function (r) { return r.fixedId === target.dataset.sim; });
+      if (!defR || !runsR.length || !window.confirm('לאפס את סימולציה ' + defR.n + '? ' + (runsR.length > 1 ? 'כל ' + runsR.length + ' התוצאות שלה יימחקו' : 'התוצאה שלה תימחק') + ' והיא תחזור להיות "עוד לא בוצעה".')) return;
+      deleteSimRuns(runsR);
+      showNotice('סימולציה ' + defR.n + ' אופסה.');
+      return renderSimulation();
+    }
+    if (action === 'sim-reset-all') {
+      if (!window.confirm('לאפס את כל הסימולציות? כל ' + state.simulations.length + ' התוצאות, הציונים והגרף יימחקו, והסימולציה הבאה תתחיל לפי מבדק הרמה. התשובות עצמן נשארות בסטטיסטיקה ובאוצר המילים.')) return;
+      deleteSimRuns(state.simulations.slice());
+      showNotice('כל הסימולציות אופסו.');
       return renderSimulation();
     }
     if (action === 'quit-simulation') {

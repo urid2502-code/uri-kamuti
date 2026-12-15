@@ -4532,7 +4532,7 @@
       var one = simByAt(target.dataset.at);
       if (!one || !window.confirm('למחוק את התוצאה של ' + simRunName(one) + ' מ־' + formatDate(one.at) + '? הציון שלה יימחק מהרשימה ומהגרף. התשובות עצמן נשארות בסטטיסטיקה.')) return;
       deleteSimRuns([one]); simDebriefAt = null;
-      showNotice('התוצאה נמחקה.');
+      showNotice('✓ התוצאה נמחקה.');
       return renderSimulation();
     }
     if (action === 'sim-reset-fixed') {
@@ -4540,13 +4540,13 @@
       var runsR = state.simulations.filter(function (r) { return r.fixedId === target.dataset.sim; });
       if (!defR || !runsR.length || !window.confirm('לאפס את סימולציה ' + defR.n + '? ' + (runsR.length > 1 ? 'כל ' + runsR.length + ' התוצאות שלה יימחקו' : 'התוצאה שלה תימחק') + ' והיא תחזור להיות "עוד לא בוצעה".')) return;
       deleteSimRuns(runsR);
-      showNotice('סימולציה ' + defR.n + ' אופסה.');
+      showNotice('✓ סימולציה ' + defR.n + ' אופסה.');
       return renderSimulation();
     }
     if (action === 'sim-reset-all') {
       if (!window.confirm('לאפס את כל הסימולציות? כל ' + state.simulations.length + ' התוצאות, הציונים והגרף יימחקו, והסימולציה הבאה תתחיל לפי מבדק הרמה. התשובות עצמן נשארות בסטטיסטיקה ובאוצר המילים.')) return;
       deleteSimRuns(state.simulations.slice());
-      showNotice('כל הסימולציות אופסו.');
+      showNotice('✓ כל הסימולציות אופסו.');
       return renderSimulation();
     }
     if (action === 'quit-simulation') {

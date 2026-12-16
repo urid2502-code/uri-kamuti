@@ -91,7 +91,19 @@
     var examOn=!!(eng.plan&&eng.plan.examDate&&examIn(eng.plan.examDate)>0);
     var examPanel=engLocked?'':'<section class="panel exam-card" id="exam-card"><div><h2>תאריך הבחינה באנגלית</h2><p>'+(examOn?'עוד '+examIn(eng.plan.examDate)+' ימים. שינוי התאריך בונה מחדש את כל תוכנית הלימוד, כולל הקצב והעומס היומי.':'בחרו תאריך והתוכנית היומית באנגלית תיבנה עד אליו, עם עומס שמתעדכן לפי ההצלחה והקרבה לבחינה.')+'</p></div><form class="exam-form" id="exam-form"><input id="exam-date" type="date" aria-label="תאריך הבחינה" min="'+ymd(new Date(Date.now()+864e5))+'" value="'+(examOn?eng.plan.examDate:'')+'" required><button type="submit" class="cta solid">'+(examOn?'עדכון התוכנית':'בניית התוכנית')+'</button><span class="pf-ok" id="exam-ok" role="status"></span></form></section>';
     var engWords=Object.keys(eng.wordProgress||{}).filter(function(k){ var w=eng.wordProgress[k]; return w&&(w.box>=4||w.status==='mastered'); }).length;
-    var engLevel=eng.placement?(eng.placement.score?'~'+eng.placement.score+' · '+(eng.placement.band||''):(LV[eng.placement.level]||'')):'';
+    // same as estimatedScore() in amirnet.js: the last three of placement + full simulations, weighted 1:2:3 (newest)
+    var engEst=(function(){
+      var pts=[],P=eng.placement;
+      if(P&&P.v===2&&typeof P.score==='number') pts.push({s:P.score,at:P.completedAt||0});
+      (eng.simulations||[]).forEach(function(x){ if(typeof x.score==='number'&&(x.fixedId||x.type==='full')) pts.push({s:x.score,at:x.at}); });
+      if(!pts.length) return null;
+      pts.sort(function(a,b){ return a.at-b.at; });
+      var rc=pts.slice(-3),sum=0,ws=0; rc.forEach(function(p,i){ sum+=p.s*(i+1); ws+=i+1; });
+      var sc=Math.round(sum/ws),bands=[[69,'טרום בסיסי א'],[84,'טרום בסיסי ב'],[99,'בסיסי'],[119,'מתקדמים א'],[133,'מתקדמים ב'],[150,'פטור']],bd='';
+      for(var i=0;i<bands.length;i++){ if(sc<=bands[i][0]){ bd=bands[i][1]; break; } }
+      return '~'+sc+' · '+bd;
+    })();
+    var engLevel=engEst||(eng.placement?(LV[eng.placement.level]||''):'');
     var qAcc=r.ok+r.no+r.sk?Math.round(100*r.ok/(r.ok+r.no+r.sk)):0;
     if(track==='english'){
       document.getElementById('dash-h').textContent='אנגלית';

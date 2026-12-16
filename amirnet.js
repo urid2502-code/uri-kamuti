@@ -860,6 +860,26 @@
   function plLevel(theta) { return Math.max(1, Math.min(5, Math.round(3 + theta / 1.1))); }
   function plScore(theta) { return Math.max(50, Math.min(150, Math.round(100 + 17 * theta))); }
   function plBand(score) { for (var i = 0; i < PL_BANDS.length; i++) if (score <= PL_BANDS[i][1]) return i; return PL_BANDS.length - 1; }
+  // The estimated score: the last three measurements (the placement test and full simulations), the newest weighs
+  // most (3:2:1). The range narrows with more measurements and widens when they disagree.
+  function estimatedScore() {
+    var pts = [];
+    var P = state.placement;
+    if (P && P.v === 2 && typeof P.score === 'number') pts.push({score:P.score, at:P.completedAt || 0, sim:false, margin:P.margin || 10});
+    state.simulations.forEach(function (r) {
+      if (typeof r.score === 'number' && (r.fixedId || r.type === 'full')) pts.push({score:r.score, at:r.at, sim:true});
+    });
+    if (!pts.length) return null;
+    pts.sort(function (a, b) { return a.at - b.at; });
+    var recent = pts.slice(-3), sum = 0, wsum = 0;
+    recent.forEach(function (p, i) { sum += p.score * (i + 1); wsum += i + 1; });
+    var score = Math.round(sum / wsum);
+    var sims = recent.filter(function (p) { return p.sim; }).length;
+    var spread = Math.sqrt(recent.reduce(function (s, p) { return s + (p.score - score) * (p.score - score); }, 0) / recent.length);
+    var margin = sims ? Math.round(Math.max(4, Math.min(15, 10 / Math.sqrt(recent.length) + spread / 2))) : recent[0].margin;
+    var band = plBand(score);
+    return {score:score, margin:margin, bandIndex:band, band:PL_BANDS[band][2], sims:sims, count:recent.length, last:recent[recent.length - 1]};
+  }
   function plItems(session, filter) {
     return Object.keys(session.answers).map(function (id) {
       var q = questionById(id);
@@ -1346,8 +1366,8 @@
       '<div class="progress-track"><span style="width:' + Math.round((courseState.done / Math.max(1,courseState.total)) * 100) + '%"></span></div>' +
       (courseState.next ? '<p>השיעור הבא: <b>' + esc(courseState.next.title) + '</b> · ' + esc(courseState.next.subtitle) + '</p><button class="button primary" type="button" data-action="open-course" data-lesson="' + esc(courseState.next.id) + '">להמשיך בקורס</button>' :
         '<p>סיימתם את כל השיעורים. עכשיו מתרגלים: סימולציות מלאות ותרגול בתחום החלש.</p><button class="button secondary" type="button" data-view="course">לחזור לשיעורים</button>') + '</article>' : '';
-    var P = state.placement, hero;
-    if (P && P.v === 2) {
+    var P = estimatedScore(), hero;
+    if (P) {
       var lo = Math.max(50, P.score - P.margin), hi = Math.min(150, P.score + P.margin);
       var scale = PL_BANDS.map(function (bd, i) {
         return '<li class="' + (i === P.bandIndex ? 'on' : '') + '" style="--w:' + (bd[1] - bd[0] + 1) + '"><b>' + bd[2] + '</b><span dir="ltr">' + bd[0] + '–' + bd[1] + '</span></li>';
@@ -1362,7 +1382,7 @@
         '<div class="dh-cell dh-band"><span class="dh-k">רמה</span><b>' + esc(P.band) + '</b><span class="dh-s">' + goal + '</span></div>' +
         (daysLeft >= 0 ? '<button class="dh-cell dh-days" type="button" data-view="plan"><span class="dh-k">לבחינה</span><b>' + daysLeft + '</b><span class="dh-s">' + (daysLeft === 1 ? 'יום' : 'ימים') + '</span></button>' : '') +
         '</div><div class="pl-scale"><span class="pl-pin" style="--x:' + Math.round((P.score - 50) / 100 * 1000) / 10 + '%"></span><ol>' + scale + '</ol></div>' +
-        '<p class="dh-note">לפי המבדק מ־' + formatDate(P.completedAt) + '. הערכה לתרגול, לא ציון רשמי. <button class="linkish" type="button" data-action="retake-placement">מבדק חוזר</button></p></section>';
+        '<p class="dh-note">' + (P.sims ? 'לפי ' + (P.count === 1 ? 'הסימולציה האחרונה' : P.count + ' המדידות האחרונות (' + (P.sims === 1 ? 'סימולציה אחת' : P.sims + ' סימולציות') + (P.count > P.sims ? ' ומבדק הרמה' : '') + '), האחרונה שוקלת הכי הרבה') + ' · עודכן ' + formatDate(P.last.at) : 'לפי המבדק מ־' + formatDate(P.last.at) + ' · יתעדכן אחרי כל סימולציה מלאה') + '. הערכה לתרגול, לא ציון רשמי. <button class="linkish" type="button" data-action="retake-placement">מבדק חוזר</button></p></section>';
     } else {
       hero = '<section class="panel dh"><div class="dh-top"><div class="dh-cell dh-band"><span class="dh-k">רמה משוערת</span><b>' + esc(placementLevel) + '</b><span class="dh-s">המבדק עודכן: 6 פרקים אדפטיביים וציון בסולם של הבחינה.</span></div></div>' +
         '<p class="dh-note"><button class="button primary" type="button" data-action="retake-placement">למבדק החדש</button></p></section>';
@@ -2038,9 +2058,8 @@
   }
 
   function coachScore() {
-    var last = state.simulations.filter(function (s) { return typeof s.score === 'number'; }).slice(-1)[0];
-    if (last) return last.score;
-    return state.placement && typeof state.placement.score === 'number' ? state.placement.score : null;
+    var est = estimatedScore();
+    return est ? est.score : null;
   }
 
   // 04 pace and load: how heavy the days are, from how it went (accuracy, score vs. the exemption line, how steadily you practise)
@@ -3098,6 +3117,7 @@
     var fixedDone = result.fixedId ? fixedSimById(result.fixedId) : null;
     root.innerHTML = '<div class="panel report-card"><p class="eyebrow">' + (fixedDone ? 'סימולציה ' + fixedDone.n + (result.realOnly ? ' · פרקי אמת' : '') + ' · ' : '') + 'סיכום סימולציה · לא ציון רשמי</p>' +
       (typeof result.score === 'number' ? '<div class="sim-score"><span class="sim-score-num">' + result.score + '</span><span>ציון משוער · ' + esc(result.band) + (result.score >= 134 ? ' 🎉' : ' · עוד ' + (134 - result.score) + ' נקודות לפטור') + '</span></div>' : '') +
+      (typeof result.score === 'number' && !result.practiceSet && estimatedScore() ? '<p class="sim-est">הציון המשוער הכללי שלך עודכן: <b>' + estimatedScore().score + '</b> (' + esc(estimatedScore().band) + '), לפי המבדק והסימולציות האחרונות.</p>' : '') +
       '<h2>' + result.correct + ' מתוך ' + result.total + ' תשובות נכונות</h2>' +
       '<p>דיוק בששת הפרקים העיקריים: ' + percent(result.correct / Math.max(1,result.total)) + '% · משך כולל: ' + Math.round(result.duration / 60000) + ' דקות · ' + result.sections + ' פרקים.</p>' +
       (result.experimental && result.experimental.total ? '<p class="muted">פרקים ניסיוניים: ' + result.experimental.correct + ' מתוך ' + result.experimental.total + ' נכונות. בבחינה הם מוסיפים עד 2 נקודות ולא מורידים.</p>' : '') +

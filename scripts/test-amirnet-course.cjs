@@ -61,22 +61,18 @@ test('course lessons have valid self-checks and drills that lead to existing con
   assert.equal(new Set(lessons.concat(daily).map(l => l.id)).size, lessons.length + daily.length);
 });
 
-test('the 20 adaptive simulations follow the official layout, start at a basic level and have a chapter for every reachable level', () => {
+test('the 20 adaptive simulations follow the official layout and have every scored chapter at all five levels', () => {
   const byId = new Map(questions.map(q => [q.id, q]));
   assert.equal(sims.length, 20);
   for (const sim of sims) {
     assert.equal(sim.tier, undefined, sim.id + ' has no difficulty tier');
-    const start = sim.start;
-    assert.ok(start <= 2, sim.id + ' starts at a basic level');
     const core = sim.sections.filter(s => !s.experimental);
     assert.deepEqual(core.map(s => s.type + ':' + s.count),
       ['sentence:4', 'sentence:4', 'reading:5', 'restatement:3', 'restatement:3', 'sentence:4'], sim.id);
     assert.equal(sim.sections.filter(s => s.experimental).length, 2, sim.id);
     const seen = new Set();
     core.forEach((sec, k) => {
-      const want = [];
-      for (let lv = Math.max(1, start - k); lv <= Math.min(5, start + k); lv++) want.push(String(lv));
-      assert.deepEqual(Object.keys(sec.variants).sort(), want, sim.id + ' chapter ' + (k + 1) + ' levels');
+      assert.deepEqual(Object.keys(sec.variants).sort(), ['1', '2', '3', '4', '5'], sim.id + ' chapter ' + (k + 1) + ' levels');
       for (const [lv, ids] of Object.entries(sec.variants)) {
         assert.equal(ids.length, sec.count, sim.id + ' ' + k + ':' + lv);
         for (const id of ids) {

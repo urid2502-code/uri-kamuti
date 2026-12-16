@@ -61,25 +61,35 @@ test('course lessons have valid self-checks and drills that lead to existing con
   assert.equal(new Set(lessons.concat(daily).map(l => l.id)).size, lessons.length + daily.length);
 });
 
-test('the 20 fixed simulations follow the official layout, by tier, without sharing scored questions', () => {
+test('the 20 adaptive simulations follow the official layout, start at a basic level and have a chapter for every reachable level', () => {
   const byId = new Map(questions.map(q => [q.id, q]));
-  assert.deepEqual(sims.map(s => s.tier).reduce((m, t) => (m[t] = (m[t] || 0) + 1, m), {}), {easy: 5, medium: 5, hard: 10});
-  const seen = new Set();
-  const avg = [];
+  assert.equal(sims.length, 20);
   for (const sim of sims) {
+    assert.equal(sim.tier, undefined, sim.id + ' has no difficulty tier');
+    const start = sim.start;
+    assert.ok(start <= 2, sim.id + ' starts at a basic level');
     const core = sim.sections.filter(s => !s.experimental);
-    assert.deepEqual(core.map(s => s.type + ':' + s.questionIds.length),
+    assert.deepEqual(core.map(s => s.type + ':' + s.count),
       ['sentence:4', 'sentence:4', 'reading:5', 'restatement:3', 'restatement:3', 'sentence:4'], sim.id);
     assert.equal(sim.sections.filter(s => s.experimental).length, 2, sim.id);
-    const ds = [];
-    for (const id of core.flatMap(s => s.questionIds)) {
-      assert.ok(byId.has(id), sim.id + ' ' + id);
-      assert.ok(!seen.has(id), sim.id + ' repeats ' + id);
-      seen.add(id);
-      ds.push(byId.get(id).difficulty);
-    }
-    assert.equal(new Set(core[2].questionIds.map(id => byId.get(id).passage)).size, 1, sim.id + ' reading uses one passage');
-    avg.push(ds.reduce((a, b) => a + b, 0) / ds.length);
+    const seen = new Set();
+    core.forEach((sec, k) => {
+      const want = [];
+      for (let lv = Math.max(1, start - k); lv <= Math.min(5, start + k); lv++) want.push(String(lv));
+      assert.deepEqual(Object.keys(sec.variants).sort(), want, sim.id + ' chapter ' + (k + 1) + ' levels');
+      for (const [lv, ids] of Object.entries(sec.variants)) {
+        assert.equal(ids.length, sec.count, sim.id + ' ' + k + ':' + lv);
+        for (const id of ids) {
+          assert.ok(byId.has(id), sim.id + ' ' + id);
+          assert.ok(!seen.has(id), sim.id + ' repeats ' + id);
+          seen.add(id);
+        }
+        if (sec.type === 'reading') assert.equal(new Set(ids.map(id => byId.get(id).passage)).size, 1, sim.id + ' reading uses one passage');
+        const avg = ids.reduce((a, id) => a + byId.get(id).difficulty, 0) / ids.length;
+        // the bank has no reading passage at difficulty 1, so level 1 reading takes the easiest passages (about 2)
+        const tol = sec.type === 'reading' && lv === '1' ? 1.5 : 1.1;
+        assert.ok(Math.abs(avg - lv) <= tol, sim.id + ' ' + sec.type + ' level ' + lv + ' avg ' + avg);
+      }
+    });
   }
-  assert.ok(avg[0] < avg[7] && avg[7] < avg[12] && avg[12] < avg[18], 'difficulty rises from easy to hard');
 });

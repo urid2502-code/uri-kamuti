@@ -492,6 +492,7 @@
 .sims-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
 .sims-head h3{margin:0 0 4px}
 .sims-mode select{margin-inline-start:6px}
+.sims-opts{display:flex;flex-wrap:wrap;gap:10px}
 .score-chart{width:100%;height:auto;max-height:260px}
 .sc-grid{stroke:#e6ecf5;stroke-width:1}
 .sc-axis{fill:#7a8aa3;font:500 11px var(--ui)}

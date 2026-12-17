@@ -15,7 +15,7 @@
 3|v|The thief managed to ___ from the police by climbing over the wall.|escape|arrive|recover|surrender|טיפס על החומה → נמלט.
 3|v|The doctor ___ a rest of two weeks after the operation.|recommended|refused|cancelled|denied|אחרי ניתוח ממליצים על מנוחה.
 3|v|The government decided to ___ smoking in all public buildings.|ban|allow|encourage|promote|איסור עישון.
-3|v|The old woman could not ___ the names of her grandchildren.|recall|repeat|pronounce|invent|זיכרון → לזכור.
+3|v|The old woman could not ___ the names of her grandchildren.|recall|repeat|paint|invent|זיכרון → לזכור.
 3|v|The company ___ its workers by giving them a bonus at the end of the year.|rewarded|punished|warned|fired|בונוס → תגמלה.
 3|v|The small shop could not ___ with the huge supermarket nearby.|compete|cooperate|agree|share|חנות קטנה מול סופר → להתחרות.
 3|v|He ___ to the store to buy milk but came back with chocolate.|went|refused|forgot|ran away|"but" חזר עם שוקולד → הלך.
@@ -37,7 +37,7 @@
 3|v|The bridge ___ under the weight of the heavy trucks.|collapsed|expanded|improved|floated|משקל כבד → קרס.
 3|v|The workers ___ the old pipes with new plastic ones.|replaced|repaired|ignored|painted|ישנים בחדשים → החליפו.
 3|v|He ___ the letter several times before sending it, to make sure there were no mistakes.|checked|tore|burned|forgot|לוודא שאין טעויות → בדק.
-3|v|She ___ her savings in a small business.|invested|wasted|hid|lost|חסכונות בעסק → השקיעה.
+3|v|She ___ her savings in a small business.|invested|wasted|hid|counted|חסכונות בעסק → השקיעה.
 3|v|The noise from the street ___ him from concentrating on his work.|prevented|helped|allowed|forced|רעש מונע ריכוז.
 3|v|The architect ___ the building to use as little energy as possible.|designed|demolished|rented|sold|אדריכל מתכנן.
 3|v|Members of the club must ___ the rules or they will be asked to leave.|obey|break|ignore|question|אחרת יתבקשו לעזוב → לציית.
@@ -67,10 +67,10 @@
 3|v|The drought ___ the price of vegetables to rise.|caused|stopped|prevented|forbade|בצורת גורמת לעליית מחירים.
 3|v|The students were ___ to bring their own lunch on the trip.|required|forbidden|prevented|refused|נדרשו להביא.
 3|v|The city ___ a new park where the old factory used to be.|created|destroyed|closed|sold|במקום מפעל → יצרה פארק.
-3|v|The witness ___ that she had seen the man near the bank.|claimed|denied|forgot|refused|העידה → טענה.
+3|v|The witness ___ that she had seen the man near the bank.|claimed|forgave|forgot|refused|העידה → טענה.
 3|v|The lion ___ the zebra for several minutes before attacking.|watched|fed|protected|helped|לפני תקיפה → צפה.
 3|v|The heavy traffic ___ our arrival by almost an hour.|delayed|hastened|allowed|celebrated|תנועה כבדה → עיכבה.
-3|v|The researcher ___ hundreds of people for her study.|interviewed|ignored|attacked|hired|מחקר → ראיינה.
+3|v|The researcher ___ hundreds of people for her study.|interviewed|ignored|attacked|punished|מחקר → ראיינה.
 3|v|He ___ his job in order to travel around the world.|quit|kept|found|started|כדי לטייל → עזב.
 3|v|The heat ___ the chocolate in his pocket.|melted|froze|hardened|cooled|חום → המיס.
 3|v|The new manager ___ several changes to improve efficiency.|introduced|prevented|forgot|regretted|הכניס שינויים.

@@ -23,13 +23,13 @@
 4|v|The scientist's work was largely ___ during his lifetime and became famous only after his death.|ignored|celebrated|rewarded|copied|רק אחרי מותו → התעלמו.
 5|v|The disease is ___ in tropical countries but rare in Europe.|prevalent|absent|unknown|harmless|"but" נדיר באירופה → נפוץ.
 4|v|The company ___ responsibility for the accident and refused to pay compensation.|denied|accepted|claimed|shared|סירבה לשלם → הכחישה.
-4|v|The two scientists ___ on the project for ten years and published many papers together.|collaborated|competed|argued|quarreled|פרסמו יחד → שיתפו פעולה.
+4|v|Engineers from three countries ___ to build the bridge, sharing the cost and the work equally.|collaborated|competed|argued|quarreled|חלקו בעלויות ובעבודה → שיתפו פעולה.
 4|v|The new drug ___ the symptoms but does not cure the disease.|alleviates|worsens|causes|spreads|"but" לא מרפא → מקל.
 4|v|The building's design is ___ ; nothing like it has been built before.|unprecedented|conventional|common|ordinary|לא נבנה כמותו → חסר תקדים.
 4|v|Critics argue that the test is ___ because it measures memory rather than understanding.|flawed|perfect|reliable|valid|זיכרון במקום הבנה → פגום.
 4|v|The scientist ___ that the bones belonged to a new species, but later tests proved her wrong.|assumed|proved|confirmed|demonstrated|"but" התברר שטעתה → הניחה.
 5|v|The soldiers were ordered to ___ the village before the enemy arrived.|evacuate|occupy|decorate|invade|לפני שהאויב מגיע → לפנות.
-4|v|The country's economy is heavily ___ on tourism; when tourists stop coming, many people lose their jobs.|dependent|independent|focused|based|dependent on → תלויה.
+4|v|The country's economy is heavily ___ on tourism; when tourists stop coming, many people lose their jobs.|dependent|independent|focused|fond|dependent on → תלויה.
 4|v|The professor's lecture was so ___ that several students fell asleep.|tedious|fascinating|lively|brief|נרדמו → מייגעת.
 4|v|The agreement will ___ at the end of the year unless both sides decide to renew it.|expire|begin|improve|continue|אלא אם יחדשו → יפוג.
 4|v|The poet's work is full of ___ meanings, so each reader may understand it differently.|ambiguous|precise|obvious|literal|כל קורא מבין אחרת → דו־משמעיים.

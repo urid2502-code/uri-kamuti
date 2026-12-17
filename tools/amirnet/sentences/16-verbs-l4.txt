@@ -8,7 +8,7 @@
 4|v|The professor ___ the students' attention by starting the lecture with a surprising fact.|captured|lost|ignored|wasted|עובדה מפתיעה → לכדה.
 4|v|The researchers ___ that the decline in bird numbers is caused by pesticides.|suspect|deny|forget|regret|חושדים.
 5|v|The disease can ___ for years without causing any symptoms.|persist|disappear|vanish|heal|שנים בלי סימפטומים → להימשך.
-4|v|The company ___ the rumors that it was about to close.|denied|confirmed|started|spread|הכחישה שמועות.
+4|v|The company ___ the rumors that it was about to close.|denied|repaired|started|spread|הכחישה שמועות.
 4|v|The professor asked the students to ___ their arguments with examples from the text.|support|replace|hide|weaken|לחזק בדוגמאות.
 4|v|The new law will ___ companies to publish information about their pollution.|oblige|forbid|prevent|discourage|יחייב.
 4|v|Smoking ___ the risk of lung cancer by more than twenty times.|increases|reduces|eliminates|prevents|פי עשרים → מגדיל.
@@ -23,18 +23,18 @@
 4|v|The study ___ the eating habits of 10,000 people over twenty years.|examined|ignored|changed|invented|בחן הרגלים.
 4|v|The new technology ___ doctors to detect cancer at a much earlier stage.|enables|prevents|forbids|forces|מאפשרת.
 4|v|The professor ___ her theory with evidence from dozens of experiments.|backed up|gave up|put off|turned down|גיבתה בראיות.
-5|v|The government has ___ a plan to reduce air pollution by 50%.|unveiled|hidden|rejected|forgotten|חשפה תוכנית.
+5|v|The government has ___ a plan to reduce air pollution by 50%.|unveiled|hidden|swallowed|forgotten|חשפה תוכנית.
 4|v|The children ___ their parents by cleaning the whole house.|surprised|disappointed|punished|ignored|ניקו הכל → הפתיעו.
 4|v|The professor's lectures ___ thousands of students to study physics.|inspired|discouraged|prevented|forbade|השראה.
 4|v|The company's new product failed to ___ customers' expectations.|meet|raise|lower|create|meet expectations = לעמוד בציפיות.
-4|v|The ancient city was ___ by the Romans in 70 CE.|destroyed|founded|visited|praised|70 לספירה → נהרסה.
+4|v|The ancient city was ___ by the Romans in 70 CE.|destroyed|painted|visited|praised|70 לספירה → נהרסה.
 4|v|The professor ___ the students not to copy from the internet.|warned|encouraged|helped|forced|אזהרה.
 4|v|The government is ___ new ways to reduce unemployment.|exploring|ignoring|rejecting|forgetting|בוחנת דרכים.
-4|v|The country ___ its independence in 1948.|declared|denied|lost|sold|הכריזה על עצמאות.
+4|v|The country ___ its independence in 1948.|declared|denied|borrowed|sold|הכריזה על עצמאות.
 4|v|The scientists ___ a link between diet and memory.|established|denied|broke|ignored|ביססו קשר.
 4|v|The company has ___ its operations to five new countries.|extended|reduced|closed|limited|חמש מדינות חדשות → הרחיבה.
 4|v|The witness ___ to tell the truth in court.|swore|refused|forgot|pretended|נשבע.
-4|v|The bank ___ him a loan to start his business.|granted|refused|borrowed|stole|כדי להקים עסק → העניק.
+4|v|The bank ___ him a loan to start his business.|granted|taught|borrowed|stole|כדי להקים עסק → העניק.
 4|v|The professor ___ the importance of sleep for learning.|stressed|ignored|denied|doubted|הדגישה.
 4|v|The minister ___ the plan as the best way to fight poverty.|promoted|criticized|rejected|ignored|קידם.
 4|v|The heavy rains ___ the river to overflow its banks.|caused|prevented|stopped|forbade|גרמו להצפה.
@@ -42,10 +42,10 @@
 4|v|The company ___ all of its workers to wear safety helmets.|requires|forbids|prevents|discourages|מחייבת.
 4|v|The government ___ the price of fuel to make it more affordable.|capped|raised|doubled|ignored|כדי שיהיה זול → הגבילה מחיר.
 4|v|The scientist ___ the results of her experiment in a short report.|summarized|ignored|deleted|forgot|סיכמה.
-4|v|The country's leaders ___ to cooperate in fighting climate change.|pledged|refused|forgot|failed|התחייבו.
+4|v|The country's leaders ___ to cooperate in fighting climate change.|pledged|refused|forgot|slept|התחייבו.
 4|v|The ancient tribe ___ the sun as a god.|worshipped|ignored|insulted|forgot|סגדו לשמש.
 4|v|The researchers ___ the participants into three age groups.|classified|combined|ignored|released|סיווגו.
-4|v|The new policy ___ farmers who grow organic crops.|favors|punishes|ignores|harms|מעדיפה.
-4|v|The company ___ millions of dollars in research every year.|invests|loses|steals|hides|משקיעה במחקר.
+4|v|The new policy ___ farmers who grow organic crops.|favors|punishes|ignores|cooks|מעדיפה.
+4|v|The company ___ millions of dollars in research every year.|invests|paints|steals|hides|משקיעה במחקר.
 4|v|The police are ___ the cause of the accident.|investigating|causing|preventing|ignoring|חוקרים.
 4|v|The president ___ the soldiers for their bravery.|praised|criticized|punished|blamed|שיבח על אומץ.

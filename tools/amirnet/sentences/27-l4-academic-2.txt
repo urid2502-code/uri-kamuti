@@ -7,7 +7,7 @@
 4|v|The new evidence is ___ with the earlier theory; the two cannot both be true.|incompatible|consistent|identical|connected|לא יכולות להיות נכונות יחד → לא מתיישבת.
 4|v|The professor's main ___ is the history of medicine.|field|hobby|weakness|enemy|תחום.
 4|v|The scientist ___ her findings at an international conference.|presented|hid|deleted|forgot|הציגה.
-4|v|Many economists ___ the government's optimistic forecasts.|question|accept|repeat|celebrate|מטילים ספק.
+4|v|Many economists ___ the government's optimistic forecasts, calling them unrealistic.|question|accept|repeat|celebrate|מטילים ספק.
 4|v|The study was ___ by a grant from the national science foundation.|funded|stopped|ignored|criticized|מומן.
 4|v|The researcher made a ___ between the two groups of students.|comparison|mistake|journey|meal|השוואה.
 4|v|The theory ___ that all living things share a common ancestor.|holds|denies|hides|forgets|גורסת.
@@ -24,8 +24,8 @@
 4|v|The scientists ___ that the drug would be ready within five years.|estimated|denied|forgot|regretted|העריכו.
 5|v|The article ___ the reader to consider the long-term effects of the policy.|invites|forbids|prevents|stops|מזמין.
 4|v|The professor's theory has gained ___ among younger scholars.|acceptance|opposition|hostility|silence|צוברת → קבלה.
-4|v|The study ___ only women over the age of sixty.|involved|ignored|excluded|rejected|כלל.
-4|v|The professor ___ a new course on climate change.|introduced|cancelled|failed|attended|הכניס קורס.
+4|v|The study ___ only women over the age of sixty; no men or younger women took part.|involved|ignored|excluded|rejected|כלל.
+4|v|The professor ___ a new course on climate change, which will be offered for the first time next year.|introduced|cancelled|failed|attended|הכניס קורס.
 4|v|The experiment ___ that the substance becomes toxic when heated.|demonstrated|denied|hid|forgot|הוכיח.
 4|v|The author's main ___ is that schools should start later in the morning.|contention|question|doubt|mistake|טענה.
 4|v|The scientists ___ the volcano closely for signs of activity.|monitored|ignored|climbed|built|ניטרו.

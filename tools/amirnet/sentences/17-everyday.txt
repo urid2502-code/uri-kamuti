@@ -10,7 +10,7 @@
 1|v|The cat is sleeping ___ the table.|under|into|through|between|מתחת לשולחן.
 1|v|He is ___ ; he has never been late in his life.|punctual|lazy|rude|noisy|אף פעם לא איחר → דייקן.
 1|v|We went to the ___ to buy fruit and vegetables.|market|bank|library|post office|פירות וירקות → שוק.
-1|v|The children ___ in the park all afternoon.|played|worked|studied|cooked|ילדים בפארק → שיחקו.
+1|v|The children ___ football in the park all afternoon.|played|worked|studied|cooked|ילדים בפארק → שיחקו.
 1|v|My shoes are ___ ; I walked through the rain.|wet|dry|new|clean|גשם → רטובות.
 1|v|This coffee is too ___ ; I burned my tongue.|hot|cold|sweet|weak|נכוויתי → חם.
 1|v|She ___ a beautiful song at the party.|sang|ate|drew|read|שיר → שרה.

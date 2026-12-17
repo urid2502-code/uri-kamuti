@@ -23,16 +23,16 @@
 3|v|The workers' main ___ was that their salaries were too low.|complaint|reward|success|hobby|משכורות נמוכות → תלונה.
 3|v|The ___ of the novel is a small town in the 1950s.|setting|ending|price|reader|רקע הסיפור → setting.
 3|v|The company is facing serious financial ___ and may have to close.|difficulties|successes|rewards|profits|עלולה להיסגר → קשיים.
-3|v|The ___ of the competition will be announced tomorrow.|results|questions|rules|causes|הכרזה → תוצאות.
-4|v|The professor's ___ of the poem was very different from the one in the textbook.|interpretation|translation|printing|price|פרשנות.
-4|v|There is growing ___ that the climate is changing faster than expected.|evidence|doubt|ignorance|silence|ראיות מצטברות.
+3|v|The ___ of the competition will be announced tomorrow.|results|questions|colors|causes|הכרזה → תוצאות.
+4|v|The professor's ___ of the poem was very different from the one in the textbook.|interpretation|purchase|printing|price|פרשנות.
+4|v|There is growing ___ that the climate is changing faster than expected.|evidence|furniture|ignorance|silence|ראיות מצטברות.
 4|v|The ___ of the new drug is still being tested.|safety|price|color|name|עדיין נבדקת → בטיחות.
 4|v|The country's rapid economic ___ has lifted millions out of poverty.|growth|decline|collapse|crisis|הוציאה מעוני → צמיחה.
 4|v|The report highlights the ___ between what the company promised and what it actually delivered.|gap|similarity|agreement|connection|פער.
 4|v|The ___ of the study is that people who exercise live longer.|conclusion|question|budget|method|מסקנה.
 4|v|The meeting ended without any ___ , so the two sides will meet again next week.|agreement|argument|conflict|delay|ייפגשו שוב → בלי הסכמה.
 4|v|Many people have a strong ___ to change, preferring to keep things as they are.|resistance|attraction|commitment|desire|מעדיפים להשאיר → התנגדות.
-4|v|The ___ of the disease has made it difficult to find a cure.|complexity|simplicity|rarity|popularity|קשה למצוא תרופה → מורכבות.
+4|v|The ___ of the disease has made it difficult to find a cure.|complexity|simplicity|name|popularity|קשה למצוא תרופה → מורכבות.
 5|v|The scientist's ___ was rewarded when the experiment finally worked after years of failure.|persistence|laziness|ignorance|carelessness|שנים של כישלון → התמדה.
 4|v|The ___ of the forest has forced many animals to leave the area.|destruction|protection|growth|expansion|נאלצו לעזוב → הרס.
 4|v|The company is under ___ to reduce its prices.|pressure|control|attack|threat|under pressure = בלחץ.

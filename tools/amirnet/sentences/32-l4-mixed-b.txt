@@ -34,7 +34,7 @@
 4|v|The negotiations ___ for several weeks before an agreement was reached.|continued|ended|failed|stopped|נמשכו.
 4|v|The minister's reassuring statement ___ the public's fears about the economy.|calmed|increased|caused|created|הרגיעה.
 4|v|The children ___ their teacher's instructions carefully.|followed|ignored|forgot|broke|מילאו.
-4|v|The professor's book has been ___ into fifteen languages.|translated|banned|burned|copied|תורגם.
+4|v|The ancient poem was ___ from Greek into Latin by a Roman scholar, and only his version has survived.|translated|banned|burned|copied|from Greek into Latin → תורגם.
 4|v|The new park has ___ the neighborhood into a pleasant place to live.|transformed|destroyed|abandoned|emptied|הפך.
 4|v|The company plans to ___ its workforce by 10% next year.|expand|ignore|forget|hide|להרחיב.
 4|v|The scientist's ___ led to the development of a new vaccine.|breakthrough|failure|mistake|retirement|פריצת דרך.

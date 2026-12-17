@@ -9,7 +9,7 @@
 4|v|The new law has been ___ by human rights groups as a threat to free speech.|condemned|praised|welcomed|celebrated|איום → גונה.
 4|v|Doctors are trying to ___ the cause of the mysterious illness.|pinpoint|ignore|spread|create|לאתר.
 4|v|The report ___ several problems in the city's water system.|identified|ignored|created|hid|זיהה בעיות.
-4|v|Many students find the transition from high school to university ___ .|challenging|effortless|boring|pointless|מעבר → מאתגר.
+4|v|Many students find the transition from high school to university ___ and need several months to adjust.|challenging|effortless|boring|pointless|מעבר → מאתגר.
 4|v|The company's decision to move abroad was ___ by the high cost of labor at home.|motivated|prevented|discouraged|delayed|עלות גבוהה → הונע.
 4|v|The scientists ___ the water samples for signs of pollution.|tested|drank|ignored|polluted|בדקו.
 4|v|The plan was ___ because it would have cost too much.|rejected|approved|adopted|celebrated|יקר מדי → נדחה.
@@ -18,7 +18,7 @@
 4|v|The professor ___ the students' questions patiently and in detail.|answered|ignored|avoided|refused|בסבלנות → ענה.
 4|v|The government ___ an investigation into the causes of the disaster.|launched|stopped|prevented|refused|פתחה חקירה.
 4|v|The new technology could ___ the way doctors treat cancer.|revolutionize|prevent|ignore|repeat|לחולל מהפכה.
-4|v|The company was ___ in 1950 by two brothers.|founded|closed|bought|destroyed|נוסדה.
+4|v|The company was ___ in 1950 by two brothers.|founded|closed|forgotten|destroyed|נוסדה.
 4|v|The theory has been ___ to explain many other phenomena.|applied|refused|forgotten|hidden|יושמה.
 4|v|The ancient wall ___ the city from invaders for centuries.|protected|exposed|opened|ignored|הגנה.
 4|v|The witness was lying: her statement ___ with the evidence found at the scene.|conflicted|agreed|matched|fitted|שיקרה → סתר את הראיות.
@@ -26,7 +26,7 @@
 4|v|The government plans to ___ the number of police officers on the streets.|boost|cut|ignore|hide|להגדיל.
 4|v|The professor ___ the students to think about the ethical side of science.|challenged|forbade|prevented|stopped|אתגר.
 4|v|The company ___ responsibility for the oil spill and promised to pay for the cleanup.|accepted|denied|avoided|refused|הבטיחה לשלם → קיבלה אחריות.
-4|v|The book is a ___ account of the author's childhood during the war.|moving|boring|funny|technical|ילדות במלחמה → מרגש.
+4|v|The book is a ___ account of the author's childhood during the war; many readers say it brought them to tears.|moving|boring|funny|technical|ילדות במלחמה → מרגש.
 4|v|The volcano's last ___ was more than five hundred years ago.|eruption|discovery|celebration|visit|התפרצות.
 4|v|The researchers ___ that their results may not apply to other countries.|acknowledge|deny|prove|forget|מודים במגבלה.
 4|v|The country's leaders met to discuss ___ of mutual interest.|issues|weapons|holidays|recipes|נושאים.

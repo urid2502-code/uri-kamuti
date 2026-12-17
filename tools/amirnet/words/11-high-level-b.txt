@@ -91,7 +91,7 @@ colonial|adjective|4|קולוניאלי; של תקופת המושבות|imperial
 conquest|noun|5|כיבוש; השתלטות|takeover, subjugation, invasion|The Norman conquest of England in 1066 changed the English language profoundly.
 coup|noun|5|הפיכה; מהלך מבריק|takeover, overthrow, putsch|The general seized power in a military coup and suspended the constitution.
 decree|noun|5|צו; גזירה; פקודה|order, edict, ruling|The king issued a decree that required all merchants to pay a new tax.
-defendant|noun|4|נאשם; נתבע|accused, respondent|The defendant pleaded not guilty and asked the court for a jury trial.
+defendant|noun|4|נתבע; נאשם|accused, respondent|The defendant pleaded not guilty and asked the court for a jury trial.
 demographic|adjective|5|דמוגרפי; הנוגע לאוכלוסייה|population, statistical|Demographic changes, such as an aging population, put pressure on pension systems.
 detain|verb|4|לעצור; לעכב|hold, arrest, delay|Police may detain a suspect for a limited period before filing formal charges.
 dictator|noun|4|רודן; דיקטטור|tyrant, despot, autocrat|The dictator banned opposition parties and controlled every newspaper in the country.
@@ -122,8 +122,8 @@ ordinance|noun|5|חוק עזר עירוני; תקנה; צו|regulation, bylaw, r
 partisan|adjective|5|מפלגתי; משוחד; מוטה|biased, one-sided, factional|Partisan disagreements delayed the budget, as each side refused to accept the other's proposals.
 persecute|verb|5|לרדוף; להתנכל|oppress, harass, victimize|Throughout history, some rulers chose to persecute scientists whose ideas challenged official beliefs.
 philanthropy|noun|5|פילנתרופיה; נדבנות; צדקה|charity, generosity, benevolence|Through philanthropy, the industrialist funded hundreds of public libraries across the country.
-plaintiff|noun|5|תובע; עותר|claimant, complainant|The plaintiff argued that the company had sold her a defective product.
-prosecutor|noun|4|תובע; פרקליט מטעם המדינה|attorney, lawyer|The prosecutor presented new evidence that linked the suspect to the stolen documents.
+plaintiff|noun|5|תובע (בתביעה אזרחית); עותר|claimant, complainant|The plaintiff argued that the company had sold her a defective product.
+prosecutor|noun|4|תובע מטעם המדינה; פרקליט|attorney, lawyer|The prosecutor presented new evidence that linked the suspect to the stolen documents.
 referendum|noun|5|משאל עם|plebiscite, public vote|Voters rejected the proposal in a national referendum held last spring.
 repeal|verb|5|לבטל חוק; לבטל רשמית|revoke, abolish, rescind|Lawmakers voted to repeal the outdated law that restricted shop opening hours.
 rescind|verb|5|לבטל; לשלול; לחזור בו מהחלטה|revoke, cancel, retract|The university decided to rescind its offer after discovering errors in the applicant's records.

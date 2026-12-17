@@ -427,6 +427,22 @@
     return hit ? hit.gloss : '';
   }
 
+  // Two options must never show the same translation (plaintiff/prosecutor both "תובע"): those get their fuller meaning.
+  function fullGloss(text) {
+    var w = lookupWord(text);
+    return w && w.bank && w.bank.translation ? String(w.bank.translation).split(';').map(function (x) { return x.trim(); }).filter(Boolean).slice(0, 2).join(' · ') : '';
+  }
+  function distinctGlosses(q) {
+    var g = q.options.map(function (o) { return questionGloss(q, o); });
+    g.forEach(function (x, i) {
+      if (!x) return;
+      var dup = g.some(function (y, j) { return j !== i && y && y === x; });
+      if (!dup) return;
+      q.options.forEach(function (o, j) { if (g[j] === x) { var f = fullGloss(o); if (f && f !== x) g[j] = f; } });
+    });
+    return g;
+  }
+
   // The translation that fits this question: "word = meaning" in the explanation itself beats the generic dictionary gloss
   // (e.g. "succeeded = ירש" in a throne sentence, not "הצליח").
   function questionGloss(q, text) {
@@ -550,7 +566,8 @@
     if (tr) html += '<p class="afb-tr"><span>תרגום המשפט</span>' + esc(tr) + '</p>';
     if (main) {
       // one point per sentence instead of a block of mixed Hebrew and English
-      var pts = main.split(/(?<=[.;:])\s+(?=[\u0590-\u05FF(])/).map(function (x) { return x.trim(); }).filter(Boolean);
+      var pts = main.split(/(?<=[.;:])\s+(?=[\u0590-\u05FF(])/).map(function (x) { return x.trim(); }).filter(Boolean)
+        .reduce(function (acc, x) { var last = acc[acc.length - 1]; if (last && (/:$/.test(last) || last.length < 12)) acc[acc.length - 1] = last + ' ' + x; else acc.push(x); return acc; }, []);
       html += '<div class="afb-why"><b>למה?</b>' + (pts.length > 1 ?
         '<ul>' + pts.map(function (x) { return '<li>' + bidiText(x) + '</li>'; }).join('') + '</ul>' :
         '<p>' + bidiText(main) + '</p>') + '</div>';
@@ -563,7 +580,7 @@
         var lists = q.options.map(function (o) { return String(o).toLowerCase().split(/[^a-z'-]+/); });
         lists[0].forEach(function (t) { if (t && lists.every(function (l) { return l.indexOf(t) !== -1; })) shared[t] = true; });
       }
-      var glosses = shortOptions(q) ? q.options.map(function (o) { return questionGloss(q, o); }) : q.options.map(function (o) { return keyWordGlosses(o, 3, shared); });
+      var glosses = shortOptions(q) ? distinctGlosses(q) : q.options.map(function (o) { return keyWordGlosses(o, 3, shared); });
       if (traps || glosses.some(Boolean)) {
         html += '<ul class="afb-opts">' + q.options.map(function (o, k) {
           var note = k === q.answer ? 'התשובה הנכונה' : traps ? q.traps[k] : '';

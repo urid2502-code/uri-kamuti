@@ -41,7 +41,7 @@
 4|c|The new building is not only beautiful ___ environmentally friendly.|but also|and yet|or else|as well|not only ... but also.
 4|c|___ the war ended, the soldiers returned home.|Once|Unless|Although|Whereas|ברגע שהסתיימה → Once.
 4|c|The city's population has grown rapidly; ___, housing has become very expensive.|as a result|nevertheless|on the other hand|in contrast|צמיחה → לכן יקר.
-4|c|The tests are designed to measure ability ___ knowledge.|rather than|as well as|in addition to|along with|ולא ידע → rather than.
+4|c|The tests are designed to measure ability ___ knowledge, so memorizing facts will not help.|rather than|as well as|in addition to|along with|ולא ידע → rather than.
 4|c|___ the doctors did everything they could, the patient did not survive.|Although|Because|Since|As|עשו הכל ובכל זאת → Although.
 4|c|The professor is strict, ___ fair.|but|so|because|thus|קפדן אבל הוגן.
 4|c|Most people believe that bulls hate the color red. ___, bulls are color-blind and react only to movement.|In reality|In addition|As a result|Similarly|אמונה מול מציאות → In reality.

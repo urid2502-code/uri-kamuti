@@ -44,6 +44,7 @@ def main():
     bank, old_prompts = word_bank()
     rng = random.Random(20261209)
     out, errors, seen, block = [], [], set(), []
+    by_answer = {}  # answer -> [(where, content words)] to catch the same question written twice
     n = 0
     for path in sorted(glob.glob(os.path.join(REPO, 'tools', 'amirnet', 'sentences', '*.txt'))):
         elite = 'elite' in os.path.basename(path)  # the hardest level-5 items, served first to learners who master level 5
@@ -67,6 +68,10 @@ def main():
             key = re.sub(r'\W+', ' ', sent.lower()).strip()
             if key in seen or key.replace('___', '').strip() in old_prompts: errors.append(where + ' duplicate'); continue
             seen.add(key)
+            words = set(key.split()) - {'___', 'the', 'a', 'an', 'of', 'to', 'in', 'and', 'that', 'it', 'is', 'was', 'for', 'on', 'by', 'with', 'their', 'its'}
+            twin = next((w for w, ws in by_answer.get(right.lower(), []) if len(words & ws) / max(1, len(words | ws)) >= 0.6), None)
+            if twin: errors.append(where + ' near-duplicate of ' + twin); continue
+            by_answer.setdefault(right.lower(), []).append((where, words))
             n += 1
             if not block:
                 block = [0, 1, 2, 3]

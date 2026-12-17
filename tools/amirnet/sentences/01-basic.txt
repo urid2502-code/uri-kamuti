@@ -9,7 +9,7 @@
 1|v|He opened the window to let some fresh ___ into the room.|air|water|food|light bulbs|פותחים חלון כדי להכניס אוויר צח.
 1|v|The river was too deep to ___, so they built a bridge.|cross|carry|count|close|נהר עמוק מדי לחצות → בונים גשר.
 1|v|I could not read the sign because it was too ___ away.|far|near|tall|soft|לא קוראים שלט כשהוא רחוק.
-1|v|The streets were ___ after the storm, with branches everywhere.|dangerous|empty|polite|sweet|ענפים בכל מקום → הרחובות מסוכנים.
+1|v|The streets were ___ after the storm, with branches everywhere.|dangerous|honest|polite|sweet|ענפים בכל מקום → הרחובות מסוכנים.
 1|v|We ___ the train by two minutes and had to wait an hour for the next one.|missed|caught|drove|built|חיכו שעה לרכבת הבאה → פספסו את הקודמת.
 1|v|She keeps her money in the bank because it is ___ there.|safe|lost|wet|late|שומרים כסף בבנק כי הוא בטוח שם.
 1|v|The movie was so ___ that half the audience fell asleep.|boring|exciting|short|funny|חצי מהקהל נרדם → הסרט משעמם.
@@ -46,10 +46,10 @@
 1|v|The ___ was so loud that I covered my ears.|noise|picture|smell|taste|מכסים אוזניים בגלל רעש.
 1|v|Most birds can fly, but penguins ___ .|cannot|must|always|often|"but" → פינגווינים לא יכולים.
 1|v|The ___ of the mountain was covered with snow.|top|price|voice|reason|פסגת ההר מכוסה שלג.
-1|v|He was ___ for school, so the teacher asked him why.|late|early|ready|kind|המורה שאל למה → איחר.
+1|v|He was ___ for school, so the teacher asked him why.|late|famous|ready|kind|המורה שאל למה → איחר.
 1|v|The plant died because nobody ___ it.|watered|planted|bought|picked|הצמח מת כי אף אחד לא השקה.
 1|v|They had to ___ the trip because of the bad weather.|postpone|enjoy|organize|describe|מזג אוויר רע → לדחות את הטיול.
-2|v|The museum is ___ on Sundays, so we went on Monday instead.|closed|crowded|famous|free|הלכו ביום אחר → סגור בימי ראשון.
+2|v|The museum is ___ on Sundays, so we went on Monday instead.|closed|old|famous|free|הלכו ביום אחר → סגור בימי ראשון.
 2|v|The new medicine helped to ___ his pain.|reduce|increase|create|measure|תרופה עוזרת להפחית כאב.
 2|v|Although the room was small, it was very ___ and full of light.|bright|dark|cold|narrow|ניגוד ל"small" + אור → מואר.
 2|v|The company ___ fifty new workers last year because business was growing.|hired|fired|blamed|ignored|העסק גדל → גייסו עובדים.
@@ -61,7 +61,7 @@
 2|v|The road was ___, so the drive took much longer than usual.|blocked|wide|empty|short|הנסיעה ארכה יותר → הכביש חסום.
 2|v|We need to ___ the problem before it gets worse.|solve|ignore|cause|repeat|לפני שיחמיר → לפתור.
 2|v|The ___ between the two brothers is easy to see: they look almost the same.|similarity|difference|distance|argument|נראים כמעט אותו דבר → דמיון.
-2|v|The children were ___ by the magician's tricks.|amazed|bored|annoyed|frightened|קסמים → הילדים נדהמו (בהקשר חיובי).
+2|v|The children were ___ by the magician's tricks.|amazed|bored|annoyed|fed|קסמים → הילדים נדהמו (בהקשר חיובי).
 2|v|Smoking is ___ for your health.|harmful|useful|necessary|good|עישון מזיק לבריאות.
 2|v|The ___ of the city has grown from one million to two million people.|population|temperature|history|area code|מספר האנשים בעיר → אוכלוסייה.
 2|v|He was ___ of the dark when he was a child and always slept with a light on.|afraid|proud|tired|fond|ישן עם אור → פחד מהחושך.

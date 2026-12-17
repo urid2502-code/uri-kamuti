@@ -15,7 +15,7 @@
 3|v|Prices have ___ so much that many families can no longer afford meat.|risen|fallen|stopped|remained|לא יכולים להרשות → עלו.
 3|v|The shop is very ___ ; customers wait in line for hours to get in.|popular|empty|expensive|unknown|מחכים שעות → פופולרית.
 4|v|The new law ___ discrimination against workers on the basis of age.|prohibits|encourages|rewards|requires|אפליה → אוסר.
-4|v|The country's ___ grew by 5% last year, the fastest rate in a decade.|economy|population|border|army|5% צמיחה → כלכלה.
+4|v|The country's ___ grew by 5% last year, the fastest rate in a decade.|economy|weather|border|army|5% צמיחה → כלכלה.
 4|v|The minister was forced to ___ after it was revealed that he had lied to parliament.|resign|celebrate|promote|vote|שיקר לפרלמנט → להתפטר.
 4|v|Many citizens ___ the government's decision to raise taxes.|opposed|supported|celebrated|ignored|העלאת מסים → התנגדו.
 4|v|The company was accused of ___ its workers by paying them less than the minimum wage.|exploiting|rewarding|protecting|training|פחות משכר מינימום → ניצול.

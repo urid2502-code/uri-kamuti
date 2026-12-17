@@ -19,7 +19,7 @@
 4|v|The author ___ two possible explanations and then argues for the second one.|considers|ignores|forgets|hides|בוחן שתי אפשרויות.
 4|v|Critics ___ the film for its unrealistic plot.|faulted|praised|admired|rewarded|עלילה לא מציאותית → מתחו ביקורת.
 4|v|The data does not ___ the author's conclusion; in fact, it suggests the opposite.|support|contradict|weaken|challenge|"in fact the opposite" → לא תומכים.
-4|v|The researcher ___ her earlier claims after new evidence came to light.|revised|repeated|confirmed|strengthened|ראיות חדשות → עדכנה.
+4|v|The researcher ___ her earlier claims after new evidence showed that they were partly wrong.|revised|repeated|confirmed|strengthened|ראיות חדשות → עדכנה.
 4|v|The article ___ the problem but offers no solutions.|describes|solves|prevents|ignores|"but" אין פתרונות → מתאר.
 4|v|The author uses ___ from his own life to illustrate his points.|anecdotes|equations|maps|formulas|מחייו → אנקדוטות.
 4|v|Many readers found the book's conclusion ___ ; it did not follow from the evidence presented.|unconvincing|persuasive|logical|inevitable|לא נובע → לא משכנע.

@@ -22,7 +22,7 @@
 3|c|The new law was meant to reduce traffic; ___, it has made the roads even more crowded.|instead|similarly|moreover|accordingly|ציפו להפחתה וקרה ההפך → instead.
 3|c|Exercise improves physical health. ___, it has been shown to reduce stress.|Furthermore|Nevertheless|Otherwise|Conversely|יתרון נוסף → Furthermore.
 3|c|___ most of his colleagues, Dan prefers working alone.|Unlike|Like|Besides|Despite|ניגוד לעמיתים → Unlike.
-3|c|The company lost money for three years; ___, it was forced to close several branches.|consequently|nevertheless|meanwhile|in contrast|הפסדים → לכן נסגרו סניפים.
+3|c|The bridge was badly damaged in the storm; ___, all traffic had to be diverted through the old town for several months.|consequently|nevertheless|meanwhile|in contrast|נזק לגשר → לכן התנועה הוסטה: consequently = כתוצאה מכך.
 3|c|The north of the country is rainy, ___ the south is dry and hot.|whereas|because|so that|unless|השוואה בין צפון לדרום → whereas.
 3|c|___ the price was high, the tickets sold out within an hour.|Even though|Because|Since|As|יקר ובכל זאת נמכר → ניגוד.
 3|c|He saved money for years ___ he could buy his own apartment.|so that|even though|unless|whereas|מטרה → so that.
@@ -55,7 +55,7 @@
 4|c|The city invested heavily in public transport; ___, the number of private cars on its roads fell sharply.|as a result|by contrast|nonetheless|in other words|השקעה → כתוצאה מכך ירידה.
 4|c|Many critics praised the novel. Its sales, ___, were disappointing.|however|therefore|moreover|accordingly|שבחים מול מכירות מאכזבות.
 4|c|The study included only 30 participants; ___, its results should be treated with caution.|thus|nevertheless|likewise|whereas|מדגם קטן → לכן זהירות.
-4|c|Few people realize that bats are not blind. ___, many species see quite well.|On the contrary|In addition|Otherwise|As a result|מתקן טענה שגויה → On the contrary.
+4|c|Few people realize that bats are not blind. ___, many species see quite well.|On the contrary|For this reason|Otherwise|As a result|מתקן טענה שגויה → On the contrary.
 4|c|___ the new rules are introduced, students will be able to choose their own courses.|Once|Unless|Whereas|Although|זמן/תנאי: ברגע שיוכנסו.
 4|c|The ancient city was never rebuilt; ___, its ruins remained untouched for centuries.|consequently|nevertheless|conversely|similarly|לא נבנתה מחדש → לכן נשארה שלמה.
 4|c|The artist was poor throughout his life. ___, his paintings sell for millions today.|Ironically|Accordingly|Consequently|Likewise|עני בחייו ועכשיו מיליונים → אירוניה.
@@ -79,7 +79,7 @@
 5|c|___ the town's economy depended on fishing, the decline of fish stocks was a disaster for its residents.|Since|Although|Unless|Whereas|הכלכלה תלויה בדיג → לכן אסון.
 5|c|The report does not blame the managers directly; ___, it suggests that they ignored early warnings.|nevertheless|therefore|likewise|in turn|לא מאשים ישירות ובכל זאת רומז.
 5|c|Rising temperatures melt the ice; the melting ice, ___, reflects less sunlight and causes further warming.|in turn|instead|nonetheless|on the contrary|שרשרת סיבתית → in turn.
-5|c|The proposal was praised by economists ___ rejected by the public.|but|and|so|for|שבחים מול דחייה → but.
+5|c|The proposal was praised by economists ___ rejected by the public.|but|or|so|for|שבחים מול דחייה → but.
 5|c|___ the evidence is examined closely, the official explanation appears less convincing.|When|Unless|Although|Whereas|כשבוחנים מקרוב → When.
 5|c|The new policy is popular among voters, ___ it is unclear whether it will actually reduce crime.|though|so|because|hence|פופולרי, אם כי לא ברור.
 5|c|The museum's collection is impressive; ___, its location makes it difficult for most tourists to visit.|unfortunately|consequently|similarly|accordingly|אוסף מרשים אבל מיקום בעייתי.

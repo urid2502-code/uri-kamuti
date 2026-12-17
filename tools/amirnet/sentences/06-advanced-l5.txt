@@ -15,7 +15,7 @@
 4|v|The painting's colors have become ___ with age, and experts want to restore them.|faded|vivid|brilliant|intense|רוצים לשחזר → דהו.
 5|v|The author's latest book is a ___ attack on modern consumer culture.|scathing|gentle|flattering|mild|מתקפה חריפה.
 4|v|His argument is ___ : if A is true, B must be true, and if B is true, C must be true.|logical|irrational|absurd|emotional|שרשרת מסקנות → הגיוני.
-4|v|The species is in ___ decline; only a few hundred individuals remain.|precipitous|gradual|slight|negligible|רק מאות נשארו → ירידה תלולה.
+4|v|The species is in ___ decline; only a few hundred individuals remain.|precipitous|jubilant|slight|negligible|רק מאות נשארו → ירידה תלולה.
 5|v|The ___ of the evidence makes it difficult to reach any firm conclusion.|scarcity|abundance|clarity|reliability|קשה להסיק → מיעוט.
 4|v|The diplomat's ___ handling of the crisis prevented a war.|adroit|clumsy|inept|careless|מנע מלחמה → מיומן.
 5|v|The report ___ the risks of the project and ignored its potential benefits.|exaggerated|minimized|concealed|overlooked|התעלם מהיתרונות → הגזים בסיכונים.

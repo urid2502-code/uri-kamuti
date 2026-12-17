@@ -3,7 +3,7 @@
 3|v|The ___ of the experiment was to test a new medicine.|aim|price|place|end|מטרה.
 3|v|The book has ten ___ , each about a different city.|chapters|pens|covers|authors|עשרה → פרקים.
 3|v|The students had to ___ a list of ten words by heart.|memorize|forget|delete|print|בעל פה → לשנן.
-3|v|The professor ___ the lecture with a question to the class.|began|ended|hid|lost|פתח.
+3|v|The professor ___ the lecture with a question to the class and spent the rest of the hour answering it.|began|ended|hid|lost|פתח.
 3|v|Please ___ your answer in the box below.|write|hide|erase|throw|לכתוב.
 3|v|The ___ of the exam will be published next week.|results|questions|rules|tools|יפורסמו → תוצאות.
 3|v|The student did not ___ the question, so he asked the teacher to explain it.|understand|answer|write|like|ביקש הסבר → לא הבין.
@@ -18,7 +18,7 @@
 3|v|The ___ of the word "big" is "large".|synonym|opposite|price|sound|אותו פירוש → מילה נרדפת.
 3|v|The chart ___ the number of students in each class.|shows|hides|forgets|steals|מציג.
 3|v|The teacher ___ the students' mistakes in red ink.|marked|made|hid|ate|סימן.
-3|v|The professor asked us to ___ the article in two hundred words.|summarize|copy|hide|forget|200 מילים → לסכם.
+3|v|At the end of the meeting, the manager asked her assistant to ___ the main decisions in a short email to the whole team.|summarize|copy|hide|forget|הנקודות העיקריות במייל קצר → לסכם.
 3|v|The library ___ students to borrow up to five books.|allows|forbids|forces|prevents|מתירה.
 3|v|Students who ___ the course will receive a certificate.|complete|fail|forget|leave|יקבלו תעודה → משלימים.
 3|v|The teacher ___ the meaning of the new word with an example.|explained|forgot|erased|hid|הסביר.

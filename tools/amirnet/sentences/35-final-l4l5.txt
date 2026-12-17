@@ -11,7 +11,7 @@
 4|v|The professor ___ students to think for themselves instead of memorizing facts.|trains|forbids|prevents|stops|מאמנת.
 4|v|The old manuscript is too ___ to be touched without gloves.|delicate|sturdy|strong|tough|כפפות → עדין.
 4|v|The company's ___ to adapt to new technology led to its decline.|failure|ability|success|eagerness|ירידה → כישלון.
-4|v|The team ___ the championship for the third year in a row.|won|lost|missed|left|שלישית ברציפות → זכתה.
+4|v|The team ___ the championship for the third year in a row, and thousands of fans celebrated in the streets.|won|lost|missed|left|שלישית ברציפות → זכתה.
 4|v|The forest is ___ by rare birds that cannot be found anywhere else.|inhabited|destroyed|ignored|avoided|מאוכלס.
 4|v|The professor's comments ___ the student to rewrite the entire essay.|prompted|prevented|forbade|stopped|גרמו.
 5|v|The new law ___ the rights of workers to form unions.|protects|denies|limits|ignores|מגן.

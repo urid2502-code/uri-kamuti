@@ -1,6 +1,6 @@
 # Mixed level 3
 3|v|The road was ___ with snow, so we could not drive to the village.|blocked|painted|cleaned|opened|לא יכלו לנסוע → חסום.
-3|v|The children ___ their parents by cooking dinner for them.|surprised|blamed|warned|punished|בישלו → הפתיעו.
+3|v|The students ___ their teacher with a birthday cake that they had baked in secret.|surprised|blamed|warned|punished|עוגה שנאפתה בסוד → הפתיעו.
 3|v|The thief was ___ by a camera as he left the shop.|recorded|hidden|helped|invited|מצלמה → תועד.
 3|v|The soldier ___ his life to save his friends.|risked|wasted|lost interest in|forgot|להציל → סיכן.
 3|v|The teacher ___ the students to work in pairs.|asked|forbade|prevented|warned|ביקש.

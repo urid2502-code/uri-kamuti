@@ -23,7 +23,7 @@
 4|v|The university ___ students from all over the world.|attracts|rejects|ignores|expels|מכל העולם → מושכת.
 4|v|Online courses offer ___ , allowing students to study whenever they want.|flexibility|rigidity|difficulty|danger|מתי שרוצים → גמישות.
 4|v|The company plans to ___ robots in its factories to cut costs.|deploy|destroy|ban|repair|להפחית עלויות → להפעיל רובוטים.
-4|v|The teacher noticed that the student's essay was ___ from a website.|copied|translated|deleted|published|העתקה.
+4|v|The teacher noticed that the student's essay was ___ from a website.|copied|printed|deleted|published|העתקה.
 4|v|Students are ___ to complete at least 120 credits in order to graduate.|required|forbidden|unable|reluctant|כדי לסיים → נדרשים.
 4|v|The program can ___ thousands of calculations in a single second.|perform|forget|prevent|ignore|לבצע חישובים.
 4|v|The new system is more ___ than the old one, using half as much energy.|efficient|wasteful|expensive|complicated|חצי אנרגיה → יעיל.
